@@ -1,3 +1,8 @@
+Déjà Dup 36.1
+-------------
+ • Fix backing up to external drives
+ • Update translations
+
 Déjà Dup 36.0
 -------------
  • Use sh instead of bash in monitor's autostart command
