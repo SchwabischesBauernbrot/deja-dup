@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2017-08-31 10:27-0400\n"
-"PO-Revision-Date: 2017-09-11 23:31+0000\n"
-"Last-Translator: Michael Terry <mike@mterry.name>\n"
+"POT-Creation-Date: 2017-09-18 13:47-0400\n"
+"PO-Revision-Date: 2017-09-27 21:56+0000\n"
+"Last-Translator: scootergrisen <scootergrisen@gmail.com>\n"
 "Language-Team: Danish <da@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2017-09-12 05:35+0000\n"
-"X-Generator: Launchpad (build 18449)\n"
+"X-Launchpad-Export-Date: 2017-09-28 05:59+0000\n"
+"X-Generator: Launchpad (build 18463)\n"
 
 #. Translators: The name is a play on the French phrase "déjà vu" meaning
 #. "already seen", but with the "vu" replaced with "dup".  "Dup" in this
@@ -44,7 +44,8 @@ msgstr ""
 
 #: data/org.gnome.DejaDup.appdata.xml.in:12
 msgid ""
-"Support for local, remote, or cloud backup locations such as Nextcloud"
+"Support for local, remote, or cloud backup locations such as Google Drive "
+"and Nextcloud"
 msgstr ""
 
 #: data/org.gnome.DejaDup.appdata.xml.in:13
@@ -107,7 +108,7 @@ msgstr ""
 
 #: data/org.gnome.DejaDup.gschema.xml:14 deja-dup/Preferences.vala:200
 msgid "Folders to ignore"
-msgstr "Mapper som skal ignoreres"
+msgstr "Mapper der skal ignoreres"
 
 #: data/org.gnome.DejaDup.gschema.xml:15
 msgid ""
@@ -466,26 +467,26 @@ msgstr ""
 #: data/ui/help-overlay.ui:15
 msgctxt "shortcut window"
 msgid "General"
-msgstr ""
+msgstr "Generelt"
 
 #: data/ui/help-overlay.ui:20
 msgctxt "shortcut window"
 msgid "Quit"
-msgstr ""
+msgstr "Afslut"
 
 #: data/ui/help-overlay.ui:27
 msgctxt "shortcut window"
 msgid "Help"
-msgstr ""
+msgstr "Hjælp"
 
 #: data/ui/help-overlay.ui:34
 msgctxt "shortcut window"
 msgid "Shortcuts"
-msgstr ""
+msgstr "Genveje"
 
 #: data/ui/menus.ui:7
 msgid "_Keyboard Shortcuts"
-msgstr ""
+msgstr "_Tastaturgenveje"
 
 #: data/ui/menus.ui:11
 msgid "_Help"
@@ -493,7 +494,7 @@ msgstr "_Hjælp"
 
 #: data/ui/menus.ui:15
 msgid "_About"
-msgstr ""
+msgstr "_Om"
 
 #: data/ui/menus.ui:19
 msgid "_Quit"
@@ -598,11 +599,11 @@ msgctxt "back up is verb"
 msgid "_Back Up"
 msgstr "_Sikkerhedskopiér"
 
-#: deja-dup/AssistantBackup.vala:58
+#: deja-dup/AssistantBackup.vala:57
 msgid "Creating the first backup.  This may take a while."
 msgstr "Opretter den første backup. Dette kan tage et stykke tid."
 
-#: deja-dup/AssistantBackup.vala:59
+#: deja-dup/AssistantBackup.vala:58
 msgid ""
 "Creating a fresh backup to protect against backup corruption.  This will "
 "take longer than normal."
@@ -612,24 +613,24 @@ msgstr ""
 
 #. Translators:  This is the phrase 'Backing up' in the larger phrase
 #. "Backing up '%s'".  %s is a filename.
-#: deja-dup/AssistantBackup.vala:89
+#: deja-dup/AssistantBackup.vala:88
 msgid "Backing up:"
 msgstr "Sikkerhedskopierer:"
 
-#: deja-dup/AssistantBackup.vala:98
+#: deja-dup/AssistantBackup.vala:97
 msgid "Backup Failed"
 msgstr "Sikkerhedskopiering mislykkedes"
 
-#: deja-dup/AssistantBackup.vala:101
+#: deja-dup/AssistantBackup.vala:100
 msgid "Backup Finished"
 msgstr "Sikkerhedskopiering fuldført"
 
 #. Also leave ourselves up if we just finished a restore test.
-#: deja-dup/AssistantBackup.vala:105
+#: deja-dup/AssistantBackup.vala:104
 msgid "Your files were successfully backed up and tested."
 msgstr "Dine filer blev sikkerhedskopieret og sikkerhedskopien kontrolleret."
 
-#: deja-dup/AssistantBackup.vala:112
+#: deja-dup/AssistantBackup.vala:111
 msgid "Backing Up…"
 msgstr "Sikkerhedskopierer..."
 
@@ -734,7 +735,7 @@ msgstr ""
 
 #: deja-dup/AssistantRestore.vala:73
 msgid "_Restore"
-msgstr "_Gendan"
+msgstr "_Genopret"
 
 #: deja-dup/AssistantRestore.vala:95
 msgid "_Backup location"
@@ -837,7 +838,7 @@ msgid_plural "Your files were successfully restored."
 msgstr[0] "Din fil blev genoprettet planmæssigt."
 msgstr[1] "Dine filer blev genoprettet planmæssigt."
 
-#: deja-dup/AssistantRestore.vala:491 libdeja/Operation.vala:64
+#: deja-dup/AssistantRestore.vala:491 libdeja/Operation.vala:58
 msgid "Restoring…"
 msgstr "Gendanner..."
 
@@ -1077,32 +1078,32 @@ msgstr "_Vis ikke igen"
 msgid "_Open Backup Settings"
 msgstr "_Åbn indstillinger for sikkerhedskopiering"
 
-#: deja-dup/StatusIcon.vala:84
+#: deja-dup/StatusIcon.vala:82
 msgid "Backup completed"
 msgstr "Sikkerhedskopiering gennemført"
 
-#: deja-dup/StatusIcon.vala:89
+#: deja-dup/StatusIcon.vala:87
 msgid "Backup finished"
 msgstr "Sikkerhedskopiering fuldført"
 
-#: deja-dup/StatusIcon.vala:90
+#: deja-dup/StatusIcon.vala:88
 msgid ""
 "Not all files were successfully backed up.  See dialog for more details."
 msgstr ""
 "Ikke alle filer blev planmæssigt sikkerhedskopieret. Yderligere detaljer "
 "fremgår af dialogvinduet."
 
-#: deja-dup/StatusIcon.vala:120
+#: deja-dup/StatusIcon.vala:118
 msgid "Starting scheduled backup"
 msgstr "Starter planlagt sikkerhedskopiering"
 
-#: deja-dup/StatusIcon.vala:151
+#: deja-dup/StatusIcon.vala:149
 #, c-format
 msgid "%.1f%% complete"
 msgstr "%.1f%% gennemført"
 
 #: deja-dup/monitor/monitor.vala:82 libdeja/BackendRackspace.vala:54
-#: libdeja/BackendRemote.vala:104 libdeja/BackendS3.vala:64
+#: libdeja/BackendRemote.vala:129 libdeja/BackendS3.vala:64
 msgid "Backup will begin when a network connection becomes available."
 msgstr ""
 "Sikkerhedskopiering vil begynde når en netværkstilslutning bliver "
@@ -1130,7 +1131,7 @@ msgstr "Mindst et år"
 
 #: deja-dup/widgets/ConfigDelete.vala:42
 msgid "Forever"
-msgstr "For altid"
+msgstr "Altid"
 
 #: deja-dup/widgets/ConfigDelete.vala:89
 #, c-format
@@ -1188,7 +1189,8 @@ msgstr "Gendan…"
 #: deja-dup/widgets/ConfigLabelDescription.vala:68
 #, c-format
 msgid "You may use the %s button to browse for existing backups."
-msgstr "Du kan bruge %s-knappen for at gennemse nuværende sikkerhedskopier."
+msgstr ""
+"Du kan bruge %s-knappen for at gennemse eksisterende sikkerhedskopier."
 
 #: deja-dup/widgets/ConfigLabelDescription.vala:73
 #, c-format
@@ -1256,23 +1258,23 @@ msgstr "Lokal mappe"
 
 #. Note that we are using | not || here, because if show_deprecated is set,
 #. we want to insert multiple backends.
-#: deja-dup/widgets/ConfigLocation.vala:295 libdeja/BackendS3.vala:122
+#: deja-dup/widgets/ConfigLocation.vala:293 libdeja/BackendS3.vala:122
 msgid "Amazon S3"
 msgstr "Amazon S3"
 
-#: deja-dup/widgets/ConfigLocation.vala:297
+#: deja-dup/widgets/ConfigLocation.vala:295
 msgid "Google Cloud Storage"
 msgstr ""
 
-#: deja-dup/widgets/ConfigLocation.vala:299 libdeja/BackendU1.vala:45
+#: deja-dup/widgets/ConfigLocation.vala:297 libdeja/BackendU1.vala:45
 msgid "Ubuntu One"
 msgstr "Ubuntu One"
 
-#: deja-dup/widgets/ConfigLocation.vala:301 libdeja/BackendRackspace.vala:72
+#: deja-dup/widgets/ConfigLocation.vala:299 libdeja/BackendRackspace.vala:72
 msgid "Rackspace Cloud Files"
 msgstr "Rackspace Cloud-filer"
 
-#: deja-dup/widgets/ConfigLocation.vala:303
+#: deja-dup/widgets/ConfigLocation.vala:301
 msgid "OpenStack Swift"
 msgstr ""
 
@@ -1317,6 +1319,8 @@ msgid ""
 "This account is not yet configured. It cannot be used until you add it to "
 "your Online Accounts."
 msgstr ""
+"Denne konto er endnu ikke konfigureret. Den kan ikke bruges før du tilføjer "
+"den til dine Onlinekonti."
 
 #. Translators: 'Files' here refers to the feature label in GNOME Online Accounts
 #: deja-dup/widgets/ConfigLocationGoa.vala:60
@@ -1327,7 +1331,7 @@ msgstr ""
 
 #: deja-dup/widgets/ConfigLocationGoa.vala:88
 msgid "_Open Online Account Settings"
-msgstr ""
+msgstr "_Åbn indstillinger for Onlinekonti"
 
 #: deja-dup/widgets/ConfigLocationRackspace.vala:33
 msgid "_Container"
@@ -1343,11 +1347,11 @@ msgstr "Ubuntu One er blevet lukket. Vælg venligst et andet lagringssted."
 
 #: deja-dup/widgets/ConfigPeriod.vala:36
 msgid "Day"
-msgstr "dag"
+msgstr "Dag"
 
 #: deja-dup/widgets/ConfigPeriod.vala:37
 msgid "Week"
-msgstr "uge"
+msgstr "Uge"
 
 #: deja-dup/widgets/ConfigPeriod.vala:82
 #, c-format
@@ -1373,8 +1377,8 @@ msgstr "%1$s på %2$s"
 msgid "Backup will begin when %s is connected."
 msgstr ""
 
-#: libdeja/BackendDrive.vala:184 libdeja/BackendGOA.vala:146
-#: libdeja/BackendRemote.vala:129
+#: libdeja/BackendDrive.vala:184 libdeja/BackendGOA.vala:158
+#: libdeja/BackendRemote.vala:154
 msgid "Storage location not available"
 msgstr ""
 
@@ -1383,7 +1387,11 @@ msgstr ""
 msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Venter på at %s bliver forbundet..."
 
-#: libdeja/BackendGOA.vala:101
+#: libdeja/BackendGOA.vala:94
+msgid "Google Drive"
+msgstr "Google Drev"
+
+#: libdeja/BackendGOA.vala:113
 msgid "Backup will begin when a storage location is configured"
 msgstr ""
 
@@ -1391,17 +1399,17 @@ msgstr ""
 #. Translators: "Files" here is the string used in GNOME Online Account
 #. settings checkbox for a given account to enable/disable an account's
 #. Files feature.
-#: libdeja/BackendGOA.vala:111
+#: libdeja/BackendGOA.vala:123
 #, c-format
 msgid "Backup will begin when ‘%s’ has Files support enabled"
 msgstr ""
 
-#: libdeja/BackendGOA.vala:140
+#: libdeja/BackendGOA.vala:152
 msgid "Waiting for Online Accounts to be configured in your backup settings…"
 msgstr ""
 
 #. Translators: %s is the name of the provider inside of GNOME Online Accounts
-#: libdeja/BackendGOA.vala:143
+#: libdeja/BackendGOA.vala:155
 #, c-format
 msgid "Waiting for %s to be configured in your backup settings…"
 msgstr ""
@@ -1440,7 +1448,11 @@ msgstr "V_is adgangsnøgle for API"
 msgid "_Remember API access key"
 msgstr "_Husk adgangsnøgle for API"
 
-#: libdeja/BackendRemote.vala:130
+#: libdeja/BackendRemote.vala:111
+msgid "The network server is not available"
+msgstr ""
+
+#: libdeja/BackendRemote.vala:155
 msgid "Waiting for a network connection…"
 msgstr "Venter på netværksforbindelse..."
 
@@ -1530,19 +1542,19 @@ msgstr ""
 "Din sikkerhedskopi synes at være beskadiget. Du bør slette den og forsøge "
 "igen."
 
-#: libdeja/Operation.vala:62
+#: libdeja/Operation.vala:56
 msgid "Backing up…"
 msgstr "Sikkerhedskopierer..."
 
-#: libdeja/Operation.vala:66
+#: libdeja/Operation.vala:60
 msgid "Checking for backups…"
 msgstr "Checker efter sikkerhedskopier..."
 
-#: libdeja/Operation.vala:68
+#: libdeja/Operation.vala:62
 msgid "Listing files…"
 msgstr "Opretter liste over filer..."
 
-#: libdeja/Operation.vala:70 libdeja/Operation.vala:99
+#: libdeja/Operation.vala:64 libdeja/Operation.vala:93
 #: libdeja/tools/duplicity/DuplicityJob.vala:394
 #: libdeja/tools/duplicity/DuplicityJob.vala:401
 #: libdeja/tools/duplicity/DuplicityJob.vala:426
@@ -1823,9 +1835,6 @@ msgstr ""
 
 #~ msgid "Custom Location"
 #~ msgstr "Brugerdefineret placering"
-
-#~ msgid "Google Drive"
-#~ msgstr "Google Drev"
 
 #~ msgid "_URI"
 #~ msgstr "_URI"

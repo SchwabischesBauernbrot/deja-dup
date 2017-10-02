@@ -1,3 +1,9 @@
+Déjà Dup 36.2
+-------------
+ • Fix crash when trying to restore missing files
+ • Fix the UI from freezing for a second when mounting the backend location
+ • Update translations
+
 Déjà Dup 36.1
 -------------
  • Fix backing up to external drives
