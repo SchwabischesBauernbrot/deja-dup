@@ -17,7 +17,7 @@
 # along with Déjà Dup.  If not, see <http://www.gnu.org/licenses/>.
 
 project('deja-dup', ['vala', 'c'],
-    version: '36.2',
+    version: '36.3',
     license: 'GPLv3+',
     default_options: [
         'warning_level=1',

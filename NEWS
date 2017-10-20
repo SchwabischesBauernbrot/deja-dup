@@ -1,3 +1,8 @@
+Déjà Dup 36.3
+-------------
+ • Fix the restore dialog sometimes being blank
+ • Update translations
+
 Déjà Dup 36.2
 -------------
  • Fix crash when trying to restore missing files

@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2017-09-18 13:47-0400\n"
-"PO-Revision-Date: 2017-08-17 23:12+0000\n"
-"Last-Translator: Michael Terry <mike@mterry.name>\n"
+"PO-Revision-Date: 2017-10-02 17:31+0000\n"
+"Last-Translator: Dmitriy Kulikov <Unknown>\n"
 "Language-Team: Russian <ru@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2017-09-19 05:32+0000\n"
-"X-Generator: Launchpad (build 18449)\n"
+"X-Launchpad-Export-Date: 2017-10-03 05:13+0000\n"
+"X-Generator: Launchpad (build 18471)\n"
 
 #. Translators: The name is a play on the French phrase "déjà vu" meaning
 #. "already seen", but with the "vu" replaced with "dup".  "Dup" in this
@@ -82,7 +82,7 @@ msgstr "Изменить параметры резервного копиров�
 #. Translators: this is the icon name, you probably don't need to change this
 #: data/org.gnome.DejaDup.desktop:9
 msgid "org.gnome.DejaDup"
-msgstr ""
+msgstr "org.gnome.DejaDup"
 
 #. Translators: Add whatever keywords you want in your language, separated by semicolons
 #. These keywords are used when searching for applications in dashes, etc.
@@ -295,24 +295,28 @@ msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
 msgstr ""
+"Иерархия папок, в которых сохраняются резервные копии. Расположения могут "
+"быть абсолютными или относительными к домашней папке."
 
 #: data/org.gnome.DejaDup.gschema.xml:113
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 #: data/org.gnome.DejaDup.gschema.xml:114
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
 msgstr ""
+"Уникальный идентификатор накопителя, который используется для опознавания "
+"накопителя при его подключении."
 
 #: data/org.gnome.DejaDup.gschema.xml:118
 msgid "Name"
-msgstr ""
+msgstr "Имя"
 
 #: data/org.gnome.DejaDup.gschema.xml:119
 msgid "The name of the external drive."
-msgstr ""
+msgstr "Имя внешнего накопителя."
 
 #: data/org.gnome.DejaDup.gschema.xml:123
 msgid "Icon"
@@ -327,10 +331,12 @@ msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
 msgstr ""
+"Иерархия папок, в которых сохраняются резервные копии. Расположения могут "
+"быть относительными к диску."
 
 #: data/org.gnome.DejaDup.gschema.xml:136
 msgid "The server address"
-msgstr ""
+msgstr "Адрес сервера"
 
 #: data/org.gnome.DejaDup.gschema.xml:137
 msgid "The URI of the remote server location."
@@ -342,6 +348,8 @@ msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
 msgstr ""
+"Иерархия папок, в которых сохраняются резервные копии. Расположения могут "
+"быть абсолютными или относительными к имени узла."
 
 #: data/org.gnome.DejaDup.gschema.xml:149
 msgid "Amazon S3 Access Key ID"
@@ -375,8 +383,8 @@ msgid ""
 "An optional folder name to store files in. This folder will be created in "
 "the chosen bucket."
 msgstr ""
-"Необязательное название папки, в которой хранятся файлы. Папка будет создан "
-"в месте назначения."
+"Необязательное название папки, в которой хранятся файлы. Папка будет создана "
+"в выбранном пространстве."
 
 #: data/org.gnome.DejaDup.gschema.xml:167
 msgid "Google Cloud Storage Access Key ID"
@@ -507,7 +515,7 @@ msgstr "Справка"
 #: data/ui/help-overlay.ui:34
 msgctxt "shortcut window"
 msgid "Shortcuts"
-msgstr ""
+msgstr "Комбинации клавиш"
 
 #: data/ui/menus.ui:7
 msgid "_Keyboard Shortcuts"
@@ -535,7 +543,7 @@ msgstr "Сканирование..."
 
 #: data/ui/server-hint.ui:16
 msgid "Server Addresses"
-msgstr ""
+msgstr "Адреса серверов"
 
 #. Translators: This is followed by a list of valid adresses (smb://gnome.org, ssh://192.168.0.1, ftp://[2001:db8::1])
 #: data/ui/server-hint.ui:29
@@ -582,7 +590,7 @@ msgstr "ftp:// или ftps://"
 
 #: data/ui/server-hint.ui:191
 msgid "smb://"
-msgstr ""
+msgstr "smb://"
 
 #. Translators: do not translate sftp:// and ssh://
 #: data/ui/server-hint.ui:202
@@ -672,7 +680,7 @@ msgstr "_Подробности"
 
 #: deja-dup/AssistantOperation.vala:294
 msgid "In order to continue, the following packages need to be installed:"
-msgstr ""
+msgstr "Чтобы продолжить, необходимо установить следующие пакеты:"
 
 #: deja-dup/AssistantOperation.vala:330
 msgid "_Allow restoring without a password"
@@ -723,7 +731,7 @@ msgstr "Проверять каждые два _месяца"
 
 #: deja-dup/AssistantOperation.vala:513
 msgid "Install Packages"
-msgstr ""
+msgstr "Установить пакеты"
 
 #: deja-dup/AssistantOperation.vala:528
 msgid "Summary"
@@ -760,7 +768,7 @@ msgstr "Сделать резервную копию пароля шифрова
 #: deja-dup/AssistantOperation.vala:968
 msgctxt "verb"
 msgid "_Install"
-msgstr ""
+msgstr "_Установить"
 
 #: deja-dup/AssistantRestore.vala:73
 msgid "_Restore"
@@ -788,7 +796,7 @@ msgstr "Восстановить в _указанную папку"
 
 #: deja-dup/AssistantRestore.vala:188
 msgid "Choose destination for restored files"
-msgstr "Выберите местоположение для восстановленных файлов"
+msgstr "Выберите местоположение для восстанавливаемых файлов"
 
 #: deja-dup/AssistantRestore.vala:192
 msgid "Restore _folder"
