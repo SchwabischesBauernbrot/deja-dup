@@ -212,7 +212,7 @@ msgstr "Rencontrar l'equipa"
 msgid "Credits"
 msgstr ""
 "La còla occitana de traduccion d'Ubuntu <ubuntu-l10n-oci@lists.ubuntu.com>, "
-"2016\r\n"
+"2016\n"
 "Associacion Tot en òc (www.totenoc.eu)"
 
 #. (itstool) path: section/title
