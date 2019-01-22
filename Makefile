@@ -84,4 +84,8 @@ flatpak:
 	                flatpak/org.gnome.DejaDupDevel.yaml
 	flatpak update --user -y org.gnome.DejaDupDevel
 
-.PHONY: configure clean all copy-po check screenshots flatpak
+snap:
+	snapcraft snap -o deja-dup-dev.snap
+	snap install deja-dup-dev.snap --dangerous --classic
+
+.PHONY: configure clean all copy-po check screenshots flatpak snap
