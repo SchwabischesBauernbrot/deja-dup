@@ -32,10 +32,16 @@ public class AssistantBackup : AssistantOperation
   {
     backend = DejaDup.Backend.get_default();
 
+    print("MIKE: made backup: ref count %u\n", backend.ref_count);
+
     title = C_("back up is verb", "Back Up");
 
     can_resume = true;
     resumed.connect(do_resume);
+  }
+
+  ~AssistantBackup() {
+    print("MIKE: ~AssistantBackup\n");
   }
 
   protected override string get_apply_text() {

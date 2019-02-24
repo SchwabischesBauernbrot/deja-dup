@@ -196,9 +196,11 @@ internal class DuplicityJob : DejaDup.ToolJob
       return 0;
   }
 
-  string get_remote ()
+  string get_remote(DejaDup.Backend? backend_override = null)
   {
-    return backend.get_location(ref needs_root);
+    if (backend_override == null)
+      backend_override = backend;
+    return backend_override.get_location(ref needs_root);
   }
 
   void expand_links_in_file(File file, ref List<File> all, bool include, List<File>? seen = null)
@@ -547,6 +549,20 @@ internal class DuplicityJob : DejaDup.ToolJob
           if (info.full)
             ++full_dates;
         }
+
+        // Notify the backend if we have full backups. This is a special check
+        // to help migration for the Google backend. If it returns a backend,
+        // we should delete all but one full backup from it.
+        var delete_backend = yield backend.report_full_backups(full_dates > 0);
+        if (delete_backend != null) {
+          delete_excess(1, delete_backend);
+          // don't set checked_backup_space, we want to be able to do this again if needed
+          checked_backup_space = false;
+          checked_collection_info = false; // get info again
+          got_collection_info = false;
+          return;
+        }
+
         if (full_dates > 1) {
           delete_excess(full_dates - 1);
           // don't set checked_backup_space, we want to be able to do this again if needed
@@ -584,13 +600,13 @@ internal class DuplicityJob : DejaDup.ToolJob
     return true;
   }
   
-  void delete_excess(int cutoff) {
+  void delete_excess(int cutoff, DejaDup.Backend? backend_override = null) {
     state = State.DELETE;
     var argv = new List<string>();
     argv.append("remove-all-but-n-full");
     argv.append("%d".printf(cutoff));
     argv.append("--force");
-    argv.append(get_remote());
+    argv.append(get_remote(backend_override));
     
     set_status(_("Cleaning up…"));
     connect_and_start(null, null, argv);

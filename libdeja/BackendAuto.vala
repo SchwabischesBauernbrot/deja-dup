@@ -23,10 +23,6 @@ namespace DejaDup {
 
 public class BackendAuto : Backend
 {
-  public override Backend clone() {
-    return new BackendAuto();
-  }
-
   public override bool is_native() {
     return false;
   }
@@ -55,10 +51,9 @@ public class BackendAuto : Backend
     // intent was that changing gsettings defaults wouldn't change the user's
     // backup (i.e. ensuring that the storage location gsettings would be
     // actively set, not relying on the gschema default).
+    // MIKE: fix above documentation
     var settings = get_settings();
-    var goa_settings = get_settings(GOA_ROOT);
-    goa_settings.set_string(GOA_TYPE_KEY, "google");
-    settings.set_string(BACKEND_KEY, "goa");
+    settings.set_string(BACKEND_KEY, "google");
   }
 }
 

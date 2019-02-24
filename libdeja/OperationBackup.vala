@@ -29,6 +29,10 @@ public class OperationBackup : Operation
     Object(mode: ToolJob.Mode.BACKUP, backend: backend);
   }
   
+  ~OperationBackup() {
+    print("MIKE: ~OperationBackup\n");
+  }
+
   internal async override void operation_finished(bool success, bool cancelled, string? detail)
   {
     /* If successfully completed, update time of last backup and run base operation_finished */

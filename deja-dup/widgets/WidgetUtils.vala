@@ -63,6 +63,7 @@ public void destroy_widget(Gtk.Widget w)
   //    This avoids destroying objects before gail is done with them, which led
   //    to crashes.
   w.hide();
+  print("destroying a widget %p\n", w);
   w.ref();
   Idle.add(() => {w.destroy(); return false;});
 }
@@ -86,6 +87,7 @@ public bool gui_initialize(Gtk.Window? parent, bool show_error = true)
 {
   string header;
   string msg;
+  print("MIKE: gui_init\n");
   var rv = DejaDup.initialize(out header, out msg);
 
   if (rv) {

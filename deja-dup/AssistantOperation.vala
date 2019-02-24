@@ -61,6 +61,9 @@ public abstract class AssistantOperation : Assistant
   List<Gtk.Widget> first_password_widgets;
   MainLoop password_ask_loop;
 
+  WebKit.WebView consent_view;
+  protected Gtk.Grid consent_page {get; private set;}
+
   Gtk.Label question_label;
   protected Gtk.Widget question_page {get; private set;}
 
@@ -100,6 +103,7 @@ public abstract class AssistantOperation : Assistant
     add_confirm_page();
     add_password_page();
     add_nag_page();
+    add_consent_page();
     add_question_page();
     add_progress_page();
     add_summary_page();
@@ -481,6 +485,37 @@ public abstract class AssistantOperation : Assistant
     return page;
   }
 
+  protected Gtk.Grid make_consent_page()
+  {
+    var page = new Gtk.Grid();
+    page.row_spacing = 6;
+    page.column_spacing = 6;
+    page.border_width = 12;
+
+    // We only make the shell. The rest gets filled in later.
+    // See fill_consent_page below.
+
+    return page;
+  }
+
+  protected void fill_consent_page()
+  {
+    if (consent_view != null)
+      return;
+
+    int rows = 0;
+
+    var view = new WebKit.WebView();
+    view.hexpand = true;
+    view.vexpand = true;
+    consent_page.attach(view, 0, rows, 1, 1);
+    ++rows;
+    consent_view = view;
+
+    consent_view.show_all();
+    consent_page.set_size_request(450, 400);
+  }
+
   protected Gtk.Widget make_question_page()
   {
     int rows = 0;
@@ -575,6 +610,13 @@ public abstract class AssistantOperation : Assistant
     nag_page = page;
   }
 
+  void add_consent_page()
+  {
+    consent_page = make_consent_page();
+    set_page_title(consent_page, _("Grant Access"));
+    append_page(consent_page, Type.INTERRUPT);
+  }
+
   void add_question_page()
   {
     var page = make_question_page();
@@ -632,6 +674,18 @@ public abstract class AssistantOperation : Assistant
     }
   }
 
+  protected void show_oauth_consent_page(string message, string url)
+  {
+    if (url == null) {
+      consent_view = null;
+      go_forward();
+    } else {
+      fill_consent_page();
+      consent_view.load_uri(url);
+      interrupt(consent_page, false);
+    }
+  }
+
   protected async void do_apply()
   {
     /*
@@ -659,6 +713,7 @@ public abstract class AssistantOperation : Assistant
 #endif
     op.backend.mount_op = new MountOperationAssistant(this);
     op.backend.pause_op.connect(pause_op);
+    op.backend.show_oauth_consent_page.connect(show_oauth_consent_page);
 
     ensure_status_icon(op);
 

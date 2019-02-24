@@ -23,10 +23,6 @@ namespace DejaDup {
 
 public class BackendU1 : Backend
 {
-  public override Backend clone() {
-    return new BackendU1();
-  }
-
   public override bool is_native() {
     return false;
   }

@@ -203,6 +203,7 @@ public class DejaDupApp : Gtk.Application
   {
     base.startup();
 
+    print("MIKE: startup\n");
     /* First, check duplicity version info */
     if (!DejaDup.gui_initialize(null)) {
       quit();
@@ -229,6 +230,7 @@ public class DejaDupApp : Gtk.Application
 
   void clear_op()
   {
+    print("MIKE: clearing op %u, %p\n", op.ref_count, op);
     op = null;
     quit_action.set_enabled(true);
   }
@@ -241,6 +243,7 @@ public class DejaDupApp : Gtk.Application
     }
 
     this.op = op;
+    print("MIKE: setting op %u\n", op.ref_count);
     this.op.destroy.connect(clear_op);
     quit_action.set_enabled(false);
     register_window(op);
@@ -295,6 +298,7 @@ public class DejaDupApp : Gtk.Application
   public void backup()
   {
     if (op != null) {
+      print("MIKE: backup %u\n", op.ref_count);
       op_show();
     } else {
       backup_full(false);
@@ -310,7 +314,10 @@ public class DejaDupApp : Gtk.Application
 
   void backup_full(bool automatic)
   {
-    assign_op(new AssistantBackup(automatic));
+    var backop = new AssistantBackup(automatic);
+    print("MIKE: made backup op %u %p\n", backop.ref_count, backop);
+    assign_op(backop);
+    print("MIKE: made backup op2 %u\n", backop.ref_count);
     // showing or not is handled by AssistantBackup
   }
 

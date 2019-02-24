@@ -97,6 +97,10 @@ public abstract class Operation : Object
       restart();
   }
 
+  ~Operation() {
+    print("MIKE: ~Operation\n");
+  }
+
   void restart()
   {
     if (job != null) {
@@ -116,7 +120,9 @@ public abstract class Operation : Object
     }
 
     job.mode = mode;
+    print("MIKE: setting job backend: ref count %u\n", backend.ref_count);
     job.backend = backend;
+    print("MIKE: setting job backend2: ref count %u\n", backend.ref_count);
     if (!use_progress)
       job.flags |= ToolJob.Flags.NO_PROGRESS;
 
