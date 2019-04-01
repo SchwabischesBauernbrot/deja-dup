@@ -53,7 +53,7 @@ public abstract class BackendFile : Backend
   protected abstract File? get_file_from_settings();
 
   // Location will be mounted by this time
-  public override string get_location(ref bool as_root)
+  public override string get_location(bool as_borg, ref bool as_root)
   {
     var file = get_file_from_settings();
     if (file == null)
@@ -103,7 +103,10 @@ public abstract class BackendFile : Backend
       as_root = false;
     }
 
-    return "gio+" + file.get_uri();
+    if (as_borg)
+      return file.get_uri();
+    else
+      return "gio+" + file.get_uri();
   }
 
   public override string get_location_pretty()

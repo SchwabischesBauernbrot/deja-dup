@@ -27,26 +27,20 @@ public class DeletedFile {
    * can access pretty file name and mark file for restore.
    *
    * @param //string// ''name'' Full path name of file
-   * @param //DateTime// ''deleted'' Information when was file deleted
+   * @param //string// ''tag'' Information when was file deleted
    */
   public string name {get; set;}
-  public DateTime deleted {get; set;}
+  public string tag {get; set;}
   public bool restore {get; set; default = false;}
 
-  public DeletedFile(string name, DateTime deleted) {
+  public DeletedFile(string name, string tag) {
     this.name = name;
-    this.deleted = deleted;
+    this.tag = tag;
   }
 
   public string filename() {
     var splited_fn = this.name.split("/");
     return splited_fn[splited_fn.length - 1];
-  }
-
-  public string queue_format() {
-    var file = this.name;
-    var time = this.deleted.format("%s");
-    return @"$file $time";
   }
 }
 
@@ -78,7 +72,7 @@ public class AssistantRestoreMissing : AssistantRestore {
   */
   private bool scan_queue = true;
   private bool cancel_assistant = false;
-  private Sequence<DateTime?> backups_queue = new Sequence<DateTime?>();
+  private Tree<DateTime, string> backups_queue;
 
   private HashTable<string, DeletedFile> allfiles_prev;
   private List<File> restore_files_remaining;
@@ -216,7 +210,7 @@ public class AssistantRestoreMissing : AssistantRestore {
     base.do_prepare(assist, page);
   }
 
-  protected void handle_listed_files(DejaDup.OperationFiles op, string date, string file)
+  protected void handle_listed_files(DejaDup.OperationFiles op, string date, string filestr)
   {
       /*
        * Handler for each line returned by duplicity individually
@@ -226,19 +220,18 @@ public class AssistantRestoreMissing : AssistantRestore {
        * and attach it to our TreeView model if all conditions are met.
        *
        * @param //DejaDup.OperationFiles// ''op'' Operation that is currently running
-       * @param //string// ''date'' Time of last change of file
-       * @param //string// ''file'' Full path of file
+       * @param //string// ''date'' Time of last change of file 
+       * @param //string// ''filestr'' Full path of file
        */
-    string filestr = @"/$file";
     if (this.list_directory.get_path() in filestr && this.list_directory.get_path() != filestr) {
       var fileobj = File.new_for_path(filestr);
 
       if (!fileobj.query_exists(null) && !this.allfiles_prev.lookup_extended(filestr, null, null)) {
         if(fileobj.has_parent(this.list_directory)) {
-          var fs = new DeletedFile(filestr, op.get_time());
+          var fs = new DeletedFile(filestr, op.tag);
 
           this.listmodel.append (out this.deleted_iter);
-          this.listmodel.set (this.deleted_iter, 0, false, 1, fs.filename(), 2, op.get_time().format("%c"));
+          this.listmodel.set (this.deleted_iter, 0, false, 1, fs.filename(), 2, op.tag); // FIXME should be time instead of tag
 
           this.allfiles_prev.insert(fileobj.get_path(), fs);
         }
@@ -246,27 +239,14 @@ public class AssistantRestoreMissing : AssistantRestore {
     }
   }
 
-  protected override void handle_collection_dates(DejaDup.OperationStatus op, GLib.List<string>? dates)
+  protected override void handle_collection_dates(DejaDup.OperationStatus op, GLib.Tree<DateTime, string> dates)
   {
     /*
      * Handle collection dates
-     *
-     * Collection dates are returned as a single list of strings file timestamps of backup.
-     * Timestamps are in ISO 8601 format and are first read and converted to //Time// objects and then
-     * added to backups_queue.
-     *
-     * @param //DejaDup.OperationStatus// ''op'' Operation currently being run
-     * @param //GLib.List<string>?// ''dates'' ISO 8601 dates of backups.
      */
     if (!this.backups_queue_filled) {
-      foreach(var date in dates) {
-        var datetime = new DateTime.from_iso8601(date, new TimeZone.utc());
-        if (datetime != null) {
-          this.backups_queue.insert_sorted(datetime, (CompareDataFunc)DateTime.compare);
-        }
-      }
-
       this.allfiles_prev = new HashTable<string, DeletedFile>(str_hash, str_equal);
+      this.backups_queue = dates;
       this.backups_queue_filled = true;
 
       this.spinner.start();
@@ -287,20 +267,28 @@ public class AssistantRestoreMissing : AssistantRestore {
     }
 
     // Don't start if queue is empty.
-    if (backups_queue.get_length() == 0) {
+    if (backups_queue.nnodes() == 0) {
       query_files_finished(query_op_files, true, false, null);
       return;
     }
 
-    var begin = backups_queue.get_begin_iter();
-    var etime = begin.get();
-    begin.remove();
+    // Grab first sorted time (the most recent time left in backups_queue),
+    // and then remove it, so that the next time we are called, we'll look
+    // at the next most recent time.
+    DateTime first_time = null;
+    string first_label = null;
+    backups_queue.foreach((k, v) => {
+      first_time = k;
+      first_label = v;
+      return true; // immediately stops
+    });
+    backups_queue.remove(first_time);
 
     /* Update progress */
     var ttoday = new DateTime.now_local();
 
     string worddiff;
-    TimeSpan tdiff = ttoday.difference(etime) / TimeSpan.HOUR;
+    TimeSpan tdiff = ttoday.difference(first_time) / TimeSpan.HOUR;
     if (tdiff / 24 == 0 ) {
       worddiff = _("Scanning for files from up to a day ago…");
     }
@@ -330,7 +318,7 @@ public class AssistantRestoreMissing : AssistantRestore {
     realize();
 
     /* Time object does not support GObject-style construction */
-    query_op_files = new DejaDup.OperationFiles(backend, etime, list_directory);
+    query_op_files = new DejaDup.OperationFiles(backend, first_label, list_directory);
     query_op_files.listed_current_files.connect(handle_listed_files);
     query_op_files.done.connect(query_files_finished);
 
@@ -410,7 +398,7 @@ public class AssistantRestoreMissing : AssistantRestore {
     query_op_files = null;
     this.op = null;
 
-    if (backups_queue.get_length() == 0) {
+    if (backups_queue.nnodes() == 0) {
       this.spinner.stop();
       DejaDup.destroy_widget(this.spinner);
       this.current_scan_date.set_text(_("Scanning finished"));
@@ -445,8 +433,7 @@ public class AssistantRestoreMissing : AssistantRestore {
     var file_list = new GLib.List<File>();
     file_list.append(File.new_for_path(restore_file.name));
 
-    var rest_op = new DejaDup.OperationRestore(backend, "/",
-                                               restore_file.deleted.format("%s"),
+    var rest_op = new DejaDup.OperationRestore(backend, "/", restore_file.tag,
                                                file_list);
     rest_op.set_state(op_state);
     return rest_op;

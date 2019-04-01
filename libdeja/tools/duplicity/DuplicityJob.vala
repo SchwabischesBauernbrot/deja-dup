@@ -114,7 +114,7 @@ internal class DuplicityJob : DejaDup.ToolJob
     DejaDup.Network.get().notify["connected"].disconnect(network_changed);
   }
 
-  public override void start()
+  public override async void start()
   {
     // save arguments for calling duplicity again later
     if (original_mode == DejaDup.ToolJob.Mode.INVALID)
@@ -132,11 +132,6 @@ internal class DuplicityJob : DejaDup.ToolJob
     var settings = DejaDup.get_settings();
     delete_age = settings.get_int(DejaDup.DELETE_AFTER_KEY);
 
-    async_setup.begin();
-  }
-
-  async void async_setup()
-  {
     /* Fake cache dir if we need to */
     if ((flags & DejaDup.ToolJob.Flags.NO_CACHE) != 0) {
       /* Look like a duplicity tempdir so that clean_tempdirs will clean this for us */
@@ -203,7 +198,7 @@ internal class DuplicityJob : DejaDup.ToolJob
   {
     if (backend_override == null)
       backend_override = backend;
-    return backend_override.get_location(ref needs_root);
+    return backend_override.get_location(false, ref needs_root);
   }
 
   void expand_links_in_file(File file, ref List<File> all, bool include, List<File>? seen = null)
@@ -397,6 +392,8 @@ internal class DuplicityJob : DejaDup.ToolJob
 
     switch (original_mode) {
     case DejaDup.ToolJob.Mode.BACKUP:
+      tag = "now"; // set a tag for later chained operations to grab this same backup
+
       // We need to first check the backup status to see if we need to start
       // a full backup and to see if we should use encryption.
       if (!checked_collection_info) {
@@ -1206,7 +1203,7 @@ internal class DuplicityJob : DejaDup.ToolJob
           !gfile.has_prefix(slash_home))
         has_non_home_contents = true;
     }
-    listed_current_files(date, file);
+    listed_current_files(date, "/" + file);
   }
 
   void process_diff_file(string file) {
@@ -1266,7 +1263,7 @@ internal class DuplicityJob : DejaDup.ToolJob
     if (mode != DejaDup.ToolJob.Mode.STATUS || got_collection_info)
       return;
 
-    var dates = new List<string>();
+    var dates = new Tree<DateTime, string>(DejaDup.date_time_reverse_compare);
     var infos = new List<DateInfo?>();
     bool in_chain = false;
     foreach (string line in lines) {
@@ -1281,11 +1278,11 @@ internal class DuplicityJob : DejaDup.ToolJob
         if (tokens.length <= 2)
           continue;
 
-        var datetime = new DateTime.from_iso8601(tokens[2], null);
+        var datetime = new DateTime.from_iso8601(tokens[2], new TimeZone.utc());
         if (datetime == null)
           continue;
 
-        dates.append(tokens[2]);
+        dates.insert(datetime, tokens[2]);
 
         var info = DateInfo();
         info.time = datetime;
@@ -1455,8 +1452,8 @@ internal class DuplicityJob : DejaDup.ToolJob
         break;
       case DejaDup.ToolJob.Mode.RESTORE:
         argv.prepend("restore");
-        if (time != null)
-          argv.append("--time=%s".printf(time));
+        if (tag != null && tag != "now")
+          argv.append("--time=%s".printf(tag));
         argv.append("--force");
         argv.append(get_remote());
         argv.append(local_arg.get_path());
@@ -1467,8 +1464,8 @@ internal class DuplicityJob : DejaDup.ToolJob
         break;
       case DejaDup.ToolJob.Mode.LIST:
         argv.prepend("list-current-files");
-        if (time != null)
-          argv.append("--time=%s".printf(time));
+        if (tag != null && tag != "now")
+          argv.append("--time=%s".printf(tag));
         argv.append(get_remote());
         break;
       }

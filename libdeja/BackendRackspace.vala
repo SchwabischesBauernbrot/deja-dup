@@ -51,7 +51,7 @@ public class BackendRackspace : Backend
     return yield Network.get().can_reach ("http://%s/".printf(RACKSPACE_SERVER));
   }
 
-  public override string get_location(ref bool as_root)
+  public override string get_location(bool as_borg, ref bool as_root)
   {
     var container = get_folder_key(settings, RACKSPACE_CONTAINER_KEY);
     if (container == "") {

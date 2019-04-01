@@ -933,12 +933,11 @@ public abstract class AssistantOperation : Assistant
 
   void stop_password_loop(Assistant dlg, int resp)
   {
-    Idle.add(() => {
+    if (resp != FORWARD) {
       password_ask_loop.quit();
       password_ask_loop = null;
-      return false;
-    });
-    response.disconnect(stop_password_loop);
+      response.disconnect(stop_password_loop);
+    }
   }
 
   protected void ask_passphrase(bool first = false)
@@ -1003,6 +1002,7 @@ public abstract class AssistantOperation : Assistant
     }
 
     op.set_passphrase(passphrase);
+    stop_password_loop(this, CLOSE);
   }
 
   void stop_question(Assistant dlg, int resp)
