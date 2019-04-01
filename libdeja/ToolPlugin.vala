@@ -38,18 +38,18 @@ public abstract class ToolJob : Object
   public signal void question(string title, string msg);
 
   // type-specific signals
-  public signal void collection_dates(List<string>? dates); // HISTORY
+  public signal void collection_dates(Tree<DateTime, string> dates); // STATUS (date, label) in reverse time order
   public signal void listed_current_files(string date, string file); // LIST
 
   // life cycle control
-  public abstract void start ();
+  public abstract async void start ();
   public abstract void cancel (); // destroy progress so far
   public abstract void stop (); // just abruptly stop
   public abstract void pause (string? reason);
   public abstract void resume ();
 
   public enum Mode {
-    INVALID, BACKUP, RESTORE, STATUS, LIST, HISTORY,
+    INVALID, BACKUP, RESTORE, STATUS, LIST,
   }
   public Mode mode {get; set; default = Mode.INVALID;}
 
@@ -77,7 +77,7 @@ public abstract class ToolJob : Object
     }
   }
 
-  public string time {get; set;} // RESTORE
+  public string tag {get; set;} // RESTORE
 }
 
 public abstract class ToolPlugin : Object

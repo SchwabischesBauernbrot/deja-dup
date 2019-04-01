@@ -20,23 +20,15 @@
 using GLib;
 
 namespace DejaDup {
-public class OperationFiles : Operation {
+public class OperationFiles : Operation
+{
   public signal void listed_current_files(string date, string file);
   public File source {get; construct;}
+  public string tag {get; construct;}
 
-  private DateTime time = null;
-
-  public OperationFiles(Backend backend,
-                        DateTime? time_in,
-                        File source) {
-    Object(mode: ToolJob.Mode.LIST, source: source, backend: backend);
-    if (time_in != null)
-        time = time_in;
-  }
-
-  public DateTime get_time()
+  public OperationFiles(Backend backend, string tag, File source)
   {
-    return time;
+    Object(mode: ToolJob.Mode.LIST, source: source, backend: backend, tag: tag);
   }
 
   protected override void connect_to_job()
@@ -47,10 +39,7 @@ public class OperationFiles : Operation {
 
   protected override List<string>? make_argv()
   {
-    if (time != null)
-      job.time = time.format("%s");
-    else
-      job.time = null;
+    job.tag = tag;
     job.local = source;
     return null;
   }

@@ -134,7 +134,7 @@ public abstract class Operation : Object
       job.encrypt_password = passphrase;
 
     if (!finished)
-      job.start();
+      job.start.begin();
 
     unref();
   }

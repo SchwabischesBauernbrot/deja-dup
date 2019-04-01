@@ -29,6 +29,8 @@ namespace Config {
 	public const string APPLICATION_ID;
 	public const string ICON_NAME;
 
+	public const string BORG_PACKAGES;
+
 	public const string DUPLICITY_PACKAGES;
 	public const string GVFS_PACKAGES;
 	public const string BOTO_PACKAGES;

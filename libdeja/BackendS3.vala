@@ -61,7 +61,7 @@ public class BackendS3 : Backend
     return yield Network.get().can_reach ("http://%s/".printf(S3_SERVER));
   }
 
-  public override string get_location(ref bool as_root)
+  public override string get_location(bool as_borg, ref bool as_root)
   {
     var bucket = settings.get_string(S3_BUCKET_KEY);
     var default_bucket = get_default_bucket();

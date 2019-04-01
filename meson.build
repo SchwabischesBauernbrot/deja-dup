@@ -88,6 +88,7 @@ common_cflags = [
     '-DCLOUDFILES_PACKAGES="@0@"'.format(get_option('cloudfiles_pkgs')),
     '-DPYDRIVE_PACKAGES="@0@"'.format(get_option('pydrive_pkgs')),
     '-DSWIFTCLIENT_PACKAGES="@0@"'.format(get_option('swiftclient_pkgs')),
+    '-DBORG_PACKAGES="@0@"'.format(get_option('borg_pkgs')),
     '-DGOOGLE_CLIENT_ID="@0@"'.format(get_option('google_client_id')),
     '-DPACKAGE="@0@"'.format(meson.project_name()),
     '-DGETTEXT_PACKAGE="@0@"'.format(meson.project_name()),

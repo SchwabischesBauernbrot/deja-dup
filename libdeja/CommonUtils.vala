@@ -405,6 +405,11 @@ public FilteredSettings get_settings(string? subdir = null)
   return new FilteredSettings(subdir);
 }
 
+int date_time_reverse_compare(DateTime a, DateTime b)
+{
+  return b.compare(a);
+}
+
 ToolPlugin tool = null;
 public ToolPlugin get_tool()
 {
@@ -417,7 +422,11 @@ public bool initialize(out string header, out string msg)
   header = null;
   msg = null;
 
-  tool = new DuplicityPlugin();
+  var use_borg = Environment.get_variable("DEJA_DUP_USE_BORG");
+  if (use_borg == "1")
+    tool = new BorgPlugin();
+  else
+    tool = new DuplicityPlugin();
 
   migrate_file_settings();
   migrate_goa_settings();
@@ -669,13 +678,13 @@ public int get_full_backup_threshold()
   var settings = get_settings();
   var threshold = settings.get_int(FULL_BACKUP_PERIOD_KEY);
   if (threshold < 1)
-    threshold = 84; // 3 months
+    threshold = 90; // 3 months
   return threshold;
 }
 
 public DateTime get_full_backup_threshold_date()
 {
-  var date = new DateTime.now_local();
+  var date = new DateTime.now_utc();
   var days = get_full_backup_threshold();
   return date.add_days(-days);
 }

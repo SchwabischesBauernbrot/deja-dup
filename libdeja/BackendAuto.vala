@@ -36,7 +36,7 @@ public class BackendAuto : Backend
     return false;
   }
 
-  public override string get_location(ref bool as_root) {
+  public override string get_location(bool as_borg, ref bool as_root) {
     return "invalid://";
   }
 
