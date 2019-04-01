@@ -52,7 +52,7 @@ public class BackendGCS : Backend
     return yield Network.get().can_reach ("http://%s/".printf(GCS_SERVER));
   }
 
-  public override string get_location(ref bool as_root)
+  public override string get_location(bool as_borg, ref bool as_root)
   {
     var bucket = settings.get_string(GCS_BUCKET_KEY);
     var folder = get_folder_key(settings, GCS_FOLDER_KEY);

@@ -291,11 +291,11 @@ public class AssistantRestore : AssistantOperation
 
   protected override DejaDup.Operation? create_op()
   {
-    string date = null;
+    string tag = null;
     if (got_dates) {
       Gtk.TreeIter iter;
       if (date_combo.get_active_iter(out iter))
-        date_store.get(iter, 1, out date);
+        date_store.get(iter, 1, out tag);
     }
 
     realize();
@@ -309,7 +309,7 @@ public class AssistantRestore : AssistantOperation
 
     ensure_config_location();
     var rest_op = new DejaDup.OperationRestore(config_location.get_backend(),
-                                               restore_location, date,
+                                               restore_location, tag,
                                                resolved_files);
     if (this.op_state != null)
       rest_op.set_state(this.op_state);
@@ -330,46 +330,34 @@ public class AssistantRestore : AssistantOperation
            one.get_day_of_year() == two.get_day_of_year();
   }
 
-  protected virtual void handle_collection_dates(DejaDup.OperationStatus op, List<string>? dates)
+  protected virtual void handle_collection_dates(DejaDup.OperationStatus op, Tree<DateTime, string> dates)
   {
     /*
      * Receives list of dates of backups and shows them to user
-     *
-     * After receiving list of dates at which backups were performed function
-     * converts dates to TimeVal structures and later converts them to Time to
-     * time to show them in nicely formate local form.
      */
-    var datetimes = new List<DateTime?>();
-
     got_dates = true;
     date_store.clear();
 
-    foreach (string date in dates) {
-      var datetime = new DateTime.from_iso8601(date, new TimeZone.utc());
-      if (datetime != null) {
-        datetimes.append(datetime);
-      }
-    }
-
-    for (unowned List<DateTime?>? i = datetimes; i != null; i = i.next) {
-      var datetime = i.data;
-
+    dates.foreach((time, tag) => {
       string format = "%x";
-      if ((i.prev != null && is_same_day(i.prev.data, datetime)) ||
-          (i.next != null && is_same_day(i.next.data, datetime))) {
+      // FIXME
+      /*if ((prev != null && is_same_day(prev, time)) ||
+          (next != null && is_same_day(next, time))) {
         // Translators: %x is the current date, %X is the current time.
         // This will be in a list with other strings that just have %x (the
         // current date).  So make sure if you change this, it still makes
         // sense in that context.
         format = _("%x %X");
-      }
+      }*/
 
-      string user_str = datetime.format(format);
+      string user_str = time.format(format);
       Gtk.TreeIter iter;
       date_store.prepend(out iter);
-      date_store.@set(iter, 0, user_str, 1, datetime.format("%s"));
+      date_store.@set(iter, 0, user_str, 1, tag);
       date_combo.set_active_iter(iter);
-    }
+
+      return false;
+    });
 
     // If we didn't see any dates...  Must not be any backups on the backend
     if (date_store.iter_n_children(null) == 0)
