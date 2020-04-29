@@ -1412,6 +1412,7 @@ internal class DuplicityJob : DejaDup.ToolJob
         if (is_full_backup)
           argv.prepend("full");
         argv.append("--volsize=%d".printf(get_volsize()));
+        argv.append("--allow-source-mismatch"); // using a hostfs changes the source
         argv.append(local_arg.get_path());
         argv.append(get_remote());
         break;
@@ -1420,6 +1421,7 @@ internal class DuplicityJob : DejaDup.ToolJob
         if (time != null)
           argv.append("--time=%s".printf(time));
         argv.append("--force");
+        argv.append("--ignore-errors"); // avoid permission errors under confinement
         argv.append(get_remote());
         argv.append(local_arg.get_path());
         break;

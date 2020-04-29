@@ -14,5 +14,5 @@ class DejaDup.InstallEnvSnap : DejaDup.InstallEnv
    return "Snap Revision: %s\n".printf(Environment.get_variable("SNAP_REVISION"));
   }
 
-  //public override string get_read_root() { return "/var/lib/snapd/hostfs/"; }
+  public override string get_read_root() { return "/var/lib/snapd/hostfs/"; }
 }
