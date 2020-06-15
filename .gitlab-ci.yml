@@ -9,7 +9,9 @@ variables:
   BUNDLE: deja-dup-dev.flatpak
 
 reuse_lint:
-  image: fsfe/reuse
+  image:
+    name: fsfe/reuse
+    entrypoint: [""]
   script: reuse lint
 
 vala_lint:
