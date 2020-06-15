@@ -3,6 +3,15 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
+# 40.7
+- Fixes a bug that prevented restoring from Google Drive accounts if you haven't
+  backed up yet
+- Drop "Version" key from desktop files, which broke some parsers
+
+##### Packaging
+- appstream-util, dbus-run-session, and desktop-file-validate are now optional
+  during build if you don't intend to run tests
+
 # 40.6
 - Fixes a bug that prevented backing up to Google Drive accounts with unlimited
   quotas
@@ -24,7 +33,7 @@ SPDX-FileCopyrightText: Michael Terry
 - Fix 2038 date problems by using 64-bit dates internally
 - Update translations
 
-## Packaging
+##### Packaging
 - Fix building against `valac` 0.45.2 and later
 - Require `glib` 2.56
 - Require `meson` 0.47

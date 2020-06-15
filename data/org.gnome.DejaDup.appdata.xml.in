@@ -78,6 +78,11 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
+    <release version="40.7" date="2020-06-14">
+      <description its:translate="no">
+        <p>Fixes a bug that prevented restoring from Google Drive accounts if you haven't backed up yet.</p>
+      </description>
+    </release>
     <release version="40.6" date="2019-12-08">
       <description its:translate="no">
         <p>Fixes a bug that prevented backing up to Google Drive accounts with unlimited quotas.</p>
