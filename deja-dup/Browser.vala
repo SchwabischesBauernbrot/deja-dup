@@ -246,10 +246,10 @@ class Browser : BuilderWidget
   }
 
   void go_down(Gtk.TreePath path) {
-    store.go_down(path);
-
-    var search_bar = builder.get_object("search-bar") as Gtk.SearchBar;
-    search_bar.search_mode_enabled = false;
+    if (store.go_down(path)) {
+      var search_bar = builder.get_object("search-bar") as Gtk.SearchBar;
+      search_bar.search_mode_enabled = false;
+    }
   }
 
   void activate_search() {
