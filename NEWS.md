@@ -3,6 +3,14 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
+# 42.7
+- Fix descending into a directory while searching in the browse & restore view
+- Update Google Drive logo
+
+##### Packaging
+- Update to libhandy-1. This is probably an overdue, welcome change, so I'm not
+  bothering to update deja-dup's major version to flag a big dependency change.
+
 # 42.6
 - Fix possible crash when searching backup files with unicode filenames
 - Exclude snap and flatpak cache files (fixed regression that stopped doing this)
