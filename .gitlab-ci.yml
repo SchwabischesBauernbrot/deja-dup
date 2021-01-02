@@ -20,11 +20,12 @@ vala_lint:
 
 flatpak:
   extends: .flatpak
+  image: 'registry.gitlab.gnome.org/gnome/gnome-runtime-images/gnome:3.38'
   variables:
     MANIFEST_PATH: flatpak/org.gnome.DejaDupDevel.yaml
     MESON_ARGS: -Dprofile=Devel
     FLATPAK_MODULE: deja-dup
-    RUNTIME_REPO: https://nightly.gnome.org/gnome-nightly.flatpakrepo
+    RUNTIME_REPO: https://flathub.org/repo/flathub.flatpakrepo
     APP_ID: org.gnome.DejaDupDevel
 
 nightly:
