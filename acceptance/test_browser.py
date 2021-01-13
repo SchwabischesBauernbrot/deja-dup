@@ -8,6 +8,7 @@ import os
 import shutil
 import stat
 
+from dogtail import tree
 from dogtail.predicate import GenericPredicate
 from dogtail.rawinput import keyCombo, typeText
 from gi.repository import GLib
@@ -100,9 +101,11 @@ class BrowserTest(BaseTest):
         self.window.child(roleName="push button", label="    Restore folder").click()
         self.window.child(roleName="menu item", name="Other…").click()
         os.makedirs(where, exist_ok=True)
-        dlg = self.app.child(roleName="file chooser")
+        dlg = tree.root.child(roleName="file chooser", name="Choose destination for restored files")
+        # Focus dialog (not always done automatically with portal dialogs)
+        dlg.child(roleName="label", name="Choose destination for restored files").click()
         typeText(where + "\n")
-        dlg.child(name="Open").click()
+        dlg.child(name="Select").click()
 
     def walk_restore(self, password=None, error=False, where=None):
         self.start_restore()
