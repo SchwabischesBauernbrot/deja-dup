@@ -6,7 +6,7 @@ SPDX-FileCopyrightText: Michael Terry
 # 42.7
 - Fix descending into a directory while searching in the browse & restore view
 - Update Google Drive logo
-- Update Japanese and Swedish translation
+- Update Japanese and Swedish translations
 
 ##### Packaging
 - Update to libhandy-1. This is probably an overdue, welcome change, so I'm not
