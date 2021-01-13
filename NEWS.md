@@ -6,10 +6,11 @@ SPDX-FileCopyrightText: Michael Terry
 # 42.7
 - Fix descending into a directory while searching in the browse & restore view
 - Update Google Drive logo
+- Update Japanese and Swedish translation
 
 ##### Packaging
 - Update to libhandy-1. This is probably an overdue, welcome change, so I'm not
-  bothering to update deja-dup's major version to flag a big dependency change.
+  bothering to bump our major version for this dependency change.
 
 # 42.6
 - Fix possible crash when searching backup files with unicode filenames
