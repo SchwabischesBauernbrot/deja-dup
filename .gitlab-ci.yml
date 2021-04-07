@@ -20,7 +20,7 @@ vala_lint:
 
 flatpak:
   extends: .flatpak
-  image: 'registry.gitlab.gnome.org/gnome/gnome-runtime-images/gnome:3.38'
+  image: 'registry.gitlab.gnome.org/gnome/gnome-runtime-images/gnome:40'
   variables:
     MANIFEST_PATH: flatpak/org.gnome.DejaDupDevel.yaml
     MESON_ARGS: -Dprofile=Devel
