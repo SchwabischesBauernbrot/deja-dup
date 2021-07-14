@@ -78,13 +78,14 @@ public class DejaDupApp : Gtk.Application
     }
 
     if (options.contains("restore")) {
-      if (operation != null) {
-        command_line.printerr("%s\n", _("An operation is already in progress"));
+      if (filenames.length == 0) {
+        command_line.printerr("%s\n", _("Please list files to restore"));
         return 1;
       }
 
-      if (filenames.length == 0) {
-        command_line.printerr("%s\n", _("Please list files to restore"));
+      close_excess_modals();
+      if (operation != null) {
+        command_line.printerr("%s\n", _("An operation is already in progress"));
         return 1;
       }
 
@@ -96,6 +97,7 @@ public class DejaDupApp : Gtk.Application
       restore_files(file_list);
     }
     else if (options.contains("backup")) {
+      close_excess_modals();
       if (operation != null) {
         command_line.printerr("%s\n", _("An operation is already in progress"));
         return 1;

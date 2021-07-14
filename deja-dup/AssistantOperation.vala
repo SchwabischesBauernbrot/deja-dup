@@ -735,6 +735,8 @@ public abstract class AssistantOperation : Assistant
     Notifications.close_all();
   }
 
+  // Stop operation, does not need to be graceful - used to quickly stop as
+  // we shut down.
   public void stop()
   {
     hide_everything();
@@ -742,9 +744,12 @@ public abstract class AssistantOperation : Assistant
       op.stop();
   }
 
+  // Returns true if there's an operation running that shouldn't be cancelled at will
+  // (used for example, if another backup wants to start and is checking if an
+  // existing backup is running)
   public bool has_active_op()
   {
-    return op != null;
+    return op != null && current != null && !is_interrupt_type(current.data.type);
   }
 
   protected virtual void do_cancel()
