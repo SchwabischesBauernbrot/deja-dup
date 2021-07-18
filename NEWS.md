@@ -3,6 +3,14 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
+# 42.8
+- Fix not prompting for the encryption password during a scheduled backup if
+  the previous scheduled backup's prompt was ignored. This would have the
+  practical effect of disabling scheduled backups after the first ignored
+  prompt of each login session, if you don't keep your password saved.
+- Update Basque, Dutch, Hungarian, Indonesian, Italian, Occitan, Romanian,
+  Serbian, and Spanish translations
+
 # 42.7
 - Fix descending into a directory while searching in the browse & restore view
 - Update Google Drive logo

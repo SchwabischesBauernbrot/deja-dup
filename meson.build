@@ -4,7 +4,7 @@
 # SPDX-FileCopyrightText: Michael Terry
 
 project('deja-dup', ['vala', 'c'],
-    version: '42.7',
+    version: '42.8',
     license: 'GPL-3.0-or-later',
     meson_version: '>= 0.47')
 
