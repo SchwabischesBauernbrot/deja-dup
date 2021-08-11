@@ -9,7 +9,7 @@ SPDX-FileCopyrightText: Michael Terry
   practical effect of disabling scheduled backups after the first ignored
   prompt of each login session, if you don't keep your password saved.
 - Update Basque, Dutch, Hungarian, Indonesian, Italian, Occitan, Romanian,
-  Serbian, and Spanish translations
+  Russian, Serbian, and Spanish translations
 
 # 42.7
 - Fix descending into a directory while searching in the browse & restore view

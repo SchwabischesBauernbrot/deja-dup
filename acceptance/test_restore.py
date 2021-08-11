@@ -29,26 +29,22 @@ class RestoreTest(BaseTest):
         window.button("Forward").click()  # folders
         window.button("Forward").click()  # storage location
 
-        # Prepare for either initial backup or incremental
-        def ready():
-            try:
-                return window.dead or window.findChild(
-                    GenericPredicate(name="Forward"), retry=False, requireResult=False
-                )
-            except GLib.GError:
-                return True
+        window.child(roleName="text", label="Encryption password").text = "test-restore"
 
-        self.wait_for(ready, timeout=120)
-        if window.dead:
-            return
+        # Confirm password if we are doing an initial backup
+        confirm = window.findChild(
+            GenericPredicate(roleName="text", label="Confirm password"),
+            retry=False,
+            requireResult=False,
+        )
+        if confirm:
+            confirm.text = "test-restore"
 
-        window.child(
-            roleName="radio button", name="Allow restoring without a password"
-        ).click()
         window.button("Forward").click()
-        self.wait_for(lambda: window.dead, timeout=60)
+        self.wait_for(lambda: window.dead, timeout=300)
 
-    def walk_restore(self, app, password=None, error=False):
+
+    def walk_restore(self, app, error=False):
         shutil.rmtree(self.srcdir)
 
         window = app.window("Restore From Where?")
@@ -68,9 +64,8 @@ class RestoreTest(BaseTest):
         window = app.window("Restore to Where?")
         window.button("Restore").click()  # to where
 
-        if password:
-            window.child(roleName="text", label="Encryption password").text = password
-            window.button("Forward").click()
+        window.child(roleName="text", label="Encryption password").text = "test-restore"
+        window.button("Forward").click()
 
         title = "Restore Failed" if error else "Restore Finished"
         self.wait_for(
