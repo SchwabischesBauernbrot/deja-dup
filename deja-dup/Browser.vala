@@ -516,8 +516,8 @@ class Browser : BuilderWidget
       return;
 
     var stack = builder.get_object("stack") as Gtk.Stack;
-    unowned var windows = application.get_windows();
-    var only_main_window = windows.length() == 1;
+    var main_window = builder.get_object("main-window") as Gtk.Window;
+    var only_main_window = MainWindow.get_modals(main_window) == null;
     if (!only_main_window || stack.visible_child_name != "restore")
       return;
 

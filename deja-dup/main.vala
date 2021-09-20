@@ -353,10 +353,8 @@ public class DejaDupApp : Gtk.Application
     if (operation != null || main_window == null)
       return; // not safe or needed to continue closing modals
 
-    foreach (var window in Gtk.Window.list_toplevels()) {
-      if (window.transient_for == main_window && window.modal && window.visible) {
-        DejaDup.destroy_widget(window);
-      }
+    foreach (var window in MainWindow.get_modals(main_window)) {
+      DejaDup.destroy_widget(window);
     }
   }
 }

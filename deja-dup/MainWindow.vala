@@ -17,6 +17,17 @@ public class MainWindow : BuilderWidget
     Object(application: app, builder: new Builder("main"));
   }
 
+  public static List<Gtk.Window> get_modals(Gtk.Window? main_window)
+  {
+    var modals = new List<Gtk.Window>();
+    foreach (var window in Gtk.Window.list_toplevels()) {
+      if (window.transient_for == main_window && window.modal && window.visible) {
+        modals.prepend(window);
+      }
+    }
+    return modals;
+  }
+
   construct {
     adopt_name("main-window");
 
