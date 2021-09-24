@@ -37,14 +37,11 @@ SPDX-FileCopyrightText: Michael Terry
   <recommends>
     <control>keyboard</control>
     <control>pointing</control>
-    <!-- I suspect touch works fine, as I don't believe we do any custom input
-         handling, nor use any right-click menus anywhere.
-         But since it's not tested, let's not declare support. -->
-    <!-- <control>touch</control> -->
+    <control>touch</control>
   </recommends>
 
   <requires>
-    <display_length compare="ge">medium</display_length>
+    <display_length compare="ge">550</display_length>
   </requires>
 
   <provides>
@@ -69,23 +66,38 @@ SPDX-FileCopyrightText: Michael Terry
   <url type="bugtracker">https://gitlab.gnome.org/World/deja-dup/-/issues</url>
   <url type="translate">https://l10n.gnome.org/module/deja-dup/</url>
   <url type="faq">https://wiki.gnome.org/Apps/DejaDup/Details</url>
-  <url type="donation">https://wiki.gnome.org/Apps/DejaDup/Donate</url>
+  <url type="donation">https://liberapay.com/DejaDup</url>
+  <url type="contact">https://matrix.to/#/#deja-dup:gnome.org</url>
 
   <metadata_license>CC-BY-SA-4.0</metadata_license>
   <developer_name its:translate="no">Michael Terry</developer_name>
 
+  <custom>
+    <!-- Some blueish colors, which seem like a good background for our gray icon.
+     For dark mode (with light text): dark blue 406785
+     For light mode (with dark text): light blue 7bc9ff-->
+    <value key="GnomeSoftware::key-colors">[(64, 103, 133), (123, 201, 255)]</value>
+  </custom>
+
+  <!--
+    Use default GNOME settings for these screenshots.
+    System font: Cantarell
+    GTK stylesheet: Adwaita
+    System icons: Adwaita Icon Theme
+    Window controls: Close button only, on the right side
+  -->
   <screenshots>
     <screenshot type="default">
-      <image type="source" width="1280" height="720">https://gitlab.gnome.org/World/deja-dup/raw/@version@/data/screenshots/main.png</image>
+      <image type="source" width="822" height="499">https://gitlab.gnome.org/World/deja-dup/raw/@version@/data/screenshots/main.png</image>
     </screenshot>
     <screenshot>
-      <image type="source" width="1280" height="720">https://gitlab.gnome.org/World/deja-dup/raw/@version@/data/screenshots/location.png</image>
+      <image type="source" width="822" height="499">https://gitlab.gnome.org/World/deja-dup/raw/@version@/data/screenshots/restore.png</image>
     </screenshot>
     <screenshot>
-      <image type="source" width="1280" height="720">https://gitlab.gnome.org/World/deja-dup/raw/@version@/data/screenshots/restore.png</image>
+      <image type="source" width="552" height="552">https://gitlab.gnome.org/World/deja-dup/raw/@version@/data/screenshots/preferences.png</image>
     </screenshot>
     <screenshot>
-      <image type="source" width="1280" height="720">https://gitlab.gnome.org/World/deja-dup/raw/@version@/data/screenshots/accolades.png</image>
+      <image type="source" width="552" height="552">https://gitlab.gnome.org/World/deja-dup/raw/@version@/data/screenshots/folders.png</image>
     </screenshot>
   </screenshots>
 
