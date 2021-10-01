@@ -199,7 +199,10 @@ public class DejaDupApp : Gtk.Application
     }
 
     operation = op;
-    operation.destroy.connect(clear_op);
+    operation.destroy.connect((op) => {
+      if (op == this.operation) // sanity guard against races
+        clear_op();
+    });
     quit_action.set_enabled(false);
 
     if (main_window != null) {

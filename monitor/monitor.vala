@@ -12,7 +12,6 @@ static MainLoop loop;
 static uint timeout_id;
 static uint netcheck_id;
 static bool reactive_check;
-static bool first_check = false;
 static DejaDup.FilteredSettings settings = null;
 
 static bool testing_delay = true;
@@ -184,9 +183,6 @@ static void prepare_tomorrow()
 
 static void prepare_next_run()
 {
-  if (!first_check) // wait until first official check has happened
-    return;
-
   TimeSpan wait_time;
   if (!time_until_next_run(out wait_time)) {
     // automatic backups are disabled - just quit for now
@@ -207,7 +203,13 @@ static void prepare_if_necessary(string key)
 
 static void make_first_check()
 {
-  first_check = true;
+  DejaDup.Network.get().notify["connected"].connect(network_changed);
+  DejaDup.Network.get().notify["metered"].connect(network_changed);
+
+  var mon = DejaDup.get_volume_monitor();
+  mon.volume_added.connect(volume_added);
+
+  watch_settings();
 
   DejaDup.make_prompt_check();
   prepare_next_run();
@@ -221,14 +223,6 @@ static void watch_settings()
 
 static void begin_monitoring()
 {
-  DejaDup.Network.get().notify["connected"].connect(network_changed);
-  DejaDup.Network.get().notify["metered"].connect(network_changed);
-
-  var mon = DejaDup.get_volume_monitor();
-  mon.volume_added.connect(volume_added);
-
-  watch_settings();
-
   // Delay first check to give the network and desktop environment a chance to start up.
   if (no_delay || DejaDup.in_testing_mode())
     make_first_check();
