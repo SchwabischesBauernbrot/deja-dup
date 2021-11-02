@@ -1,30 +1,32 @@
 # Slovenian translation for deja-dup
 # Copyright (c) 2014 Rosetta Contributors and Canonical Ltd 2014
 # SPDX-License-Identifier: GPL-3.0-or-later
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2014.
+#
+# Matej Urbančič <mateju@src.gnome.org>, LaunchPad, 2020–2021.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
-"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2020-06-21 21:37-0400\n"
-"PO-Revision-Date: 2020-05-20 08:16+0000\n"
-"Last-Translator: Michael Terry <mike@mterry.name>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/issues\n"
+"POT-Creation-Date: 2021-11-02 13:28+0000\n"
+"PO-Revision-Date: 2021-11-02 21:59+0100\n"
+"Last-Translator: Matej Urbančič <mateju@src.gnome.org>\n"
 "Language-Team: Slovenian <sl@li.org>\n"
+"Language: sl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
-"n%100==4 ? 3 : 0);\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
+"%100==4 ? 3 : 0);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Launchpad (build 1cbd0aa39df153c901321817f9b57cf3f232b507)\n"
+"X-Generator: Poedit 3.0\n"
 
 #. Translators: Monitor in this sense means something akin to 'watcher', not
 #. a computer screen.  This program acts like a daemon that kicks off
 #. backups at scheduled times.
-#: data/org.gnome.DejaDup.Monitor.desktop.in:6 monitor/monitor.vala:246
+#: data/org.gnome.DejaDup.Monitor.desktop.in:6 monitor/monitor.vala:240
 msgid "Backup Monitor"
-msgstr "Nadzor varnostnih kopij"
+msgstr "Nadzornik varnostnih kopij"
 
 #: data/org.gnome.DejaDup.Monitor.desktop.in:7
 msgid "Schedules backups at regular intervals"
@@ -33,20 +35,20 @@ msgstr "Določanje urnika ustvarjanja varnostnih kopij"
 #: data/org.gnome.DejaDup.Monitor.desktop.in:9
 #: data/org.gnome.DejaDup.desktop.in:9
 msgid "@icon@"
-msgstr ""
+msgstr "@icon@"
 
 #. Translators: The name is a play on the French phrase "déjà vu" meaning
 #. "already seen", but with the "vu" replaced with "dup".  "Dup" in this
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: data/org.gnome.DejaDup.appdata.xml.in:15 deja-dup/main.vala:325
+#: data/org.gnome.DejaDup.appdata.xml.in:15 deja-dup/main.vala:373
 msgid "Déjà Dup Backups"
-msgstr ""
+msgstr "Varnostne kopije Déjà Dup"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:16
 msgid "Keep your important documents safe from disaster"
-msgstr "Ohranite vaše pomembne dokumente pred katastrofo"
+msgstr "Ohranite pomembne dokumente varne pred katastrofo"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:18
 msgid ""
@@ -54,33 +56,34 @@ msgid ""
 "Right Way (encrypted, off-site, and regular) and uses duplicity as the "
 "backend."
 msgstr ""
-"Deja Dup je enostavno orodje varnostnih kopij. Skrije zapletenost "
-"ustvarjanja varnostnih kopij na pravi način (šifrirano, drugod in redno). "
-"Kot zaledje uporablja duplicity."
+"Program Déjà Dup je enostavno orodje za ustvarjanje varnostnih kopij. Skrije "
+"zapletene korake ustvarjanja varnostnih kopij (omogoča šifriranje, oddaljeno "
+"in običajno) in kot zaledje uporablja duplicity."
 
 #: data/org.gnome.DejaDup.appdata.xml.in:20
 msgid ""
 "Support for local, remote, or cloud backup locations such as Google Drive"
 msgstr ""
+"Podprto je varnostno kopiranje krajevno na oddaljena mesta in na mesta v "
+"oblaku, kot je na primer Google Drive."
 
 #: data/org.gnome.DejaDup.appdata.xml.in:21
 msgid "Securely encrypts and compresses your data"
-msgstr "Varno  šifrira in stisne vaše podatke"
+msgstr "Varno šifriranje in stiskanje podatkov"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:22
-msgid ""
-"Incrementally backs up, letting you restore from any particular backup"
+msgid "Incrementally backs up, letting you restore from any particular backup"
 msgstr ""
-"Postopno ustvarja varnostno kopijo, kar vam omogoča obnovitev iz določene "
+"Ustvarja različice varnostnih kopij, kar omogoča obnovitev iz katerekoli "
 "varnostne kopije"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:23
 msgid "Schedules regular backups"
-msgstr "Razporedi redne varnostne kopije"
+msgstr "Razporeja redno varnostno kopiranje"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:24
 msgid "Integrates well into your GNOME desktop"
-msgstr "Lepo se vključi v vaše namizje GNOME"
+msgstr "Program se v celoti poveže z namizjem GNOME"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:26
 msgid ""
@@ -88,6 +91,10 @@ msgid ""
 "data loss. If you need a full system backup or an archival program, you may "
 "prefer other backup apps."
 msgstr ""
+"Program Déjà Dup je zasnovan za enostavno osebno uporabo pri ustvarjanju "
+"varnostnih kopij dokumentov. Če iščete orodja za ustvarjanje popolnih "
+"varnostnih kopij sistema ali program za arhiviranje, je dobro poiskati druge "
+"rešitve."
 
 #: data/org.gnome.DejaDup.desktop.in:6 deja-dup/MainWindow.vala:25
 msgid "Backups"
@@ -101,7 +108,7 @@ msgstr "Spremeni nastavitve varnostnih kopij"
 #. These keywords are used when searching for applications in dashes, etc.
 #: data/org.gnome.DejaDup.desktop.in:21
 msgid "déjà;deja;dup;"
-msgstr "déjà;deja;dup;varnostna;kopija;arhiv;backup;"
+msgstr "déjà;deja;dup;varnostna;kopija;arhiv;backup;pika;"
 
 #: data/org.gnome.DejaDup.desktop.in:28
 msgid "Back Up"
@@ -109,7 +116,7 @@ msgstr "Ustvari varnostno kopijo"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:13
 msgid "Folders to save"
-msgstr "Mape za shranitev"
+msgstr "Mape za shranjevanje"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:14
 msgid ""
@@ -120,10 +127,17 @@ msgid ""
 "by the user’s username and can be anywhere in the path. Relative entries are "
 "relative to the user’s home directory."
 msgstr ""
+"Naveden seznam map bo varnostno kopiran. Vrednosti $HOME, $DESKTOP, "
+"$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH "
+"in $VIDEOS so prepoznane kot posebne mape v uporabnikovi osebni mapi in so "
+"lahko uporabljene kot začetek daljšega zapisa poti ($HOME/subdir). Vrednost "
+"$USER je nadomeščena z uporabniškim imenom uporabnika in se lahko pojavi "
+"kjerkoli v navedbi poti. Relativni vpisi so relativni na uporabnikovo osebno "
+"mapo."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:18
 msgid "Folders to ignore"
-msgstr "Mape za prezrtje"
+msgstr "Prezrte mape"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:19
 msgid ""
@@ -134,42 +148,48 @@ msgid ""
 "Reserved value $USER is replaced by the user’s username and can be anywhere "
 "in the path. Relative entries are relative to the user’s home directory."
 msgstr ""
+"Naveden seznam map ne bo varnostno kopiran. Vrednosti $HOME, $DESKTOP, "
+"$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH "
+"in $VIDEOS so prepoznane kot posebne mape v uporabnikovi osebni mapi in so "
+"lahko uporabljene kot začetek daljšega zapisa poti ($HOME/subdir). Vrednost "
+"$USER je nadomeščena z uporabniškim imenom uporabnika in se lahko pojavi "
+"kjerkoli v navedbi poti. Relativni vpisi so relativni na uporabnikovo osebno "
+"mapo."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:23
 msgid "The last time Déjà Dup was run"
-msgstr "Čas zadnjega zagona programa Déjà Dup"
+msgstr "Čas zadnjega zagona programa"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:24
 msgid ""
 "The last time Déjà Dup was successfully run. This time should be in ISO 8601 "
 "format."
 msgstr ""
-"Čas zadnjega uspešnega zagona programa Déjà Dup. Čas mora biti zapisan v "
-"zapisu ISO 8601."
+"Čas zadnjega uspešnega zagona programa. Čas mora biti zapisan v ISO 8601."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:28
 msgid "The last time Déjà Dup backed up"
-msgstr "Čas zadnjega ustvarjanja varnostnih datotek z Déjà Dup"
+msgstr "Čas zadnjega ustvarjanja varnostne datoteke"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:29
 msgid ""
 "The last time Déjà Dup successfully completed a backup. This time should be "
 "in ISO 8601 format."
 msgstr ""
-"Čas zadnjega uspešnega ustvarjanja varnostnih kopij s programom Déjà Dup. "
-"Čas mora biti zapisan v zapisu ISO 8601."
+"Čas zadnjega uspešnega ustvarjanja varnostne kopije. Čas mora biti zapisan v "
+"ISO 8601."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:33
 msgid "The last time Déjà Dup restored"
-msgstr "Čas zadnje obnovitve datotek z Déjà Dup"
+msgstr "Čas zadnje obnovitve datotek"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:34
 msgid ""
 "The last time Déjà Dup successfully completed a restore. This time should be "
 "in ISO 8601 format."
 msgstr ""
-"Čas zadnjega zadnje obnovitve datotek varnostnih kopij s programom Déjà Dup. "
-"Čas mora biti zapisan v zapisu ISO 8601."
+"Čas zadnje uspešne obnovitve datotek varnostnih kopij. Čas mora biti zapisan "
+"v ISO 8601."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:38
 msgid "Whether to periodically back up"
@@ -177,7 +197,7 @@ msgstr "Ali naj se varnostne kopije ustvarjajo na določen časovni razmik"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:39
 msgid "Whether to automatically back up on a regular schedule."
-msgstr "Ali naj se varnostne kopije ustvarjajo po urniku"
+msgstr "Ali naj se varnostne kopije ustvarjajo po načrtovanem urniku."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:43
 msgid "How often to periodically back up"
@@ -190,8 +210,7 @@ msgstr "Število dni med ustvarjanjem varnostnih kopij."
 #: data/org.gnome.DejaDup.gschema.xml.in:48
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about backing up"
-msgstr ""
-"Zadnjič, ko je Déjà Dup preveril ali naj vas obvesti o varnostnem kopiranju"
+msgstr "Zadnje preverjanje obvestil o varnostnem kopiranju"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:49
 msgid ""
@@ -200,15 +219,15 @@ msgid ""
 "don’t know about backups. This time should be either ‘disabled’ to turn off "
 "this check or in ISO 8601 format."
 msgstr ""
-"Ko se uporabnik prijavi, Déjà Dup nadzornik preveri, ali naj takoj ustvari "
-"varnostno kopijo. To uporabnikom, ki ne vedo nič o varnostnem kopiranju, "
-"omogoča lažje odkrivanje programa. Tokrat mora za onemogočanje preverjanja "
-"'onemogočeno' ali v obliki ISO 8601."
+"Ko se uporabnik prijavi, program preveri, ali naj takoj opozori na "
+"ustvarjanje varnostne kopije. To omogoča uporabnikom, ki še ne razumejo "
+"pomena rednega ustvarjanja varnostnih kopij, lažje sprejemanje postopka. "
+"Nastavitev mora biti »onemogočena« ali v obliki ISO 8601."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:53
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
-msgstr "Zadnjič, ko je Déjà Dup preveril, naj bi vas pozval o vašem geslu"
+msgstr "Zadnje preverjanje za vpis gesla"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:54
 msgid ""
@@ -216,9 +235,9 @@ msgid ""
 "occasionally notify you to confirm the password. This time should be either "
 "‘disabled’ to turn off this check or in ISO 8601 format."
 msgstr ""
-"Da bi preprečili izgubo vašega gesla, vas bo Deja DUP občasno obvestil o "
-"potrjevanju gesla. Ta čas naj bi bil ali \"onemogočen\" za nepreverjanje "
-"gesla ali v obliki ISO 8601."
+"Za preprečevanje izgube gesla program občasno zahteva potrjevanje. Ta čas je "
+"lahko, ali »onemogočen«, če naj bo možnost prezrta ali pa zapis v obliki ISO "
+"8601."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:58
 msgid "How long to keep backup files"
@@ -231,11 +250,12 @@ msgid ""
 "longer."
 msgstr ""
 "Najmanjše število dni hranjenja datotek varnostnih kopij. Vrednost nič "
-"pomeni trajno shranjevanje."
+"pomeni trajno shranjevanje. Vrednost je najmanjši čas, datoteke so lahko "
+"ohranjene dlje."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:63
 msgid "How long to wait between full backups"
-msgstr "Kako dolg naj bo časovni razmik med ustvarjanjem varnostnih kopij."
+msgstr "Kako dolg naj bo časovni razmik med ustvarjanjem varnostnih kopij"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:64
 msgid ""
@@ -247,13 +267,15 @@ msgstr ""
 
 #: data/org.gnome.DejaDup.gschema.xml.in:68
 msgid "Whether to use metered networks"
-msgstr ""
+msgstr "Ali naj opravila potekajo tudi pri uporabi plačljivih povezav"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:69
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups over metered network "
 "connections (like 4G)."
 msgstr ""
+"Neizbrana možnost onemogoči zagon načrtovanih varnostnih kopiranj preko "
+"merjenih povezav (mobilne povezave)."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:88
 msgid "Type of location to store backup"
@@ -264,7 +286,7 @@ msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
 msgstr ""
-"Vrsta mesta ustvarjanja varnostnih kopij. Možnost ‘samodejno’ določa "
+"Vrsta mesta za ustvarjanja varnostnih kopij. Možnost »samodejno« določa "
 "privzeto mesto med razpoložljivimi možnostmi."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:100
@@ -279,6 +301,8 @@ msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
 msgstr ""
+"Določena je hierarhija map, kjer so shranjene varnostne kopije. Poti so "
+"lahko določene absolutno ali relativno na osebno mapo."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:108
 msgid "UUID"
@@ -289,6 +313,8 @@ msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
 msgstr ""
+"Enolično določilo datotečnega sistema za pogon, ki se uporablja za "
+"prepoznavanje pogona, ko je ta priklopljen."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:113
 msgid "Name"
@@ -304,13 +330,15 @@ msgstr "Ikona"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:119
 msgid "The icon of the external drive, as a serialized GIcon."
-msgstr ""
+msgstr "Ikona zunanjega pogona, povzeta po GIcon."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:124
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
 msgstr ""
+"Hierarhija map, kjer so shranjene varnostne kopije. Poti so relativne na "
+"pogon."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:131
 msgid "The server address"
@@ -325,155 +353,171 @@ msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
 msgstr ""
+"Hierarhija map, kjer so shranjene varnostne kopije. Poti so lahko absolutne "
+"ali relativne na naslov gostitelja."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:145
 msgid ""
 "The folder path where backups are stored. Paths can be absolute or relative "
 "to the host."
 msgstr ""
+"Pot mape, kjer so shranjene varnostne kopije. Poti so lahko absolutne ali "
+"relativne na naslov gostitelja."
+
+#: data/ui/debug.ui:11 deja-dup/main.vala:264
+msgid "Debug Information"
+msgstr "Podrobnosti razhroščevanja"
+
+#: data/ui/debug.ui:35
+msgid "_Copy"
+msgstr "_Kopiraj"
+
+#: data/ui/debug.ui:68
+msgid "All identifying information has been obscured."
+msgstr "Vsi občutljivi podatki so umaknjeni."
 
 #: data/ui/help-overlay.ui:19
 msgctxt "shortcut window"
 msgid "General"
-msgstr ""
+msgstr "Splošno"
 
 #: data/ui/help-overlay.ui:24
 msgctxt "shortcut window"
 msgid "Show help"
-msgstr ""
+msgstr "Pokaže pomoč"
 
 #: data/ui/help-overlay.ui:31
 msgctxt "shortcut window"
 msgid "Open menu"
-msgstr ""
+msgstr "Odpre meni"
 
 #: data/ui/help-overlay.ui:38
 msgctxt "shortcut window"
 msgid "Quit"
-msgstr ""
+msgstr "Konča program"
 
 #: data/ui/help-overlay.ui:45
 msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
-msgstr ""
+msgstr "Tipkovne bližnjice‫"
 
 #: data/ui/help-overlay.ui:53
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
-msgstr ""
+msgstr "Brskanje med datotekami varnostne kopije"
 
 #: data/ui/help-overlay.ui:58
 msgctxt "shortcut window"
 msgid "Search"
-msgstr ""
+msgstr "Omogoči iskanje"
 
 #: data/ui/help-overlay.ui:65
 msgctxt "shortcut window"
 msgid "Go back"
-msgstr ""
+msgstr "Skoči nazaj"
 
-#: data/ui/main.ui:46
+#: data/ui/main.ui:47
 msgid "Back"
-msgstr ""
+msgstr "Nazaj"
 
-#: data/ui/main.ui:86
+#: data/ui/main.ui:87
 msgid "Select"
-msgstr ""
+msgstr "Izbor"
 
-#: data/ui/main.ui:112 data/ui/main.ui:184
+#: data/ui/main.ui:113 data/ui/main.ui:185
 msgid "Search"
-msgstr ""
+msgstr "Iskanje"
 
-#: data/ui/main.ui:156 data/ui/main.ui:771 deja-dup/Assistant.vala:338
+#: data/ui/main.ui:157 data/ui/main.ui:774 deja-dup/Assistant.vala:340
 msgid "_Cancel"
 msgstr "_Prekliči"
 
-#: data/ui/main.ui:249
+#: data/ui/main.ui:252
 msgid "Keep your important files safe in a backup."
-msgstr ""
+msgstr "Ohranite pomembne dokumente varne v varnostnih kopijah."
 
-#: data/ui/main.ui:261
+#: data/ui/main.ui:264
 msgid "Create My First _Backup"
-msgstr ""
+msgstr "Ustvari prvo _varnostno kopijo"
 
-#: data/ui/main.ui:277
+#: data/ui/main.ui:280
 msgid "_Restore From a Previous Backup"
-msgstr ""
+msgstr "_Obnovi iz predhodne varnostne kopije"
 
-#: data/ui/main.ui:310 data/ui/preferences.ui:117
+#: data/ui/main.ui:313 data/ui/preferences.ui:118
 msgid "Automatic backup"
-msgstr ""
+msgstr "Samodejno varnostno kopiranje"
 
-#: data/ui/main.ui:325
+#: data/ui/main.ui:328
 msgid "Back up _automatically"
-msgstr ""
+msgstr "Varnostne kopije ustvarjaj _Avtomatično"
 
-#: data/ui/main.ui:352
+#: data/ui/main.ui:355
 msgid "_Back Up Now"
-msgstr ""
+msgstr "Ustvari _varnostno kopijo"
 
-#: data/ui/main.ui:381
+#: data/ui/main.ui:384
 msgid "Overview"
 msgstr "Pregled"
 
-#: data/ui/main.ui:395 deja-dup/AssistantRestore.vala:70
+#: data/ui/main.ui:398 deja-dup/AssistantRestore.vala:68
 msgid "_Restore"
 msgstr "_Obnovi"
 
-#: data/ui/main.ui:413 deja-dup/AssistantRestore.vala:139
+#: data/ui/main.ui:416 deja-dup/AssistantRestore.vala:108
 msgid "_Date"
 msgstr "_Datum"
 
-#: data/ui/main.ui:533
+#: data/ui/main.ui:536
 msgid "Scanning backup files…"
-msgstr ""
+msgstr "Poteka preiskovanje datotek varnostne kopije …"
 
-#: data/ui/main.ui:567
+#: data/ui/main.ui:570
 msgid "_Retry"
-msgstr ""
+msgstr "Poskusi _znova"
 
-#: data/ui/main.ui:606
+#: data/ui/main.ui:609
 msgid "_Connect"
-msgstr ""
+msgstr "_Vzpostavi povezavo"
 
-#: data/ui/main.ui:635
+#: data/ui/main.ui:638
 msgid "Encryption password needed"
-msgstr ""
+msgstr "Zahtevano je šifrirno geslo"
 
-#: data/ui/main.ui:646
+#: data/ui/main.ui:649
 msgid "_Enter Password"
-msgstr ""
+msgstr "_Vpis gesla"
 
-#: data/ui/main.ui:750 deja-dup/AssistantRestore.vala:66
+#: data/ui/main.ui:753 deja-dup/AssistantRestore.vala:64
 msgid "Restore"
 msgstr "Obnovi"
 
-#: data/ui/main.ui:780
+#: data/ui/main.ui:783
 msgid "Con_tinue"
-msgstr ""
+msgstr "_Nadaljuj"
 
-#: data/ui/main.ui:848 deja-dup/AssistantOperation.vala:384
-#: deja-dup/AssistantOperation.vala:455
+#: data/ui/main.ui:851 deja-dup/AssistantOperation.vala:382
+#: deja-dup/AssistantOperation.vala:453
 msgid "E_ncryption password"
 msgstr "_Šifrirno geslo"
 
-#: data/ui/main.ui:859 deja-dup/AssistantOperation.vala:414
-#: deja-dup/AssistantOperation.vala:464
+#: data/ui/main.ui:862 deja-dup/AssistantOperation.vala:412
+#: deja-dup/AssistantOperation.vala:462
 msgid "_Show password"
 msgstr "_Pokaži geslo"
 
-#: data/ui/main.ui:874 deja-dup/AssistantOperation.vala:421
-#: deja-dup/MountOperationAssistant.vala:27
+#: data/ui/main.ui:877 deja-dup/AssistantOperation.vala:419
+#: deja-dup/MountOperationAssistant.vala:26
 msgid "_Remember password"
 msgstr "_Zapomni si geslo"
 
 #: data/ui/menus.ui:12
 msgid "_Preferences"
-msgstr ""
+msgstr "_Nastavitve"
 
 #: data/ui/menus.ui:16
 msgid "_Keyboard Shortcuts"
-msgstr ""
+msgstr "_Tipkovne bližnjice"
 
 #: data/ui/menus.ui:20
 msgid "_Help"
@@ -481,97 +525,102 @@ msgstr "_Pomoč"
 
 #: data/ui/menus.ui:24
 msgid "_About Backups"
-msgstr ""
+msgstr "_O programu"
 
 #: data/ui/menus.ui:32
 msgid "Select _All"
-msgstr ""
+msgstr "Izberi _vse"
 
 #: data/ui/menus.ui:36
 msgid "Select _None"
-msgstr ""
+msgstr "_Počisti izbor"
 
 #: data/ui/preferences.ui:27
 msgid "Storage"
-msgstr "Nosilci za shranjevanje"
+msgstr "Mesta za shranjevanje"
 
-#: data/ui/preferences.ui:32
+#: data/ui/preferences.ui:33
 msgid "_Location"
-msgstr ""
+msgstr "_Mesto"
 
-#: data/ui/preferences.ui:78
+#: data/ui/preferences.ui:79
 msgid "_Keep Backups"
-msgstr ""
+msgstr "_Varnostne kopije ohrani"
 
-#: data/ui/preferences.ui:87
+#: data/ui/preferences.ui:88
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
-"space."
+"space or kept up to three months longer to avoid deleting related backups."
 msgstr ""
+"Najstarejše varnostne kopije bodo še vedno izbrisane prej, če na dodeljenem "
+"mestu ni dovolj prostora oziroma shranjene do tri mesece dlje, če obstaja "
+"problem brisanja povezanih varnostnih kopij."
 
-#: data/ui/preferences.ui:101
+#: data/ui/preferences.ui:102
 msgid "Schedule"
 msgstr "Urnik"
 
-#: data/ui/preferences.ui:107
+#: data/ui/preferences.ui:108
 msgid "Back Up _Automatically"
-msgstr ""
+msgstr "Varnostne kopije ustvarjaj _avtomatično"
 
-#: data/ui/preferences.ui:129
+#: data/ui/preferences.ui:130
 msgid "Automatic Backup _Frequency"
-msgstr ""
+msgstr "Pogostost samodejnega ustvarjanja varnostnih kopij"
 
-#: data/ui/preferences.ui:147
+#: data/ui/preferences.ui:148
 msgid "Folders to Back Up"
-msgstr ""
+msgstr "Mape za varnostne kopije"
 
-#: data/ui/preferences.ui:153
+#: data/ui/preferences.ui:154
 msgid "Includes"
-msgstr ""
+msgstr "Vključene"
 
-#: data/ui/preferences.ui:162
+#: data/ui/preferences.ui:163
 msgid "Folders to Ignore"
-msgstr ""
+msgstr "Prezrte mape"
 
-#: data/ui/preferences.ui:168
+#: data/ui/preferences.ui:169
 msgid "Excludes"
-msgstr ""
+msgstr "Izključene"
 
-#: data/ui/preferences.ui:177
+#: data/ui/preferences.ui:178
 msgid "Preferences"
 msgstr "Nastavitve"
 
 #. Translators: storage as in "where to store the backup"
-#: data/ui/preferences.ui:233
+#: data/ui/preferences.ui:234
 msgid "_Storage Location"
-msgstr ""
+msgstr "_Mesto shrambe"
 
-#: data/ui/preferences.ui:270 data/ui/preferences.ui:354
-#: data/ui/preferences.ui:392 data/ui/preferences.ui:459
+#: data/ui/preferences.ui:271 data/ui/preferences.ui:355
+#: data/ui/preferences.ui:393 data/ui/preferences.ui:460
 msgid "_Folder"
 msgstr "_Mapa"
 
-#: data/ui/preferences.ui:294
+#: data/ui/preferences.ui:295
 msgid "_Reset Account Access"
-msgstr ""
+msgstr "_Ponastavi dostop do računa"
 
-#: data/ui/preferences.ui:326
+#: data/ui/preferences.ui:327
 msgid "_Network Location"
-msgstr ""
+msgstr "_Omrežno mesto"
 
-#: data/ui/preferences.ui:433 libdeja/BackendUnsupported.vala:29
+#: data/ui/preferences.ui:434 libdeja/BackendUnsupported.vala:29
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
 msgstr ""
+"To mesto shranjevanja ni več podprto. Za varnostno kopiranje ali obnovitev "
+"datotek je še vedno mogoče uporabiti program duplicity."
 
-#: data/ui/preferences.ui:475
+#: data/ui/preferences.ui:476
 msgid "_Choose Folder…"
-msgstr "_Izberi mapo ..."
+msgstr "_Izbor mape …"
 
 #: data/ui/server-hint.ui:21
 msgid "Network Locations"
-msgstr ""
+msgstr "Omrežna mesta"
 
 #. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
 #: data/ui/server-hint.ui:34
@@ -579,30 +628,32 @@ msgid ""
 "Network locations are made up of a protocol prefix, an address, and "
 "sometimes a path depending on the protocol. Examples:"
 msgstr ""
+"Omrežna mesta so zapisana kot predpona, naslov in včasih dodatna pot, "
+"odvisno od protokola. Primeri:"
 
 #: data/ui/server-hint.ui:69
 msgid "Available Protocols"
-msgstr ""
+msgstr "Razpoložljivi protokoli"
 
 #: data/ui/server-hint.ui:83
 msgid "AppleTalk"
-msgstr ""
+msgstr "AppleTalk"
 
 #: data/ui/server-hint.ui:94
 msgid "File Transfer Protocol"
-msgstr ""
+msgstr "Protokol prenosa datotek FTP"
 
 #: data/ui/server-hint.ui:105
 msgid "Network File System"
-msgstr ""
+msgstr "Omrežni datotečni sistem"
 
 #: data/ui/server-hint.ui:116
 msgid "Samba"
-msgstr ""
+msgstr "Samba"
 
 #: data/ui/server-hint.ui:127
 msgid "SSH File Transfer Protocol"
-msgstr ""
+msgstr "Protokol prenosa datotek SSH"
 
 #: data/ui/server-hint.ui:138
 msgid "WebDAV"
@@ -610,260 +661,285 @@ msgstr "WebDAV"
 
 #: data/ui/server-hint.ui:149
 msgid "Prefix"
-msgstr ""
+msgstr "Predpona"
 
 #. Translators: do not translate ftp:// and ftps://
 #: data/ui/server-hint.ui:174
 msgid "ftp:// or ftps://"
-msgstr ""
+msgstr "ftp:// ali ftps://"
 
 #: data/ui/server-hint.ui:196
 msgid "smb://"
-msgstr ""
+msgstr "smb://"
 
 #. Translators: do not translate sftp:// and ssh://
 #: data/ui/server-hint.ui:207
 msgid "sftp:// or ssh://"
-msgstr ""
+msgstr "sftp:// ali ssh://"
 
 #. Translators: do not translate dav:// and davs://
 #: data/ui/server-hint.ui:218
 msgid "dav:// or davs://"
-msgstr ""
+msgstr "dav:// ali davs://"
 
-#: deja-dup/Assistant.vala:282
+#: deja-dup/Assistant.vala:284
 msgid "Co_ntinue"
 msgstr "Na_daljuj"
 
-#: deja-dup/Assistant.vala:288
+#: deja-dup/Assistant.vala:290
 msgctxt "verb"
 msgid "_Test"
 msgstr "_Preizkusi"
 
-#: deja-dup/Assistant.vala:324
+#: deja-dup/Assistant.vala:326
 msgid "_Resume Later"
 msgstr "_Nadaljuj pozneje"
 
-#: deja-dup/Assistant.vala:330
+#: deja-dup/Assistant.vala:332
 msgid "_Back"
 msgstr "_Nazaj"
 
-#: deja-dup/Assistant.vala:332
+#: deja-dup/Assistant.vala:334
 msgid "_Close"
 msgstr "_Zapri"
 
-#: deja-dup/Assistant.vala:349
+#: deja-dup/Assistant.vala:351
 msgid "_Forward"
 msgstr "_Naprej"
 
-#: deja-dup/AssistantBackup.vala:19
+#: deja-dup/AssistantBackup.vala:21
 msgctxt "back up is verb"
 msgid "Back Up"
 msgstr "Ustvari varnostno kopijo"
 
-#: deja-dup/AssistantBackup.vala:26
+#: deja-dup/AssistantBackup.vala:28
 msgctxt "back up is verb"
 msgid "_Back Up"
 msgstr "Ustvari _varnostno kopijo"
 
-#: deja-dup/AssistantBackup.vala:81
-msgid "Creating the first backup.  This may take a while."
-msgstr "Prvo ustvarjanje varnostne kopije. Opravilo je lahko dolgotrajno."
+#: deja-dup/AssistantBackup.vala:91
+msgid ""
+"The following folders cannot be backed up because Backups does not have "
+"access to them:"
+msgstr ""
+"Navedenih map ni mogoče varnostno kopirati, ker ni urejenih dovoljenj za "
+"dostop:"
 
-#: deja-dup/AssistantBackup.vala:82
+#: deja-dup/AssistantBackup.vala:107
+msgid "Creating the first backup.  This may take a while."
+msgstr "Prvo ustvarjanje varnostne kopije je lahko dolgotrajno."
+
+#: deja-dup/AssistantBackup.vala:108
 msgid ""
 "Creating a fresh backup to protect against backup corruption.  This will "
 "take longer than normal."
 msgstr ""
-"Ustvarjanje nove varnostne kopije za zaščito pred pokvarjenimi starejšimi "
-"varnostnimi kopijami. Opravilo je lahko dolgotrajno."
+"Ustvarjanje nove varnostne kopije za zaščito pred morebitnimi okvarami "
+"starejših varnostnih kopij. Opravilo je lahko dolgotrajno."
 
 #. Translators:  This is the phrase 'Backing up' in the larger phrase
 #. "Backing up '%s'".  %s is a filename.
-#: deja-dup/AssistantBackup.vala:113
+#: deja-dup/AssistantBackup.vala:123
 msgid "Backing up:"
 msgstr "Ustvarjanje varnostne kopije:"
 
-#: deja-dup/AssistantBackup.vala:122
+#: deja-dup/AssistantBackup.vala:132
 msgid "Backup Failed"
-msgstr "Ustvarjanje varnostnih kopij je spodletelo"
+msgstr "Ustvarjanje varnostne kopije je spodletelo."
 
-#: deja-dup/AssistantBackup.vala:125
+#: deja-dup/AssistantBackup.vala:135
 msgid "Backup Finished"
-msgstr "Varnostno kopiranje končano"
+msgstr "Varnostno kopiranje je končano."
 
 #. Also leave ourselves up if we just finished a restore test.
-#: deja-dup/AssistantBackup.vala:129
+#: deja-dup/AssistantBackup.vala:139
 msgid "Your files were successfully backed up and tested."
 msgstr ""
 "Varnostna kopija vaših datotek je bila uspešno ustvarjena in preizkušena."
 
-#: deja-dup/AssistantBackup.vala:136
+#: deja-dup/AssistantBackup.vala:146
 msgid "Backing Up…"
-msgstr "Ustvarjanje varnostne kopije ..."
+msgstr "Ustvarjanje varnostne kopije …"
 
-#: deja-dup/AssistantOperation.vala:165
+#. In the unlikely event the user turned on automatic backups but never
+#. made a backup, we should tell them if we start up and need to be
+#. configured for first time.
+#: deja-dup/AssistantBackup.vala:152 deja-dup/AssistantOperation.vala:904
+msgid "Backups needs your input to continue"
+msgstr "Program zahteva odziv pred nadaljevanjem"
+
+#. At time of writing, gnome-shell still warns the user on logout even
+#. with just a suspend inhibit. So let's avoid annoying the user and just
+#. not bother inhibiting for automatic backups at all until that's fixed.
+#. https://gitlab.gnome.org/GNOME/gnome-shell/-/issues/3119
+#: deja-dup/AssistantBackup.vala:179
+msgid "Backup in progress"
+msgstr "Trenutno poteka ustvarjanje varnostne kopije"
+
+#: deja-dup/AssistantLocation.vala:15
+msgid "Restore From Where?"
+msgstr "Od kod želite obnoviti varnostno kopijo?"
+
+#: deja-dup/AssistantLocation.vala:26
+msgid "_Backup location"
+msgstr "_Mesto varnostne kopije"
+
+#: deja-dup/AssistantLocation.vala:33
+msgid "_Search"
+msgstr "_Poišči"
+
+#: deja-dup/AssistantOperation.vala:158
 msgid "Scanning:"
 msgstr "Preiskovanje:"
 
-#: deja-dup/AssistantOperation.vala:166
+#: deja-dup/AssistantOperation.vala:159
 msgid "Scanning…"
-msgstr "Preiskovanje ..."
+msgstr "Poteka preiskovanje …"
 
-#: deja-dup/AssistantOperation.vala:270
+#: deja-dup/AssistantOperation.vala:267
 msgid "_Details"
 msgstr "_Podrobnosti"
 
-#: deja-dup/AssistantOperation.vala:315
+#: deja-dup/AssistantOperation.vala:313
 msgid "In order to continue, the following packages need to be installed:"
-msgstr ""
+msgstr "Za nadaljevanje je treba namestiti navedene pakete:"
 
-#: deja-dup/AssistantOperation.vala:351
+#: deja-dup/AssistantOperation.vala:349
 msgid "_Allow restoring without a password"
 msgstr "_Dovoli obnavljanje datotek brez uporabe gesla"
 
-#: deja-dup/AssistantOperation.vala:357
+#: deja-dup/AssistantOperation.vala:355
 msgid "_Password-protect your backup"
 msgstr "Zaščita varnostne kopije z _geslom"
 
-#: deja-dup/AssistantOperation.vala:369
+#: deja-dup/AssistantOperation.vala:367
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
 msgstr ""
-"Za obnovitev teh datotek bo v bodoče zahtevano geslo. Geslo si zapišite na "
-"varno mesto."
+"Za obnovitev datotek je zahtevano geslo. Geslo si zapišite na varno mesto."
 
-#: deja-dup/AssistantOperation.vala:401
+#: deja-dup/AssistantOperation.vala:399
 msgid "Confir_m password"
 msgstr "Potrdi _geslo"
 
-#: deja-dup/AssistantOperation.vala:440
+#: deja-dup/AssistantOperation.vala:438
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
 "brief restore test."
 msgstr ""
-"Da bi preverili, da boste lahko pridobili datoteke v nujnih primerih, "
-"ponovno vnesite geslo za šifriranje in opravite kratek preizkus obnavljanja."
+"Za končno preverjanje, ali so podatki pravilno zabeleženi in jih boste lahko "
+"v nujnih primerih tudi pridobili, ponovno vnesite geslo za šifriranje ter "
+"opravite kratek preizkus obnavljanja."
 
-#: deja-dup/AssistantOperation.vala:469
+#: deja-dup/AssistantOperation.vala:467
 msgid "Test every two _months"
 msgstr "Preizkusi vsake dva _meseca"
 
-#: deja-dup/AssistantOperation.vala:501
+#: deja-dup/AssistantOperation.vala:499
 msgid "_Grant Access"
-msgstr ""
+msgstr "_Dovoli dostop"
 
-#: deja-dup/AssistantOperation.vala:563
+#: deja-dup/AssistantOperation.vala:561
 msgid "Install Packages"
-msgstr ""
+msgstr "Namesti pakete"
 
-#: deja-dup/AssistantOperation.vala:578
+#: deja-dup/AssistantOperation.vala:576
 msgid "Summary"
 msgstr "Povzetek"
 
-#: deja-dup/AssistantOperation.vala:600
+#: deja-dup/AssistantOperation.vala:598
 msgid "Restore Test"
 msgstr "Preizkus obnavljanja"
 
-#: deja-dup/AssistantOperation.vala:608
+#: deja-dup/AssistantOperation.vala:606
 msgid "Grant Access"
-msgstr ""
+msgstr "Dovoli dostop"
 
-#. For most, don't do anything special.  Show generic 'unknown error'
-#. message, but provide the exception text for better bug reports.
-#. Plus, sometimes it may clue the user in to what's wrong.
-#. But first, try to restart without a cache, since that seems to quite
-#. frequently fix odd metadata errors with duplicity.  If we hit an error
-#. a second time, we'll show the unknown error message.
-#: deja-dup/AssistantOperation.vala:690
-#: libdeja/tools/duplicity/DuplicityJob.vala:707
-#: libdeja/tools/duplicity/DuplicityJob.vala:1090
-msgid "Failed with an unknown error."
-msgstr "Opravilo je spodletelo z neznano napako."
-
-#: deja-dup/AssistantOperation.vala:863
+#: deja-dup/AssistantOperation.vala:816
 msgid "Require Password?"
 msgstr "Ali naj bo geslo zahtevano?"
 
-#: deja-dup/AssistantOperation.vala:865
+#: deja-dup/AssistantOperation.vala:818
 msgid "Encryption Password Needed"
 msgstr "Zahtevano je šifrirno geslo"
 
-#: deja-dup/AssistantOperation.vala:989
+#: deja-dup/AssistantOperation.vala:867
+msgid "Backups needs your encryption password to continue"
+msgstr "Varnostna kopija zahteva šifrirno geslo pred nadaljevanjem"
+
+#: deja-dup/AssistantOperation.vala:942
 msgctxt "verb"
 msgid "_Install"
-msgstr ""
+msgstr "_Namesti"
 
-#: deja-dup/AssistantRestore.vala:97
-msgid "_Backup location"
-msgstr "_Mesto varnostne kopije"
+#: deja-dup/AssistantOperation.vala:947
+msgid "Backups needs to install packages to continue"
+msgstr "Pred nadaljevanjem je treba namestiti dodatne pakete"
 
-#: deja-dup/AssistantRestore.vala:118
-msgid "Restore From Where?"
-msgstr "Obnovitev naj se izvede iz katerega mesta?"
-
-#: deja-dup/AssistantRestore.vala:185
+#: deja-dup/AssistantRestore.vala:154
 msgid "Restore files to _original locations"
 msgstr "Obnovi datoteke na _izvorna mesta"
 
-#: deja-dup/AssistantRestore.vala:195
+#: deja-dup/AssistantRestore.vala:164
 msgid "Restore to _specific folder"
 msgstr "Obnovi v _določeno mapo"
 
-#: deja-dup/AssistantRestore.vala:207
+#: deja-dup/AssistantRestore.vala:176
 msgid "Choose destination for restored files"
 msgstr "Izbor ciljne mape za obnovljene datoteke"
 
-#: deja-dup/AssistantRestore.vala:215
+#: deja-dup/AssistantRestore.vala:184
 msgid "Restore _folder"
 msgstr "Obnovi _mapo"
 
-#: deja-dup/AssistantRestore.vala:228
+#: deja-dup/AssistantRestore.vala:197
 msgid "Backups does not have permission to restore the following files:"
-msgstr ""
+msgstr "Ni dovoljenj za obnovitev navedenih datotek:"
 
-#: deja-dup/AssistantRestore.vala:292
+#: deja-dup/AssistantRestore.vala:260
 msgid "Backup location"
 msgstr "Mesto varnostnih kopij"
 
-#: deja-dup/AssistantRestore.vala:307
+#. Translators: label for the date from which we are restoring
+#: deja-dup/AssistantRestore.vala:276
 msgid "Restore date"
 msgstr "Datum obnovitve"
 
-#: deja-dup/AssistantRestore.vala:315
+#. Translators: label for the folder into which we putting restored files
+#: deja-dup/AssistantRestore.vala:285
 msgid "Restore folder"
 msgstr "Mapa za obnovljene datoteke"
 
-#: deja-dup/AssistantRestore.vala:341
+#: deja-dup/AssistantRestore.vala:315
 msgid "Checking for Backups…"
-msgstr "Preverjanje za varnostne kopije ..."
+msgstr "Poteka preverjanje za varnostne kopije …"
 
-#: deja-dup/AssistantRestore.vala:349
+#: deja-dup/AssistantRestore.vala:323
 msgid "Restore From When?"
-msgstr "Obnovitev naj se izvede na kateri datum?"
+msgstr "Katero varnostno kopijo želite obnoviti?"
 
-#: deja-dup/AssistantRestore.vala:360
+#: deja-dup/AssistantRestore.vala:334
 msgid "Restore to Where?"
 msgstr "Kam želite shraniti obnovljene datoteke?"
 
 #. Translators:  This is the word 'Restoring' in the phrase
 #. "Restoring '%s'".  %s is a filename.
-#: deja-dup/AssistantRestore.vala:395
+#: deja-dup/AssistantRestore.vala:369
 msgid "Restoring:"
 msgstr "Obnavljanje:"
 
 #. If we didn't see any dates...  Must not be any backups on the backend
-#: deja-dup/AssistantRestore.vala:405
+#: deja-dup/AssistantRestore.vala:379
 msgid "No backups to restore"
 msgstr "Ni varnostnih kopij za obnovitev"
 
-#: deja-dup/AssistantRestore.vala:514
+#: deja-dup/AssistantRestore.vala:486
 msgid "Original location"
 msgstr "Izvirno mesto"
 
-#: deja-dup/AssistantRestore.vala:525
+#: deja-dup/AssistantRestore.vala:497
 msgid "File to restore"
 msgid_plural "Files to restore"
 msgstr[0] "Datoteke za obnovitev"
@@ -871,20 +947,20 @@ msgstr[1] "Datoteka za obnovitev"
 msgstr[2] "Datoteki za obnovitev"
 msgstr[3] "Datoteke za obnovitev"
 
-#: deja-dup/AssistantRestore.vala:546
+#: deja-dup/AssistantRestore.vala:518
 msgid "Restore Failed"
 msgstr "Obnovitev je spodletela"
 
-#: deja-dup/AssistantRestore.vala:548
+#: deja-dup/AssistantRestore.vala:520
 msgid "Restore Finished"
 msgstr "Obnovitev je končana"
 
 #. if it *is* visible, a header will be set already
-#: deja-dup/AssistantRestore.vala:551
+#: deja-dup/AssistantRestore.vala:523
 msgid "Your files were successfully restored."
 msgstr "Datoteke so bile uspešno obnovljene."
 
-#: deja-dup/AssistantRestore.vala:554
+#: deja-dup/AssistantRestore.vala:526
 msgid "Your file was successfully restored."
 msgid_plural "Your files were successfully restored."
 msgstr[0] "Datoteke so bile uspešno obnovljene."
@@ -892,89 +968,109 @@ msgstr[1] "Datoteka je bila uspešno obnovljena."
 msgstr[2] "Datoteki sta bili uspešno obnovljeni."
 msgstr[3] "Datoteke so bile uspešno obnovljene."
 
-#: deja-dup/AssistantRestore.vala:561 libdeja/Operation.vala:45
+#: deja-dup/AssistantRestore.vala:533 libdeja/Operation.vala:49
 msgid "Restoring…"
-msgstr "Obnavljanje ..."
+msgstr "Poteka obnavljanje …"
 
-#: deja-dup/Browser.vala:201
+#: deja-dup/AssistantRestore.vala:603
+msgid "Restore in progress"
+msgstr "Trenutno poteka obnavljanje varnostne kopije"
+
+#: deja-dup/Background.vala:51
+msgid "Cannot back up automatically"
+msgstr "Samodejno ustvarjanje varnostne kopije ni mogoče"
+
+#: deja-dup/Browser.vala:197
 msgid "Click on items to select them"
-msgstr ""
+msgstr "S klikom se predmet izbere"
 
-#: deja-dup/Browser.vala:203
+#: deja-dup/Browser.vala:199
 #, c-format
 msgid "%u selected"
 msgid_plural "%u selected"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%u izbranih"
+msgstr[1] "%u izbran"
+msgstr[2] "%u izbrana"
+msgstr[3] "%u izbrani"
 
-#: deja-dup/Browser.vala:380
+#: deja-dup/Browser.vala:376
 msgid "Authentication needed"
-msgstr ""
+msgstr "Zahtevana je overitev"
 
 #: deja-dup/ConfigDelete.vala:16
-msgid "At least six months"
-msgstr "Vsaj šest mesecev"
+msgid "At least three months"
+msgstr "vsaj tri mesece"
 
 #: deja-dup/ConfigDelete.vala:17
-msgid "At least a year"
-msgstr "Vsaj eno leto"
+msgid "At least six months"
+msgstr "vsaj šest mesecev"
 
 #: deja-dup/ConfigDelete.vala:18
-msgid "Forever"
-msgstr "Trajno"
+msgid "At least a year"
+msgstr "vsaj eno leto"
 
-#: deja-dup/ConfigDelete.vala:27
+#: deja-dup/ConfigDelete.vala:19
+msgid "Forever"
+msgstr "trajno"
+
+#: deja-dup/ConfigDelete.vala:28
 #, c-format
 msgid "At least %d day"
 msgid_plural "At least %d days"
 msgstr[0] "Vsaj %d dni"
 msgstr[1] "Vsaj %d dan"
-msgstr[2] "Vsaj %d dni"
+msgstr[2] "Vsaj %d dneva"
 msgstr[3] "Vsaj %d dni"
 
-#: deja-dup/ConfigFolderList.vala:51
+#: deja-dup/ConfigFolderList.vala:57
+msgid ""
+"This folder cannot be backed up because Backups does not have access to it."
+msgstr ""
+"Mape ni mogoče varnostno kopirati, ker s programom dostop do nje ni dovoljen."
+
+#: deja-dup/ConfigFolderList.vala:62
 msgid "Remove"
 msgstr "Odstrani"
 
-#: deja-dup/ConfigFolderList.vala:69
+#: deja-dup/ConfigFolderList.vala:80
 msgid "Add"
 msgstr "Dodaj"
 
-#: deja-dup/ConfigFolderList.vala:79
+#: deja-dup/ConfigFolderList.vala:90
 msgid "Choose folders"
 msgstr "Izbor map"
 
-#: deja-dup/ConfigFolderList.vala:81
+#: deja-dup/ConfigFolderList.vala:92
 msgid "_Add"
 msgstr "_Dodaj"
 
 #. *** Basic entries ***
-#: deja-dup/ConfigLocationCombo.vala:72 deja-dup/ConfigLocationCombo.vala:266
+#: deja-dup/ConfigLocationCombo.vala:70 deja-dup/ConfigLocationCombo.vala:264
 #: libdeja/BackendGoogle.vala:86
 msgid "Google Drive"
 msgstr "Google Drive"
 
-#: deja-dup/ConfigLocationCombo.vala:73
+#: deja-dup/ConfigLocationCombo.vala:71
 msgid "Local Folder"
 msgstr "Krajevna mapa"
 
-#: deja-dup/ConfigLocationCombo.vala:74
+#: deja-dup/ConfigLocationCombo.vala:72
 msgid "Network Server"
-msgstr ""
+msgstr "Omrežni strežnik"
 
-#: deja-dup/ConfigLocationCombo.vala:264
+#: deja-dup/ConfigLocationCombo.vala:262
 msgid "Google Cloud Storage"
 msgstr "Google Cloud Storage"
 
-#: deja-dup/ConfigLocationCombo.vala:268
+#: deja-dup/ConfigLocationCombo.vala:266
 msgid "OpenStack Swift"
 msgstr "OpenStack Swift"
 
-#: deja-dup/ConfigLocationCombo.vala:270
+#: deja-dup/ConfigLocationCombo.vala:268
 msgid "Rackspace Cloud Files"
 msgstr "Datoteke v oblaku Rackspace"
 
-#: deja-dup/ConfigLocationCombo.vala:272
+#: deja-dup/ConfigLocationCombo.vala:270
 msgid "Amazon S3"
 msgstr "Amazon S3"
 
@@ -988,11 +1084,11 @@ msgstr "_V redu"
 
 #: deja-dup/ConfigPeriod.vala:24
 msgid "Daily"
-msgstr "Dnevno"
+msgstr "dnevno"
 
 #: deja-dup/ConfigPeriod.vala:25
 msgid "Weekly"
-msgstr "Tedensko"
+msgstr "tedensko"
 
 #: deja-dup/ConfigPeriod.vala:34
 #, c-format
@@ -1006,120 +1102,129 @@ msgstr[3] "Vsake %d dni"
 #. Check for some really simple/common friendly names
 #: deja-dup/ConfigStatusLabel.vala:46
 msgid "Next backup is today."
-msgstr "Naslednja varnostna kopija je danes."
+msgstr "Naslednja varnostna kopija bo pripravljena danes."
 
 #: deja-dup/ConfigStatusLabel.vala:48
 msgid "Next backup is tomorrow."
-msgstr "Naslednja varnostna kopija je jutri."
+msgstr "Naslednja varnostna kopija bo pripravljena jutri."
 
 #: deja-dup/ConfigStatusLabel.vala:56
 #, c-format
 msgid "Next backup is %d day from now."
 msgid_plural "Next backup is %d days from now."
-msgstr[0] "Naslednja varnostna kopija je čez % dni."
-msgstr[1] "Naslednja varnostna kopija je čez % dan."
-msgstr[2] "Naslednja varnostna kopija je čez % dni."
-msgstr[3] "Naslednja varnostna kopija je čez % dni."
+msgstr[0] "Naslednja varnostna kopija bo pripravljena čez %d dni."
+msgstr[1] "Naslednja varnostna kopija bo pripravljena čez %d dan."
+msgstr[2] "Naslednja varnostna kopija bo pripravljena čez %d dneva."
+msgstr[3] "Naslednja varnostna kopija bo pripravljena čez %d dni."
 
 #. Check for some really simple/common friendly names
 #: deja-dup/ConfigStatusLabel.vala:73
 msgid "Last backup was today."
-msgstr "Zadnja varnostna kopija je bila danes."
+msgstr "Zadnja varnostna kopija je bila ustvarjena danes."
 
 #: deja-dup/ConfigStatusLabel.vala:75
 msgid "Last backup was yesterday."
-msgstr "Zadnja varnostna kopija je bila včeraj."
+msgstr "Zadnja varnostna kopija je bila ustvarjena včeraj."
 
 #: deja-dup/ConfigStatusLabel.vala:83
 #, c-format
 msgid "Last backup was %d day ago."
 msgid_plural "Last backup was %d days ago."
-msgstr[0] "Zadnja varnostna kopija je bila pred %d dnevi."
-msgstr[1] "Zadnja varnostna kopija je bila pred %d dnevom."
-msgstr[2] "Zadnja varnostna kopija je bila pred %d dnevoma."
-msgstr[3] "Zadnja varnostna kopija je bila pred %d dnevi."
+msgstr[0] "Zadnja varnostna kopija je bila ustvarjena pred %d dnevi."
+msgstr[1] "Zadnja varnostna kopija je bila ustvarjena pred %d dnevom."
+msgstr[2] "Zadnja varnostna kopija je bila ustvarjena pred %d dnevoma."
+msgstr[3] "Zadnja varnostna kopija je bila ustvarjena pred %d dnevi."
 
 #: deja-dup/ConfigStatusLabel.vala:96
 msgid "No recent backups."
-msgstr "Ni nedavnih varnostnih kopij."
+msgstr "Ni shranjenih nedavnih varnostnih kopij."
 
 #: deja-dup/ConfigStatusLabel.vala:102
 msgid "No backup scheduled."
-msgstr "Ni načrtovanih varnostnih kopij."
+msgstr "S trenutnimi nastavitvami ni načrtovanih varnostnih kopij."
 
 #: deja-dup/MountOperationAssistant.vala:23
-msgid "Connect to Server"
-msgstr "Povezava s strežnikom"
-
-#: deja-dup/MountOperationAssistant.vala:24
 msgid "_Username"
 msgstr "_Uporabniško ime"
 
-#: deja-dup/MountOperationAssistant.vala:25
+#: deja-dup/MountOperationAssistant.vala:24
 msgid "_Password"
 msgstr "_Geslo"
 
-#: deja-dup/MountOperationAssistant.vala:26
+#: deja-dup/MountOperationAssistant.vala:25
 msgid "S_how password"
 msgstr "P_okaži geslo"
 
-#: deja-dup/MountOperationAssistant.vala:66
+#: deja-dup/MountOperationAssistant.vala:65
 msgid "Location not available"
 msgstr "Mesto ni na voljo"
 
-#: deja-dup/MountOperationAssistant.vala:148
+#: deja-dup/MountOperationAssistant.vala:80
+msgid "Backups needs your password to continue"
+msgstr "Program zahteva geslo za nadaljevanje"
+
+#: deja-dup/MountOperationAssistant.vala:146
 msgid "Connect _anonymously"
 msgstr "Poveži se _brezimno"
 
-#: deja-dup/MountOperationAssistant.vala:152
+#: deja-dup/MountOperationAssistant.vala:150
 msgid "Connect as u_ser"
 msgstr "Poveži se kot _uporabnik"
 
 #. Translators: this is a Windows networking domain
-#: deja-dup/MountOperationAssistant.vala:195
+#: deja-dup/MountOperationAssistant.vala:193
 msgid "_Domain"
 msgstr "_Domena"
 
-#: deja-dup/Prompt.vala:18
+#: deja-dup/Notifications.vala:13
+msgid "Starting scheduled backup"
+msgstr "Začenjanje načrtovanega ustvarjanja varnostne kopije"
+
+#: deja-dup/Notifications.vala:18
+msgid "Scheduled backup delayed"
+msgstr "Načrtovano ustvarjanje varnostne kopije je zadržano"
+
+#: deja-dup/Notifications.vala:25
+msgid "Backup completed"
+msgstr "Ustvarjanje varnostne kopije je v celoti končano"
+
+#: deja-dup/Notifications.vala:30
+msgid "Backup finished"
+msgstr "Ustvarjanje varnostne kopije je končano"
+
+#: deja-dup/Notifications.vala:31
+msgid "But not all files were successfully backed up."
+msgstr "Vse datoteke niso bile uspešno varnostno kopirane."
+
+#: deja-dup/Notifications.vala:38
+msgid "Backup failed"
+msgstr "Ustvarjanje varnostne kopije je spodletelo"
+
+#: deja-dup/Notifications.vala:50
+msgid "Restore failed"
+msgstr "Obnovitev je spodletela"
+
+#: deja-dup/Notifications.vala:71
 msgid "Keep your files safe by backing up regularly"
 msgstr "Ohranite datoteke varne z rednim ustvarjanjem varnostnih kopij"
 
-#: deja-dup/Prompt.vala:23
+#: deja-dup/Notifications.vala:72
 msgid ""
 "Important documents, data, and settings can be protected by storing them in "
 "a backup. In the case of a disaster, you would be able to recover them from "
 "that backup."
 msgstr ""
 "Pomembne dokumente, podatke in nastavitve lahko zaščitite tako, da ustvarite "
-"v varnostno kopijo. V primeru nesreče jih lahko iz te varnostne kopije "
-"obnovite."
+"varnostno kopijo. V primeru izgube teh podatkov jih lahko iz varnostne "
+"kopije naknadno obnovite."
 
-#: deja-dup/Prompt.vala:30
-msgid "_Don't Show Again"
-msgstr "_Ne prikaži več"
+#: deja-dup/Notifications.vala:77
+msgid "Don’t Show Again"
+msgstr "Ne prikaži več"
 
-#: deja-dup/Prompt.vala:38
-msgid "_Open Backup Settings"
-msgstr "_Odpri nastavitve varnostnih kopij"
-
-#: deja-dup/StatusIcon.vala:45
-msgid "Backup completed"
-msgstr "Ustvarjanje varnostne kopije je končano"
-
-#: deja-dup/StatusIcon.vala:50
-msgid "Backup finished"
-msgstr "Ustvarjanje varnostne kopije je končano"
-
-#: deja-dup/StatusIcon.vala:51
-msgid ""
-"Not all files were successfully backed up.  See dialog for more details."
-msgstr ""
-"Varnostna kopija vseh datotek ni bila uspešna. Oglejte si pogovorno okno za "
-"podrobnosti."
-
-#: deja-dup/StatusIcon.vala:81
-msgid "Starting scheduled backup"
-msgstr "Začenjanje načrtovanega ustvarjanja varnostne kopije"
+#: deja-dup/Notifications.vala:78
+msgid "Open Backups"
+msgstr "Odpri varnostne kopije"
 
 #. Translators: %x is the current date, %X is the current time.
 #. This will be in a list with other strings that just have %x (the
@@ -1130,321 +1235,526 @@ msgstr "Začenjanje načrtovanega ustvarjanja varnostne kopije"
 msgid "%x %X"
 msgstr "%x %X"
 
-#: deja-dup/WidgetUtils.vala:22
+#: deja-dup/WidgetUtils.vala:31
 #, c-format
 msgid "Could not display %s"
 msgstr "Ni mogoče prikazati %s"
 
-#: deja-dup/main.vala:20 monitor/monitor.vala:24
+#: deja-dup/main.vala:21 monitor/monitor.vala:23
 msgid "Show version"
 msgstr "Prikaži različico"
 
-#: deja-dup/main.vala:21
-msgid "Restore given files"
-msgstr "Obnovi izbrane datoteke"
-
 #: deja-dup/main.vala:22
+msgid "Restore given files"
+msgstr "Obnovi podane datoteke"
+
+#: deja-dup/main.vala:23
 msgid "Immediately start a backup"
-msgstr "Nemudoma začni z ustvarjanejm varnostne kopije"
+msgstr "Takoj začni z ustvarjanjem varnostne kopije"
 
-#: deja-dup/main.vala:81 deja-dup/main.vala:96
+#: deja-dup/main.vala:82
+msgid "Please list files to restore"
+msgstr "Navesti je treba datoteke za obnovitev"
+
+#: deja-dup/main.vala:88 deja-dup/main.vala:102
 msgid "An operation is already in progress"
-msgstr ""
+msgstr "Opravilo je že v teku."
 
-#: deja-dup/main.vala:213
-msgid "Scheduled backup delayed"
-msgstr "Načrtovano ustvarjanje varnostne kopije je zakasnjeno"
-
-#: deja-dup/main.vala:244
+#: deja-dup/main.vala:261
 msgid "translator-credits"
 msgstr ""
-"Launchpad Contributions:\n"
-"  Andrej Znidarsic https://launchpad.net/~andrej.znidarsic\n"
+"Matej Urbančič <mateju@src.gnome.org>\n"
+"\n"
+"Predhodno prevajanje v okolju Launchpad:\n"
+"  Andrej Žnidaršič https://launchpad.net/~andrej.znidarsic\n"
 "  Damir Jerovšek https://launchpad.net/~jierro\n"
 "  Dražen Matešić https://launchpad.net/~crazylemon\n"
 "  Marko Petejan https://launchpad.net/~marko-petejan\n"
-"  Matej Kovacic https://launchpad.net/~matej-kovacic\n"
+"  Matej Kovačič https://launchpad.net/~matej-kovacic\n"
 "  Matej Urbančič https://launchpad.net/~mateju\n"
 "  Michael Terry https://launchpad.net/~mterry\n"
 "  Miha Gašperšič https://launchpad.net/~miha.gaspersic\n"
 "  Mojca Ograjšek https://launchpad.net/~mojca-ograjsek\n"
-"  Primoz Princic https://launchpad.net/~primoz-princic\n"
-"  Sasa Batistic https://launchpad.net/~sasa-batistic\n"
+"  Primož Prinčič https://launchpad.net/~primoz-princic\n"
+"  Saša Batistič https://launchpad.net/~sasa-batistic\n"
 "  tr43nd https://launchpad.net/~tr43nd"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:78 libdeja/CommonUtils.vala:484
+#: libdeja/BackendDrive.vala:74 libdeja/CommonUtils.vala:447
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s na %2$s"
 
-#: libdeja/BackendDrive.vala:85
+#: libdeja/BackendDrive.vala:81
 #, c-format
 msgid "Backup will begin when %s is connected."
-msgstr ""
+msgstr "Ustvarjanje varnostne kopije bo začeto, ko bo mesto %s povezano."
 
-#: libdeja/BackendDrive.vala:174 libdeja/BackendRemote.vala:141
+#: libdeja/BackendDrive.vala:220 libdeja/BackendRemote.vala:141
 msgid "Storage location not available"
-msgstr ""
+msgstr "Mesto za shranjevanje ni na voljo"
 
-#: libdeja/BackendDrive.vala:174
+#: libdeja/BackendDrive.vala:220
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
-msgstr "Čakanje povezavo z '%s' ..."
+msgstr "Poteka čakanje na vzpostavitev povezave z »%s« …"
 
 #: libdeja/BackendGoogle.vala:70 libdeja/BackendRemote.vala:116
-#: monitor/monitor.vala:72
+#: monitor/monitor.vala:71
 msgid "Backup will begin when a network connection becomes available."
-msgstr "Ustvarjanje varnostnih kopij bo začeto ob vzpostavitvi povezave."
+msgstr "Ustvarjanje varnostnih kopij bo izvedeno ob vzpostavitvi povezave."
 
 #. Translators: %s is a folder.
 #: libdeja/BackendGoogle.vala:89
 #, c-format
 msgid "%s on Google Drive"
-msgstr ""
+msgstr "%s na Google Drive"
 
 #: libdeja/BackendGoogle.vala:132
 msgid "Could not log into Google servers."
-msgstr ""
+msgstr "Povezava s strežnikom Google ni mogoča."
 
 #: libdeja/BackendGoogle.vala:220
 msgid "Google credentials for Déjà Dup"
-msgstr ""
+msgstr "Poverila Google za Déjà Dup"
 
 #: libdeja/BackendGoogle.vala:321
 msgid "You first need to allow Backups to access your Google account."
-msgstr ""
+msgstr "Najprej je treba dovoliti programu dostop do računa Google."
 
 #: libdeja/BackendRemote.vala:98
 msgid "The network server is not available"
-msgstr ""
+msgstr "Omrežni strežnik ni na voljo"
 
 #: libdeja/BackendRemote.vala:142
 msgid "Waiting for a network connection…"
-msgstr "Čakanje na omrežno povezavo ..."
+msgstr "Poteka čakanje na vzpostavitev omrežne povezave …"
 
 #: libdeja/BackendRemote.vala:155
 msgid "Could not mount storage location."
-msgstr ""
+msgstr "Ni mogoče priklopiti mesta za shranjevanje."
 
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
 #: libdeja/BackendRemote.vala:161
-msgid ""
-"Samba network locations must include both a hostname and a share name."
+msgid "Samba network locations must include both a hostname and a share name."
 msgstr ""
+"Omrežna mesta Samba morajo vsebovati ime gostitelja in ime mesta souporabe."
 
-#: libdeja/CommonUtils.vala:457
+#: libdeja/CommonUtils.vala:418
 msgid "Access Granted"
-msgstr ""
+msgstr "Odobri dostop"
 
-#: libdeja/CommonUtils.vala:458
+#: libdeja/CommonUtils.vala:419
 msgid "Backups will now continue. You can close this page."
-msgstr ""
+msgstr "Varnostno kopiranje se bo nadaljevalo, to stran lahko zaprete."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:535
+#: libdeja/CommonUtils.vala:498
 #, c-format
 msgid "Home (%s)"
-msgstr "Domača mapa (%s)"
+msgstr "Osebna mapa (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:540
+#: libdeja/CommonUtils.vala:503
 msgid "Home"
-msgstr "Domača mapa"
+msgstr "Osebna mapa"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:545
+#: libdeja/CommonUtils.vala:508
 msgid "Trash"
 msgstr "Smeti"
 
-#: libdeja/CommonUtils.vala:607
+#: libdeja/CommonUtils.vala:570
 msgid "Backup encryption password"
 msgstr "Geslo za šifriranje varnostne kopije"
 
-#: libdeja/Operation.vala:43
-msgid "Backing up…"
-msgstr "Ustvarjanje varnostnih kopij ..."
+#: libdeja/InstallEnvFlatpak.vala:92
+msgid ""
+"Make sure Backups has permission to run in the background in Settings → "
+"Applications → Backups and try again."
+msgstr ""
+"Prepričajte se, da ima program omogočena dovoljenja za delovanje v ozadju "
+"med Nastavitvami → Programi → Varnostne kopije in nato poskusite znova."
 
 #: libdeja/Operation.vala:47
-msgid "Checking for backups…"
-msgstr "Preverjanje za varnostne kopije ..."
+msgid "Backing up…"
+msgstr "Poteka ustvarjanje varnostnih kopij …"
 
-#: libdeja/Operation.vala:49
+#: libdeja/Operation.vala:51
+msgid "Checking for backups…"
+msgstr "Poteka preverjanje za varnostne kopije …"
+
+#: libdeja/Operation.vala:53
 msgid "Listing files…"
 msgstr "Izpisovanje seznama datotek …"
 
-#: libdeja/Operation.vala:51 libdeja/Operation.vala:81
-#: libdeja/tools/duplicity/DuplicityJob.vala:381
-#: libdeja/tools/duplicity/DuplicityJob.vala:392
-#: libdeja/tools/duplicity/DuplicityJob.vala:428
+#: libdeja/Operation.vala:55 libdeja/Operation.vala:85
+#: libdeja/tools/duplicity/DuplicityJob.vala:405
+#: libdeja/tools/duplicity/DuplicityJob.vala:416
+#: libdeja/tools/duplicity/DuplicityJob.vala:452
 msgid "Preparing…"
-msgstr "Pripravljanje ..."
+msgstr "Poteka priprava …"
 
-#: libdeja/OperationBackup.vala:27 libdeja/OperationVerify.vala:41
+#: libdeja/OperationBackup.vala:33 libdeja/OperationVerify.vala:41
 msgid "Verifying backup…"
-msgstr "Potrjevanje veljavnosti varnostne kopije ..."
+msgstr "Poteka preverjanje zapisa varnostne kopije …"
 
 #: libdeja/OperationRestore.vala:35
 msgid "Restoring files…"
-msgstr "Obnavljanje datotek ..."
+msgstr "Poteka obnavljanje datotek …"
 
 #: libdeja/OperationVerify.vala:78
 msgid ""
 "Your backup appears to be corrupted.  You should delete the backup and try "
 "again."
 msgstr ""
-"Videti je, da je varnostna kopija poškodovana. Pobrišite varnostno kopijo in "
-"poskusite ponovno."
+"Kaže, daje varnostna kopija okvarjena. Priporočljivo je varnostno kopijo "
+"izbrisati in ustvariti novo."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:79
+#: libdeja/tools/duplicity/DuplicityJob.vala:78
 #: libdeja/tools/duplicity/DuplicityJob.vala:162
 msgid "Paused (no network)"
 msgstr "Premor (ni omrežne povezave)"
 
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/tools/duplicity/DuplicityJob.vala:538
+#: libdeja/tools/duplicity/DuplicityJob.vala:562
 #, c-format
 msgid "Backup location is too small. Try using one with at least %s."
 msgstr ""
+"Na določenem mestu za shranjevanje je premalo prostora. Nastaviti je treba "
+"mesto s prostimi vsaj %s."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:563
+#: libdeja/tools/duplicity/DuplicityJob.vala:587
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using one with at least "
 "%s."
 msgstr ""
+"Na določenem mestu za shranjevanje ni dovolj prostora. Nastaviti je treba "
+"mesto s prostimi vsaj %s."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:584
-#: libdeja/tools/duplicity/DuplicityJob.vala:598
+#: libdeja/tools/duplicity/DuplicityJob.vala:608
+#: libdeja/tools/duplicity/DuplicityJob.vala:622
 msgid "Cleaning up…"
-msgstr "Čiščenje ..."
+msgstr "Poteka čiščenje datotek …"
 
 #. OK, we succeeded yay!  But some files didn't make it into the backup
 #. because we couldn't read them.  So tell the user so they don't think
 #. everything is hunky dory.
-#: libdeja/tools/duplicity/DuplicityJob.vala:671
+#: libdeja/tools/duplicity/DuplicityJob.vala:702
 msgid ""
 "Could not back up the following files.  Please make sure you are able to "
 "open them."
 msgstr ""
-"Ni bilo mogoče ustvariti varnostne kopije naslednjih datotek. Prepričajte "
-"se, da jih lahko odprete."
+"Varnostne kopije navedenih datotek ni bilo mogoče ustvariti. Preverite, ali "
+"so omogočena dovoljenja za odpiranje."
 
 #. OK, we succeeded yay!  But some files didn't actually restore
 #. because we couldn't write to them.  So tell the user so they
 #. don't think everything is hunky dory.
-#: libdeja/tools/duplicity/DuplicityJob.vala:687
+#: libdeja/tools/duplicity/DuplicityJob.vala:718
 msgid ""
 "Could not restore the following files.  Please make sure you are able to "
 "write to them."
 msgstr ""
-"Naslednjih datotek ni bilo mogoče obnoviti. Prepričajte se, da lahko v njih "
-"zapisujete."
+"Navedenih datotek ni bilo mogoče obnoviti. Preverite, ali so omogočena "
+"dovoljenja za zapisovanje."
+
+#. For most, don't do anything special.  Show generic 'unknown error'
+#. message, but provide the exception text for better bug reports.
+#. Plus, sometimes it may clue the user in to what's wrong.
+#. But first, try to restart without a cache, since that seems to quite
+#. frequently fix odd metadata errors with duplicity.  If we hit an error
+#. a second time, we'll show the unknown error message.
+#: libdeja/tools/duplicity/DuplicityJob.vala:738
+#: libdeja/tools/duplicity/DuplicityJob.vala:1122
+msgid "Failed with an unknown error."
+msgstr "Opravilo je spodletelo z neznano napako."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/tools/duplicity/DuplicityJob.vala:909
+#: libdeja/tools/duplicity/DuplicityJob.vala:941
 msgid "Bad encryption password."
 msgstr "Neustrezno šifrirno geslo."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/tools/duplicity/DuplicityJob.vala:954
+#: libdeja/tools/duplicity/DuplicityJob.vala:986
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
-msgstr "Ni mogoče obnoviti ‘%s’: datoteke v varnostni kopiji ni mogoče najti"
+msgstr ""
+"Datoteke »%s« ni mogoče obnoviti: datoteke v varnostni kopiji ni mogoče "
+"najti."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:965
+#: libdeja/tools/duplicity/DuplicityJob.vala:997
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
 "name is %s.  If this is unexpected, you should back up to a different "
 "location."
 msgstr ""
-"Obstoječa varnostna kopija je bila ustvarjena za računalnik %s, ime "
-"trenutnega računalnika pa je %s. V kolikor je to nepričakovano, naredite "
-"varnostno kopijo na drugo mesto."
+"Obstoječa varnostna kopija je bila ustvarjena za napravo %s, ime trenutne pa "
+"je %s. Če to ni pričakovano, je priporočljivo narediti varnostno kopijo na "
+"drugo mesto."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:968
+#: libdeja/tools/duplicity/DuplicityJob.vala:1000
 msgid "Computer name changed"
 msgstr "Ime računalnika je spremenjeno"
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1003
+#: libdeja/tools/duplicity/DuplicityJob.vala:1035
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
-msgstr "Ni ustreznih dovoljenj za ustvarjanje ‘%s’."
+msgstr "Ni ustreznih dovoljenj za ustvarjanje »%s«."
 
 #. assume error is on backend side
-#: libdeja/tools/duplicity/DuplicityJob.vala:1007
-#: libdeja/tools/duplicity/DuplicityJob.vala:1011
+#: libdeja/tools/duplicity/DuplicityJob.vala:1039
+#: libdeja/tools/duplicity/DuplicityJob.vala:1043
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
-msgstr "Ni ustreznih dovoljenj za branje ‘%s’."
+msgstr "Ni ustreznih dovoljenj za branje »%s«."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1015
+#: libdeja/tools/duplicity/DuplicityJob.vala:1047
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
-msgstr "Ni ustreznih dovoljenj za brisanje ‘%s’."
+msgstr "Ni ustreznih dovoljenj za brisanje »%s«."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1022
+#: libdeja/tools/duplicity/DuplicityJob.vala:1054
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
-msgstr "Mesto varnostne kopije ‘%s’ ne obstaja."
+msgstr "Mesto varnostne kopije »%s« ne obstaja."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1028
-#: libdeja/tools/duplicity/DuplicityJob.vala:1061
+#: libdeja/tools/duplicity/DuplicityJob.vala:1060
+#: libdeja/tools/duplicity/DuplicityJob.vala:1093
 msgid "No space left."
-msgstr "Ni prostora."
+msgstr "Ni več razpoložljivega prostora."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1050
+#: libdeja/tools/duplicity/DuplicityJob.vala:1082
 #, c-format
 msgid "Error reading file ‘%s’."
-msgstr "Napaka branja datoteke ‘%s’."
+msgstr "Napaka branja datoteke »%s«."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1052
+#: libdeja/tools/duplicity/DuplicityJob.vala:1084
 #, c-format
 msgid "Error writing file ‘%s’."
-msgstr "Napaka pisanja datoteke ‘%s’."
+msgstr "Napaka pisanja datoteke »%s«."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1063
+#: libdeja/tools/duplicity/DuplicityJob.vala:1095
 #, c-format
 msgid "No space left in ‘%s’."
-msgstr "Na ‘%s’ ni razpoložljivega prostora."
+msgstr "Na »%s« ni dovolj razpoložljivega prostora."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1071
+#: libdeja/tools/duplicity/DuplicityJob.vala:1103
 msgid "No backup files found"
 msgstr "Datotek varnostnih kopij ni mogoče najti"
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1121
+#: libdeja/tools/duplicity/DuplicityJob.vala:1153
 msgid "Uploading…"
-msgstr "Pošiljanje ..."
+msgstr "Poteka pošiljanje …"
 
-#: libdeja/tools/duplicity/DuplicityPlugin.vala:33
+#: libdeja/tools/duplicity/DuplicityPlugin.vala:38
 msgid "Could not understand duplicity version."
 msgstr "Podvojenosti različic ni mogoče ustrezno tolmačiti."
 
-#: libdeja/tools/duplicity/DuplicityPlugin.vala:43
+#: libdeja/tools/duplicity/DuplicityPlugin.vala:48
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
-msgstr "Podvojenosti različice ‘%s’ ni mogoče ustrezno tolmačiti."
+msgstr "Podvojenosti različice »%s« ni mogoče ustrezno tolmačiti."
 
-#: libdeja/tools/duplicity/DuplicityPlugin.vala:46
+#: libdeja/tools/duplicity/DuplicityPlugin.vala:51
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
 "version %d.%d.%.2d"
 msgstr ""
+"Zahtevana je različica programa duplicity vsaj %d.%d.%.2d, najdena pa je le "
+"različica %d.%d.%.2d."
 
-#: monitor/monitor.vala:75
+#: monitor/monitor.vala:74
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr ""
+"Varnostno kopiranje se bo začelo, ko bo na voljo ustrezna omrežna povezava."
 
-#~ msgid "Folder"
-#~ msgstr "Mapa"
+#~ msgid "Protect yourself from data loss"
+#~ msgstr "Zaščitite se pred izgubo podatkov"
+
+#~ msgid "Back up your files automatically — set it and forget it"
+#~ msgstr "Samodejne varnostne kopije – nastavite in pozabite"
+
+#~ msgid ""
+#~ "Restoring is a breeze — browse your files and select which to restore"
+#~ msgstr "Obnavljanje je enostavno – med brskanjem lahko izberete in obnovite"
+
+#~ msgid "Back up to the cloud, a network server, or a local drive"
+#~ msgstr ""
+#~ "Varnostno kopiranje v oblak, na omrežni strežnik, na krajevni disk – "
+#~ "kakorkoli želite"
+
+#~ msgid ""
+#~ "Take control of your backup by choosing exactly which folders to include"
+#~ msgstr ""
+#~ "Prevzemite nadzor nad varnostnim kopiranjem in izberite le tiste mape, ki "
+#~ "jih želite vključiti."
+
+#~ msgid "Folder is Empty"
+#~ msgstr "Mapa je prazna."
+
+#~ msgid "No Results Found"
+#~ msgstr "Ni najdenih zadetkov."
+
+#~ msgid "Try a different search"
+#~ msgstr "Poskusite drugačno iskanje"
+
+#~ msgid "Location"
+#~ msgstr "Mesto"
+
+#~ msgid "Folders"
+#~ msgstr "Mape"
+
+#~ msgid "Main Menu"
+#~ msgstr "Glavni meni"
+
+#~ msgid "General"
+#~ msgstr "Splošno"
+
+#~ msgid "Labs"
+#~ msgstr "Laboratorij"
+
+#~ msgid "Restic"
+#~ msgstr "Restic"
+
+#~ msgid "Use _Restic instead of Duplicity"
+#~ msgstr "Uporabi _Restic namesto Duplicity"
+
+#~ msgid "Welcome to Backups"
+#~ msgstr "Dobrodošli v program Varnostne kopije"
+
+#~ msgid "Set Encryption Password"
+#~ msgstr "Nastavi šifrirno geslo"
+
+#~ msgid "Restore to _specific folder:"
+#~ msgstr "Obnovi v _določeno mapo:"
+
+#~ msgid "Next backup would be today."
+#~ msgstr "Naslednja varnostna kopija bo pripravljena danes."
+
+#~ msgid "Next backup would be tomorrow."
+#~ msgstr "Naslednja varnostna kopija bo pripravljena jutri."
+
+#, c-format
+#~ msgid "Next backup would be %d day from now."
+#~ msgid_plural "Next backup would be %d days from now."
+#~ msgstr[0] "Naslednja varnostna kopija bo pripravljena čez %d dni."
+#~ msgstr[1] "Naslednja varnostna kopija bo pripravljena čez %d dan."
+#~ msgstr[2] "Naslednja varnostna kopija bo pripravljena čez %d dneva."
+#~ msgstr[3] "Naslednja varnostna kopija bo pripravljena čez %d dni."
+
+#~ msgid "Choose Folders"
+#~ msgstr "Izbor mape"
+
+#~ msgid "Microsoft OneDrive"
+#~ msgstr "Microsoft OneDrive"
+
+#~ msgid ""
+#~ "Restic is a another backup tool that can be used under the hood instead "
+#~ "of Duplicity."
+#~ msgstr ""
+#~ "Program Restic je prav tako orodje za varnostno kopiranje, ki ga je "
+#~ "mogoče uporabiti namesto Duplicity."
+
+#~ msgid ""
+#~ "It is hoped that Restic will enable new features more easily in the "
+#~ "future."
+#~ msgstr ""
+#~ "Upamo, da bo program Restic v prihodnosti lažje omogočal nove funkcije."
+
+#~ msgid "This is an experimental feature and may be removed at any time."
+#~ msgstr "To je eksperimentalna zmožnost, ki je lahko kadarkoli odstranjena."
+
+#~ msgid "Use caution, but any testing you can manage is appreciated."
+#~ msgstr ""
+#~ "Priporočena je previdnost, sicer pa je vsako preizkušanje zelo dobrodošlo."
+
+#, c-format
+#~ msgid "Please %sreport%s successes or failures when enabled."
+#~ msgstr "%sPošljite poročilo%s o uspešnih in neuspešni rabi."
+
+#~ msgid "Today"
+#~ msgstr "Danes"
+
+#~ msgid "Yesterday"
+#~ msgstr "Včeraj"
+
+#, c-format
+#~ msgid "%d day ago"
+#~ msgid_plural "%d days ago"
+#~ msgstr[0] "%d dni"
+#~ msgstr[1] "%d dan"
+#~ msgstr[2] "%d dneva"
+#~ msgstr[3] "%d dni"
+
+#~ msgctxt "backups"
+#~ msgid "None"
+#~ msgstr "Ni podatka"
+
+#, c-format
+#~ msgid "%s on Microsoft OneDrive"
+#~ msgstr "%s na Microsoft OneDrive"
+
+#~ msgid "You must provide a Microsoft OneDrive folder."
+#~ msgstr "Navesti je treba mapo Microsoft One Drive."
+
+#~ msgid ""
+#~ "The server’s network location needs to be specified in the storage "
+#~ "location preferences."
+#~ msgstr ""
+#~ "Omrežno mesto strežnika je treba določiti med nastavitvami mest za "
+#~ "shranjevanje."
+
+#, c-format
+#~ msgid ""
+#~ "The server’s network location ‘%s’ does not look like a network location."
+#~ msgstr "Mesto strežnika »%s« ni videti kot omrežno mesto."
+
+#~ msgid "This storage location is not yet supported."
+#~ msgstr "To mesto shranjevanja še ni podprto."
+
+#~ msgid "Could not understand restic version."
+#~ msgstr "Ni mogoče raztolmačiti različice restic."
+
+#, c-format
+#~ msgid "Could not understand restic version ‘%s’."
+#~ msgstr "Ni mogoče raztolmačiti različice restic »%s«."
+
+#, c-format
+#~ msgid ""
+#~ "Backups requires at least version %d.%d.%.2d of restic, but only found "
+#~ "version %d.%d.%.2d"
+#~ msgstr ""
+#~ "Zahtevana je različica programa restic vsaj %d.%d.%.2d, najdena pa je le "
+#~ "različica %d.%d.%.2d."
+
+#~ msgid ""
+#~ "Please note that you must choose a new storage location, rather than "
+#~ "convert an existing backup."
+#~ msgstr ""
+#~ "Upoštevajte, da je treba izbrati novo mesto shranjevanja in ne pretvoriti "
+#~ "obstoječe varnostne kopije."
+
+#~ msgid "Connect to Server"
+#~ msgstr "Povezava s strežnikom"
+
+#~ msgid "_Open Backup Settings"
+#~ msgstr "_Odpri nastavitve varnostnih kopij"
+
+#~ msgid ""
+#~ "Not all files were successfully backed up.  See dialog for more details."
+#~ msgstr ""
+#~ "Varnostna kopija vseh datotek ni bila uspešna. Oglejte si pogovorno okno "
+#~ "za podrobnosti."
 
 #~ msgid "File"
 #~ msgstr "Datoteka"
@@ -1452,18 +1762,16 @@ msgstr ""
 #~ msgid "Categories"
 #~ msgstr "Kategorije"
 
-#~ msgid "You must provide a directory, not a file"
-#~ msgstr "Navesti morate mapo, ne datoteke"
-
 #~ msgctxt "verb"
 #~ msgid "_Keep"
 #~ msgstr "_Obdrži"
 
 #~ msgid ""
-#~ "Old backups will be deleted earlier if the storage location is low on space."
+#~ "Old backups will be deleted earlier if the storage location is low on "
+#~ "space."
 #~ msgstr ""
-#~ "Stare varnostne kopije bodo predhodno izbrisane, če mestu hrambe primanjkuje "
-#~ "prostora."
+#~ "Stare varnostne kopije bodo predhodno izbrisane, če mestu hrambe "
+#~ "primanjkuje prostora."
 
 #~ msgid "Scheduling"
 #~ msgstr "Razporejanje"
@@ -1474,14 +1782,13 @@ msgstr ""
 #~ msgid "Day"
 #~ msgstr "Dan"
 
-#, c-format
 #~ msgid "Could not restore ‘%s’: Not a valid file location"
 #~ msgstr "Ni mogoče obnoviti ‘%s’: mesto datoteke ni veljavno"
 
 #~ msgid "Backup location is too small.  Try using one with more space."
 #~ msgstr ""
-#~ "Mesto za ustvarjanje varnostnih kopij je prostorsko majhno. Izbrati je treba "
-#~ "mesto z več razpoložljivega prostora."
+#~ "Mesto za ustvarjanje varnostnih kopij je prostorsko majhno. Izbrati je "
+#~ "treba mesto z več razpoložljivega prostora."
 
 #~ msgid "Backup location does not have enough free space."
 #~ msgstr "Na mesto varnostne kopije ni dovolj razpoložljivega prostora."
@@ -1496,16 +1803,16 @@ msgstr ""
 #~ "Whether to request the root password when backing up from or restoring to "
 #~ "system folders."
 #~ msgstr ""
-#~ "Ali naj bo zahtevano skrbniško geslo ob ustvarjanju in obnavljanju varnostne "
-#~ "kopije sistemskih map."
+#~ "Ali naj bo zahtevano skrbniško geslo ob ustvarjanju in obnavljanju "
+#~ "varnostne kopije sistemskih map."
 
 #~ msgid "Amazon S3 Access Key ID"
 #~ msgstr "ID ključa za dostop na Amazon S3"
 
 #~ msgid "Your Amazon S3 Access Key Identifier. This acts as your S3 username."
 #~ msgstr ""
-#~ "Določilnik vašega ključa Amazon S3 za dostop. Obnaša se kot vaše uporabniško "
-#~ "ime S3."
+#~ "Določilnik vašega ključa Amazon S3 za dostop. Obnaša se kot vaše "
+#~ "uporabniško ime S3."
 
 #~ msgid "The Amazon S3 bucket name to use"
 #~ msgstr "Ime Amazon S3 za uporabo"
@@ -1524,8 +1831,8 @@ msgstr ""
 #~ "An optional folder name to store files in. This folder will be created in "
 #~ "the chosen bucket."
 #~ msgstr ""
-#~ "Izbirno ime mape za shranjevanje datotek. Mapa bo ustvarjena znotraj izbrane "
-#~ "poti."
+#~ "Izbirno ime mape za shranjevanje datotek. Mapa bo ustvarjena znotraj "
+#~ "izbrane poti."
 
 #~ msgid "Google Cloud Storage Access Key ID"
 #~ msgstr "ID ključa za dostop do shranjevanja v oblaku Google"
@@ -1541,12 +1848,12 @@ msgstr ""
 #~ msgstr "Ime Google Cloud Storage imenskega prostora"
 
 #~ msgid ""
-#~ "Which Google Cloud Storage bucket to store files in. This does not need to "
-#~ "exist already. Only legal hostname strings are valid."
+#~ "Which Google Cloud Storage bucket to store files in. This does not need "
+#~ "to exist already. Only legal hostname strings are valid."
 #~ msgstr ""
-#~ "V kateri imenski prostor Google Cloud Storage naj se shranijo datoteke. To "
-#~ "je lahko nov imenski prostor. Dovoljeno je imeti samo veljavne nize v imenu "
-#~ "gostitelja."
+#~ "V kateri imenski prostor Google Cloud Storage naj se shranijo datoteke. "
+#~ "To je lahko nov imenski prostor. Dovoljeno je imeti samo veljavne nize v "
+#~ "imenu gostitelja."
 
 #~ msgid "The Google Cloud Storage folder"
 #~ msgstr "Mapa Google Cloud Storage"
@@ -1555,12 +1862,12 @@ msgstr ""
 #~ msgstr "Vsebnik za datoteke v oblaku Rackspace"
 
 #~ msgid ""
-#~ "Which Rackspace Cloud Files container to store files in. This does not need "
-#~ "to exist already. Only legal hostname strings are valid."
+#~ "Which Rackspace Cloud Files container to store files in. This does not "
+#~ "need to exist already. Only legal hostname strings are valid."
 #~ msgstr ""
 #~ "V katerem zabojniku datotek oblaka Rackpace bodo shranjene datoteke. "
-#~ "Zabojniku ni treba nujno obstajati.  Dovoljeni so samo pravilni nizi imena "
-#~ "gostitelja."
+#~ "Zabojniku ni treba nujno obstajati.  Dovoljeni so samo pravilni nizi "
+#~ "imena gostitelja."
 
 #~ msgid "Your Rackspace username"
 #~ msgstr "Uporabniško ime računa Rackspace"
@@ -1632,7 +1939,6 @@ msgstr ""
 #~ msgid "Scanning for files from up to a month ago…"
 #~ msgstr "Iskanje datotek starih do mesec dni ..."
 
-#, c-format
 #~ msgid "Scanning for files from about a month ago…"
 #~ msgid_plural "Scanning for files from about %d months ago…"
 #~ msgstr[0] "Iskanje datotek starih okoli %d mesecev ..."
@@ -1640,7 +1946,6 @@ msgstr ""
 #~ msgstr[2] "Iskanje datotek starih okoli %d meseca ..."
 #~ msgstr[3] "Iskanje datotek starih okoli %d mesece ..."
 
-#, c-format
 #~ msgid "Scanning for files from about a year ago…"
 #~ msgid_plural "Scanning for files from about %d years ago…"
 #~ msgstr[0] "Iskanje datotek starih okoli %d let ..."
@@ -1675,16 +1980,12 @@ msgstr ""
 #~ msgid "Storage location"
 #~ msgstr "Mesto shrambe"
 
-#~ msgid "_Automatic backup"
-#~ msgstr "_Samodejna varnostna kopija"
-
 #~ msgid "_Every"
 #~ msgstr "_Vsak"
 
 #~ msgid "Restore…"
 #~ msgstr "Obnovi ..."
 
-#, c-format
 #~ msgid "You may use the %s button to browse for existing backups."
 #~ msgstr ""
 #~ "Za brskanje po obstoječih varnostnih kopijah lahko uporabite gumb %s."
@@ -1692,21 +1993,16 @@ msgstr ""
 #~ msgid "Back Up Now…"
 #~ msgstr "Ustvari varnostno kopija zdaj ..."
 
-#, c-format
 #~ msgid ""
-#~ "You should <a href=''>enable</a> automatic backups or use the %s button to "
-#~ "start one now."
+#~ "You should <a href=''>enable</a> automatic backups or use the %s button "
+#~ "to start one now."
 #~ msgstr ""
-#~ "Samodejne varnostne kopije morate <a href=''>omogočiti</a> ali pa uporabiti "
-#~ "gumb %s za začenjanje nove."
-
-#~ msgid "A backup automatically starts every day."
-#~ msgstr "Varnostna kopija se samodejno začne vsak dan."
+#~ "Samodejne varnostne kopije morate <a href=''>omogočiti</a> ali pa "
+#~ "uporabiti gumb %s za začenjanje nove."
 
 #~ msgid "A backup automatically starts every week."
 #~ msgstr "Varnostna kopija se samodejno začne vsak teden."
 
-#, c-format
 #~ msgid "A backup automatically starts every %d day."
 #~ msgid_plural "A backup automatically starts every %d days."
 #~ msgstr[0] "Varnostna kopija se samodejno začne vsak %d dan."
@@ -1730,25 +2026,15 @@ msgstr ""
 #~ msgid "Week"
 #~ msgstr "Teden"
 
-#, c-format
-#~ msgid "%d day"
-#~ msgid_plural "%d days"
-#~ msgstr[0] "%d dni"
-#~ msgstr[1] "%d dan"
-#~ msgstr[2] "%d dneva"
-#~ msgstr[3] "%d dni"
-
-#, c-format
 #~ msgid "%s on Rackspace Cloud Files"
 #~ msgstr "Mapa %s v oblaku Rackspace"
 
 #~ msgid "Permission denied"
 #~ msgstr "Ni ustreznih dovoljenj"
 
-#, c-format
 #~ msgid ""
-#~ "You can sign up for a Rackspace Cloud Files account <a "
-#~ "href=\"%s\">online</a>."
+#~ "You can sign up for a Rackspace Cloud Files account <a href=\"%s"
+#~ "\">online</a>."
 #~ msgstr ""
 #~ "Račun za datotečni oblak Rackpace lahko ustvarite <a href=\"%s\">na "
 #~ "spletu</a>."
@@ -1765,11 +2051,9 @@ msgstr ""
 #~ msgid "_Remember API access key"
 #~ msgstr "_Zapomni si ključ API za dostop"
 
-#, c-format
 #~ msgid "%s on Amazon S3"
 #~ msgstr "%s na Amazon S3"
 
-#, c-format
 #~ msgid "You can sign up for an Amazon S3 account <a href=\"%s\">online</a>."
 #~ msgstr "Račun za Amazon S3 lahko ustvarite <a href=\"%s\">na spletu</a>."
 
@@ -1788,11 +2072,10 @@ msgstr ""
 #~ msgid "_Remember secret access key"
 #~ msgstr "_Zapomni si skrivni ključ za dostop"
 
-#, c-format
 #~ msgid "Could not find backup tool in %s.  Your installation is incomplete."
 #~ msgstr ""
-#~ "Orodja za ustvarjanje varnostnik kopij v %s ni mogoče najti. Namestitev ni "
-#~ "uspešno dokončana."
+#~ "Orodja za ustvarjanje varnostnik kopij v %s ni mogoče najti. Namestitev "
+#~ "ni uspešno dokončana."
 
 #~ msgid "Could not load backup tool.  Your installation is incomplete."
 #~ msgstr ""
@@ -1801,8 +2084,8 @@ msgstr ""
 
 #~ msgid "Backup tool is broken.  Your installation is incomplete."
 #~ msgstr ""
-#~ "Orodja za ustvarjanje varnostnik kopij je okvarjeno. Namestitev ni uspešno "
-#~ "dokončana."
+#~ "Orodja za ustvarjanje varnostnik kopij je okvarjeno. Namestitev ni "
+#~ "uspešno dokončana."
 
 #~ msgid "Could not start backup tool"
 #~ msgstr "Ni mogoče začeti orodja za ustvarjanje varnostnik kopij."
@@ -1813,19 +2096,12 @@ msgstr ""
 #~ msgid "Invalid secret key."
 #~ msgstr "Neveljaven skrivni ključ."
 
-#~ msgid "Your Amazon Web Services account is not signed up for the S3 service."
+#~ msgid ""
+#~ "Your Amazon Web Services account is not signed up for the S3 service."
 #~ msgstr "Vaš račun Amazon Web Services ni potrjen za storitev S3."
 
 #~ msgid "S3 bucket name is not available."
 #~ msgstr "Ime vedra S3 ni na voljo."
-
-#, c-format
-#~ msgid ""
-#~ "Déjà Dup Backup Tool requires at least version %d.%d.%.2d of duplicity, but "
-#~ "only found version %d.%d.%.2d"
-#~ msgstr ""
-#~ "Orodje Déjà Dup zahteva program duplicity vsaj različice %d.%d.%.2d, zaznana "
-#~ "pa je le različica %d.%d.%.2d"
 
 #~ msgid "The type of account"
 #~ msgstr "Vrsta računa"
