@@ -34,12 +34,7 @@ public class BackendLocal : BackendFile
       child = child.substring(2);
     }
 
-    try {
-      return root.get_child_for_display_name(child);
-    } catch (Error e) {
-      warning("%s", e.message);
-      return null;
-    }
+    return root.resolve_relative_path(child);
   }
 
   // returns either an absolute path or a relative one from home
