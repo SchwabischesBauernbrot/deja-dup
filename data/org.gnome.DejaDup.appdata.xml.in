@@ -102,6 +102,12 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
+    <release version="42.9" date="2022-02-06">
+      <description its:translate="no">
+        <p>Fix various reliability bugs, including a bogus "bad password" error for non-English setups.</p>
+      </description>
+      <url>https://gitlab.gnome.org/World/deja-dup/-/tags/42.9</url>
+    </release>
     <release version="42.8" date="2021-08-11">
       <description its:translate="no">
         <p>Fix scheduled backups being skipped if a previous password prompt was ignored.</p>

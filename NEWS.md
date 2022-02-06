@@ -3,6 +3,20 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
+# 42.9
+This is a bugfix backport release, to help those folks that don't yet have
+all the new dependencies required for the 43.x line (gtk4, libadwaita, soup3).
+
+- Fix some cases of bogus "bad password" detection for non-English setups
+- Fix browser view not prompting for mount questions (like invalid cert)
+- Fix choosing an SMB mount folder as a Local Folder, which didn't work
+- Wake up remote mounts that have gone idle, to avoid an error message
+- Fix possible bogus "network not available" notification for scheduled backups
+- Maybe fix some cases of the browser view being blank instead of showing files
+- Fix path parsing with glib 2.71+
+- Update Brazilian Portuguese, Chinese (China), Croatian, Hungarian, Persian,
+  Portuguese, Russian, Slovak, and Slovenian translations
+
 # 42.8
 - Fix not prompting for the encryption password during a scheduled backup if
   the previous scheduled backup's prompt was ignored. This would have the
