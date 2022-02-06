@@ -142,7 +142,7 @@ class Browser : BuilderWidget
     });
 
     var retry_button = builder.get_object("restore-error-retry-button") as Gtk.Button;
-    retry_button.clicked.connect(maybe_start_operation);
+    retry_button.clicked.connect(retry_operation);
 
     var auth_button = builder.get_object("restore-auth-button") as Gtk.Button;
     auth_button.clicked.connect(start_auth);
@@ -408,9 +408,7 @@ class Browser : BuilderWidget
 
   void start_auth() {
     if (auth_url == null) {
-      var main_window = builder.get_object("main-window") as Gtk.Window;
-      mount_op = new Gtk.MountOperation(main_window);
-      maybe_start_operation();
+      retry_operation();
     } else {
       var main_window = builder.get_object("main-window") as Gtk.Window;
       DejaDup.show_uri(main_window, auth_url);
@@ -502,6 +500,13 @@ class Browser : BuilderWidget
     store.clear();
     timecombo.clear();
 
+    maybe_start_operation();
+  }
+
+  void retry_operation()
+  {
+    var main_window = builder.get_object("main-window") as Gtk.Window;
+    mount_op = new Gtk.MountOperation(main_window);
     maybe_start_operation();
   }
 
