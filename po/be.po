@@ -6,47 +6,43 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
-"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2020-06-21 21:37-0400\n"
-"PO-Revision-Date: 2020-05-20 08:17+0000\n"
-"Last-Translator: Michael Terry <mike@mterry.name>\n"
-"Language-Team: Belarusian <be@li.org>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/issues\n"
+"POT-Creation-Date: 2022-12-09 22:30+0000\n"
+"PO-Revision-Date: 2022-12-16 16:42+0300\n"
+"Last-Translator: Yuras Shumovich <shumovichy@gmail.com>\n"
+"Language-Team: Bel <be@li.org>\n"
+"Language: be\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Launchpad-Export-Date: 2020-06-23 06:13+0000\n"
-"X-Generator: Launchpad (build 1cbd0aa39df153c901321817f9b57cf3f232b507)\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
+"X-Generator: Poedit 3.2.2\n"
 
 #. Translators: Monitor in this sense means something akin to 'watcher', not
 #. a computer screen.  This program acts like a daemon that kicks off
 #. backups at scheduled times.
-#: data/org.gnome.DejaDup.Monitor.desktop.in:6 monitor/monitor.vala:246
+#: data/org.gnome.DejaDup.Monitor.desktop.in:6 monitor/monitor.vala:240
 msgid "Backup Monitor"
-msgstr ""
+msgstr "Сродак рэзервовага капіявання"
 
 #: data/org.gnome.DejaDup.Monitor.desktop.in:7
 msgid "Schedules backups at regular intervals"
-msgstr "Выконваць рэзэрвовае капіяваньне згодна з раскладам"
-
-#: data/org.gnome.DejaDup.Monitor.desktop.in:9
-#: data/org.gnome.DejaDup.desktop.in:9
-msgid "@icon@"
-msgstr ""
+msgstr "Выконваць рэгулярнае рэзервовае капіяванне"
 
 #. Translators: The name is a play on the French phrase "déjà vu" meaning
 #. "already seen", but with the "vu" replaced with "dup".  "Dup" in this
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: data/org.gnome.DejaDup.appdata.xml.in:15 deja-dup/main.vala:325
+#: data/org.gnome.DejaDup.appdata.xml.in:15 deja-dup/main.vala:371
 msgid "Déjà Dup Backups"
-msgstr ""
+msgstr "Рэзервовыя копіі Déjà Dup"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:16
 msgid "Keep your important documents safe from disaster"
-msgstr ""
+msgstr "Захоўвайце важныя дакументы ў бяспецы ад магчымых катастроф"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:18
 msgid ""
@@ -54,28 +50,35 @@ msgid ""
 "Right Way (encrypted, off-site, and regular) and uses duplicity as the "
 "backend."
 msgstr ""
+"Déjà Dup — гэта просты інструмент рэзервовага капіявання. З ім становіцца "
+"незаўважнай складанасць стварэння правільных рэзервовых копій (зашыфраваных, "
+"рэгулярных, на знешнім носьбіце), у якасці ўнутранага сродку "
+"выкарыстоўваецца duplicity."
 
 #: data/org.gnome.DejaDup.appdata.xml.in:20
 msgid ""
 "Support for local, remote, or cloud backup locations such as Google Drive"
 msgstr ""
+"Падтрымка лакальных, дыстанцыйных або хмарных размяшчэнняў рэзервовых копій, "
+"такіх як Google Drive"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:21
 msgid "Securely encrypts and compresses your data"
-msgstr ""
+msgstr "Надзейна шыфруе і сціскае дадзеныя"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:22
-msgid ""
-"Incrementally backs up, letting you restore from any particular backup"
+msgid "Incrementally backs up, letting you restore from any particular backup"
 msgstr ""
+"Паэтапнае рэзервовае капіяванне, дазваляе вам выконваць аднаўленне з пэўных "
+"рэзервовых копій"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:23
 msgid "Schedules regular backups"
-msgstr ""
+msgstr "Планаванне рэгулярнага рэзервовага капіявання"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:24
 msgid "Integrates well into your GNOME desktop"
-msgstr ""
+msgstr "Інтэгруецца на належным роўні з працоўным сталом GNOME"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:26
 msgid ""
@@ -83,10 +86,14 @@ msgid ""
 "data loss. If you need a full system backup or an archival program, you may "
 "prefer other backup apps."
 msgstr ""
+"Déjà Dup сфакусавана на прастаце выкарыстання і аднаўлення персанальных даных, "
+"у выпадку іх страты. Калі вам патрабуецца паўнавартаснае рэзервовае капіяванне "
+"сістэмы або праграма архівавання, разгледзьце іншыя варыянты праграм "
+"рэзервовага капіявання."
 
-#: data/org.gnome.DejaDup.desktop.in:6 deja-dup/MainWindow.vala:25
+#: data/org.gnome.DejaDup.desktop.in:6 deja-dup/MainWindow.vala:36
 msgid "Backups"
-msgstr ""
+msgstr "Рэзервовыя копіі"
 
 #: data/org.gnome.DejaDup.desktop.in:7
 msgid "Change your backup settings"
@@ -96,15 +103,15 @@ msgstr "Змяніць параметры рэзервовага капіява�
 #. These keywords are used when searching for applications in dashes, etc.
 #: data/org.gnome.DejaDup.desktop.in:21
 msgid "déjà;deja;dup;"
-msgstr ""
+msgstr "déjà;deja;dup;"
 
 #: data/org.gnome.DejaDup.desktop.in:28
 msgid "Back Up"
-msgstr ""
+msgstr "Стварыць рэзервовую копію"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:13
 msgid "Folders to save"
-msgstr ""
+msgstr "Папкі для захавання"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:14
 msgid ""
@@ -115,10 +122,17 @@ msgid ""
 "by the user’s username and can be anywhere in the path. Relative entries are "
 "relative to the user’s home directory."
 msgstr ""
+"Для дадзенага спіса каталогаў будзе створана рэзервовая копія. "
+"Зарэзерваваныя значэнні $HOME, $DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, "
+"$PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH і $VIDEOS распазнаюцца як "
+"адмысловыя каталогі карыстальніка і могуць знаходзіцца напачатку даўжэйшага "
+"шляху ($HOME/падкаталог). Зарэзерваванае значэнне $USER замяняецца імем "
+"карыстальніка і можа знаходзіцца ў кожным месцы шляху. Запісы з адноснымі "
+"шляхамі ставяцца да хатняга каталога карыстальніка."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:18
 msgid "Folders to ignore"
-msgstr ""
+msgstr "Вынятыя папкі"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:19
 msgid ""
@@ -129,57 +143,70 @@ msgid ""
 "Reserved value $USER is replaced by the user’s username and can be anywhere "
 "in the path. Relative entries are relative to the user’s home directory."
 msgstr ""
+"Для дадзенага спіса каталогаў не будзе створана рэзервовая копія. "
+"Зарэзерваваныя значэнні $HOME, $DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, "
+"$PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH і $VIDEOS распазнаюцца як "
+"адмысловыя каталогі карыстальніка і могуць знаходзіцца напачатку даўжэйшага "
+"шляху ($HOME/падкаталог). Зарэзерваванае значэнне $USER замяняецца імем "
+"карыстальніка і можа знаходзіцца ў кожным месцы шляху. Запісы з адноснымі "
+"шляхамі ставяцца да хатняга каталога карыстальніка."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:23
 msgid "The last time Déjà Dup was run"
-msgstr ""
+msgstr "Час, калі Déjà Dup запускалася ў апошні раз"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:24
 msgid ""
 "The last time Déjà Dup was successfully run. This time should be in ISO 8601 "
 "format."
 msgstr ""
+"Папярэдні паспяховы запуск Déjà Dup. Час павінен быць у фармаце ISO 8601."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:28
 msgid "The last time Déjà Dup backed up"
-msgstr ""
+msgstr "Апошняя дата рэзервовага капіявання Déjà Dup"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:29
 msgid ""
 "The last time Déjà Dup successfully completed a backup. This time should be "
 "in ISO 8601 format."
 msgstr ""
+"Апошняя дата стварэння рэзервовай копіі з дапамогай Déjà Dup. Час павінен "
+"указвацца ў фармаце ISO 8601."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:33
 msgid "The last time Déjà Dup restored"
-msgstr ""
+msgstr "Апошняя дата аднаўлення з дапамогай Déjà Dup"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:34
 msgid ""
 "The last time Déjà Dup successfully completed a restore. This time should be "
 "in ISO 8601 format."
 msgstr ""
+"Апошняя дата аднаўлення з рэзервовай копіі з дапамогай Déjà Dup. Час павінен "
+"указвацца ў фармаце ISO 8601."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:38
 msgid "Whether to periodically back up"
-msgstr ""
+msgstr "Ці ствараць рэгулярныя рэзервовыя копіі"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:39
 msgid "Whether to automatically back up on a regular schedule."
-msgstr ""
+msgstr "Ці запускаць рэзервовае капіяванне па раскладзе."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:43
 msgid "How often to periodically back up"
-msgstr ""
+msgstr "Перыядычнасць рэзервовага капіявання"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:44
 msgid "The number of days between backups."
-msgstr ""
+msgstr "Колькасць дзён паміж рэзервовымі копіямі."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:48
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about backing up"
 msgstr ""
+"Апошні раз, калі Déjà Dup правяраў патрэбу запыту пра рэзервовае капіяванне"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:49
 msgid ""
@@ -188,11 +215,15 @@ msgid ""
 "don’t know about backups. This time should be either ‘disabled’ to turn off "
 "this check or in ISO 8601 format."
 msgstr ""
+"Пасля ўваходу карыстальніка ў сістэму, манітор Déjà Dup правярае, ці трэба "
+"паведамляць пра патрэбу рэзервовага капіявання. Гэта спросціць працу для "
+"карыстальнікаў, якія мала ведаюць пра рэзервовае капіяванне. Час задаецца ў "
+"фармаце ISO 8601. Для адключэння праверак пакажыце значэнне 'disabled'."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:53
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
-msgstr ""
+msgstr "Калі Déjà Dup апошні раз правяраў патрэбу запыту вашага пароля"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:54
 msgid ""
@@ -200,10 +231,13 @@ msgid ""
 "occasionally notify you to confirm the password. This time should be either "
 "‘disabled’ to turn off this check or in ISO 8601 format."
 msgstr ""
+"Каб вы не забыліся вашых пароляў, Déjà Dup будзе перыядычна апавяшчаць вас "
+"пра патрэбу пацвярджэння пароля. Каб адключыць гэту праверку, адключыце гэты "
+"\"перыяд\" або задайце яго ў фармаце ISO 8601."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:58
 msgid "How long to keep backup files"
-msgstr ""
+msgstr "Як доўга захоўваць рэзервовыя копіі"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:59
 msgid ""
@@ -211,342 +245,378 @@ msgid ""
 "means forever. This is a minimum number of days; the files may be kept "
 "longer."
 msgstr ""
+"Колькасць дзён захоўвання рэзервовай копіі. Значэнне 0 - бясконца. Гэта "
+"мінімальнае значэнне, файлы могуць захоўвацца даўжэй."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:63
 msgid "How long to wait between full backups"
-msgstr ""
+msgstr "Перыяд часу паміж поўнымі рэзервовымі копіямі"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:64
 msgid ""
 "Déjà Dup needs to occasionally make fresh full backups. This is the number "
 "of days to wait between full backups."
 msgstr ""
+"Час ад часу Déjà Dup трэба ствараць актуальныя поўныя рэзервовыя копіі. Гэта "
+"колькасць дзён паміж поўнымі рэзервовымі копіямі."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:68
 msgid "Whether to use metered networks"
-msgstr ""
+msgstr "Ці выкарыстоўваць сеткі з тарыфікацыяй"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:69
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups over metered network "
 "connections (like 4G)."
 msgstr ""
+"Калі выключана, Déjà Dup не будзе запускаць запланаваныя рэзервовыя "
+"капіяванні праз сеткавае злучэнне з тарыфікацыяй (напрыклад, 4G)."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:88
 msgid "Type of location to store backup"
-msgstr ""
+msgstr "Тып месца захоўвання копій"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:89
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
 msgstr ""
+"Тып размяшчэння рэзервовай копіі. Калі ‘auto’, будзе выкарыстоўвацца "
+"даступнае размяшчэнне па змаўчанні."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:100
 #: data/org.gnome.DejaDup.gschema.xml.in:123
 #: data/org.gnome.DejaDup.gschema.xml.in:136
 #: data/org.gnome.DejaDup.gschema.xml.in:144
 msgid "The folder where backups are stored"
-msgstr ""
+msgstr "Папка якая змяшчае рэзервовыя копіі"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:101
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
 msgstr ""
+"Іерархія папак, у якіх захоўваюцца рэзервовыя копіі. Шляхі могуць быць "
+"абсалютнымі або адноснымі да хатняй папкі."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:108
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:109
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
 msgstr ""
+"Унікальны ідэнтыфікатар файлавай сістэмы, які выкарыстоўваецца для "
+"апазнавання дыска пры яго падлучэнні."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:113
 msgid "Name"
-msgstr ""
+msgstr "Імя"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:114
 msgid "The name of the external drive."
-msgstr ""
+msgstr "Імя знешняга дыска."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:118
 msgid "Icon"
-msgstr ""
+msgstr "Значок"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:119
 msgid "The icon of the external drive, as a serialized GIcon."
-msgstr ""
+msgstr "Значок знешняга дыска ў выглядзе ўпарадкаванага GIcon."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:124
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
 msgstr ""
+"Іерархія папак, у якіх захоўваюцца рэзервовыя копіі. Шляхі могуць быць "
+"адноснымі да дыска."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:131
 msgid "The server address"
-msgstr ""
+msgstr "Адрас сервера"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:132
 msgid "The URI of the remote server location."
-msgstr ""
+msgstr "URI размяшчэння на аддаленым серверы."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:137
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
 msgstr ""
+"Іерархія папак, у якіх захоўваюцца рэзервовыя копіі. Шляхі могуць быць "
+"абсалютнымі або адноснымі да хоста."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:145
 msgid ""
 "The folder path where backups are stored. Paths can be absolute or relative "
 "to the host."
 msgstr ""
+"Шлях да каталога, у які захоўваюцца рэзервовыя копіі. Можа быць абсалютным "
+"або адносным да хоста."
+
+#: data/ui/debug.ui:11 deja-dup/main.vala:264
+msgid "Debug Information"
+msgstr "Адладачныя звесткі"
+
+#: data/ui/debug.ui:35
+msgid "_Copy"
+msgstr "_Капіяваць"
+
+#: data/ui/debug.ui:68
+msgid "All identifying information has been obscured."
+msgstr "Уся інфармацыя, якая дазваляе высветліць асобу, была схавана."
 
 #: data/ui/help-overlay.ui:19
 msgctxt "shortcut window"
 msgid "General"
-msgstr ""
+msgstr "Агульныя"
 
 #: data/ui/help-overlay.ui:24
 msgctxt "shortcut window"
 msgid "Show help"
-msgstr ""
+msgstr "Паказаць даведку"
 
 #: data/ui/help-overlay.ui:31
 msgctxt "shortcut window"
 msgid "Open menu"
-msgstr ""
+msgstr "Адкрыць меню"
 
 #: data/ui/help-overlay.ui:38
 msgctxt "shortcut window"
 msgid "Quit"
-msgstr ""
+msgstr "Выхад"
 
 #: data/ui/help-overlay.ui:45
 msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
-msgstr ""
+msgstr "Спалучэнні клавіш"
 
 #: data/ui/help-overlay.ui:53
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
-msgstr ""
+msgstr "Прагляд рэзервовых копій файлаў"
 
 #: data/ui/help-overlay.ui:58
 msgctxt "shortcut window"
 msgid "Search"
-msgstr ""
+msgstr "Пошук"
 
 #: data/ui/help-overlay.ui:65
 msgctxt "shortcut window"
 msgid "Go back"
-msgstr ""
+msgstr "Назад"
 
-#: data/ui/main.ui:46
+#: data/ui/main.ui:47
 msgid "Back"
-msgstr ""
+msgstr "Назад"
 
-#: data/ui/main.ui:86
+#: data/ui/main.ui:87
 msgid "Select"
-msgstr ""
+msgstr "Выбраць"
 
-#: data/ui/main.ui:112 data/ui/main.ui:184
+#: data/ui/main.ui:113 data/ui/main.ui:185
 msgid "Search"
-msgstr ""
+msgstr "Пошук"
 
-#: data/ui/main.ui:156 data/ui/main.ui:771 deja-dup/Assistant.vala:338
+#: data/ui/main.ui:157 data/ui/main.ui:774 deja-dup/Assistant.vala:340
 msgid "_Cancel"
-msgstr ""
+msgstr "_Скасаваць"
 
-#: data/ui/main.ui:249
+#: data/ui/main.ui:252
 msgid "Keep your important files safe in a backup."
-msgstr ""
+msgstr "Захоўвайце важныя файлы ў рэзервовай копіі."
 
-#: data/ui/main.ui:261
+#: data/ui/main.ui:264
 msgid "Create My First _Backup"
-msgstr ""
+msgstr "Стварыць першую _рэзервовую копію"
 
-#: data/ui/main.ui:277
+#: data/ui/main.ui:280
 msgid "_Restore From a Previous Backup"
-msgstr ""
+msgstr "_Аднаўленне з папярэдняй рэзервовай копіі"
 
-#: data/ui/main.ui:310 data/ui/preferences.ui:117
+#: data/ui/main.ui:313 data/ui/preferences.ui:118
 msgid "Automatic backup"
-msgstr ""
+msgstr "Аўтаматычнае рэзервовае капіяванне"
 
-#: data/ui/main.ui:325
+#: data/ui/main.ui:328
 msgid "Back up _automatically"
-msgstr ""
+msgstr "Рэзервовае капіяванне _аўтаматычна"
 
-#: data/ui/main.ui:352
+#: data/ui/main.ui:355
 msgid "_Back Up Now"
-msgstr ""
+msgstr "_Зрабіць рэзервовую копію"
 
-#: data/ui/main.ui:381
+#: data/ui/main.ui:384
 msgid "Overview"
-msgstr ""
+msgstr "Агляд"
 
-#: data/ui/main.ui:395 deja-dup/AssistantRestore.vala:70
+#: data/ui/main.ui:398 deja-dup/AssistantRestore.vala:68
 msgid "_Restore"
-msgstr ""
+msgstr "_Аднавіць"
 
-#: data/ui/main.ui:413 deja-dup/AssistantRestore.vala:139
+#: data/ui/main.ui:416 deja-dup/AssistantRestore.vala:108
 msgid "_Date"
-msgstr ""
+msgstr "_Дата"
 
-#: data/ui/main.ui:533
+#: data/ui/main.ui:536
 msgid "Scanning backup files…"
-msgstr ""
+msgstr "Сканаванне рэзервовых копій файлаў…"
 
-#: data/ui/main.ui:567
+#: data/ui/main.ui:570
 msgid "_Retry"
-msgstr ""
+msgstr "_Паўтарыць"
 
-#: data/ui/main.ui:606
+#: data/ui/main.ui:609
 msgid "_Connect"
-msgstr ""
+msgstr "_Далучыцца"
 
-#: data/ui/main.ui:635
+#: data/ui/main.ui:638
 msgid "Encryption password needed"
-msgstr ""
+msgstr "Патрабуецца пароль для шыфравання"
 
-#: data/ui/main.ui:646
+#: data/ui/main.ui:649
 msgid "_Enter Password"
-msgstr ""
+msgstr "_Увядзіце пароль"
 
-#: data/ui/main.ui:750 deja-dup/AssistantRestore.vala:66
+#: data/ui/main.ui:753 deja-dup/AssistantRestore.vala:64
 msgid "Restore"
-msgstr ""
+msgstr "Аднавіць"
 
-#: data/ui/main.ui:780
+#: data/ui/main.ui:783
 msgid "Con_tinue"
-msgstr ""
+msgstr "Пра_цягнуць"
 
-#: data/ui/main.ui:848 deja-dup/AssistantOperation.vala:384
-#: deja-dup/AssistantOperation.vala:455
+#: data/ui/main.ui:851 deja-dup/AssistantOperation.vala:382
+#: deja-dup/AssistantOperation.vala:453
 msgid "E_ncryption password"
-msgstr ""
+msgstr "Пароль _шыфравання"
 
-#: data/ui/main.ui:859 deja-dup/AssistantOperation.vala:414
-#: deja-dup/AssistantOperation.vala:464
+#: data/ui/main.ui:862 deja-dup/AssistantOperation.vala:412
+#: deja-dup/AssistantOperation.vala:462
 msgid "_Show password"
-msgstr ""
+msgstr "_Паказаць пароль"
 
-#: data/ui/main.ui:874 deja-dup/AssistantOperation.vala:421
-#: deja-dup/MountOperationAssistant.vala:27
+#: data/ui/main.ui:877 deja-dup/AssistantOperation.vala:419
+#: deja-dup/MountOperationAssistant.vala:26
 msgid "_Remember password"
-msgstr ""
+msgstr "_Запомніць пароль"
 
 #: data/ui/menus.ui:12
 msgid "_Preferences"
-msgstr ""
+msgstr "_Параметры"
 
 #: data/ui/menus.ui:16
 msgid "_Keyboard Shortcuts"
-msgstr ""
+msgstr "_Спалучэнні клавіш"
 
 #: data/ui/menus.ui:20
 msgid "_Help"
-msgstr ""
+msgstr "_Даведка"
 
 #: data/ui/menus.ui:24
 msgid "_About Backups"
-msgstr ""
+msgstr "_Аб праграме"
 
 #: data/ui/menus.ui:32
 msgid "Select _All"
-msgstr ""
+msgstr "Вылучыць усе"
 
 #: data/ui/menus.ui:36
 msgid "Select _None"
-msgstr ""
+msgstr "Зняць вылучэнне"
 
 #: data/ui/preferences.ui:27
 msgid "Storage"
-msgstr ""
+msgstr "Носьбіт"
 
-#: data/ui/preferences.ui:32
+#: data/ui/preferences.ui:33
 msgid "_Location"
-msgstr ""
+msgstr "_Размяшчэнне"
 
-#: data/ui/preferences.ui:78
+#: data/ui/preferences.ui:79
 msgid "_Keep Backups"
-msgstr ""
+msgstr "_Захоўвайце рэзервовыя копіі"
 
-#: data/ui/preferences.ui:87
+#: data/ui/preferences.ui:88
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
-"space."
+"space or kept up to three months longer to avoid deleting related backups."
 msgstr ""
+"Самыя старыя рэзервовыя копіі будуць выдаляцца раней, калі ў сховішчы мала "
+"месца або захоўвацца да трох месяцаў даўжэй, каб пазбегнуць выдалення "
+"залежных рэзервовых копій."
 
-#: data/ui/preferences.ui:101
+#: data/ui/preferences.ui:102
 msgid "Schedule"
-msgstr ""
+msgstr "Расклад"
 
-#: data/ui/preferences.ui:107
+#: data/ui/preferences.ui:108
 msgid "Back Up _Automatically"
-msgstr ""
+msgstr "_Аўтаматычнае рэзерваванне"
 
-#: data/ui/preferences.ui:129
+#: data/ui/preferences.ui:130
 msgid "Automatic Backup _Frequency"
-msgstr ""
+msgstr "_Частата аўтаматычнага рэзервавання"
 
-#: data/ui/preferences.ui:147
+#: data/ui/preferences.ui:148
 msgid "Folders to Back Up"
-msgstr ""
+msgstr "Папкі для рэзервовага капіявання"
 
-#: data/ui/preferences.ui:153
+#: data/ui/preferences.ui:154
 msgid "Includes"
-msgstr ""
+msgstr "Уключае"
 
-#: data/ui/preferences.ui:162
+#: data/ui/preferences.ui:163
 msgid "Folders to Ignore"
-msgstr ""
+msgstr "Папкі, якія варта ігнараваць"
 
-#: data/ui/preferences.ui:168
+#: data/ui/preferences.ui:169
 msgid "Excludes"
-msgstr ""
+msgstr "Выключае"
 
-#: data/ui/preferences.ui:177
+#: data/ui/preferences.ui:178
 msgid "Preferences"
-msgstr ""
+msgstr "Параметры"
 
 #. Translators: storage as in "where to store the backup"
-#: data/ui/preferences.ui:233
+#: data/ui/preferences.ui:234
 msgid "_Storage Location"
-msgstr ""
+msgstr "Размяшчэнне сховішча"
 
-#: data/ui/preferences.ui:270 data/ui/preferences.ui:354
-#: data/ui/preferences.ui:392 data/ui/preferences.ui:459
+#: data/ui/preferences.ui:271 data/ui/preferences.ui:355
+#: data/ui/preferences.ui:393 data/ui/preferences.ui:460
 msgid "_Folder"
-msgstr ""
+msgstr "_Папка"
 
-#: data/ui/preferences.ui:294
+#: data/ui/preferences.ui:295
 msgid "_Reset Account Access"
-msgstr ""
+msgstr "Аднавіць доступ да ўліковага запісу"
 
-#: data/ui/preferences.ui:326
+#: data/ui/preferences.ui:327
 msgid "_Network Location"
-msgstr ""
+msgstr "_Сеткавае размяшчэнне"
 
-#: data/ui/preferences.ui:433 libdeja/BackendUnsupported.vala:29
+#: data/ui/preferences.ui:434 libdeja/BackendUnsupported.vala:29
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
 msgstr ""
+"Гэта месца захоўвання больш не падтрымліваецца. Вы па-ранейшаму можаце "
+"выкарыстоўваць duplicity наўпрост для рэзервовага капіявання або аднаўлення "
+"файлаў."
 
-#: data/ui/preferences.ui:475
+#: data/ui/preferences.ui:476
 msgid "_Choose Folder…"
-msgstr ""
+msgstr "_Выберыце папку…"
 
 #: data/ui/server-hint.ui:21
 msgid "Network Locations"
-msgstr ""
+msgstr "Сеткавыя размяшчэнні"
 
 #. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
 #: data/ui/server-hint.ui:34
@@ -554,523 +624,596 @@ msgid ""
 "Network locations are made up of a protocol prefix, an address, and "
 "sometimes a path depending on the protocol. Examples:"
 msgstr ""
+"Сеткавыя размяшчэнні складаюцца з прэфікса пратакола, адраса і, часам, шляхі "
+"ў залежнасці ад пратакола. Напрыклад:"
 
 #: data/ui/server-hint.ui:69
 msgid "Available Protocols"
-msgstr ""
+msgstr "Даступныя пратаколы"
 
 #: data/ui/server-hint.ui:83
 msgid "AppleTalk"
-msgstr ""
+msgstr "AppleTalk"
 
 #: data/ui/server-hint.ui:94
 msgid "File Transfer Protocol"
-msgstr ""
+msgstr "File Transfer Protocol"
 
 #: data/ui/server-hint.ui:105
 msgid "Network File System"
-msgstr ""
+msgstr "Network File System"
 
 #: data/ui/server-hint.ui:116
 msgid "Samba"
-msgstr ""
+msgstr "Samba"
 
 #: data/ui/server-hint.ui:127
 msgid "SSH File Transfer Protocol"
-msgstr ""
+msgstr "SSH File Transfer Protocol"
 
 #: data/ui/server-hint.ui:138
 msgid "WebDAV"
-msgstr ""
+msgstr "WebDAV"
 
 #: data/ui/server-hint.ui:149
 msgid "Prefix"
-msgstr ""
+msgstr "Прэфікс"
 
 #. Translators: do not translate ftp:// and ftps://
 #: data/ui/server-hint.ui:174
 msgid "ftp:// or ftps://"
-msgstr ""
+msgstr "ftp:// або ftps://"
 
 #: data/ui/server-hint.ui:196
 msgid "smb://"
-msgstr ""
+msgstr "smb://"
 
 #. Translators: do not translate sftp:// and ssh://
 #: data/ui/server-hint.ui:207
 msgid "sftp:// or ssh://"
-msgstr ""
+msgstr "sftp:// або ssh://"
 
 #. Translators: do not translate dav:// and davs://
 #: data/ui/server-hint.ui:218
 msgid "dav:// or davs://"
-msgstr ""
+msgstr "dav:// або davs://"
 
-#: deja-dup/Assistant.vala:282
+#: deja-dup/Assistant.vala:284
 msgid "Co_ntinue"
-msgstr ""
+msgstr "_Працягнуць"
 
-#: deja-dup/Assistant.vala:288
+#: deja-dup/Assistant.vala:290
 msgctxt "verb"
 msgid "_Test"
-msgstr ""
+msgstr "_Праверыць"
 
-#: deja-dup/Assistant.vala:324
+#: deja-dup/Assistant.vala:326
 msgid "_Resume Later"
-msgstr ""
-
-#: deja-dup/Assistant.vala:330
-msgid "_Back"
-msgstr ""
+msgstr "П_рацягнуць пазней"
 
 #: deja-dup/Assistant.vala:332
+msgid "_Back"
+msgstr "_Назад"
+
+#: deja-dup/Assistant.vala:334
 msgid "_Close"
-msgstr ""
+msgstr "_Закрыць"
 
-#: deja-dup/Assistant.vala:349
+#: deja-dup/Assistant.vala:351
 msgid "_Forward"
-msgstr ""
+msgstr "_Далей"
 
-#: deja-dup/AssistantBackup.vala:19
+#: deja-dup/AssistantBackup.vala:21
 msgctxt "back up is verb"
 msgid "Back Up"
-msgstr ""
+msgstr "Стварыць рэзервовую копію"
 
-#: deja-dup/AssistantBackup.vala:26
+#: deja-dup/AssistantBackup.vala:28
 msgctxt "back up is verb"
 msgid "_Back Up"
-msgstr ""
+msgstr "_Стварыць рэзервовую копію"
 
-#: deja-dup/AssistantBackup.vala:81
+#: deja-dup/AssistantBackup.vala:91
+msgid ""
+"The following folders cannot be backed up because Backups does not have "
+"access to them:"
+msgstr ""
+"Наступныя папкі не могуць быць рэзерваваныя, бо ў Backups няма да іх доступу:"
+
+#: deja-dup/AssistantBackup.vala:107
 msgid "Creating the first backup.  This may take a while."
-msgstr ""
+msgstr "Ствараецца першая рэзервовая копія.  Гэта можа заняць пэўны час."
 
-#: deja-dup/AssistantBackup.vala:82
+#: deja-dup/AssistantBackup.vala:108
 msgid ""
 "Creating a fresh backup to protect against backup corruption.  This will "
 "take longer than normal."
 msgstr ""
+"Ствараецца поўная копія для абароны ад магчымых пашкоджанняў.  Гэта можа "
+"заняць часу больш, чым звычайна."
 
 #. Translators:  This is the phrase 'Backing up' in the larger phrase
 #. "Backing up '%s'".  %s is a filename.
-#: deja-dup/AssistantBackup.vala:113
+#: deja-dup/AssistantBackup.vala:123
 msgid "Backing up:"
-msgstr ""
+msgstr "Ствараецца рэзервовая копія для:"
 
-#: deja-dup/AssistantBackup.vala:122
+#: deja-dup/AssistantBackup.vala:132
 msgid "Backup Failed"
-msgstr ""
+msgstr "Рэзервовае капіяванне не атрымалася"
 
-#: deja-dup/AssistantBackup.vala:125
+#: deja-dup/AssistantBackup.vala:135
 msgid "Backup Finished"
-msgstr ""
+msgstr "Рэзервовае капіяванне завершана"
 
 #. Also leave ourselves up if we just finished a restore test.
-#: deja-dup/AssistantBackup.vala:129
+#: deja-dup/AssistantBackup.vala:139
 msgid "Your files were successfully backed up and tested."
-msgstr ""
+msgstr "Рэзервовая копія файлаў паспяхова створана і праверана."
 
-#: deja-dup/AssistantBackup.vala:136
+#: deja-dup/AssistantBackup.vala:146
 msgid "Backing Up…"
-msgstr ""
+msgstr "Рэзервовае капіяванне…"
 
-#: deja-dup/AssistantOperation.vala:165
+#. In the unlikely event the user turned on automatic backups but never
+#. made a backup, we should tell them if we start up and need to be
+#. configured for first time.
+#: deja-dup/AssistantBackup.vala:152 deja-dup/AssistantOperation.vala:904
+msgid "Backups needs your input to continue"
+msgstr "Рэзервовыя копіі маюць патрэбу ў вашым удзеле для працягу працы"
+
+#. At time of writing, gnome-shell still warns the user on logout even
+#. with just a suspend inhibit. So let's avoid annoying the user and just
+#. not bother inhibiting for automatic backups at all until that's fixed.
+#. https://gitlab.gnome.org/GNOME/gnome-shell/-/issues/3119
+#: deja-dup/AssistantBackup.vala:179
+msgid "Backup in progress"
+msgstr "Выконваецца рэзервовае капіяванне"
+
+#: deja-dup/AssistantLocation.vala:15
+msgid "Restore From Where?"
+msgstr "Адкуль аднавіць?"
+
+#: deja-dup/AssistantLocation.vala:26
+msgid "_Backup location"
+msgstr "_Размяшчэнне рэзервовай копіі"
+
+#: deja-dup/AssistantLocation.vala:33
+msgid "_Search"
+msgstr "_Пошук"
+
+#: deja-dup/AssistantOperation.vala:158
 msgid "Scanning:"
-msgstr ""
+msgstr "Скануецца:"
 
-#: deja-dup/AssistantOperation.vala:166
+#: deja-dup/AssistantOperation.vala:159
 msgid "Scanning…"
-msgstr ""
+msgstr "Сканаванне…"
 
-#: deja-dup/AssistantOperation.vala:270
+#: deja-dup/AssistantOperation.vala:267
 msgid "_Details"
-msgstr ""
+msgstr "_Падрабязнасці"
 
-#: deja-dup/AssistantOperation.vala:315
+#: deja-dup/AssistantOperation.vala:313
 msgid "In order to continue, the following packages need to be installed:"
-msgstr ""
+msgstr "Каб працягнуць, патрэбна ўстанавіць наступныя пакеты:"
 
-#: deja-dup/AssistantOperation.vala:351
+#: deja-dup/AssistantOperation.vala:349
 msgid "_Allow restoring without a password"
-msgstr ""
+msgstr "_Дазволіць аднаўленне без пароля"
 
-#: deja-dup/AssistantOperation.vala:357
+#: deja-dup/AssistantOperation.vala:355
 msgid "_Password-protect your backup"
-msgstr ""
+msgstr "Абараніце _паролем рэзервовую копію"
 
-#: deja-dup/AssistantOperation.vala:369
+#: deja-dup/AssistantOperation.vala:367
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
 msgstr ""
+"Запатрабуецца паказаць пароль для аднаўлення файлаў. Магчыма, яго лепш "
+"запісаць."
 
-#: deja-dup/AssistantOperation.vala:401
+#: deja-dup/AssistantOperation.vala:399
 msgid "Confir_m password"
-msgstr ""
+msgstr "Пацвер_дзіць пароль"
 
-#: deja-dup/AssistantOperation.vala:440
+#: deja-dup/AssistantOperation.vala:438
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
 "brief restore test."
 msgstr ""
+"Каб праверыць магчымасць доступу да вашых файлаў у выпадку экстраннай "
+"сітуацыі, калі ласка, ізноў увядзіце пароль для доступу да зашыфраваных "
+"дадзеных, каб выканаць праверку на аднаўленне."
 
-#: deja-dup/AssistantOperation.vala:469
+#: deja-dup/AssistantOperation.vala:467
 msgid "Test every two _months"
-msgstr ""
+msgstr "Правяраць кожныя два _месяцы"
 
-#: deja-dup/AssistantOperation.vala:501
+#: deja-dup/AssistantOperation.vala:499
 msgid "_Grant Access"
-msgstr ""
+msgstr "_Дазволіць доступ"
 
-#: deja-dup/AssistantOperation.vala:563
+#: deja-dup/AssistantOperation.vala:561
 msgid "Install Packages"
-msgstr ""
+msgstr "Усталяваць пакеты"
 
-#: deja-dup/AssistantOperation.vala:578
+#: deja-dup/AssistantOperation.vala:576
 msgid "Summary"
-msgstr ""
+msgstr "Зводка"
 
-#: deja-dup/AssistantOperation.vala:600
+#: deja-dup/AssistantOperation.vala:598
 msgid "Restore Test"
-msgstr ""
+msgstr "Праверка аднаўлення"
 
-#: deja-dup/AssistantOperation.vala:608
+#: deja-dup/AssistantOperation.vala:606
 msgid "Grant Access"
-msgstr ""
+msgstr "_Дазволіць доступ"
 
-#. For most, don't do anything special.  Show generic 'unknown error'
-#. message, but provide the exception text for better bug reports.
-#. Plus, sometimes it may clue the user in to what's wrong.
-#. But first, try to restart without a cache, since that seems to quite
-#. frequently fix odd metadata errors with duplicity.  If we hit an error
-#. a second time, we'll show the unknown error message.
-#: deja-dup/AssistantOperation.vala:690
-#: libdeja/tools/duplicity/DuplicityJob.vala:707
-#: libdeja/tools/duplicity/DuplicityJob.vala:1090
-msgid "Failed with an unknown error."
-msgstr ""
-
-#: deja-dup/AssistantOperation.vala:863
+#: deja-dup/AssistantOperation.vala:816
 msgid "Require Password?"
-msgstr ""
+msgstr "Патрабаваць пароль?"
 
-#: deja-dup/AssistantOperation.vala:865
+#: deja-dup/AssistantOperation.vala:818
 msgid "Encryption Password Needed"
-msgstr ""
+msgstr "Патрабуецца пароль шыфравання"
 
-#: deja-dup/AssistantOperation.vala:989
+#: deja-dup/AssistantOperation.vala:867
+msgid "Backups needs your encryption password to continue"
+msgstr "Для працягу рэзервовага капіявання патрабуецца пароль шыфравання"
+
+#: deja-dup/AssistantOperation.vala:942
 msgctxt "verb"
 msgid "_Install"
-msgstr ""
+msgstr "_Усталяваць"
 
-#: deja-dup/AssistantRestore.vala:97
-msgid "_Backup location"
-msgstr ""
+#: deja-dup/AssistantOperation.vala:947
+msgid "Backups needs to install packages to continue"
+msgstr "Для працягу рэзервовага капіявання трэба ўстанавіць пакеты"
 
-#: deja-dup/AssistantRestore.vala:118
-msgid "Restore From Where?"
-msgstr ""
-
-#: deja-dup/AssistantRestore.vala:185
+#: deja-dup/AssistantRestore.vala:154
 msgid "Restore files to _original locations"
-msgstr ""
+msgstr "Аднавіць файлы на іх ранейшае размяшчэнне"
 
-#: deja-dup/AssistantRestore.vala:195
+#: deja-dup/AssistantRestore.vala:164
 msgid "Restore to _specific folder"
-msgstr ""
+msgstr "Аднавіць у _вызначаную папку"
 
-#: deja-dup/AssistantRestore.vala:207
+#: deja-dup/AssistantRestore.vala:176
 msgid "Choose destination for restored files"
-msgstr ""
+msgstr "Выберыце месца прызначэння для адноўленых файлаў"
 
-#: deja-dup/AssistantRestore.vala:215
+#: deja-dup/AssistantRestore.vala:184
 msgid "Restore _folder"
-msgstr ""
+msgstr "Аднавіць у _папку"
 
-#: deja-dup/AssistantRestore.vala:228
+#: deja-dup/AssistantRestore.vala:197
 msgid "Backups does not have permission to restore the following files:"
-msgstr ""
+msgstr "Backups не мае дазволу на аднаўленне наступных файлаў:"
 
-#: deja-dup/AssistantRestore.vala:292
+#: deja-dup/AssistantRestore.vala:260
 msgid "Backup location"
-msgstr "Месцазнаходжанне рэзервовых копій"
+msgstr "Размяшчэнне рэзервовых копій"
 
-#: deja-dup/AssistantRestore.vala:307
+#. Translators: label for the date from which we are restoring
+#: deja-dup/AssistantRestore.vala:276
 msgid "Restore date"
-msgstr ""
+msgstr "Дата аднаўлення"
+
+#. Translators: label for the folder into which we putting restored files
+#: deja-dup/AssistantRestore.vala:285
+msgid "Restore folder"
+msgstr "Аднавіць у папку"
 
 #: deja-dup/AssistantRestore.vala:315
-msgid "Restore folder"
-msgstr ""
-
-#: deja-dup/AssistantRestore.vala:341
 msgid "Checking for Backups…"
-msgstr ""
+msgstr "Праверка наяўнасці рэзервовых копій…"
 
-#: deja-dup/AssistantRestore.vala:349
+#: deja-dup/AssistantRestore.vala:323
 msgid "Restore From When?"
-msgstr ""
+msgstr "З якога моманту аднавіць?"
 
-#: deja-dup/AssistantRestore.vala:360
+#: deja-dup/AssistantRestore.vala:334
 msgid "Restore to Where?"
-msgstr ""
+msgstr "Куды аднавіць файлы?"
 
 #. Translators:  This is the word 'Restoring' in the phrase
 #. "Restoring '%s'".  %s is a filename.
-#: deja-dup/AssistantRestore.vala:395
+#: deja-dup/AssistantRestore.vala:369
 msgid "Restoring:"
-msgstr ""
+msgstr "Аднаўленне:"
 
 #. If we didn't see any dates...  Must not be any backups on the backend
-#: deja-dup/AssistantRestore.vala:405
+#: deja-dup/AssistantRestore.vala:379
 msgid "No backups to restore"
-msgstr ""
+msgstr "Няма рэзервовых копій для аднаўлення"
 
-#: deja-dup/AssistantRestore.vala:514
+#: deja-dup/AssistantRestore.vala:486
 msgid "Original location"
-msgstr ""
+msgstr "Зыходнае размяшчэнне"
 
-#: deja-dup/AssistantRestore.vala:525
+#: deja-dup/AssistantRestore.vala:497
 msgid "File to restore"
 msgid_plural "Files to restore"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Файл для аднаўлення"
+msgstr[1] "Файла для аднаўлення"
+msgstr[2] "Файлаў для аднаўлення"
 
-#: deja-dup/AssistantRestore.vala:546
+#: deja-dup/AssistantRestore.vala:518
 msgid "Restore Failed"
-msgstr ""
+msgstr "Аднаўленне не атрымалася"
 
-#: deja-dup/AssistantRestore.vala:548
+#: deja-dup/AssistantRestore.vala:520
 msgid "Restore Finished"
-msgstr ""
+msgstr "Аднаўленне завершана"
 
 #. if it *is* visible, a header will be set already
-#: deja-dup/AssistantRestore.vala:551
+#: deja-dup/AssistantRestore.vala:523
 msgid "Your files were successfully restored."
-msgstr ""
+msgstr "Вашы файлы адноўлены."
 
-#: deja-dup/AssistantRestore.vala:554
+#: deja-dup/AssistantRestore.vala:526
 msgid "Your file was successfully restored."
 msgid_plural "Your files were successfully restored."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ваш файл адноўлены."
+msgstr[1] "Вашы файлы адноўлены."
+msgstr[2] "Вашы файлы адноўлены."
 
-#: deja-dup/AssistantRestore.vala:561 libdeja/Operation.vala:45
+#: deja-dup/AssistantRestore.vala:533 libdeja/Operation.vala:49
 msgid "Restoring…"
-msgstr ""
+msgstr "Аднаўленне…"
 
-#: deja-dup/Browser.vala:201
+#: deja-dup/AssistantRestore.vala:603
+msgid "Restore in progress"
+msgstr "Аднаўленне падчас выканання"
+
+#: deja-dup/Background.vala:51
+msgid "Cannot back up automatically"
+msgstr "Аўтаматычнае рэзервовае капіяванне немагчыма"
+
+#: deja-dup/Browser.vala:197
 msgid "Click on items to select them"
-msgstr ""
+msgstr "Націсніце на элемент, каб вылучыць"
 
-#: deja-dup/Browser.vala:203
+#: deja-dup/Browser.vala:199
 #, c-format
 msgid "%u selected"
 msgid_plural "%u selected"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "выбрана: %u"
+msgstr[1] "выбрана: %u"
+msgstr[2] "выбрана: %u"
 
-#: deja-dup/Browser.vala:380
+#: deja-dup/Browser.vala:376
 msgid "Authentication needed"
-msgstr ""
+msgstr "Патрабуецца праверка сапраўднасці"
 
 #: deja-dup/ConfigDelete.vala:16
-msgid "At least six months"
-msgstr ""
+msgid "At least three months"
+msgstr "Не меней за тры месяцы"
 
 #: deja-dup/ConfigDelete.vala:17
-msgid "At least a year"
-msgstr ""
+msgid "At least six months"
+msgstr "Мінімум шэсць месяцаў"
 
 #: deja-dup/ConfigDelete.vala:18
-msgid "Forever"
-msgstr ""
+msgid "At least a year"
+msgstr "Мінімум год"
 
-#: deja-dup/ConfigDelete.vala:27
+#: deja-dup/ConfigDelete.vala:19
+msgid "Forever"
+msgstr "Бясконца"
+
+#: deja-dup/ConfigDelete.vala:28
 #, c-format
 msgid "At least %d day"
 msgid_plural "At least %d days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Мінімум %d дзень"
+msgstr[1] "Мінімум %d дня"
+msgstr[2] "Мінімум %d дзён"
 
-#: deja-dup/ConfigFolderList.vala:51
+#: deja-dup/ConfigFolderList.vala:57
+msgid ""
+"This folder cannot be backed up because Backups does not have access to it."
+msgstr ""
+"Гэта папка не падлягае рэзервоваму капіяванню, бо ў праграмы няма да яе "
+"доступу."
+
+#: deja-dup/ConfigFolderList.vala:62
 msgid "Remove"
-msgstr ""
+msgstr "Выдаліць"
 
-#: deja-dup/ConfigFolderList.vala:69
+#: deja-dup/ConfigFolderList.vala:80
 msgid "Add"
-msgstr ""
+msgstr "Дадаць"
 
-#: deja-dup/ConfigFolderList.vala:79
+#: deja-dup/ConfigFolderList.vala:90
 msgid "Choose folders"
-msgstr ""
+msgstr "Выберыце папкі"
 
-#: deja-dup/ConfigFolderList.vala:81
+#: deja-dup/ConfigFolderList.vala:92
 msgid "_Add"
-msgstr ""
+msgstr "_Дадаць"
 
 #. *** Basic entries ***
-#: deja-dup/ConfigLocationCombo.vala:72 deja-dup/ConfigLocationCombo.vala:266
+#: deja-dup/ConfigLocationCombo.vala:70 deja-dup/ConfigLocationCombo.vala:222
 #: libdeja/BackendGoogle.vala:86
 msgid "Google Drive"
-msgstr ""
+msgstr "Google Дыск"
 
-#: deja-dup/ConfigLocationCombo.vala:73
+#: deja-dup/ConfigLocationCombo.vala:71
 msgid "Local Folder"
-msgstr ""
+msgstr "Лакальная папка"
 
-#: deja-dup/ConfigLocationCombo.vala:74
+#: deja-dup/ConfigLocationCombo.vala:72
 msgid "Network Server"
-msgstr ""
+msgstr "Сеткавы сервер"
 
-#: deja-dup/ConfigLocationCombo.vala:264
+#: deja-dup/ConfigLocationCombo.vala:220
 msgid "Google Cloud Storage"
-msgstr ""
+msgstr "Воблачнае сховішча Google"
 
-#: deja-dup/ConfigLocationCombo.vala:268
+#: deja-dup/ConfigLocationCombo.vala:224
 msgid "OpenStack Swift"
-msgstr ""
+msgstr "OpenStack Swift"
 
-#: deja-dup/ConfigLocationCombo.vala:270
+#: deja-dup/ConfigLocationCombo.vala:226
 msgid "Rackspace Cloud Files"
-msgstr ""
+msgstr "Хмарныя файлы Rackspace"
 
-#: deja-dup/ConfigLocationCombo.vala:272
+#: deja-dup/ConfigLocationCombo.vala:228
 msgid "Amazon S3"
-msgstr ""
+msgstr "Amazon S3"
 
 #: deja-dup/ConfigLocationGrid.vala:109
 msgid "Choose Folder"
-msgstr ""
+msgstr "Выберыце папку"
 
 #: deja-dup/ConfigLocationGrid.vala:112
 msgid "_OK"
-msgstr ""
+msgstr "_OK"
 
 #: deja-dup/ConfigPeriod.vala:24
 msgid "Daily"
-msgstr ""
+msgstr "Штодзень"
 
 #: deja-dup/ConfigPeriod.vala:25
 msgid "Weekly"
-msgstr ""
+msgstr "Штотыдзень"
 
 #: deja-dup/ConfigPeriod.vala:34
 #, c-format
 msgid "Every %d day"
 msgid_plural "Every %d days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Кожны %d дзень"
+msgstr[1] "Кожныя %d дні"
+msgstr[2] "Кожныя %d дзён"
 
 #. Check for some really simple/common friendly names
 #: deja-dup/ConfigStatusLabel.vala:46
 msgid "Next backup is today."
-msgstr ""
+msgstr "Наступнае рэзервовае капіяванне - сёння."
 
 #: deja-dup/ConfigStatusLabel.vala:48
 msgid "Next backup is tomorrow."
-msgstr ""
+msgstr "Наступнае рэзервовае капіяванне - заўтра."
 
 #: deja-dup/ConfigStatusLabel.vala:56
 #, c-format
 msgid "Next backup is %d day from now."
 msgid_plural "Next backup is %d days from now."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Наступнае рэзервовае капіяванне праз %d дзень."
+msgstr[1] "Наступнае рэзервовае капіяванне праз %d дня."
+msgstr[2] "Наступнае рэзервовае капіяванне праз %d дзён."
 
 #. Check for some really simple/common friendly names
 #: deja-dup/ConfigStatusLabel.vala:73
 msgid "Last backup was today."
-msgstr ""
+msgstr "Апошняе рэзервовае капіяванне было сёння."
 
 #: deja-dup/ConfigStatusLabel.vala:75
 msgid "Last backup was yesterday."
-msgstr ""
+msgstr "Апошняе рэзервовае капіяванне было ўчора."
 
 #: deja-dup/ConfigStatusLabel.vala:83
 #, c-format
 msgid "Last backup was %d day ago."
 msgid_plural "Last backup was %d days ago."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Апошняе рэзервовае капіяванне было %d дзень таму."
+msgstr[1] "Апошняе рэзервовае капіяванне было %d дня таму."
+msgstr[2] "Апошняе рэзервовае капіяванне было %d дзён таму."
 
 #: deja-dup/ConfigStatusLabel.vala:96
 msgid "No recent backups."
-msgstr ""
+msgstr "Няма нядаўніх рэзервовых копій."
 
 #: deja-dup/ConfigStatusLabel.vala:102
 msgid "No backup scheduled."
-msgstr ""
+msgstr "Стварэнне рэзервовых копій не запланавана."
 
 #: deja-dup/MountOperationAssistant.vala:23
-msgid "Connect to Server"
-msgstr ""
+msgid "_Username"
+msgstr "_Імя карыстальніка"
 
 #: deja-dup/MountOperationAssistant.vala:24
-msgid "_Username"
-msgstr ""
+msgid "_Password"
+msgstr "_Пароль"
 
 #: deja-dup/MountOperationAssistant.vala:25
-msgid "_Password"
-msgstr ""
-
-#: deja-dup/MountOperationAssistant.vala:26
 msgid "S_how password"
-msgstr ""
+msgstr "_Паказаць пароль"
 
-#: deja-dup/MountOperationAssistant.vala:66
+#: deja-dup/MountOperationAssistant.vala:65
 msgid "Location not available"
-msgstr ""
+msgstr "Размяшчэнне недаступнае"
 
-#: deja-dup/MountOperationAssistant.vala:148
+#: deja-dup/MountOperationAssistant.vala:80
+msgid "Backups needs your password to continue"
+msgstr "Каб працягнуць рэзервовае капіяванне, патрабуецца пароль"
+
+#: deja-dup/MountOperationAssistant.vala:146
 msgid "Connect _anonymously"
-msgstr ""
+msgstr "Далучыцца _ананімна"
 
-#: deja-dup/MountOperationAssistant.vala:152
+#: deja-dup/MountOperationAssistant.vala:150
 msgid "Connect as u_ser"
-msgstr ""
+msgstr "Далучыцца як _карыстальнік"
 
 #. Translators: this is a Windows networking domain
-#: deja-dup/MountOperationAssistant.vala:195
+#: deja-dup/MountOperationAssistant.vala:193
 msgid "_Domain"
-msgstr ""
+msgstr "_Дамен"
 
-#: deja-dup/Prompt.vala:18
+#: deja-dup/Notifications.vala:13
+msgid "Starting scheduled backup"
+msgstr "Запуск запланаванага рэзервовага капіявання"
+
+#: deja-dup/Notifications.vala:18
+msgid "Scheduled backup delayed"
+msgstr "Адкладзена стварэнне рэзервовай копіі па раскладзе"
+
+#: deja-dup/Notifications.vala:25
+msgid "Backup completed"
+msgstr "Рэзервовае капіяванне выканана"
+
+#: deja-dup/Notifications.vala:30
+msgid "Backup finished"
+msgstr "Стварэнне рэзервовай копіі завершана"
+
+#: deja-dup/Notifications.vala:31
+msgid "But not all files were successfully backed up."
+msgstr "Але не ўсе файлы былі паспяхова рэзерваваныя."
+
+#: deja-dup/Notifications.vala:38
+msgid "Backup failed"
+msgstr "Збой архівавання"
+
+#: deja-dup/Notifications.vala:50
+msgid "Restore failed"
+msgstr "Аднаўленне не атрымалася"
+
+#: deja-dup/Notifications.vala:76
 msgid "Keep your files safe by backing up regularly"
-msgstr ""
+msgstr "Захоўвайце свае файлы ў бяспецы, рэгулярна ствараючы рэзервовыя копіі"
 
-#: deja-dup/Prompt.vala:23
+#: deja-dup/Notifications.vala:77
 msgid ""
 "Important documents, data, and settings can be protected by storing them in "
 "a backup. In the case of a disaster, you would be able to recover them from "
 "that backup."
 msgstr ""
+"Важныя дакументы, дадзеныя і налады можна абараніць, ствараючы іх рэзервовую "
+"копію. У выпадку страты даных вы зможаце аднавіць іх з гэтай рэзервовай "
+"копіі."
 
-#: deja-dup/Prompt.vala:30
-msgid "_Don't Show Again"
-msgstr ""
+#: deja-dup/Notifications.vala:82
+msgid "Don’t Show Again"
+msgstr "Не паказваць больш"
 
-#: deja-dup/Prompt.vala:38
-msgid "_Open Backup Settings"
-msgstr ""
-
-#: deja-dup/StatusIcon.vala:45
-msgid "Backup completed"
-msgstr ""
-
-#: deja-dup/StatusIcon.vala:50
-msgid "Backup finished"
-msgstr ""
-
-#: deja-dup/StatusIcon.vala:51
-msgid ""
-"Not all files were successfully backed up.  See dialog for more details."
-msgstr ""
-
-#: deja-dup/StatusIcon.vala:81
-msgid "Starting scheduled backup"
-msgstr ""
+#: deja-dup/Notifications.vala:83
+msgid "Open Backups"
+msgstr "Адкрытыя рэзервовыя копіі"
 
 #. Translators: %x is the current date, %X is the current time.
 #. This will be in a list with other strings that just have %x (the
@@ -1079,306 +1222,530 @@ msgstr ""
 #: deja-dup/TimeCombo.vala:85
 #, c-format
 msgid "%x %X"
-msgstr ""
+msgstr "%x %X"
 
-#: deja-dup/WidgetUtils.vala:22
+#: deja-dup/WidgetUtils.vala:31
 #, c-format
 msgid "Could not display %s"
-msgstr ""
+msgstr "Не ўдалося паказаць %s"
 
-#: deja-dup/main.vala:20 monitor/monitor.vala:24
+#: deja-dup/main.vala:21 monitor/monitor.vala:23
 msgid "Show version"
-msgstr ""
-
-#: deja-dup/main.vala:21
-msgid "Restore given files"
-msgstr ""
+msgstr "Паказаць версію"
 
 #: deja-dup/main.vala:22
+msgid "Restore given files"
+msgstr "Аднавіць дадзеныя файлы"
+
+#: deja-dup/main.vala:23
 msgid "Immediately start a backup"
-msgstr ""
+msgstr "Неадкладна пачаць архіваванне"
 
-#: deja-dup/main.vala:81 deja-dup/main.vala:96
+#: deja-dup/main.vala:82
+msgid "Please list files to restore"
+msgstr "Калі ласка, пералічыце файлы для аднаўлення"
+
+#: deja-dup/main.vala:88 deja-dup/main.vala:102
 msgid "An operation is already in progress"
-msgstr ""
+msgstr "Аперацыя ўжо выконваецца"
 
-#: deja-dup/main.vala:213
-msgid "Scheduled backup delayed"
-msgstr ""
-
-#: deja-dup/main.vala:244
+#: deja-dup/main.vala:261
 msgid "translator-credits"
-msgstr ""
-"Launchpad Contributions:\n"
-"  Define https://launchpad.net/~daylidaes\n"
-"  Michael Terry https://launchpad.net/~mterry\n"
-"  Wild_BLR https://launchpad.net/~khoyniki\n"
-"  Клюеў Аляксандр https://launchpad.net/~plaga-medicum"
+msgstr "Юрась Шумовіч <shumovichy@gmail.com>"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:78 libdeja/CommonUtils.vala:484
+#: libdeja/BackendDrive.vala:74 libdeja/CommonUtils.vala:450
 #, c-format
 msgid "%1$s on %2$s"
-msgstr ""
+msgstr "%1$s на %2$s"
 
-#: libdeja/BackendDrive.vala:85
+#: libdeja/BackendDrive.vala:81
 #, c-format
 msgid "Backup will begin when %s is connected."
-msgstr ""
+msgstr "Рэзервовае капіяванне пачнецца пасля падлучэння %s."
 
-#: libdeja/BackendDrive.vala:174 libdeja/BackendRemote.vala:141
+#: libdeja/BackendDrive.vala:263 libdeja/BackendRemote.vala:155
 msgid "Storage location not available"
-msgstr ""
+msgstr "Размяшчэнне сховішча недаступна"
 
-#: libdeja/BackendDrive.vala:174
+#: libdeja/BackendDrive.vala:263
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
-msgstr ""
+msgstr "Чаканне падлучэння «%s» …"
 
-#: libdeja/BackendGoogle.vala:70 libdeja/BackendRemote.vala:116
-#: monitor/monitor.vala:72
+#: libdeja/BackendGoogle.vala:70 monitor/monitor.vala:71
 msgid "Backup will begin when a network connection becomes available."
-msgstr ""
+msgstr "Рэзервовае капіяванне будзе пачата пры падлучэнні да сеткі."
 
 #. Translators: %s is a folder.
 #: libdeja/BackendGoogle.vala:89
 #, c-format
 msgid "%s on Google Drive"
-msgstr ""
+msgstr "%s на Google Drive"
 
 #: libdeja/BackendGoogle.vala:132
 msgid "Could not log into Google servers."
-msgstr ""
+msgstr "Не ўдалося ўвайсці на серверы Google ."
 
 #: libdeja/BackendGoogle.vala:220
 msgid "Google credentials for Déjà Dup"
-msgstr ""
+msgstr "Уліковыя дадзеныя Google для Déjà Dup"
 
 #: libdeja/BackendGoogle.vala:321
 msgid "You first need to allow Backups to access your Google account."
 msgstr ""
+"Спачатку патрабуецца дазволіць праграме доступ да свайго ўліковага запісу "
+"Google ."
 
-#: libdeja/BackendRemote.vala:98
+#: libdeja/BackendRemote.vala:97
 msgid "The network server is not available"
-msgstr ""
+msgstr "Сеткавы сервер недаступны"
 
-#: libdeja/BackendRemote.vala:142
+#: libdeja/BackendRemote.vala:156
 msgid "Waiting for a network connection…"
-msgstr ""
+msgstr "Чаканне злучэння з сеткай…"
 
-#: libdeja/BackendRemote.vala:155
+#: libdeja/BackendRemote.vala:169
 msgid "Could not mount storage location."
-msgstr ""
+msgstr "Не ўдалося падключыць размяшчэнне сховішча."
 
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:161
-msgid ""
-"Samba network locations must include both a hostname and a share name."
+#: libdeja/BackendRemote.vala:175
+msgid "Samba network locations must include both a hostname and a share name."
 msgstr ""
+"Сеткавыя размяшчэнні Samba павінны ўключаць імя хоста і агульнага рэсурсу."
 
-#: libdeja/CommonUtils.vala:457
+#: libdeja/CommonUtils.vala:421
 msgid "Access Granted"
-msgstr ""
+msgstr "Доступ дазволены"
 
-#: libdeja/CommonUtils.vala:458
+#: libdeja/CommonUtils.vala:422
 msgid "Backups will now continue. You can close this page."
 msgstr ""
+"Зараз рэзервовае капіяванне будзе працягнута. Вы можаце закрыць гэту "
+"старонку."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:535
+#: libdeja/CommonUtils.vala:501
 #, c-format
 msgid "Home (%s)"
-msgstr ""
+msgstr "Хатняя папка (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:540
+#: libdeja/CommonUtils.vala:506
 msgid "Home"
-msgstr ""
+msgstr "Хатняя папка"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:545
+#: libdeja/CommonUtils.vala:511
 msgid "Trash"
-msgstr ""
+msgstr "Сметніца"
 
-#: libdeja/CommonUtils.vala:607
+#: libdeja/CommonUtils.vala:573
 msgid "Backup encryption password"
-msgstr ""
+msgstr "Зрабіць рэзервовую копію пароля шыфравання"
 
-#: libdeja/Operation.vala:43
-msgid "Backing up…"
+#: libdeja/InstallEnvFlatpak.vala:92
+msgid ""
+"Make sure Backups has permission to run in the background in Settings → "
+"Applications → Backups and try again."
 msgstr ""
+"Пераканайцеся, што ў Backups ёсць дазвол на запуск у фонавым рэжыме ў "
+"«Налады → Праграмы → Backups» і паўтарыце спробу."
 
 #: libdeja/Operation.vala:47
+msgid "Backing up…"
+msgstr "Рэзервовае капіяванне…"
+
+#: libdeja/Operation.vala:51
 msgid "Checking for backups…"
-msgstr ""
+msgstr "Праверка наяўнасці рэзервовых копій…"
 
-#: libdeja/Operation.vala:49
+#: libdeja/Operation.vala:53
 msgid "Listing files…"
-msgstr ""
+msgstr "Спіс файлаў…"
 
-#: libdeja/Operation.vala:51 libdeja/Operation.vala:81
-#: libdeja/tools/duplicity/DuplicityJob.vala:381
-#: libdeja/tools/duplicity/DuplicityJob.vala:392
-#: libdeja/tools/duplicity/DuplicityJob.vala:428
+#: libdeja/Operation.vala:55 libdeja/Operation.vala:85
+#: libdeja/tools/duplicity/DuplicityJob.vala:405
+#: libdeja/tools/duplicity/DuplicityJob.vala:416
+#: libdeja/tools/duplicity/DuplicityJob.vala:452
 msgid "Preparing…"
-msgstr ""
+msgstr "Выконваецца падрыхтоўка…"
 
-#: libdeja/OperationBackup.vala:27 libdeja/OperationVerify.vala:41
+#: libdeja/OperationBackup.vala:33 libdeja/OperationVerify.vala:41
 msgid "Verifying backup…"
-msgstr ""
+msgstr "Праверка рэзервовай копіі…"
 
 #: libdeja/OperationRestore.vala:35
 msgid "Restoring files…"
-msgstr ""
+msgstr "Аднаўленне файлаў…"
 
 #: libdeja/OperationVerify.vala:78
 msgid ""
 "Your backup appears to be corrupted.  You should delete the backup and try "
 "again."
 msgstr ""
+"Напэўна, ваша рэзервовая копія пашкоджана.  Выдаліце рэзервовую копію і "
+"паспрабуйце зноў."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:79
+#: libdeja/tools/duplicity/DuplicityJob.vala:78
 #: libdeja/tools/duplicity/DuplicityJob.vala:162
 msgid "Paused (no network)"
-msgstr ""
+msgstr "Прыпынена (няма сеткі)"
 
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/tools/duplicity/DuplicityJob.vala:538
+#: libdeja/tools/duplicity/DuplicityJob.vala:562
 #, c-format
 msgid "Backup location is too small. Try using one with at least %s."
 msgstr ""
+"Рэзервовае размяшчэнне занадта маленькае. Паспрабуйце выкарыстоўваць месца, "
+"што змяшчае не меней %s."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:563
+#: libdeja/tools/duplicity/DuplicityJob.vala:587
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using one with at least "
 "%s."
 msgstr ""
+"У месцы рэзервовага капіявання недастаткова вольнага месца. Паспрабуйце "
+"выкарыстоўваць месца з аб'ёмам не меней %s."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:584
-#: libdeja/tools/duplicity/DuplicityJob.vala:598
+#: libdeja/tools/duplicity/DuplicityJob.vala:608
+#: libdeja/tools/duplicity/DuplicityJob.vala:622
 msgid "Cleaning up…"
-msgstr ""
+msgstr "Ачыстка…"
 
 #. OK, we succeeded yay!  But some files didn't make it into the backup
 #. because we couldn't read them.  So tell the user so they don't think
 #. everything is hunky dory.
-#: libdeja/tools/duplicity/DuplicityJob.vala:671
+#: libdeja/tools/duplicity/DuplicityJob.vala:702
 msgid ""
 "Could not back up the following files.  Please make sure you are able to "
 "open them."
 msgstr ""
+"Не ўдалося стварыць рэзервовую копію наступных файлаў.  Калі ласка, "
+"пераканайцеся, што вы можаце адкрыць іх."
 
 #. OK, we succeeded yay!  But some files didn't actually restore
 #. because we couldn't write to them.  So tell the user so they
 #. don't think everything is hunky dory.
-#: libdeja/tools/duplicity/DuplicityJob.vala:687
+#: libdeja/tools/duplicity/DuplicityJob.vala:718
 msgid ""
 "Could not restore the following files.  Please make sure you are able to "
 "write to them."
 msgstr ""
+"Не ўдалося аднавіць наступныя файлы.  Пераканайцеся, што ў вас ёсць дазвол "
+"на запіс."
+
+#. For most, don't do anything special.  Show generic 'unknown error'
+#. message, but provide the exception text for better bug reports.
+#. Plus, sometimes it may clue the user in to what's wrong.
+#. But first, try to restart without a cache, since that seems to quite
+#. frequently fix odd metadata errors with duplicity.  If we hit an error
+#. a second time, we'll show the unknown error message.
+#: libdeja/tools/duplicity/DuplicityJob.vala:738
+#: libdeja/tools/duplicity/DuplicityJob.vala:1126
+msgid "Failed with an unknown error."
+msgstr "Не ўдалося (невядомая памылка)"
 
 #. notify upper layers, if they want to do anything
-#: libdeja/tools/duplicity/DuplicityJob.vala:909
+#: libdeja/tools/duplicity/DuplicityJob.vala:941
 msgid "Bad encryption password."
-msgstr ""
+msgstr "Кепскі пароль шыфравання."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/tools/duplicity/DuplicityJob.vala:954
+#: libdeja/tools/duplicity/DuplicityJob.vala:990
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
-msgstr ""
+msgstr "Не ўдалося аднавіць «%s»: файл не знойдзены ў рэзервовай копіі"
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:965
+#: libdeja/tools/duplicity/DuplicityJob.vala:1001
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
 "name is %s.  If this is unexpected, you should back up to a different "
 "location."
 msgstr ""
+"Існая рэзервовая копія зроблена з сістэмы %s, бягучая сістэма %s.  Каб "
+"пазбегнуць непрадказальных наступстваў, рэкамендуецца стварыць рэзервовую "
+"копію на іншым носьбіту."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:968
+#: libdeja/tools/duplicity/DuplicityJob.vala:1004
 msgid "Computer name changed"
-msgstr ""
+msgstr "Змянілася назва камп'ютара"
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1003
+#: libdeja/tools/duplicity/DuplicityJob.vala:1039
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
-msgstr ""
+msgstr "Доступ забаронены пры спробе стварыць «%s»."
 
 #. assume error is on backend side
-#: libdeja/tools/duplicity/DuplicityJob.vala:1007
-#: libdeja/tools/duplicity/DuplicityJob.vala:1011
+#: libdeja/tools/duplicity/DuplicityJob.vala:1043
+#: libdeja/tools/duplicity/DuplicityJob.vala:1047
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
-msgstr ""
+msgstr "Доступ забаронены пры спробе прачытаць «%s»."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1015
+#: libdeja/tools/duplicity/DuplicityJob.vala:1051
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
-msgstr ""
+msgstr "Доступ забаронены пры спробе выдалення «%s»."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1022
+#: libdeja/tools/duplicity/DuplicityJob.vala:1058
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
-msgstr ""
+msgstr "Носьбіт «%s» не існуе."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1028
-#: libdeja/tools/duplicity/DuplicityJob.vala:1061
+#: libdeja/tools/duplicity/DuplicityJob.vala:1064
+#: libdeja/tools/duplicity/DuplicityJob.vala:1097
 msgid "No space left."
-msgstr ""
+msgstr "Не засталося вольнага месца."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1050
+#: libdeja/tools/duplicity/DuplicityJob.vala:1086
 #, c-format
 msgid "Error reading file ‘%s’."
-msgstr ""
+msgstr "Памылка чытання файла «%s»."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1052
+#: libdeja/tools/duplicity/DuplicityJob.vala:1088
 #, c-format
 msgid "Error writing file ‘%s’."
-msgstr ""
+msgstr "Памылка запісу файла «%s»."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1063
+#: libdeja/tools/duplicity/DuplicityJob.vala:1099
 #, c-format
 msgid "No space left in ‘%s’."
-msgstr ""
+msgstr "На «%s» не засталося вольнай прасторы."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1071
+#: libdeja/tools/duplicity/DuplicityJob.vala:1107
 msgid "No backup files found"
-msgstr ""
+msgstr "Рэзервовых копій не знойдзена"
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1121
+#: libdeja/tools/duplicity/DuplicityJob.vala:1157
 msgid "Uploading…"
-msgstr ""
+msgstr "Запампоўванне…"
 
-#: libdeja/tools/duplicity/DuplicityPlugin.vala:33
+#: libdeja/tools/duplicity/DuplicityPlugin.vala:38
 msgid "Could not understand duplicity version."
-msgstr ""
+msgstr "Не ўдалося вызначыць версію duplicity."
 
-#: libdeja/tools/duplicity/DuplicityPlugin.vala:43
+#: libdeja/tools/duplicity/DuplicityPlugin.vala:48
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
-msgstr ""
+msgstr "Не ўдалося вызначыць версію duplicity «%s»."
 
-#: libdeja/tools/duplicity/DuplicityPlugin.vala:46
+#: libdeja/tools/duplicity/DuplicityPlugin.vala:51
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
 "version %d.%d.%.2d"
 msgstr ""
+"Для рэзервовага капіявання патрабуецца як мінімум версія %d.%d.%.2d "
+"duplicity, але знойдзена толькі версія %d.%d.%.2d"
 
-#: monitor/monitor.vala:75
+#: monitor/monitor.vala:74
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr ""
+"Рэзервовае капіяванне пачнецца, калі будзе даступна сеткавае злучэнне без "
+"тарыфікацыі."
 
-#~ msgid "Déjà Dup Backup Tool"
-#~ msgstr "Праграма рэзервовага капіявання Deja Dup"
+#~ msgid "Set Encryption Password"
+#~ msgstr "Задаць пароль шыфравання"
 
-#~ msgid "Amazon S3 Access Key ID"
-#~ msgstr "Ключ доступу ID Amazon S3"
+#~ msgid "Next backup would be today."
+#~ msgstr "Наступнае рэзервовае капіяванне было б сёння."
+
+#~ msgid "Next backup would be tomorrow."
+#~ msgstr "Наступнае рэзервовае капіяванне было б заўтра."
+
+#, c-format
+#~ msgid "Next backup would be %d day from now."
+#~ msgid_plural "Next backup would be %d days from now."
+#~ msgstr[0] "Наступнае рэзервовае капіяванне было б праз %d дзень."
+#~ msgstr[1] "Наступнае рэзервовае капіяванне было б праз %d дні."
+#~ msgstr[2] "Наступнае рэзервовае капіяванне было б праз %d дзён."
+
+#~ msgid "Choose Folders"
+#~ msgstr "Выберыце папкі"
+
+#~ msgid "Microsoft OneDrive"
+#~ msgstr "Microsoft OneDrive"
+
+#~ msgid "Use _Restic instead of Duplicity"
+#~ msgstr "Выкарыстоўваць Restic _замест Duplicity"
+
+#~ msgid ""
+#~ "Restic is a another backup tool that can be used under the hood instead "
+#~ "of Duplicity."
+#~ msgstr ""
+#~ "Restic - гэта яшчэ адна прылада рэзервовага капіявання, якую можна "
+#~ "выкарыстоўваць замест Duplicity."
+
+#~ msgid ""
+#~ "It is hoped that Restic will enable new features more easily in the "
+#~ "future."
+#~ msgstr ""
+#~ "Ёсць надзея, што ў будучыні Restic будзе лягчэй укараняць новыя функцыі."
+
+#~ msgid "This is an experimental feature and may be removed at any time."
+#~ msgstr ""
+#~ "Гэта эксперыментальная функцыя, і яна можа быць выдалена ў любы час."
+
+#~ msgid "Use caution, but any testing you can manage is appreciated."
+#~ msgstr ""
+#~ "Будзьце асцярожныя, але кожнае тэставанне, з якім вы можаце даць рады, "
+#~ "будзе ацэнена па вартасці."
+
+#, c-format
+#~ msgid "Please %sreport%s successes or failures when enabled."
+#~ msgstr "Калі ласка, укажыце %sreport%s поспехаў або няўдач пры ўключэнні."
+
+#~ msgid "Today"
+#~ msgstr "Сёння"
+
+#~ msgid "Yesterday"
+#~ msgstr "Учора"
+
+#, c-format
+#~ msgid "%d day ago"
+#~ msgid_plural "%d days ago"
+#~ msgstr[0] "%d дзень таму"
+#~ msgstr[1] "%d дні таму"
+#~ msgstr[2] "%d дзён таму"
+
+#~ msgctxt "backups"
+#~ msgid "None"
+#~ msgstr "Няма"
+
+#~ msgid "Protect yourself from data loss"
+#~ msgstr "Абараніце сябе ад страты даных"
+
+#~ msgid "Back up your files automatically — set it and forget it"
+#~ msgstr "Захоўвайце рэзервовыя копіі аўтаматычна - наладзьце і забудзьцеся"
+
+#~ msgid ""
+#~ "Restoring is a breeze — browse your files and select which to restore"
+#~ msgstr ""
+#~ "Аднаўленне ў адзін момант — прагледзьце свае файлы і выберыце, што "
+#~ "аднавіць"
+
+#~ msgid "Back up to the cloud, a network server, or a local drive"
+#~ msgstr "Захоўвайце ў воблака, сеткавы сервер або лакальны дыск"
+
+#~ msgid ""
+#~ "Take control of your backup by choosing exactly which folders to include"
+#~ msgstr ""
+#~ "Кіруйце рэзервовымі копіямі самі, выбірайце якія папкі вы хочаце ўключыць "
+#~ "у копію"
+
+#~ msgid "Folder is Empty"
+#~ msgstr "Папка пустая"
+
+#~ msgid "No Results Found"
+#~ msgstr "Нічога не знойдзена"
+
+#~ msgid "Try a different search"
+#~ msgstr "Паспрабуйце змяніць пошукавы запыт"
+
+#~ msgid "Location"
+#~ msgstr "Размяшчэнне"
+
+#~ msgid "Folders"
+#~ msgstr "Папкі"
+
+#~ msgid "These folders are always ignored:"
+#~ msgstr "Гэтыя папкі, звычайна ігнаруюцца:"
+
+#~ msgid "Ser_ver Address"
+#~ msgstr "Адрас сер_вера"
+
+#~ msgid "Main Menu"
+#~ msgstr "Галоўнае меню"
+
+#~ msgid "_Select All"
+#~ msgstr "Выбраць ус_е"
+
+#~ msgid "General"
+#~ msgstr "Агульныя"
+
+#~ msgid "Labs"
+#~ msgstr "Лабараторыі"
+
+#~ msgid "Restic"
+#~ msgstr "Restic"
+
+#~ msgid "Most Recent Backup"
+#~ msgstr "Нядаўнія рэзервовыя копіі"
+
+#~ msgid "Server Addresses"
+#~ msgstr "Адрас сервера"
+
+#~ msgid ""
+#~ "Server addresses are made up of a protocol prefix, an address, and "
+#~ "sometimes a path depending on the protocol. Examples:"
+#~ msgstr ""
+#~ "Адрасы сервераў складаюцца з прэфікса пратакола, адраса і, часам шляху, у "
+#~ "залежнасці ад пратакола. Напрыклад:"
+
+#~ msgid "Welcome to Backups"
+#~ msgstr "Вітаем у праграме Рэзервовае капіяванне"
+
+#~ msgid "Create Your First _Backup"
+#~ msgstr "Стварыце сваю першую _рэзервовую копію"
+
+#, c-format
+#~ msgid "%s on Microsoft OneDrive"
+#~ msgstr "%s на Microsoft OneDrive"
+
+#~ msgid "You must provide a Microsoft OneDrive folder."
+#~ msgstr "Вы павінны падаць папку Microsoft OneDrive."
+
+#, c-format
+#~ msgid "Could not log into %s servers."
+#~ msgstr "Не ўдалося ўвайсці на %s сервераў."
+
+#, c-format
+#~ msgid "%s credentials for Déjà Dup"
+#~ msgstr "%s уліковыя дадзеныя для Déjà Dup"
+
+#, c-format
+#~ msgid "You first need to allow Backups to access your %s account."
+#~ msgstr ""
+#~ "Спачатку вам трэба дазволіць Праграме доступ да вашага ўліковага запісу "
+#~ "%s."
+
+#~ msgid ""
+#~ "The server’s network location needs to be specified in the storage "
+#~ "location preferences."
+#~ msgstr ""
+#~ "Сеткавае размяшчэнне сервера павінна быць указана ў наладах размяшчэння "
+#~ "сховішча."
+
+#, c-format
+#~ msgid ""
+#~ "The server’s network location ‘%s’ does not look like a network location."
+#~ msgstr ""
+#~ "Сеткавае размяшчэнне сервера «%s» не падобна на сеткавае размяшчэнне."
+
+#~ msgid "This storage location is not yet supported."
+#~ msgstr "Гэта месца захоўвання пакуль не падтрымліваецца."
+
+#~ msgid "Could not understand restic version."
+#~ msgstr "Не ўдалося зразумець версію restic."
+
+#, c-format
+#~ msgid "Could not understand restic version ‘%s’."
+#~ msgstr "Не ўдалося зразумець версію restic «%s»."
+
+#, c-format
+#~ msgid ""
+#~ "Backups requires at least version %d.%d.%d of restic, but only found "
+#~ "version %d.%d.%d"
+#~ msgstr ""
+#~ "Для рэзервовага капіявання патрабуецца як мінімум версія %d.%d.%d restic, "
+#~ "але знойдзена толькі версія %d.%d.%d"
