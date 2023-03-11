@@ -135,7 +135,7 @@ public class AssistantBackup : AssistantOperation
     base.apply_finished(op, success, cancelled, detail);
   }
 
-  protected override uint inhibit(Gtk.Application app)
+  protected override Gtk.ApplicationInhibitFlags get_inhibit_flags(out string msg)
   {
     var flags = Gtk.ApplicationInhibitFlags.SUSPEND;
 
@@ -146,6 +146,7 @@ public class AssistantBackup : AssistantOperation
     if (!automatic)
       flags |= Gtk.ApplicationInhibitFlags.LOGOUT;
 
-    return app.inhibit(this, flags, _("Backup in progress"));
+    msg = _("Backup in progress");
+    return flags;
   }
 }

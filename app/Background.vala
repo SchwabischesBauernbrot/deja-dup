@@ -24,6 +24,11 @@ using GLib;
  * - Since we can't query permission status, we just ask the portal each time and don't notice revocations.
  */
 
+[DBus (name = "org.freedesktop.portal.Background")]
+interface BackgroundInterface : Object {
+  public abstract async void set_status(HashTable<string, Variant> options) throws Error;
+}
+
 public class Background : Object
 {
   static async string export_handle(Gtk.Window window)
@@ -74,5 +79,29 @@ public class Background : Object
                                mitigation);
 
     return allowed;
+  }
+
+  public static async void set_status(string msg)
+  {
+    try {
+      var connection = yield Bus.get(BusType.SESSION);
+      BackgroundInterface iface = yield connection.get_proxy(
+        "org.freedesktop.portal.Desktop",
+        "/org/freedesktop/portal/desktop"
+      );
+
+      var options = new HashTable<string, Variant>(str_hash, str_equal);
+      options.insert("message", new Variant.string(msg));
+
+      warning("MIKE: setting status '%s'", msg);
+      yield iface.set_status(options);
+    }
+    catch (Error e) {
+      // Just ignore -- maybe their portal doesn't support this call or
+      // we aren't currently confined (I chose to leave this outside of
+      // InstallEnvFlatpak because it's possible that in the future, this
+      // portal might be used for non-flatpak'ed apps)
+      warning("MIKE: %s", e.message);
+    }
   }
 }

@@ -7,7 +7,7 @@
 using GLib;
 
 [DBus (name = "org.freedesktop.portal.Background")]
-interface BackgroundInterface : Object {
+interface BackgroundRequestInterface : Object {
   public abstract async ObjectPath request_background(
     string parent_window, HashTable<string, Variant> options
   ) throws Error;
@@ -167,7 +167,7 @@ class DejaDup.FlatpakAutostartRequest : Object
         DBusSignalFlags.NO_MATCH_RULE, got_response);
 
       // Actually start the background request
-      BackgroundInterface iface = yield connection.get_proxy(PORTAL_NAME, PORTAL_PATH);
+      BackgroundRequestInterface iface = yield connection.get_proxy(PORTAL_NAME, PORTAL_PATH);
       yield iface.request_background(handle, options);
     }
     catch (Error e) { // no portal support :(

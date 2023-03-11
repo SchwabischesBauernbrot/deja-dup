@@ -379,20 +379,36 @@ public class Assistant : Adw.Window
     }
   }
 
-  protected virtual uint inhibit(Gtk.Application app)
+  protected virtual Gtk.ApplicationInhibitFlags get_inhibit_flags(out string msg)
   {
+    msg = null;
+    return 0;
+  }
+
+  uint do_inhibit()
+  {
+    string msg;
+    var flags = get_inhibit_flags(out msg);
+    var app = DejaDupApp.get_instance();
+
+    Background.set_status.begin(msg);
+    return app.inhibit(this, flags, msg);
+  }
+
+  uint do_uninhibit()
+  {
+    var app = DejaDupApp.get_instance();
+
+    Background.set_status.begin("");
+    app.uninhibit(inhibit_id);
     return 0;
   }
 
   void set_inhibited(bool inhibited)
   {
-    var app = DejaDupApp.get_instance();
-
     if (inhibited && inhibit_id == 0)
-      inhibit_id = this.inhibit(app);
-    else if (!inhibited && inhibit_id > 0) {
-      app.uninhibit(inhibit_id);
-      inhibit_id = 0;
-    }
+      inhibit_id = do_inhibit();
+    else if (!inhibited && inhibit_id > 0)
+      inhibit_id = do_uninhibit();
   }
 }

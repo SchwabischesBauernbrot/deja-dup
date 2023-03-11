@@ -585,11 +585,9 @@ public class AssistantRestore : AssistantOperation
     base.apply_finished(op, success, cancelled, detail);
   }
 
-  protected override uint inhibit(Gtk.Application app)
+  protected override Gtk.ApplicationInhibitFlags get_inhibit_flags(out string msg)
   {
-    return app.inhibit(this,
-                       Gtk.ApplicationInhibitFlags.LOGOUT |
-                       Gtk.ApplicationInhibitFlags.SUSPEND,
-                       _("Restore in progress"));
+    msg = _("Restore in progress");
+    return Gtk.ApplicationInhibitFlags.LOGOUT | Gtk.ApplicationInhibitFlags.SUSPEND;
   }
 }
