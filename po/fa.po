@@ -1,28 +1,28 @@
 # Persian translation for deja-dup
 # Copyright (c) 2014 Rosetta Contributors and Canonical Ltd 2014
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Danial Behzadi <dani.behzi@ubuntu.com>, 2021.
+# Danial Behzadi <dani.behzi@ubuntu.com>, 2021-2023.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/issues\n"
-"POT-Creation-Date: 2020-12-20 11:54+0000\n"
-"PO-Revision-Date: 2021-11-19 02:42+0330\n"
+"POT-Creation-Date: 2023-01-25 16:05+0000\n"
+"PO-Revision-Date: 2023-09-02 23:30+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <fa@li.org>\n"
 "Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Poedit 3.0\n"
+"X-Generator: Poedit 3.3.2\n"
 
 #. Translators: Monitor in this sense means something akin to 'watcher', not
 #. a computer screen.  This program acts like a daemon that kicks off
 #. backups at scheduled times.
-#: data/org.gnome.DejaDup.Monitor.desktop.in:6 monitor/monitor.vala:246
+#: data/org.gnome.DejaDup.Monitor.desktop.in:6 monitor/monitor.vala:240
 msgid "Backup Monitor"
 msgstr "نمایش‌گر پشتیبان گیری"
 
@@ -30,51 +30,47 @@ msgstr "نمایش‌گر پشتیبان گیری"
 msgid "Schedules backups at regular intervals"
 msgstr "زمان‌بندی پشتیبان گیری در فواصل منظم"
 
-#: data/org.gnome.DejaDup.Monitor.desktop.in:9
-#: data/org.gnome.DejaDup.desktop.in:9
-msgid "@icon@"
-msgstr ""
-
 #. Translators: The name is a play on the French phrase "déjà vu" meaning
 #. "already seen", but with the "vu" replaced with "dup".  "Dup" in this
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: data/org.gnome.DejaDup.appdata.xml.in:15 deja-dup/main.vala:368
+#: data/org.gnome.DejaDup.appdata.xml.in:15 deja-dup/main.vala:371
 msgid "Déjà Dup Backups"
 msgstr "پشتیبان‌های دژا داپ"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:16
 msgid "Keep your important documents safe from disaster"
-msgstr ""
+msgstr "سندهای مهمتان را از فاجعه در امان نگه دارید"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:18
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses duplicity as the "
-"backend."
+"Right Way (encrypted, off-site, and regular) and uses duplicity as the backend."
 msgstr ""
+"دژا داپ ابزاری ساده برای پشتیبان گیری است. این برنامه پیچیدگی پشتیبان گیری را "
+"به صورت درست (رمزگذاری شده، خارج از پایگاه و دوره‌ای) پنهان کرده و از داپلیسیتی "
+"به عنوان پسانه استفاده می‌کند."
 
 #: data/org.gnome.DejaDup.appdata.xml.in:20
-msgid ""
-"Support for local, remote, or cloud backup locations such as Google Drive"
-msgstr ""
+msgid "Support for local, remote, or cloud backup locations such as Google Drive"
+msgstr "پشتیبانی از مکان‌های پشتیبان محلی، دوردست یا ابری چون درایو گوگل"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:21
 msgid "Securely encrypts and compresses your data"
-msgstr ""
+msgstr "فشرده‌سازی و رمزگذاری امن داده‌هایتان"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:22
 msgid "Incrementally backs up, letting you restore from any particular backup"
-msgstr ""
+msgstr "پشتیبان گیری فزاینده که می‌گذارد از هر پشتیبان به‌خصوصی باز گردانید"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:23
 msgid "Schedules regular backups"
-msgstr ""
+msgstr "بر اساس زمان‌بندی منظمی پشتیبان می‌گیرد"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:24
 msgid "Integrates well into your GNOME desktop"
-msgstr ""
+msgstr "به خوبی با میزکار گنومتان یکپارچه می‌شود"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:26
 msgid ""
@@ -82,8 +78,11 @@ msgid ""
 "loss. If you need a full system backup or an archival program, you may prefer "
 "other backup apps."
 msgstr ""
+"دژا داپ بر سادگی استفاده و بازیابی داده‌های شخصی‌ای که اشتباهی از دست رفته‌اند "
+"تمرکز دارد. اگر نیاز به یک برنامهٔ بایگانی یا پشتیبان گیری سامانه‌ای کامل دارید، "
+"شاید دیگر کاره‌های پشتیبان گیری را ترجیح دهید."
 
-#: data/org.gnome.DejaDup.desktop.in:6 deja-dup/MainWindow.vala:25
+#: data/org.gnome.DejaDup.desktop.in:6 deja-dup/MainWindow.vala:36
 msgid "Backups"
 msgstr "پشتیبان‌ها"
 
@@ -109,11 +108,17 @@ msgstr "شاخه‌ها برای ذخیره"
 msgid ""
 "This list of directories will be backed up. Reserved values $HOME, $DESKTOP, "
 "$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, "
-"and $VIDEOS are recognized as the user’s special directories and can be at "
-"the start of a longer path ($HOME/subdir). Reserved value $USER is replaced "
-"by the user’s username and can be anywhere in the path. Relative entries are "
-"relative to the user’s home directory."
+"and $VIDEOS are recognized as the user’s special directories and can be at the "
+"start of a longer path ($HOME/subdir). Reserved value $USER is replaced by the "
+"user’s username and can be anywhere in the path. Relative entries are relative "
+"to the user’s home directory."
 msgstr ""
+"این فهرست از شاخه‌ها پشتیبان‌گیری خواهند شد. مقدارهای رزرو شدهٔ ‎$HOME،‏ ‎$DESKTOP،‏ "
+"‎$DOCUMENTS، ‏ ‎$DOWNLOAD،‏ ‎$MUSIC،‏ ‎$PICTURES،‏ ‎$PUBLIC_SHARE،‏ ‎$TEMPLATES،‏ ‎$TRASH و "
+"‎$VIDEOS به عنوان شاخه‌های ویژهٔ کاربر شناخته می‌شوند و می‌توانند در آغاز مسیری "
+"طولانی (‎$HOME/subdir) استفاده شوند. مقدار رزورز شدهٔ ‎$USER با نام کاربری کاربر "
+"جایگزین می‌شود و در هرجایی از مسیر قابل استفاده است. ورودی‌های مرتبط، با شاخهٔ "
+"خانهٔ کاربر مرتبطند."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:18
 msgid "Folders to ignore"
@@ -122,12 +127,18 @@ msgstr "پوشه‌هایی که نادیده بگیرد"
 #: data/org.gnome.DejaDup.gschema.xml.in:19
 msgid ""
 "This list of directories will not be backed up. Reserved values $HOME, "
-"$DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, "
-"$TEMPLATES, $TRASH, and $VIDEOS are recognized as the user’s special "
-"directories and can be at the start of a longer path ($HOME/subdir). Reserved "
-"value $USER is replaced by the user’s username and can be anywhere in the "
-"path. Relative entries are relative to the user’s home directory."
+"$DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, "
+"$TRASH, and $VIDEOS are recognized as the user’s special directories and can "
+"be at the start of a longer path ($HOME/subdir). Reserved value $USER is "
+"replaced by the user’s username and can be anywhere in the path. Relative "
+"entries are relative to the user’s home directory."
 msgstr ""
+"این فهرست شاخه‌ها پشتیبان‌گیری نخواهند شد. مقدارهای رزرو شدهٔ ‎$HOME،‏ ‎$DESKTOP،‏ "
+"‎$DOCUMENTS، ‏ ‎$DOWNLOAD،‏ ‎$MUSIC،‏ ‎$PICTURES،‏ ‎$PUBLIC_SHARE،‏ ‎$TEMPLATES،‏ ‎$TRASH و "
+"‎$VIDEOS به عنوان شاخه‌های ویژهٔ کاربر شناخته می‌شوند و می‌توانند در آغاز مسیری "
+"طولانی (‎$HOME/subdir) استفاده شوند. مقدار رزورز شدهٔ ‎$USER با نام کاربری کاربر "
+"جایگزین می‌شود و در هرجایی از مسیر قابل استفاده است. ورودی‌های مرتبط، با شاخهٔ "
+"خانهٔ کاربر مرتبطند."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:23
 msgid "The last time Déjà Dup was run"
@@ -138,6 +149,7 @@ msgid ""
 "The last time Déjà Dup was successfully run. This time should be in ISO 8601 "
 "format."
 msgstr ""
+"آخرین باری که دژا داپ با موفقیت اجرا شد. این زمان باید در قالب ایزوی ۸۶۰۱ باشد."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:28
 msgid "The last time Déjà Dup backed up"
@@ -145,27 +157,31 @@ msgstr "آخرین باری که Déjà Dup پشتیبان گرفته"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:29
 msgid ""
-"The last time Déjà Dup successfully completed a backup. This time should be "
-"in ISO 8601 format."
+"The last time Déjà Dup successfully completed a backup. This time should be in "
+"ISO 8601 format."
 msgstr ""
+"آخرین باری که دژا داپ با موفقیت پشتیبان گرفت. این زمان باید در قالب ایزوی ۸۶۰۱ "
+"باشد."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:33
 msgid "The last time Déjà Dup restored"
-msgstr ""
+msgstr "آخرین باری که دژا داپ بازیابی کرد"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:34
 msgid ""
 "The last time Déjà Dup successfully completed a restore. This time should be "
 "in ISO 8601 format."
 msgstr ""
+"آخرین باری که دژا داپ با موفقیت بازیابی کرد. این زمان باید در قالب ایزوی ۸۶۰۱ "
+"باشد."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:38
 msgid "Whether to periodically back up"
-msgstr ""
+msgstr "این که پشتیبان دوره‌ای بگیرد"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:39
 msgid "Whether to automatically back up on a regular schedule."
-msgstr ""
+msgstr "این که بر اساس زمان‌بندی منظمی پشتیبان خودکار بگیرد."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:43
 msgid "How often to periodically back up"
@@ -173,11 +189,13 @@ msgstr "چند وقت به چند وقت پشتیبان دوره‌ای بگیر
 
 #: data/org.gnome.DejaDup.gschema.xml.in:44
 msgid "The number of days between backups."
-msgstr ""
+msgstr "تعداد روزها بین پشتیبان‌گیری‌ها."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:48
 msgid "The last time Déjà Dup checked whether it should prompt about backing up"
 msgstr ""
+"آخرین باری که دژا داپ این که باید دربارهٔ پشتیبان گیری اعلان دهد یا نه را بررسی "
+"کرد"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:49
 msgid ""
@@ -191,6 +209,8 @@ msgstr ""
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
 msgstr ""
+"آخرین باری که دژا داپ این که باید دربارهٔ گذرواژه‌تان اعلان دهد یا نه را بررسی "
+"کرد"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:54
 msgid ""
@@ -211,32 +231,36 @@ msgstr ""
 
 #: data/org.gnome.DejaDup.gschema.xml.in:63
 msgid "How long to wait between full backups"
-msgstr ""
+msgstr "مقدار شکیبانی بین پشتیبان‌های کامل"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:64
 msgid ""
 "Déjà Dup needs to occasionally make fresh full backups. This is the number of "
 "days to wait between full backups."
 msgstr ""
+"دژا داپ باید گه‌گاه پشتیبان‌های کامل بگیرد. این تعداد روزهای انتظار بین "
+"پشتیبان‌های کامل است."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:68
 msgid "Whether to use metered networks"
-msgstr ""
+msgstr "استفاده کردن یا نکردن از شبکه‌های اندازه‌گیری شده"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:69
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups over metered network "
 "connections (like 4G)."
 msgstr ""
+"اگر نادرست باشد، دژا داپ از اجرای پشتیبان زمان‌بسته روی اتصال‌های شبکهٔ "
+"اندازه‌گیری شده (چون نسل چهارم) خودداری می‌کند."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:88
 msgid "Type of location to store backup"
-msgstr ""
+msgstr "گونهٔ مکان نگه‌داری پشتیبان"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:89
 msgid ""
-"The type of backup location. If ‘auto’, a default will be chosen based on "
-"what is available."
+"The type of backup location. If ‘auto’, a default will be chosen based on what "
+"is available."
 msgstr ""
 
 #: data/org.gnome.DejaDup.gschema.xml.in:100
@@ -244,7 +268,7 @@ msgstr ""
 #: data/org.gnome.DejaDup.gschema.xml.in:136
 #: data/org.gnome.DejaDup.gschema.xml.in:144
 msgid "The folder where backups are stored"
-msgstr ""
+msgstr "شاخهٔ نگه‌داری پشتیبان‌ها"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:101
 msgid ""
@@ -268,7 +292,7 @@ msgstr "نام"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:114
 msgid "The name of the external drive."
-msgstr ""
+msgstr "نام گردانندهٔ بیرونی."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:118
 msgid "Icon"
@@ -276,12 +300,11 @@ msgstr "نقشک"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:119
 msgid "The icon of the external drive, as a serialized GIcon."
-msgstr ""
+msgstr "نقشک گردانندهٔ خارجی به صورت GIcon سریال شده."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:124
 msgid ""
-"The folder hierarchy where backups are stored. Paths are relative to the "
-"drive."
+"The folder hierarchy where backups are stored. Paths are relative to the drive."
 msgstr ""
 
 #: data/org.gnome.DejaDup.gschema.xml.in:131
@@ -290,7 +313,7 @@ msgstr "نشانی کارساز"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:132
 msgid "The URI of the remote server location."
-msgstr ""
+msgstr "نشانی مکان کارساز دوردست."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:137
 msgid ""
@@ -300,11 +323,11 @@ msgstr ""
 
 #: data/org.gnome.DejaDup.gschema.xml.in:145
 msgid ""
-"The folder path where backups are stored. Paths can be absolute or relative "
-"to the host."
+"The folder path where backups are stored. Paths can be absolute or relative to "
+"the host."
 msgstr ""
 
-#: data/ui/debug.ui:11 deja-dup/main.vala:259
+#: data/ui/debug.ui:11 deja-dup/main.vala:264
 msgid "Debug Information"
 msgstr "اطّلاعات اشکال‌زدایی"
 
@@ -374,27 +397,27 @@ msgstr "_لغو"
 
 #: data/ui/main.ui:252
 msgid "Keep your important files safe in a backup."
-msgstr ""
+msgstr "پرونده‌های مهمتان را در پشتیبان دارید."
 
 #: data/ui/main.ui:264
 msgid "Create My First _Backup"
-msgstr ""
+msgstr "ایجاد نخستین _پشتیبانم"
 
 #: data/ui/main.ui:280
 msgid "_Restore From a Previous Backup"
-msgstr ""
+msgstr "با_زیابی از پشتیبانی قدیمی"
 
 #: data/ui/main.ui:313 data/ui/preferences.ui:118
 msgid "Automatic backup"
-msgstr ""
+msgstr "پشتیبان‌گیری خودکار"
 
 #: data/ui/main.ui:328
 msgid "Back up _automatically"
-msgstr ""
+msgstr "پشتیبان‌گیری _خودکار"
 
 #: data/ui/main.ui:355
 msgid "_Back Up Now"
-msgstr ""
+msgstr "_اکنون پشتیبان گرفته شود"
 
 #: data/ui/main.ui:384
 msgid "Overview"
@@ -410,7 +433,7 @@ msgstr "_تاریخ"
 
 #: data/ui/main.ui:536
 msgid "Scanning backup files…"
-msgstr ""
+msgstr "پویش پرونده‌های پشتیبان…"
 
 #: data/ui/main.ui:570
 msgid "_Retry"
@@ -422,7 +445,7 @@ msgstr "_اتّصال"
 
 #: data/ui/main.ui:638
 msgid "Encryption password needed"
-msgstr ""
+msgstr "گذرواژهٔ رمزگذاری لازم است"
 
 #: data/ui/main.ui:649
 msgid "_Enter Password"
@@ -485,7 +508,7 @@ msgstr "_مکان"
 
 #: data/ui/preferences.ui:79
 msgid "_Keep Backups"
-msgstr ""
+msgstr "_نگه‌داری پشتیبان‌ها"
 
 #: data/ui/preferences.ui:88
 msgid ""
@@ -499,27 +522,27 @@ msgstr "زمان‌بندی"
 
 #: data/ui/preferences.ui:108
 msgid "Back Up _Automatically"
-msgstr ""
+msgstr "پشتیبان‌گیری _خودکار"
 
 #: data/ui/preferences.ui:130
 msgid "Automatic Backup _Frequency"
-msgstr ""
+msgstr "_بسامد پشتیبان‌گیری خودکار"
 
 #: data/ui/preferences.ui:148
 msgid "Folders to Back Up"
-msgstr ""
+msgstr "شاخه‌ها برای پشتیبان‌گیری"
 
 #: data/ui/preferences.ui:154
 msgid "Includes"
-msgstr ""
+msgstr "شامل می‌شود"
 
 #: data/ui/preferences.ui:163
 msgid "Folders to Ignore"
-msgstr ""
+msgstr "شاخه‌ها برای چشم‌پوشی"
 
 #: data/ui/preferences.ui:169
 msgid "Excludes"
-msgstr ""
+msgstr "شامل نمی‌شود"
 
 #: data/ui/preferences.ui:178
 msgid "Preferences"
@@ -528,7 +551,7 @@ msgstr "ترجیحات"
 #. Translators: storage as in "where to store the backup"
 #: data/ui/preferences.ui:234
 msgid "_Storage Location"
-msgstr ""
+msgstr "مکان _ذخیره"
 
 #: data/ui/preferences.ui:271 data/ui/preferences.ui:355
 #: data/ui/preferences.ui:393 data/ui/preferences.ui:460
@@ -537,25 +560,27 @@ msgstr "_شاخه"
 
 #: data/ui/preferences.ui:295
 msgid "_Reset Account Access"
-msgstr ""
+msgstr "_بازنشانی دسترسی حساب"
 
 #: data/ui/preferences.ui:327
 msgid "_Network Location"
-msgstr ""
+msgstr "مکان _شبکه"
 
 #: data/ui/preferences.ui:434 libdeja/BackendUnsupported.vala:29
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
 msgstr ""
+"مکان ذخیره دیگر پشتیبانی نمی‌شود. هنوز می‌توانید برای پشتیبان گیری یا بازگردانی "
+"پرونده‌هایتان مستقیماً از داپلیسیتی استفاده کنید."
 
 #: data/ui/preferences.ui:476
 msgid "_Choose Folder…"
-msgstr ""
+msgstr "_گزینش شاخه…"
 
 #: data/ui/server-hint.ui:21
 msgid "Network Locations"
-msgstr ""
+msgstr "مکان‌های شبکه"
 
 #. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
 #: data/ui/server-hint.ui:34
@@ -626,7 +651,7 @@ msgstr "_آزمون"
 
 #: deja-dup/Assistant.vala:326
 msgid "_Resume Later"
-msgstr ""
+msgstr "بعداً ا_ز سر گرفته شود"
 
 #: deja-dup/Assistant.vala:332
 msgid "_Back"
@@ -634,7 +659,7 @@ msgstr "_پیشین"
 
 #: deja-dup/Assistant.vala:334
 msgid "_Close"
-msgstr ""
+msgstr "_بستن"
 
 #: deja-dup/Assistant.vala:351
 msgid "_Forward"
@@ -643,58 +668,61 @@ msgstr "_پیشروی"
 #: deja-dup/AssistantBackup.vala:21
 msgctxt "back up is verb"
 msgid "Back Up"
-msgstr ""
+msgstr "پشتیبان‌گیری"
 
 #: deja-dup/AssistantBackup.vala:28
 msgctxt "back up is verb"
 msgid "_Back Up"
-msgstr ""
+msgstr "_پشتیبان‌گیری"
 
 #: deja-dup/AssistantBackup.vala:91
 msgid ""
-"The following folders cannot be backed up because Backups does not have "
-"access to them:"
+"The following folders cannot be backed up because Backups does not have access "
+"to them:"
 msgstr ""
+"از شاخه‌های زیر نمی‌توان پشتیبانی گرفت؛ چون پشتیبان‌ها به آن‌ها دسترسی ندارد:"
 
 #: deja-dup/AssistantBackup.vala:107
 msgid "Creating the first backup.  This may take a while."
-msgstr ""
+msgstr "ایجاد نخستین پشتیبان.  شاید طول بکشد."
 
 #: deja-dup/AssistantBackup.vala:108
 msgid ""
 "Creating a fresh backup to protect against backup corruption.  This will take "
 "longer than normal."
 msgstr ""
+"ایجاد یک پشتیبان جدید برای محافظت در برابر خرابی پشتیبان.  بیش‌تر از معمول طول "
+"خواهد کشید."
 
 #. Translators:  This is the phrase 'Backing up' in the larger phrase
 #. "Backing up '%s'".  %s is a filename.
 #: deja-dup/AssistantBackup.vala:123
 msgid "Backing up:"
-msgstr ""
+msgstr "پشتیبان‌گیری:"
 
 #: deja-dup/AssistantBackup.vala:132
 msgid "Backup Failed"
-msgstr ""
+msgstr "پشتیبان‌گیری شکست خورد"
 
 #: deja-dup/AssistantBackup.vala:135
 msgid "Backup Finished"
-msgstr ""
+msgstr "پشتیبان‌گیری پایان یافت"
 
 #. Also leave ourselves up if we just finished a restore test.
 #: deja-dup/AssistantBackup.vala:139
 msgid "Your files were successfully backed up and tested."
-msgstr ""
+msgstr "پرونده‌هایتان با موفقیت پشتیبان‌گیری و آزموده شدند."
 
 #: deja-dup/AssistantBackup.vala:146
 msgid "Backing Up…"
-msgstr ""
+msgstr "پشتیبان‌گیری…"
 
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: deja-dup/AssistantBackup.vala:152 deja-dup/AssistantOperation.vala:899
+#: deja-dup/AssistantBackup.vala:152 deja-dup/AssistantOperation.vala:904
 msgid "Backups needs your input to continue"
-msgstr ""
+msgstr "پشتیبان‌ها برای ادامه به ورودی‌تان نیاز دارد"
 
 #. At time of writing, gnome-shell still warns the user on logout even
 #. with just a suspend inhibit. So let's avoid annoying the user and just
@@ -706,11 +734,11 @@ msgstr "پشتیبان گیری در جریان"
 
 #: deja-dup/AssistantLocation.vala:15
 msgid "Restore From Where?"
-msgstr ""
+msgstr "بازیابی از کجا؟"
 
 #: deja-dup/AssistantLocation.vala:26
 msgid "_Backup location"
-msgstr ""
+msgstr "_مکان پشتیبان"
 
 #: deja-dup/AssistantLocation.vala:33
 msgid "_Search"
@@ -718,7 +746,7 @@ msgstr "_جست‌وجو"
 
 #: deja-dup/AssistantOperation.vala:158
 msgid "Scanning:"
-msgstr ""
+msgstr "پویش:"
 
 #: deja-dup/AssistantOperation.vala:159
 msgid "Scanning…"
@@ -730,25 +758,27 @@ msgstr "_جزییات"
 
 #: deja-dup/AssistantOperation.vala:313
 msgid "In order to continue, the following packages need to be installed:"
-msgstr ""
+msgstr "برای ادامه، بسته‌های زیر باید نصب شوند:"
 
 #: deja-dup/AssistantOperation.vala:349
 msgid "_Allow restoring without a password"
-msgstr ""
+msgstr "_اجازه به بازگردانی بدون گذرواژه"
 
 #: deja-dup/AssistantOperation.vala:355
 msgid "_Password-protect your backup"
-msgstr ""
+msgstr "محافظت _گذرواژه‌ای از پشتیبان‌تان"
 
 #: deja-dup/AssistantOperation.vala:367
 msgid ""
 "You will need your password to restore your files. You might want to write it "
 "down."
 msgstr ""
+"شما به گذرواژه‌تان برای بازیابی پرونده‌هایتان نیاز خواهید داشت. شاید بخواهید "
+"جایی بنویسیدش."
 
 #: deja-dup/AssistantOperation.vala:399
 msgid "Confir_m password"
-msgstr ""
+msgstr "_تأیید گذرواژه"
 
 #: deja-dup/AssistantOperation.vala:438
 msgid ""
@@ -756,14 +786,17 @@ msgid ""
 "an emergency, please enter your encryption password again to perform a brief "
 "restore test."
 msgstr ""
+"برای بررسی این که در شرایط اورژانسی قادر به بازیابی پرونده‌هایتان خواهید بود، "
+"لطفاً گذرواژهٔ رمزگذاری‌تان را دوباره وارد کنید تا یک آزمون بازیابی مختصر انجام "
+"شود."
 
 #: deja-dup/AssistantOperation.vala:467
 msgid "Test every two _months"
-msgstr ""
+msgstr "هر دو _ماه یک‌بار آزموده شود"
 
 #: deja-dup/AssistantOperation.vala:499
 msgid "_Grant Access"
-msgstr ""
+msgstr "_اعطای دسترسی"
 
 #: deja-dup/AssistantOperation.vala:561
 msgid "Install Packages"
@@ -775,52 +808,52 @@ msgstr "خلاصه"
 
 #: deja-dup/AssistantOperation.vala:598
 msgid "Restore Test"
-msgstr ""
+msgstr "آزمون بازیابی"
 
 #: deja-dup/AssistantOperation.vala:606
 msgid "Grant Access"
-msgstr ""
+msgstr "پذیرفتن دسترسی"
 
-#: deja-dup/AssistantOperation.vala:811
+#: deja-dup/AssistantOperation.vala:816
 msgid "Require Password?"
-msgstr ""
+msgstr "نیازمند گذرواژه باشد؟"
 
-#: deja-dup/AssistantOperation.vala:813
+#: deja-dup/AssistantOperation.vala:818
 msgid "Encryption Password Needed"
-msgstr ""
+msgstr "گذرواژهٔ رمزگذاری نیاز است"
 
-#: deja-dup/AssistantOperation.vala:862
+#: deja-dup/AssistantOperation.vala:867
 msgid "Backups needs your encryption password to continue"
-msgstr ""
-
-#: deja-dup/AssistantOperation.vala:937
-msgctxt "verb"
-msgid "_Install"
-msgstr ""
+msgstr "پشتیبان‌ها برای دامه به گذرواژهٔ رمزگذاری‌تان نیاز دارد"
 
 #: deja-dup/AssistantOperation.vala:942
+msgctxt "verb"
+msgid "_Install"
+msgstr "_نصب"
+
+#: deja-dup/AssistantOperation.vala:947
 msgid "Backups needs to install packages to continue"
-msgstr ""
+msgstr "پشتیبان‌ها برای ادامه نیاز به نصب چند بسته دارد"
 
 #: deja-dup/AssistantRestore.vala:154
 msgid "Restore files to _original locations"
-msgstr ""
+msgstr "بازیابی پرونده‌ها به مکان‌های _اصلی‌شان"
 
 #: deja-dup/AssistantRestore.vala:164
 msgid "Restore to _specific folder"
-msgstr ""
+msgstr "بازیابی پرونده‌ها به شاخه‌ای _مشخص"
 
 #: deja-dup/AssistantRestore.vala:176
 msgid "Choose destination for restored files"
-msgstr ""
+msgstr "گزینش مقصد برای برگرداندن پرونده‌ها"
 
 #: deja-dup/AssistantRestore.vala:184
 msgid "Restore _folder"
-msgstr ""
+msgstr "بازگردانی _شاخه"
 
 #: deja-dup/AssistantRestore.vala:197
 msgid "Backups does not have permission to restore the following files:"
-msgstr ""
+msgstr "پشتیبان‌ها اجازهٔ بازیابی پرونده‌های زیر را ندارد:"
 
 #: deja-dup/AssistantRestore.vala:260
 msgid "Backup location"
@@ -829,66 +862,68 @@ msgstr "مکان پشتیبان"
 #. Translators: label for the date from which we are restoring
 #: deja-dup/AssistantRestore.vala:276
 msgid "Restore date"
-msgstr ""
+msgstr "تاریخ بازیابی"
 
 #. Translators: label for the folder into which we putting restored files
 #: deja-dup/AssistantRestore.vala:285
 msgid "Restore folder"
-msgstr ""
+msgstr "شاخهٔ بازیابی"
 
 #: deja-dup/AssistantRestore.vala:315
 msgid "Checking for Backups…"
-msgstr ""
+msgstr "بررسی کردن پشتیبان‌ها…"
 
 #: deja-dup/AssistantRestore.vala:323
 msgid "Restore From When?"
-msgstr ""
+msgstr "بازیابی از کی؟"
 
 #: deja-dup/AssistantRestore.vala:334
 msgid "Restore to Where?"
-msgstr ""
+msgstr "بازیابی به کجا؟"
 
 #. Translators:  This is the word 'Restoring' in the phrase
 #. "Restoring '%s'".  %s is a filename.
 #: deja-dup/AssistantRestore.vala:369
 msgid "Restoring:"
-msgstr ""
+msgstr "بازیابی:"
 
 #. If we didn't see any dates...  Must not be any backups on the backend
 #: deja-dup/AssistantRestore.vala:379
 msgid "No backups to restore"
-msgstr ""
+msgstr "پشتیبانی برای بازیابی نیست"
 
 #: deja-dup/AssistantRestore.vala:486
 msgid "Original location"
-msgstr ""
+msgstr "مکان اصلی"
 
 #: deja-dup/AssistantRestore.vala:497
 msgid "File to restore"
 msgid_plural "Files to restore"
-msgstr[0] ""
+msgstr[0] "پرونده برای بازگردانی"
+msgstr[1] "پرونده برای بازگردانی"
 
 #: deja-dup/AssistantRestore.vala:518
 msgid "Restore Failed"
-msgstr ""
+msgstr "بازیابی شکست خورد"
 
 #: deja-dup/AssistantRestore.vala:520
 msgid "Restore Finished"
-msgstr ""
+msgstr "بازیابی پایان یافت"
 
 #. if it *is* visible, a header will be set already
 #: deja-dup/AssistantRestore.vala:523
 msgid "Your files were successfully restored."
-msgstr ""
+msgstr "پرونده‌هایتان با موفقیت بازیابی شدند."
 
 #: deja-dup/AssistantRestore.vala:526
 msgid "Your file was successfully restored."
 msgid_plural "Your files were successfully restored."
-msgstr[0] ""
+msgstr[0] "پرونده‌هایتان با موفقیت بازیابی شدند."
+msgstr[1] "پرونده‌هایتان با موفقیت بازیابی شدند."
 
 #: deja-dup/AssistantRestore.vala:533 libdeja/Operation.vala:49
 msgid "Restoring…"
-msgstr ""
+msgstr "بازیابی…"
 
 #: deja-dup/AssistantRestore.vala:603
 msgid "Restore in progress"
@@ -896,33 +931,34 @@ msgstr "بازگردانی در جریان"
 
 #: deja-dup/Background.vala:51
 msgid "Cannot back up automatically"
-msgstr ""
+msgstr "نمی‌توان خودکار پشتیبان‌گیری کرد"
 
 #: deja-dup/Browser.vala:197
 msgid "Click on items to select them"
-msgstr ""
+msgstr "بر روی موارد کلیک کنید تا انتخاب شوند"
 
 #: deja-dup/Browser.vala:199
 #, c-format
 msgid "%u selected"
 msgid_plural "%u selected"
-msgstr[0] ""
+msgstr[0] "%Iu گزیده"
+msgstr[1] ""
 
 #: deja-dup/Browser.vala:376
 msgid "Authentication needed"
-msgstr ""
+msgstr "نیاز به تأیید هویت"
 
 #: deja-dup/ConfigDelete.vala:16
 msgid "At least three months"
-msgstr ""
+msgstr "دست کم سه ماه"
 
 #: deja-dup/ConfigDelete.vala:17
 msgid "At least six months"
-msgstr ""
+msgstr "دست کم شش ماه"
 
 #: deja-dup/ConfigDelete.vala:18
 msgid "At least a year"
-msgstr ""
+msgstr "دست کم یک سال"
 
 #: deja-dup/ConfigDelete.vala:19
 msgid "Forever"
@@ -932,12 +968,13 @@ msgstr "برای همیشه"
 #, c-format
 msgid "At least %d day"
 msgid_plural "At least %d days"
-msgstr[0] ""
+msgstr[0] "دست کم %Id روز"
+msgstr[1] "دست کم %Id روز"
 
 #: deja-dup/ConfigFolderList.vala:57
 msgid ""
 "This folder cannot be backed up because Backups does not have access to it."
-msgstr ""
+msgstr "نمی‌توان از این شاخه پشتیبان گرفت؛ چرا که پشتیبان‌ها به آن دسترسی ندارد."
 
 #: deja-dup/ConfigFolderList.vala:62
 msgid "Remove"
@@ -956,7 +993,7 @@ msgid "_Add"
 msgstr "_افزودن"
 
 #. *** Basic entries ***
-#: deja-dup/ConfigLocationCombo.vala:70 deja-dup/ConfigLocationCombo.vala:264
+#: deja-dup/ConfigLocationCombo.vala:70 deja-dup/ConfigLocationCombo.vala:222
 #: libdeja/BackendGoogle.vala:86
 msgid "Google Drive"
 msgstr "درایو گوگل"
@@ -969,19 +1006,19 @@ msgstr "شاخهٔ محلّی"
 msgid "Network Server"
 msgstr "کارساز شبکه"
 
-#: deja-dup/ConfigLocationCombo.vala:262
+#: deja-dup/ConfigLocationCombo.vala:220
 msgid "Google Cloud Storage"
 msgstr "ذخیره‌ساز ابری گوگل"
 
-#: deja-dup/ConfigLocationCombo.vala:266
+#: deja-dup/ConfigLocationCombo.vala:224
 msgid "OpenStack Swift"
 msgstr "سوییفت اوپن‌استک"
 
-#: deja-dup/ConfigLocationCombo.vala:268
+#: deja-dup/ConfigLocationCombo.vala:226
 msgid "Rackspace Cloud Files"
 msgstr "پرونده‌های ابری رک‌اسپیس"
 
-#: deja-dup/ConfigLocationCombo.vala:270
+#: deja-dup/ConfigLocationCombo.vala:228
 msgid "Amazon S3"
 msgstr "S3 آمازون"
 
@@ -1006,44 +1043,47 @@ msgstr "هفتگی"
 msgid "Every %d day"
 msgid_plural "Every %d days"
 msgstr[0] "هر %Id روز"
+msgstr[1] ""
 
 #. Check for some really simple/common friendly names
 #: deja-dup/ConfigStatusLabel.vala:46
 msgid "Next backup is today."
-msgstr ""
+msgstr "پشتیبان‌گیری بعدی امروز است."
 
 #: deja-dup/ConfigStatusLabel.vala:48
 msgid "Next backup is tomorrow."
-msgstr ""
+msgstr "پشتیبان‌گیری بعدی فرداست."
 
 #: deja-dup/ConfigStatusLabel.vala:56
 #, c-format
 msgid "Next backup is %d day from now."
 msgid_plural "Next backup is %d days from now."
-msgstr[0] ""
+msgstr[0] "پشتیبان گیری بعدی %Id روز دیگر است."
+msgstr[1] "پشتیبان گیری بعدی %Id روز دیگر است."
 
 #. Check for some really simple/common friendly names
 #: deja-dup/ConfigStatusLabel.vala:73
 msgid "Last backup was today."
-msgstr ""
+msgstr "آخرین پشتیبان گیری امروز بود."
 
 #: deja-dup/ConfigStatusLabel.vala:75
 msgid "Last backup was yesterday."
-msgstr ""
+msgstr "آخرین پشتیبان گیری دیروز بود."
 
 #: deja-dup/ConfigStatusLabel.vala:83
 #, c-format
 msgid "Last backup was %d day ago."
 msgid_plural "Last backup was %d days ago."
-msgstr[0] ""
+msgstr[0] "آخرین پشتیبان گیری %Id روز پیش بود."
+msgstr[1] "آخرین پشتیبان گیری %Id روز پیش بود."
 
 #: deja-dup/ConfigStatusLabel.vala:96
 msgid "No recent backups."
-msgstr ""
+msgstr "هیچ پشتیبان اخیری وجود ندارد."
 
 #: deja-dup/ConfigStatusLabel.vala:102
 msgid "No backup scheduled."
-msgstr ""
+msgstr "هیچ پشیبانی زمان بندی نشده."
 
 #: deja-dup/MountOperationAssistant.vala:23
 msgid "_Username"
@@ -1055,23 +1095,23 @@ msgstr "_گذر‌واژه"
 
 #: deja-dup/MountOperationAssistant.vala:25
 msgid "S_how password"
-msgstr ""
+msgstr "_نمایش گذرواژه"
 
 #: deja-dup/MountOperationAssistant.vala:65
 msgid "Location not available"
-msgstr ""
+msgstr "مکان موجود نیست"
 
 #: deja-dup/MountOperationAssistant.vala:80
 msgid "Backups needs your password to continue"
-msgstr ""
+msgstr "پشیبان‌ها برای ادامه به گذرواژه‌تان نیاز دارد"
 
 #: deja-dup/MountOperationAssistant.vala:146
 msgid "Connect _anonymously"
-msgstr ""
+msgstr "اتّصال _ناشناسانه"
 
 #: deja-dup/MountOperationAssistant.vala:150
 msgid "Connect as u_ser"
-msgstr ""
+msgstr "اتّصال به عنوان _کاربر"
 
 #. Translators: this is a Windows networking domain
 #: deja-dup/MountOperationAssistant.vala:193
@@ -1080,23 +1120,23 @@ msgstr "_دامنه"
 
 #: deja-dup/Notifications.vala:13
 msgid "Starting scheduled backup"
-msgstr ""
+msgstr "شروع پشتیبان‌گیری زمان‌بسته"
 
 #: deja-dup/Notifications.vala:18
 msgid "Scheduled backup delayed"
-msgstr ""
+msgstr "پشتیبان‌گیری زمان‌بسته تأخیر خورد"
 
 #: deja-dup/Notifications.vala:25
 msgid "Backup completed"
-msgstr ""
+msgstr "پشتیبان‌گیری کامل شد"
 
 #: deja-dup/Notifications.vala:30
 msgid "Backup finished"
-msgstr ""
+msgstr "پشتیبان‌گیری پایان یافت"
 
 #: deja-dup/Notifications.vala:31
 msgid "But not all files were successfully backed up."
-msgstr ""
+msgstr "ولی تمامی پرونده‌ها با موفّقیت پشتیبان گرفته نشدند."
 
 #: deja-dup/Notifications.vala:38
 msgid "Backup failed"
@@ -1106,24 +1146,26 @@ msgstr "پشتیبان گیری شکست خورد"
 msgid "Restore failed"
 msgstr "بازگردانی شکست خورد"
 
-#: deja-dup/Notifications.vala:71
+#: deja-dup/Notifications.vala:76
 msgid "Keep your files safe by backing up regularly"
-msgstr ""
-
-#: deja-dup/Notifications.vala:72
-msgid ""
-"Important documents, data, and settings can be protected by storing them in a "
-"backup. In the case of a disaster, you would be able to recover them from "
-"that backup."
-msgstr ""
+msgstr "پرونده‌هایتان را با پشتیبان‌گیری‌ منظّم، حفظ کنید"
 
 #: deja-dup/Notifications.vala:77
+msgid ""
+"Important documents, data, and settings can be protected by storing them in a "
+"backup. In the case of a disaster, you would be able to recover them from that "
+"backup."
+msgstr ""
+"سندها، داده‌ها و تنظیمات مهم می‌توانند به پشتیبان‌گیری در امان باشند. در صورت "
+"وقوع حادثه، می‌توانید آن‌ها را از آن پشتیبان، بازیابی کنید."
+
+#: deja-dup/Notifications.vala:82
 msgid "Don’t Show Again"
 msgstr "دوباره نشان داده نشود"
 
-#: deja-dup/Notifications.vala:78
+#: deja-dup/Notifications.vala:83
 msgid "Open Backups"
-msgstr ""
+msgstr "گشودن پشتیبان‌ها"
 
 #. Translators: %x is the current date, %X is the current time.
 #. This will be in a list with other strings that just have %x (the
@@ -1132,60 +1174,59 @@ msgstr ""
 #: deja-dup/TimeCombo.vala:85
 #, c-format
 msgid "%x %X"
-msgstr ""
+msgstr "%x %X"
 
 #: deja-dup/WidgetUtils.vala:31
 #, c-format
 msgid "Could not display %s"
-msgstr ""
+msgstr "نتوانست %s را نشان دهد"
 
-#: deja-dup/main.vala:21 monitor/monitor.vala:24
+#: deja-dup/main.vala:21 monitor/monitor.vala:23
 msgid "Show version"
-msgstr ""
+msgstr "نمایش نسخه"
 
 #: deja-dup/main.vala:22
 msgid "Restore given files"
-msgstr ""
+msgstr "بازیابی پرونده‌های داده شده"
 
 #: deja-dup/main.vala:23
 msgid "Immediately start a backup"
-msgstr ""
+msgstr "شروع فوری یک پشتیبان‌گیری"
 
-#: deja-dup/main.vala:82 deja-dup/main.vala:100
-msgid "An operation is already in progress"
-msgstr ""
-
-#: deja-dup/main.vala:87
+#: deja-dup/main.vala:82
 msgid "Please list files to restore"
-msgstr ""
+msgstr "لطفاً پرونده‌ها را برای بازیابی فهرست کنید"
 
-#: deja-dup/main.vala:256
+#: deja-dup/main.vala:88 deja-dup/main.vala:102
+msgid "An operation is already in progress"
+msgstr "هم‌اکنون فرایندی در حال اجراست"
+
+#: deja-dup/main.vala:261
 msgid "translator-credits"
 msgstr "دانیال بهزادی <dani.behzi@ubuntu.com>"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:74 libdeja/CommonUtils.vala:447
+#: libdeja/BackendDrive.vala:74 libdeja/CommonUtils.vala:450
 #, c-format
 msgid "%1$s on %2$s"
-msgstr ""
+msgstr "%1$s روی %2$s"
 
 #: libdeja/BackendDrive.vala:81
 #, c-format
 msgid "Backup will begin when %s is connected."
-msgstr ""
+msgstr "پشتیبان هنگام وصل شدن %s آغاز خواهد شد."
 
-#: libdeja/BackendDrive.vala:220 libdeja/BackendRemote.vala:141
+#: libdeja/BackendDrive.vala:263 libdeja/BackendRemote.vala:155
 msgid "Storage location not available"
-msgstr ""
+msgstr "مکان ذخیره‌گاه در دسترس نیست"
 
-#: libdeja/BackendDrive.vala:220
+#: libdeja/BackendDrive.vala:263
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
-msgstr ""
+msgstr "منتظر وصل شدن «%s»…"
 
-#: libdeja/BackendGoogle.vala:70 libdeja/BackendRemote.vala:116
-#: monitor/monitor.vala:72
+#: libdeja/BackendGoogle.vala:70 monitor/monitor.vala:71
 msgid "Backup will begin when a network connection becomes available."
 msgstr "پشتیبان‌گیری هنگامی آغاز می‌شود که یک اتصال به شبکه  وجود داشته باشد."
 
@@ -1193,66 +1234,66 @@ msgstr "پشتیبان‌گیری هنگامی آغاز می‌شود که یک 
 #: libdeja/BackendGoogle.vala:89
 #, c-format
 msgid "%s on Google Drive"
-msgstr ""
+msgstr "%s روی درایو گوگل"
 
 #: libdeja/BackendGoogle.vala:132
 msgid "Could not log into Google servers."
-msgstr ""
+msgstr "نتوانست وارد کارسازهای گوگل شود."
 
 #: libdeja/BackendGoogle.vala:220
 msgid "Google credentials for Déjà Dup"
-msgstr ""
+msgstr "اعتبارهای گوگل برای دژا داپ"
 
 #: libdeja/BackendGoogle.vala:321
 msgid "You first need to allow Backups to access your Google account."
-msgstr ""
+msgstr "نخست باید بگذارید پشتیبان‌ها به حساب گوگلتان دسترسی یابد."
 
-#: libdeja/BackendRemote.vala:98
+#: libdeja/BackendRemote.vala:97
 msgid "The network server is not available"
-msgstr ""
+msgstr "کارساز شبکه در دسترس نیست"
 
-#: libdeja/BackendRemote.vala:142
+#: libdeja/BackendRemote.vala:156
 msgid "Waiting for a network connection…"
-msgstr ""
+msgstr "منتظر اتّصال شبکه‌ای…"
 
-#: libdeja/BackendRemote.vala:155
+#: libdeja/BackendRemote.vala:169
 msgid "Could not mount storage location."
-msgstr ""
+msgstr "نتوانست مکان ذخیره را سوار کند."
 
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:161
+#: libdeja/BackendRemote.vala:175
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr ""
 
-#: libdeja/CommonUtils.vala:418
+#: libdeja/CommonUtils.vala:421
 msgid "Access Granted"
-msgstr ""
+msgstr "دسترسی داده شد"
 
-#: libdeja/CommonUtils.vala:419
+#: libdeja/CommonUtils.vala:422
 msgid "Backups will now continue. You can close this page."
-msgstr ""
+msgstr "اکنون پشتیبان‌ّا ادامه می‌یابند. می‌توانید این صفحه را ببندید."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:498
+#: libdeja/CommonUtils.vala:501
 #, c-format
 msgid "Home (%s)"
-msgstr ""
+msgstr "خانه (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:503
+#: libdeja/CommonUtils.vala:506
 msgid "Home"
 msgstr "خانه"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:508
+#: libdeja/CommonUtils.vala:511
 msgid "Trash"
 msgstr "زباله‌دان"
 
-#: libdeja/CommonUtils.vala:570
+#: libdeja/CommonUtils.vala:573
 msgid "Backup encryption password"
-msgstr ""
+msgstr "گذرواژهٔ رمزگذاری پشتیبان"
 
 #: libdeja/InstallEnvFlatpak.vala:92
 msgid ""
@@ -1262,30 +1303,30 @@ msgstr ""
 
 #: libdeja/Operation.vala:47
 msgid "Backing up…"
-msgstr ""
+msgstr "پشتیبان‌گیری…"
 
 #: libdeja/Operation.vala:51
 msgid "Checking for backups…"
-msgstr ""
+msgstr "بررسی برای پشتیبان‌ها…"
 
 #: libdeja/Operation.vala:53
 msgid "Listing files…"
-msgstr ""
+msgstr "سیاهه کردن پرونده‌ها…"
 
 #: libdeja/Operation.vala:55 libdeja/Operation.vala:85
 #: libdeja/tools/duplicity/DuplicityJob.vala:405
 #: libdeja/tools/duplicity/DuplicityJob.vala:416
 #: libdeja/tools/duplicity/DuplicityJob.vala:452
 msgid "Preparing…"
-msgstr ""
+msgstr "آماده سازی…"
 
 #: libdeja/OperationBackup.vala:33 libdeja/OperationVerify.vala:41
 msgid "Verifying backup…"
-msgstr ""
+msgstr "تأیید پشتیبان…"
 
 #: libdeja/OperationRestore.vala:35
 msgid "Restoring files…"
-msgstr ""
+msgstr "بازیابی پرونده‌ها…"
 
 #: libdeja/OperationVerify.vala:78
 msgid ""
@@ -1296,7 +1337,7 @@ msgstr ""
 #: libdeja/tools/duplicity/DuplicityJob.vala:78
 #: libdeja/tools/duplicity/DuplicityJob.vala:162
 msgid "Paused (no network)"
-msgstr ""
+msgstr "مکث شده (بدون شبکه)"
 
 #. Tiny backup location.  Suggest they get a larger one.
 #: libdeja/tools/duplicity/DuplicityJob.vala:562
@@ -1314,7 +1355,7 @@ msgstr ""
 #: libdeja/tools/duplicity/DuplicityJob.vala:608
 #: libdeja/tools/duplicity/DuplicityJob.vala:622
 msgid "Cleaning up…"
-msgstr ""
+msgstr "پاک‌سازی…"
 
 #. OK, we succeeded yay!  But some files didn't make it into the backup
 #. because we couldn't read them.  So tell the user so they don't think
@@ -1330,8 +1371,8 @@ msgstr ""
 #. don't think everything is hunky dory.
 #: libdeja/tools/duplicity/DuplicityJob.vala:718
 msgid ""
-"Could not restore the following files.  Please make sure you are able to "
-"write to them."
+"Could not restore the following files.  Please make sure you are able to write "
+"to them."
 msgstr ""
 
 #. For most, don't do anything special.  Show generic 'unknown error'
@@ -1341,93 +1382,92 @@ msgstr ""
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #: libdeja/tools/duplicity/DuplicityJob.vala:738
-#: libdeja/tools/duplicity/DuplicityJob.vala:1122
+#: libdeja/tools/duplicity/DuplicityJob.vala:1126
 msgid "Failed with an unknown error."
-msgstr ""
+msgstr "شکست با خطایی نامعلوم."
 
 #. notify upper layers, if they want to do anything
 #: libdeja/tools/duplicity/DuplicityJob.vala:941
 msgid "Bad encryption password."
-msgstr ""
+msgstr "گذرواژهٔ رمزنگاری نادرست."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/tools/duplicity/DuplicityJob.vala:986
+#: libdeja/tools/duplicity/DuplicityJob.vala:990
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
-msgstr ""
+msgstr "نتوانست «%s» را بازگرداند: پرونده در پشتیبان پیدا نشد"
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:997
+#: libdeja/tools/duplicity/DuplicityJob.vala:1001
 #, c-format
 msgid ""
-"The existing backup is of a computer named %s, but the current computer’s "
-"name is %s.  If this is unexpected, you should back up to a different "
-"location."
+"The existing backup is of a computer named %s, but the current computer’s name "
+"is %s.  If this is unexpected, you should back up to a different location."
 msgstr ""
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1000
+#: libdeja/tools/duplicity/DuplicityJob.vala:1004
 msgid "Computer name changed"
-msgstr ""
+msgstr "نام رایانه عوض شده"
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1035
+#: libdeja/tools/duplicity/DuplicityJob.vala:1039
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
-msgstr ""
+msgstr "هنگام تلاش برای ایجاد «%s» اجازه رد شد."
 
 #. assume error is on backend side
-#: libdeja/tools/duplicity/DuplicityJob.vala:1039
 #: libdeja/tools/duplicity/DuplicityJob.vala:1043
-#, c-format
-msgid "Permission denied when trying to read ‘%s’."
-msgstr ""
-
 #: libdeja/tools/duplicity/DuplicityJob.vala:1047
 #, c-format
-msgid "Permission denied when trying to delete ‘%s’."
-msgstr ""
+msgid "Permission denied when trying to read ‘%s’."
+msgstr "هنگام تلاش برای خواندن «%s» اجازه رد شد."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1054
+#: libdeja/tools/duplicity/DuplicityJob.vala:1051
+#, c-format
+msgid "Permission denied when trying to delete ‘%s’."
+msgstr "هنگام تلاش برای حذف «%s» اجازه رد شد."
+
+#: libdeja/tools/duplicity/DuplicityJob.vala:1058
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
-msgstr ""
+msgstr "مکان پشتیبان «%s» وجود ندارد."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1060
-#: libdeja/tools/duplicity/DuplicityJob.vala:1093
+#: libdeja/tools/duplicity/DuplicityJob.vala:1064
+#: libdeja/tools/duplicity/DuplicityJob.vala:1097
 msgid "No space left."
-msgstr ""
+msgstr "هیچ فضایی نمانده."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1082
+#: libdeja/tools/duplicity/DuplicityJob.vala:1086
 #, c-format
 msgid "Error reading file ‘%s’."
-msgstr ""
+msgstr "خطا در خواندن پروندهٔ «%s»."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1084
+#: libdeja/tools/duplicity/DuplicityJob.vala:1088
 #, c-format
 msgid "Error writing file ‘%s’."
-msgstr ""
+msgstr "خطا در نوشتن پروندهٔ «%s»."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1095
+#: libdeja/tools/duplicity/DuplicityJob.vala:1099
 #, c-format
 msgid "No space left in ‘%s’."
-msgstr ""
+msgstr "فضایی در «%s» باقی نمانده."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1103
+#: libdeja/tools/duplicity/DuplicityJob.vala:1107
 msgid "No backup files found"
-msgstr ""
+msgstr "هیچ پروندهٔ پشتیبانی پیدا نشد"
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1153
+#: libdeja/tools/duplicity/DuplicityJob.vala:1157
 msgid "Uploading…"
-msgstr ""
+msgstr "بارگذاری…"
 
 #: libdeja/tools/duplicity/DuplicityPlugin.vala:38
 msgid "Could not understand duplicity version."
-msgstr ""
+msgstr "نتوانست نگارش داپلیسیتی را بفهمد."
 
 #: libdeja/tools/duplicity/DuplicityPlugin.vala:48
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
-msgstr ""
+msgstr "نتوانست نگارش «%s» داپلیسیتی را بفهمد."
 
 #: libdeja/tools/duplicity/DuplicityPlugin.vala:51
 #, c-format
@@ -1435,11 +1475,13 @@ msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
 "version %d.%d.%.2d"
 msgstr ""
+"پشتیبان‌ها نیاز به کمینهٔ نگارش %Id.%Id.%I.2d داپلیسیتی دارد، ولی نگارش %Id.%Id."
+"%I.2d پیدا شد"
 
-#: monitor/monitor.vala:75
-msgid ""
-"Backup will begin when an unmetered network connection becomes available."
+#: monitor/monitor.vala:74
+msgid "Backup will begin when an unmetered network connection becomes available."
 msgstr ""
+"پشتیبان گیری هنگامی که اتّصال شبکه‌ای اندازه‌گیری نشده‌ای موجود باشد آغاز خواهد شد."
 
 #~ msgid "Déjà Dup Backup Tool"
 #~ msgstr "ابزار پشتیبان گیری Déjà Dup"
