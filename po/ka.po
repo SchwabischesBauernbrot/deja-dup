@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup 42\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/issues\n"
-"POT-Creation-Date: 2022-12-09 22:30+0000\n"
-"PO-Revision-Date: 2023-01-19 18:23+0100\n"
+"POT-Creation-Date: 2023-09-02 20:01+0000\n"
+"PO-Revision-Date: 2023-10-03 05:46+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <ka@li.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.4\n"
 
 #. Translators: Monitor in this sense means something akin to 'watcher', not
 #. a computer screen.  This program acts like a daemon that kicks off
@@ -27,7 +27,7 @@ msgstr "მარქაფის მონიტორი"
 
 #: data/org.gnome.DejaDup.Monitor.desktop.in:7
 msgid "Schedules backups at regular intervals"
-msgstr ""
+msgstr "დაგეგმილი მარქაფები რეგულარული შუალედით"
 
 #. Translators: The name is a play on the French phrase "déjà vu" meaning
 #. "already seen", but with the "vu" replaced with "dup".  "Dup" in this
@@ -56,7 +56,7 @@ msgstr ""
 
 #: data/org.gnome.DejaDup.appdata.xml.in:21
 msgid "Securely encrypts and compresses your data"
-msgstr ""
+msgstr "თქვენი მონაცემების უსაფრთხო დაშიფვრა და შეკუმშვა"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:22
 msgid "Incrementally backs up, letting you restore from any particular backup"
@@ -68,7 +68,7 @@ msgstr "გეგმავს რეგულარულ მარქაფე�
 
 #: data/org.gnome.DejaDup.appdata.xml.in:24
 msgid "Integrates well into your GNOME desktop"
-msgstr ""
+msgstr "ინტეგრაცია თქვენს GNOME-ში"
 
 #: data/org.gnome.DejaDup.appdata.xml.in:26
 msgid ""
@@ -83,7 +83,7 @@ msgstr "მარქაფები"
 
 #: data/org.gnome.DejaDup.desktop.in:7
 msgid "Change your backup settings"
-msgstr ""
+msgstr "შეცვალეთ თქვენი მარქაფის პარამეტრები"
 
 #. Translators: Add whatever keywords you want in your language, separated by semicolons
 #. These keywords are used when searching for applications in dashes, etc.
@@ -108,6 +108,13 @@ msgid ""
 "by the user’s username and can be anywhere in the path. Relative entries are "
 "relative to the user’s home directory."
 msgstr ""
+"დასამარქაფებელი საქაღალდეების სია. დაცული მნიშვნელობები, $HOME, $DESKTOP, "
+"$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, "
+"და $VIDEOS ცნობილია, როგორც მომხმარებლის სპეციალური საქაღალდეები და შეიძლება "
+"უფრო გრძელი ბილიკით იწყებოდეს ($HOME/subdir). დაცული მნიშვნელობა $USER "
+"მომხმარებლის სახელით ჩანაცვლდება და შეგიძლიათ ბილიკის მითითებისას "
+"გამოიყენოთ. შედარებითი ელემენტებისთვის ათვლის წერტილი მომხმარებლის საწყისი "
+"საქაღალდეა."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:18
 msgid "Folders to ignore"
@@ -122,57 +129,72 @@ msgid ""
 "Reserved value $USER is replaced by the user’s username and can be anywhere "
 "in the path. Relative entries are relative to the user’s home directory."
 msgstr ""
+"საქაღალდეების სია, რომლის მარქაფიც არ მოხდება. დაცული მნიშვნელობები, $HOME, "
+"$DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, "
+"$TEMPLATES, $TRASH, და $VIDEOS ცნობილია, როგორც მომხმარებლის სპეციალური "
+"საქაღალდეები და შეიძლება უფრო გრძელი ბილიკით იწყებოდეს ($HOME/subdir). "
+"დაცული მნიშვნელობა $USER მომხმარებლის სახელით ჩანაცვლდება და შეგიძლიათ "
+"ბილიკის მითითებისას გამოიყენოთ. შედარებითი ელემენტებისთვის ათვლის წერტილი "
+"მომხმარებლის საწყისი საქაღალდეა."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:23
 msgid "The last time Déjà Dup was run"
-msgstr ""
+msgstr "დრო, როცა Déjà Dup-მა ბოლოჯერ გაეშვა"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:24
 msgid ""
 "The last time Déjà Dup was successfully run. This time should be in ISO 8601 "
 "format."
 msgstr ""
+"უკანასკნელი შემთხვევის დრო, როცა Déjà Dup წარმატებით გაეშვა. დრო ISO 8601 "
+"ფორმატში უნდა ყოს."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:28
 msgid "The last time Déjà Dup backed up"
-msgstr ""
+msgstr "დრო, როცა Déjà Dup-მა ბოლოჯერ აიღო მარქაფი"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:29
 msgid ""
 "The last time Déjà Dup successfully completed a backup. This time should be "
 "in ISO 8601 format."
 msgstr ""
+"უკანასკნელი შემთხვევის დრო, როცა Déjà Dup მარქაფი წარმატებით დასრულდა. დრო "
+"ISO 8601 ფორმატში უნდა ყოს."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:33
 msgid "The last time Déjà Dup restored"
-msgstr ""
+msgstr "დრო, როცა Déjà Dup-მა ბოლოჯერ აღადგინა"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:34
 msgid ""
 "The last time Déjà Dup successfully completed a restore. This time should be "
 "in ISO 8601 format."
 msgstr ""
+"უკანასკნელი შემთხვევის დრო, როცა Déjà Dup მარქაფის აღდგენა წარმატებით "
+"დასრულდა. დრო ISO 8601 ფორმატში უნდა ყოს."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:38
 msgid "Whether to periodically back up"
-msgstr ""
+msgstr "იქნება მარქაფი პერიოდული, თუ არა"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:39
 msgid "Whether to automatically back up on a regular schedule."
-msgstr ""
+msgstr "ავტომატური მარქაფი რეგულარული გეგმით."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:43
 msgid "How often to periodically back up"
-msgstr ""
+msgstr "რამდენად ხშირად დავამარქაფო პერიოდულად"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:44
 msgid "The number of days between backups."
-msgstr ""
+msgstr "დღეების რაოდენობა მარქაფებს შორის."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:48
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about backing up"
 msgstr ""
+"დრო, როცა Déjà Dup-მა მარქაფების შესახებ კითხვის შესაბამისობა ბოლოჯერ "
+"გადაამოწმა"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:49
 msgid ""
@@ -186,6 +208,7 @@ msgstr ""
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
 msgstr ""
+"დრო, როცა Déjà Dup-მა ბოლოჯერ გადაამოწმა, საჭირო იყო პაროლის კითხვა, თუ არა"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:54
 msgid ""
@@ -196,7 +219,7 @@ msgstr ""
 
 #: data/org.gnome.DejaDup.gschema.xml.in:58
 msgid "How long to keep backup files"
-msgstr ""
+msgstr "რამდენ ხანს შევინახო მარქაფის ფაილები"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:59
 msgid ""
@@ -207,7 +230,7 @@ msgstr ""
 
 #: data/org.gnome.DejaDup.gschema.xml.in:63
 msgid "How long to wait between full backups"
-msgstr ""
+msgstr "რამდენ ხანს დაველოდო სრულ მარქაფებს შორის"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:64
 msgid ""
@@ -217,7 +240,7 @@ msgstr ""
 
 #: data/org.gnome.DejaDup.gschema.xml.in:68
 msgid "Whether to use metered networks"
-msgstr ""
+msgstr "გაზომვადი მიერთებების გამოყენება"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:69
 msgid ""
@@ -227,7 +250,7 @@ msgstr ""
 
 #: data/org.gnome.DejaDup.gschema.xml.in:88
 msgid "Type of location to store backup"
-msgstr ""
+msgstr "მარქაფის საცავის მდებარეობის ტიპი"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:89
 msgid ""
@@ -240,7 +263,7 @@ msgstr ""
 #: data/org.gnome.DejaDup.gschema.xml.in:136
 #: data/org.gnome.DejaDup.gschema.xml.in:144
 msgid "The folder where backups are stored"
-msgstr ""
+msgstr "საქაღალდე, სადაც მარქაფებს შევინახავ"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:101
 msgid ""
@@ -286,7 +309,7 @@ msgstr "სერვერის მისამართი"
 
 #: data/org.gnome.DejaDup.gschema.xml.in:132
 msgid "The URI of the remote server location."
-msgstr ""
+msgstr "დაშორებული სერვერის მდებარეობის URI."
 
 #: data/org.gnome.DejaDup.gschema.xml.in:137
 msgid ""
@@ -370,7 +393,7 @@ msgstr "&გაუქმება"
 
 #: data/ui/main.ui:252
 msgid "Keep your important files safe in a backup."
-msgstr ""
+msgstr "იქონიეთ თქვენი ფაილები უსაფრთხოდ მათი ხშირი მარქაფით."
 
 #: data/ui/main.ui:264
 msgid "Create My First _Backup"
@@ -651,16 +674,20 @@ msgid ""
 "The following folders cannot be backed up because Backups does not have "
 "access to them:"
 msgstr ""
+"შეუძლებელია შემდეგი საქაღალდეების მარქაფი, რადგან Backups-ს მათზე წვდომა არ "
+"გააჩნია:"
 
 #: deja-dup/AssistantBackup.vala:107
 msgid "Creating the first backup.  This may take a while."
-msgstr ""
+msgstr "იქმნება პირველი მარქაფი.   ამას საკმაო დრო შეიძლება, დასჭირდეს."
 
 #: deja-dup/AssistantBackup.vala:108
 msgid ""
 "Creating a fresh backup to protect against backup corruption.  This will "
 "take longer than normal."
 msgstr ""
+"იქმნება ახალი მარქაფი მისი დაზიანების თავიდანა საცილებლად.  ამას "
+"ჩვეულებრივზე მეტი დრო დასჭირდება."
 
 #. Translators:  This is the phrase 'Backing up' in the larger phrase
 #. "Backing up '%s'".  %s is a filename.
@@ -726,7 +753,7 @@ msgstr "_დეტალები"
 
 #: deja-dup/AssistantOperation.vala:313
 msgid "In order to continue, the following packages need to be installed:"
-msgstr ""
+msgstr "გასაგრძელებლად, აუცილებელია, შემდეგი პაკეტების დაყენება:"
 
 #: deja-dup/AssistantOperation.vala:349
 msgid "_Allow restoring without a password"
@@ -740,7 +767,7 @@ msgstr "თქვენი მარქაფების პაროლით 
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
-msgstr ""
+msgstr "ფაილების აღსადგენად თქვენი პაროლი დაგჭირდებათ. სჯობს, ჩაიწეროთ ის."
 
 #: deja-dup/AssistantOperation.vala:399
 msgid "Confir_m password"
@@ -752,6 +779,9 @@ msgid ""
 "of an emergency, please enter your encryption password again to perform a "
 "brief restore test."
 msgstr ""
+"იმისათვის, რომ შეამოწმოთ, შეგიძლიათ თუ არა ფაილების აღდგენა გადაუდებელი "
+"მდგომარეობის შემთხვევაში, შეიყვანეთ თქვენი დაშიფვრის პაროლი კიდევ ერთხელ და "
+"ჩვენ მოკლე აღდგენის ტესტს გავუშვებთ."
 
 #: deja-dup/AssistantOperation.vala:467
 msgid "Test every two _months"
@@ -787,7 +817,7 @@ msgstr "საჭიროა დაშიფვრის პაროლი"
 
 #: deja-dup/AssistantOperation.vala:867
 msgid "Backups needs your encryption password to continue"
-msgstr ""
+msgstr "მარქაფის გასაგრძელებლად თქვენი დაშიფვრის პაროლია საჭირო"
 
 #: deja-dup/AssistantOperation.vala:942
 msgctxt "verb"
@@ -796,11 +826,11 @@ msgstr "_დაყენება"
 
 #: deja-dup/AssistantOperation.vala:947
 msgid "Backups needs to install packages to continue"
-msgstr ""
+msgstr "მარქაფის გასაგრძელებლად საჭიროა შემდეგი პაკეტების დაყენება"
 
 #: deja-dup/AssistantRestore.vala:154
 msgid "Restore files to _original locations"
-msgstr ""
+msgstr "ფაილების _საწყის მდებარეობაზე აღდგენა"
 
 #: deja-dup/AssistantRestore.vala:164
 msgid "Restore to _specific folder"
@@ -816,7 +846,7 @@ msgstr "საქაღალდის _აღდგენა"
 
 #: deja-dup/AssistantRestore.vala:197
 msgid "Backups does not have permission to restore the following files:"
-msgstr ""
+msgstr "მარქაფს არ აქვს უფლება, შემდეგი ფაილები აღადგინოს:"
 
 #: deja-dup/AssistantRestore.vala:260
 msgid "Backup location"
@@ -1104,7 +1134,7 @@ msgstr "აღდგენის შეცდომა"
 
 #: deja-dup/Notifications.vala:76
 msgid "Keep your files safe by backing up regularly"
-msgstr ""
+msgstr "იქონიეთ თქვენი ფაილები უსაფრთხოდ მათი ხშირი მარქაფით"
 
 #: deja-dup/Notifications.vala:77
 msgid ""
@@ -1112,6 +1142,8 @@ msgid ""
 "a backup. In the case of a disaster, you would be able to recover them from "
 "that backup."
 msgstr ""
+"მნიშვნელოვანი დოკუმენტები, მონაცემები და პარამეტრ მათი მარქაფით შეგიძლიათ, "
+"დაიცვათ. კატასტროფის შემთხვევაში, მათი მარქაფიდან აღდგენა შეგეძლებათ."
 
 #: deja-dup/Notifications.vala:82
 msgid "Don’t Show Again"
@@ -1169,7 +1201,7 @@ msgstr "%1$s - %2$s"
 #: libdeja/BackendDrive.vala:81
 #, c-format
 msgid "Backup will begin when %s is connected."
-msgstr ""
+msgstr "მარქაფი მაშინ დაიწყება, როცა %s-სთან მიერთება აღდგება."
 
 #: libdeja/BackendDrive.vala:263 libdeja/BackendRemote.vala:155
 msgid "Storage location not available"
@@ -1182,7 +1214,7 @@ msgstr ""
 
 #: libdeja/BackendGoogle.vala:70 monitor/monitor.vala:71
 msgid "Backup will begin when a network connection becomes available."
-msgstr ""
+msgstr "მარქაფი მაშინ დაიწყება, როცა ქსელთან მიერთება აღდგება."
 
 #. Translators: %s is a folder.
 #: libdeja/BackendGoogle.vala:89
@@ -1192,11 +1224,11 @@ msgstr "%s Google Drive-ზე"
 
 #: libdeja/BackendGoogle.vala:132
 msgid "Could not log into Google servers."
-msgstr ""
+msgstr "Google-ის სერვერებზე ვერ შევდივარ."
 
 #: libdeja/BackendGoogle.vala:220
 msgid "Google credentials for Déjà Dup"
-msgstr ""
+msgstr "Google-ის ავტორიზაციის დეტალები Déjà Dup-სვის"
 
 #: libdeja/BackendGoogle.vala:321
 msgid "You first need to allow Backups to access your Google account."
@@ -1204,15 +1236,15 @@ msgstr ""
 
 #: libdeja/BackendRemote.vala:97
 msgid "The network server is not available"
-msgstr ""
+msgstr "ქსელური სერვერი ხელმისაწვდომი არაა"
 
 #: libdeja/BackendRemote.vala:156
 msgid "Waiting for a network connection…"
-msgstr ""
+msgstr "ქსელური მიერთების მოლოდინი…"
 
 #: libdeja/BackendRemote.vala:169
 msgid "Could not mount storage location."
-msgstr ""
+msgstr "საცავის მდებარეობის მიმაგრების შეცდომა."
 
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
@@ -1368,19 +1400,19 @@ msgstr "კომპიუტერის სახელი შეიცვა�
 #: libdeja/tools/duplicity/DuplicityJob.vala:1039
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
-msgstr ""
+msgstr "'%s'-ის შექმნის წვდომა აკრძალულია."
 
 #. assume error is on backend side
 #: libdeja/tools/duplicity/DuplicityJob.vala:1043
 #: libdeja/tools/duplicity/DuplicityJob.vala:1047
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
-msgstr ""
+msgstr "'%s'-ის წაკითხვის წვდომა აკრძალულია."
 
 #: libdeja/tools/duplicity/DuplicityJob.vala:1051
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
-msgstr ""
+msgstr "'%s'-ის წაშლის წვდომა აკრძალულია."
 
 #: libdeja/tools/duplicity/DuplicityJob.vala:1058
 #, c-format
@@ -1417,12 +1449,12 @@ msgstr "ატვირთვა…"
 
 #: libdeja/tools/duplicity/DuplicityPlugin.vala:38
 msgid "Could not understand duplicity version."
-msgstr ""
+msgstr "Duplicity-ის ვერსიის მიღება შეუძლებელია."
 
 #: libdeja/tools/duplicity/DuplicityPlugin.vala:48
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
-msgstr ""
+msgstr "Duplicity-ის ვერსიის (%s) მიღება შეუძლებელია."
 
 #: libdeja/tools/duplicity/DuplicityPlugin.vala:51
 #, c-format
