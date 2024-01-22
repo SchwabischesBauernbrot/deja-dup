@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/issues\n"
-"POT-Creation-Date: 2023-09-02 20:04+0000\n"
-"PO-Revision-Date: 2023-09-03 23:06+0200\n"
+"POT-Creation-Date: 2023-11-27 22:52+0000\n"
+"PO-Revision-Date: 2024-01-22 23:58+0100\n"
 "Last-Translator: Daniel Rusek <mail@asciiwolf.com>\n"
 "Language-Team: Czech <gnome-cs-list@gnome.org>\n"
 "Language: cs\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:13+0000\n"
-"X-Generator: Poedit 3.3.2\n"
+"X-Generator: Poedit 3.4.2\n"
 
 #: app/Assistant.vala:285
 msgid "Co_ntinue"
@@ -133,7 +133,7 @@ msgstr "Skenování…"
 msgid "_Details"
 msgstr "Po_drobnosti"
 
-#: app/AssistantOperation.vala:312
+#: app/AssistantOperation.vala:312 app/Browser.vala:274
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "Aby bylo možné pokračovat, je třeba nainstalovat následující balíčky:"
 
@@ -213,12 +213,12 @@ msgstr "Je zapotřebí šifrovací heslo"
 msgid "Backups needs your encryption password to continue"
 msgstr "Aplikace Zálohy potřebuje vaše šifrovací heslo, aby mohla pokračovat"
 
-#: app/AssistantOperation.vala:886
+#: app/AssistantOperation.vala:886 data/ui/Browser.ui:232
 msgctxt "verb"
 msgid "_Install"
 msgstr "Na_instalovat"
 
-#: app/AssistantOperation.vala:891
+#: app/AssistantOperation.vala:891 app/Browser.vala:276
 msgid "Backups needs to install packages to continue"
 msgstr "Aplikace Zálohy potřebuje nainstalovat balíčky, aby mohla pokračovat"
 
@@ -230,108 +230,108 @@ msgstr "Obnovit"
 msgid "_Restore"
 msgstr "_Obnovit"
 
-#: app/AssistantRestore.vala:162
+#: app/AssistantRestore.vala:152
 msgid "Restore files to _original locations"
 msgstr "Obnovit soubory do pův_odních umístění"
 
-#: app/AssistantRestore.vala:176
+#: app/AssistantRestore.vala:166
 msgid "Restore to _specific folder"
 msgstr "Obnovit do určené _složky"
 
-#: app/AssistantRestore.vala:191 data/ui/ConfigLocationGroup.ui:19
+#: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
 #: data/ui/ConfigLocationGroup.ui:42 data/ui/ConfigLocationGroup.ui:81
 #: data/ui/ConfigLocationGroup.ui:90 data/ui/ConfigLocationGroup.ui:99
 msgid "_Folder"
 msgstr "_Složka"
 
-#: app/AssistantRestore.vala:211
+#: app/AssistantRestore.vala:201
 msgid "Backups does not have permission to restore the following files:"
 msgstr "Aplikace Zálohy nemá práva na to, aby obnovila následující soubory:"
 
-#: app/AssistantRestore.vala:274
+#: app/AssistantRestore.vala:264
 msgid "Backup location"
 msgstr "Umístění zálohy"
 
 #. Translators: label for the date from which we are restoring
-#: app/AssistantRestore.vala:289
+#: app/AssistantRestore.vala:279
 msgid "Restore date"
 msgstr "Datum obnovení"
 
 #. Translators: label for the folder into which we putting restored files
-#: app/AssistantRestore.vala:298
+#: app/AssistantRestore.vala:288
 msgid "Restore folder"
 msgstr "Složka pro obnovení"
 
-#: app/AssistantRestore.vala:322
+#: app/AssistantRestore.vala:312
 msgid "Checking for Backups…"
 msgstr "Kontrolují se zálohy⁢…"
 
-#: app/AssistantRestore.vala:330
+#: app/AssistantRestore.vala:320
 msgid "Restore From When?"
 msgstr "Ze kdy obnovit?"
 
-#: app/AssistantRestore.vala:341
+#: app/AssistantRestore.vala:331
 msgid "Restore to Where?"
 msgstr "Kam obnovit?"
 
 #. Translators:  This is the word 'Restoring' in the phrase
 #. "Restoring '%s'".  %s is a filename.
-#: app/AssistantRestore.vala:374
+#: app/AssistantRestore.vala:364
 msgid "Restoring:"
 msgstr "Obnovuje se:"
 
-#: app/AssistantRestore.vala:386
+#: app/AssistantRestore.vala:376
 msgid "No backups to restore"
 msgstr "Nejsou k dispozici žádné zálohy ze kterých by šlo obnovit"
 
-#: app/AssistantRestore.vala:469
+#: app/AssistantRestore.vala:459
 msgid "Original location"
 msgstr "Původní umístění"
 
-#: app/AssistantRestore.vala:483
+#: app/AssistantRestore.vala:473
 msgid "File to restore"
 msgid_plural "Files to restore"
 msgstr[0] "Soubor k obnovení"
 msgstr[1] "Soubory k obnovení"
 msgstr[2] "Souborů k obnovení"
 
-#: app/AssistantRestore.vala:508
+#: app/AssistantRestore.vala:498
 msgid "Restore Failed"
 msgstr "Obnovení se nezdařilo"
 
-#: app/AssistantRestore.vala:510
+#: app/AssistantRestore.vala:500
 msgid "Restore Finished"
 msgstr "Obnovení dokončeno"
 
 #. if it *is* visible, a header will be set already
-#: app/AssistantRestore.vala:513
+#: app/AssistantRestore.vala:503
 msgid "Your files were successfully restored."
 msgstr "Soubory byly úspěšně obnoveny."
 
-#: app/AssistantRestore.vala:516
+#: app/AssistantRestore.vala:506
 msgid "Your file was successfully restored."
 msgid_plural "Your files were successfully restored."
 msgstr[0] "Soubor byl úspěšně obnoven."
 msgstr[1] "Soubory byly úspěšně obnoveny."
 msgstr[2] "Souborů bylo úspěšně obnoveno."
 
-#: app/AssistantRestore.vala:523 libdeja/Operation.vala:49
+#: app/AssistantRestore.vala:513 libdeja/Operation.vala:49
 msgid "Restoring…"
 msgstr "Obnovování…"
 
-#: app/AssistantRestore.vala:593
+#: app/AssistantRestore.vala:583
 msgid "Restore in progress"
 msgstr "Probíhá obnovení"
 
-#: app/Background.vala:73
+#: app/Background.vala:79
 msgid "Cannot back up automatically"
 msgstr "Nelze zálohovat automaticky"
 
-#: app/Browser.vala:213
+#: app/Browser.vala:220
 msgid "Authentication needed"
 msgstr "Je potřeba ověření"
 
-#: app/Browser.vala:334 libdeja/duplicity/DuplicityJob.vala:1067
+#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1067
 msgid "No backup files found"
 msgstr "Nenalezeny žádné soubory se zálohou"
 
@@ -454,6 +454,18 @@ msgstr[2] "Každých %d dní"
 #: app/ConfigResticRow.vala:12
 msgid "Use _Restic instead of Duplicity"
 msgstr "Použít _Restic místo Duplicity"
+
+#: app/FileStore.vala:196
+msgid "File"
+msgstr "Soubor"
+
+#: app/FileStore.vala:198
+msgid "Link"
+msgstr "Odkaz"
+
+#: app/FileStore.vala:200
+msgid "Folder"
+msgstr "Složka"
 
 #: app/FolderChooserButton.vala:21
 msgid "Choose Folder"
@@ -594,7 +606,7 @@ msgid "Back"
 msgstr "Zpět"
 
 #: app/RestoreHeaderBar.vala:26 app/RestoreHeaderBar.vala:27
-#: data/ui/RestoreToolbarView.ui:19
+#: data/ui/RestoreToolbarView.ui:22
 msgid "Search"
 msgstr "Hledání"
 
@@ -631,7 +643,7 @@ msgstr "Prosím uveďte soubory, které se mají obnovit"
 msgid "An operation is already in progress"
 msgstr "Operace už probíhá"
 
-#: app/main.vala:380
+#: app/main.vala:365
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -660,7 +672,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:486 data/app.metainfo.xml.in:15
+#: app/main.vala:471 data/app.metainfo.xml.in:15
 msgid "Déjà Dup Backups"
 msgstr "Zálohy Déjà Dup"
 
@@ -674,11 +686,11 @@ msgstr "Chraňte se před ztrátou dat"
 
 #. Translators: Add whatever keywords you want in your language, separated by semicolons
 #. These keywords are used when searching for applications in dashes, etc.
-#: data/app.desktop.in:27
+#: data/app.desktop.in:29
 msgid "déjà;deja;dup;"
 msgstr "déjà;deja;dup;"
 
-#: data/app.desktop.in:35
+#: data/app.desktop.in:37
 msgid "Back Up"
 msgstr "Zálohovat"
 
@@ -924,7 +936,7 @@ msgstr ""
 "Neopakující se identifikátor souborového systému na jednotce – je použit pro "
 "její rozpoznání, když je připojena."
 
-#: data/app.gschema.xml.in:150 data/ui/Browser.ui:229
+#: data/app.gschema.xml.in:150 data/ui/Browser.ui:305
 msgid "Name"
 msgstr "Název"
 
@@ -1008,20 +1020,20 @@ msgstr ""
 "uživatelských dat. Pokud potřebujete zálohu celého systému nebo archivační "
 "program, jsou vhodnější jiné zálohovací aplikace."
 
-#: data/app.metainfo.xml.in:98
+#: data/app.metainfo.xml.in:107
 msgid "Back up your files automatically — set it and forget it"
 msgstr "Zálohujte soubory automaticky — nastavte a zapomeňte na to"
 
-#: data/app.metainfo.xml.in:102
+#: data/app.metainfo.xml.in:111
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr ""
 "Obnovení je hračka — procházejte soubory a vyberte ty, které chcete obnovit"
 
-#: data/app.metainfo.xml.in:106
+#: data/app.metainfo.xml.in:115
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "Zálohujte do cloudu, na síťový server nebo místní disk"
 
-#: data/app.metainfo.xml.in:110
+#: data/app.metainfo.xml.in:119
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr "Mějte kontrolu nad zálohováním tak, že vyberete, které složky zahrnout"
@@ -1037,44 +1049,52 @@ msgstr "Řízení záloh"
 msgid "Schedules backups at regular intervals"
 msgstr "Naplánové zálohy v pravidelných intervalech"
 
+#: data/ui/Browser.ui:27 data/ui/Browser.ui:298
+msgid "Files"
+msgstr "Soubory"
+
 #. Translators: this means scanning the storage location data files, not the source folders
-#: data/ui/Browser.ui:67
+#: data/ui/Browser.ui:70
 msgid "Scanning backup files…"
 msgstr "Prohledávání zálohovaných souborů…"
 
-#: data/ui/Browser.ui:84
+#: data/ui/Browser.ui:87
 msgid "Folder is Empty"
 msgstr "Složka je prázdná"
 
-#: data/ui/Browser.ui:95
+#: data/ui/Browser.ui:98
 msgid "No Results Found"
 msgstr "Žádné výsledky nenalezeny"
 
-#: data/ui/Browser.ui:96
+#: data/ui/Browser.ui:99
 msgid "Try a different search"
 msgstr "Zkuste jiné vyhledávání"
 
-#: data/ui/Browser.ui:121
+#: data/ui/Browser.ui:124
 msgid "_Retry"
 msgstr "_Opakovat"
 
-#: data/ui/Browser.ui:156
+#: data/ui/Browser.ui:159
 msgid "_Connect"
 msgstr "_Připojit"
 
-#: data/ui/Browser.ui:181
+#: data/ui/Browser.ui:184
 msgid "Encryption password needed"
 msgstr "Je vyžadováno heslo šifrování"
 
-#: data/ui/Browser.ui:192
+#: data/ui/Browser.ui:196
 msgid "_Enter Password"
 msgstr "_Vložit heslo"
 
-#: data/ui/Browser.ui:292
+#: data/ui/Browser.ui:269
+msgid "Installing packages…"
+msgstr "Nainstalovat balíčky…"
+
+#: data/ui/Browser.ui:384
 msgid "Location"
 msgstr "Umístění"
 
-#: data/ui/ConfigFolderGroup.ui:16
+#: data/ui/ConfigFolderGroup.ui:22
 msgid "Add"
 msgstr "Přidat"
 
@@ -1115,9 +1135,13 @@ msgstr "_Znovu nastavit přístup k účtu"
 msgid "Ser_ver Address"
 msgstr "Adresa ser_veru"
 
-#: data/ui/ConfigLocationRow.ui:47
+#: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
 msgstr "_Umístění"
+
+#: data/ui/HelpButton.ui:28
+msgid "Help"
+msgstr "Nápověda"
 
 #: data/ui/MainWindow.ui:27
 msgid "Overview"
@@ -1191,10 +1215,6 @@ msgstr "O _aplikaci Zálohování"
 #: data/ui/RecentBackupRow.ui:9
 msgid "Most Recent Backup"
 msgstr "Poslední záloha"
-
-#: data/ui/RestoreToolbarView.ui:31
-msgid "Actions"
-msgstr "Akce"
 
 #: data/ui/ServerAddressHelp.ui:15
 msgid "Server Addresses"
@@ -1443,13 +1463,21 @@ msgstr "Koš"
 msgid "Backup encryption password"
 msgstr "Heslo pro šifrování zálohy"
 
-#: libdeja/InstallEnvFlatpak.vala:110
+#: libdeja/InstallEnvFlatpak.vala:111
 msgid ""
-"Make sure Backups has permission to run in the background in Settings → "
-"Applications → Backups and try again."
+"Make sure Backups has permission to run in the background in your desktop "
+"session’s settings and try again."
 msgstr ""
-"Ujistěte se, že aplikace Zálohy má oprávnění běžet na pozadí v Nastavení → "
-"Aplikace → Zálohy, a zkuste to znovu."
+"Ujistěte se, že aplikace Zálohy má oprávnění běžet na pozadí v nastavení "
+"sezení vašeho uživatelského prostředí a zkuste to znovu."
+
+#. no portal support :(
+#: libdeja/InstallEnvFlatpak.vala:176
+msgid ""
+"Your desktop session does not support automatically starting Flatpak apps."
+msgstr ""
+"Sezení vašeho uživatelského prostředí nepodporuje automatické spouštění "
+"aplikací Flatpak."
 
 #: libdeja/Operation.vala:47
 msgid "Backing up…"
@@ -1693,6 +1721,9 @@ msgstr ""
 "Zálohování začne, jakmile bude k dispozici připojení neúčtované podle objemu "
 "přenesených dat."
 
+#~ msgid "Actions"
+#~ msgstr "Akce"
+
 #~ msgid "_Backup location"
 #~ msgstr "_Umístění zálohy"
 
@@ -1789,9 +1820,6 @@ msgstr ""
 #~ msgid "Could not display %s"
 #~ msgstr "Nelze zobrazit %s"
 
-#~ msgid "File"
-#~ msgstr "Soubor"
-
 #~ msgid "Categories"
 #~ msgstr "Kategorie"
 
@@ -1819,10 +1847,6 @@ msgstr ""
 
 #~ msgid "The OpenStack Swift container"
 #~ msgstr "Kontejner OpenStack Swift"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Help"
-#~ msgstr "Nápověda"
 
 #~ msgctxt "shortcut window"
 #~ msgid "Shortcuts"
