@@ -77,18 +77,24 @@ devenv-sdk:
 		org.gnome.Platform//master \
 		org.gnome.Sdk//master
 
+.PHONY: devenv-flatpak-builder
+devenv-flatpak-builder:
+	flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+	flatpak install --or-update -y flathub org.flatpak.Builder
+
 .PHONY: devenv-setup
-devenv-setup: devenv-sdk flatpak
+devenv-setup: devenv-sdk devenv-flatpak-builder flatpak
 	@echo -e '\033[0;36mAll done!\033[0m Run "make devenv" to enter the build environment'
 
 .PHONY: flatpak
 flatpak:
-	flatpak-builder --install \
-	                --user \
-	                --force-clean \
-	                --state-dir=_build/.flatpak-builder \
-	                _build/flatpak \
-	                flatpak/org.gnome.DejaDupDevel.yaml
+	flatpak run org.flatpak.Builder \
+		--install \
+		--user \
+		--force-clean \
+		--state-dir=_build/.flatpak-builder \
+		_build/flatpak \
+		flatpak/org.gnome.DejaDupDevel.yaml
 
 .PHONY: flatpak-update
 flatpak-update:
