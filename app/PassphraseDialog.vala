@@ -7,7 +7,7 @@
 using GLib;
 
 [GtkTemplate (ui = "/org/gnome/DejaDup/PassphraseDialog.ui")]
-class PassphraseDialog : Adw.MessageDialog
+class PassphraseDialog : Adw.AlertDialog
 {
   public signal void got_passphrase(string passphrase);
 
@@ -21,9 +21,9 @@ class PassphraseDialog : Adw.MessageDialog
     debug("Finalizing PassphraseDialog\n");
   }
 
-  public async string? prompt_user()
+  public async string? prompt_user(Gtk.Widget parent)
   {
-    var response = yield choose(null);
+    var response = yield choose(parent, null);
     if (response != "continue" || entry.text == "")
       return null;
 

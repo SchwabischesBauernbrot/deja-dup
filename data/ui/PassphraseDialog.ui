@@ -5,8 +5,10 @@ SPDX-FileCopyrightText: Michael Terry
 -->
 
 <interface>
-  <template class="PassphraseDialog" parent="AdwMessageDialog">
-    <property name="default-width">400</property>
+  <template class="PassphraseDialog" parent="AdwAlertDialog">
+    <!-- false is supposed to be the default,
+         but unless we explicitly set it, the dialog resizes on us -->
+    <property name="follows-content-size">false</property>
     <property name="default-response">continue</property>
     <property name="extra-child">
       <object class="AdwPreferencesGroup">

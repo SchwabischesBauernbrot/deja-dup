@@ -9,12 +9,12 @@ using GLib;
 
 namespace DejaDup {
 
-public async void run_error_dialog(Gtk.Window? parent, string header, string message)
+public async void run_error_dialog(Gtk.Widget parent, string header, string message)
 {
-  var dlg = new Adw.MessageDialog(parent, header, message);
+  var dlg = new Adw.AlertDialog(header, message);
   dlg.add_response("accept", _("_OK"));
   dlg.default_response = "accept";
-  yield dlg.choose(null);
+  yield dlg.choose(parent, null);
 }
 
 // Convenience call that sets each side margin to the same value.

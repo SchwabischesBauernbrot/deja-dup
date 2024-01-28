@@ -187,9 +187,7 @@ class Browser : Gtk.Grid
   async void grap_passphrase_async()
   {
     var dialog = new PassphraseDialog();
-    dialog.transient_for = app_window;
-
-    var passphrase = yield dialog.prompt_user();
+    var passphrase = yield dialog.prompt_user(app_window);
 
     if (operation != null && passphrase != null) {
       operation.set_passphrase(passphrase);
