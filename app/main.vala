@@ -335,7 +335,7 @@ public class DejaDupApp : Adw.Application
 
   void about()
   {
-    var dialog = new Adw.AboutWindow();
+    var dialog = new Adw.AboutDialog();
     dialog.application_icon = Config.ICON_NAME;
     dialog.application_name = Environment.get_application_name();
     dialog.artists = {
@@ -363,11 +363,10 @@ public class DejaDupApp : Adw.Application
         <li>Updated UI to use the new flat header style</li>
       </ul>
     """;
-    dialog.transient_for = get_app_window();
     dialog.translator_credits = _("translator-credits");
     dialog.version = Config.VERSION;
     dialog.website = "https://apps.gnome.org/DejaDup/";
-    dialog.present();
+    dialog.present(get_app_window());
   }
 
   public void backup()
