@@ -42,7 +42,7 @@ deja_dup = executable(
   'OverviewPage.vala',
   'OverviewToolbarView.vala',
   'PassphraseDialog.vala',
-  'PreferencesWindow.vala',
+  'PreferencesDialog.vala',
   'PrimaryMenuButton.vala',
   'RecentBackupRow.vala',
   'RestoreFileTester.vala',

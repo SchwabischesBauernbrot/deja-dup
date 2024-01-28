@@ -4,9 +4,11 @@ SPDX-FileCopyrightText: Michael Terry
 -->
 
 # 46.0
+- Use new Adwaita dialogs
 
 ##### Packaging
-- Require duplicity 2.0.0
+- Require libadwaita 1.5+
+- Require duplicity 2.0.0+
 - Duplicity cloud support will now be provided by Rclone (like we do when
   using Restic)
   - Meson options `pydrive_pkgs` and `requests_oauthlib_pkgs` are both

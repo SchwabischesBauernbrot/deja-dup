@@ -6,8 +6,8 @@
 
 using GLib;
 
-[GtkTemplate (ui = "/org/gnome/DejaDup/PreferencesWindow.ui")]
-public class PreferencesWindow : Adw.PreferencesWindow
+[GtkTemplate (ui = "/org/gnome/DejaDup/PreferencesDialog.ui")]
+public class PreferencesDialog : Adw.PreferencesDialog
 {
   [GtkChild]
   unowned Adw.PreferencesPage labs_page;
@@ -39,15 +39,15 @@ public class PreferencesWindow : Adw.PreferencesWindow
     );
 #endif
 
-    // AdwPreferencesWindow will still show a button for hidden pages,
+    // AdwPreferencesDialog will still show a button for hidden pages,
     // so we remove the labs page entirely if it is hidden
     if (!labs_page.visible) {
       remove(labs_page);
     }
   }
 
-  ~PreferencesWindow()
+  ~PreferencesDialog()
   {
-    debug("Finalizing PreferencesWindow\n");
+    debug("Finalizing PreferencesDialog\n");
   }
 }

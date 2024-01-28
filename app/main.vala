@@ -312,11 +312,9 @@ public class DejaDupApp : Adw.Application
     if (preferences_window.get() != null)
       return;
 
-    var window = new PreferencesWindow();
-    window.set_transient_for(get_app_window());
-    window.application = this;
-    window.present();
-    preferences_window.set(window);
+    var dlg = new PreferencesDialog();
+    dlg.present(get_app_window());
+    preferences_window.set(dlg);
   }
 
   void help()

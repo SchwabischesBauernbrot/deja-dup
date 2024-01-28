@@ -20,7 +20,7 @@ SPDX-FileCopyrightText: Michael Terry
     <file preprocess="xml-stripblanks">OverviewPage.ui</file>
     <file preprocess="xml-stripblanks">OverviewToolbarView.ui</file>
     <file preprocess="xml-stripblanks">PassphraseDialog.ui</file>
-    <file preprocess="xml-stripblanks">PreferencesWindow.ui</file>
+    <file preprocess="xml-stripblanks">PreferencesDialog.ui</file>
     <file preprocess="xml-stripblanks">PrimaryMenuButton.ui</file>
     <file preprocess="xml-stripblanks">RecentBackupRow.ui</file>
     <file preprocess="xml-stripblanks">RestoreToolbarView.ui</file>

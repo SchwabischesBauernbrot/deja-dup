@@ -30,7 +30,7 @@ app/Notifications.vala
 app/OverviewPage.vala
 app/OverviewToolbarView.vala
 app/PassphraseDialog.vala
-app/PreferencesWindow.vala
+app/PreferencesDialog.vala
 app/PrimaryMenuButton.vala
 app/RecentBackupRow.vala
 app/RestoreFileTester.vala
@@ -61,7 +61,7 @@ data/ui/MainWindow.ui
 data/ui/OverviewPage.ui
 data/ui/OverviewToolbarView.ui
 data/ui/PassphraseDialog.ui
-data/ui/PreferencesWindow.ui
+data/ui/PreferencesDialog.ui
 data/ui/PrimaryMenuButton.ui
 data/ui/RecentBackupRow.ui
 data/ui/RestoreToolbarView.ui
