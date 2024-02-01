@@ -15,7 +15,7 @@ class FolderChooserButton : Gtk.Button
   public signal void file_selected();
 
   construct {
-    icon_name = "document-open";
+    icon_name = "document-open-symbolic";
     receives_default = true;
     use_underline = true;
     update_property(Gtk.AccessibleProperty.LABEL, _("Choose Folder"));
