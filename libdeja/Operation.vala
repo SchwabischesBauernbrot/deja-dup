@@ -277,10 +277,10 @@ public abstract class Operation : Object
   async string? lookup_keyring()
   {
     try {
-      return Secret.password_lookup_sync(DejaDup.get_passphrase_schema(),
-                                         null,
-                                         "owner", Config.PACKAGE,
-                                         "type", "passphrase");
+      return yield Secret.password_lookup(DejaDup.get_passphrase_schema(),
+                                          null,
+                                          "owner", Config.PACKAGE,
+                                          "type", "passphrase");
     }
     catch (Error e) {
       warning("%s\n", e.message);

@@ -34,8 +34,8 @@ public abstract class DejaDup.BackendOAuth : Backend
   {
     var schema = get_secret_schema();
     try {
-      return Secret.password_lookup_sync(schema, null,
-                                         "client_id", client_id);
+      return yield Secret.password_lookup(schema, null,
+                                          "client_id", client_id);
     } catch (Error e) {
       // Ignore, just act like we didn't find it
       return null;
@@ -46,8 +46,8 @@ public abstract class DejaDup.BackendOAuth : Backend
   {
     var schema = get_secret_schema();
     try {
-      Secret.password_clear_sync(schema, null,
-                                 "client_id", client_id);
+      yield Secret.password_clear(schema, null,
+                                  "client_id", client_id);
       // any observers need to reset as if we have a new backend (because the
       // user may well authenticate with a whole different account next time)
       BackendWatcher.get_instance().changed();
@@ -163,13 +163,13 @@ public abstract class DejaDup.BackendOAuth : Backend
   {
     var schema = get_secret_schema();
     try {
-      Secret.password_store_sync(schema,
-                                 Secret.COLLECTION_DEFAULT,
-                                 // Translators: %s is a brand name like Google or Microsoft
-                                 _("%s credentials for Déjà Dup").printf(brand_name),
-                                 refresh_token,
-                                 null,
-                                 "client_id", client_id);
+      yield Secret.password_store(schema,
+                                  Secret.COLLECTION_DEFAULT,
+                                  // Translators: %s is a brand name like Google or Microsoft
+                                  _("%s credentials for Déjà Dup").printf(brand_name),
+                                  refresh_token,
+                                  null,
+                                  "client_id", client_id);
     } catch (Error e) {
       warning("%s\n", e.message);
     }
