@@ -577,7 +577,7 @@ public class AssistantRestore : AssistantOperation
 
   protected override uint inhibit(Gtk.Application app)
   {
-    return app.inhibit(this,
+    return app.inhibit(this.root as Gtk.Window,
                        Gtk.ApplicationInhibitFlags.LOGOUT |
                        Gtk.ApplicationInhibitFlags.SUSPEND,
                        _("Restore in progress"));

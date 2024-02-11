@@ -135,21 +135,31 @@ public class DejaDupApp : Adw.Application
     return 0;
   }
 
+  void ensure_app_window()
+  {
+    if (get_app_window() == null) {
+      main_window.set(new MainWindow());
+      get_app_window().application = this;
+    }
+  }
+
   public override void activate()
   {
     base.activate();
 
+    // No matter what, we want to ensure a main window.
+    ensure_app_window();
+    get_app_window().visible = true;
+
+    // Now present either the operation dialog or the window
     if (get_operation() != null) {
-      get_operation().present();
-    }
-    else if (get_app_window() != null)
+      var was_parented = get_operation().parent != null;
+      get_operation().present(get_app_window());
+      if (!was_parented) {
+        get_operation().unref(); // was ref'd in assign_op()
+      }
+    } else
       get_app_window().present();
-    else {
-      // We're the first instance.  Yay!
-      main_window.set(new MainWindow());
-      get_app_window().application = this;
-      get_app_window().present();
-    }
   }
 
   public override void open(GLib.File[] files, string hint)
@@ -264,7 +274,16 @@ public class DejaDupApp : Adw.Application
     preferences_action.set_enabled(get_operation() == null && custom_backend == null);
   }
 
-  void operation_closed()
+  void operation_closing(AssistantOperation op)
+  {
+    // If we never parented the operation dialog (e.g. auto backup that
+    // succeeded and never needed to be opened/visible), we want to clean
+    // up the ref() we added in assign_op so that the dialog can die.
+    if (op.parent == null)
+      op.unref();
+  }
+
+  void operation_destroyed()
   {
     check_preferences_enabled();
     quit_action.set_enabled(true);
@@ -277,26 +296,18 @@ public class DejaDupApp : Adw.Application
       return;
     }
 
+    op.ref(); // unref'd by activate() when attached to a window
     operation.set(op);
-    ((Gtk.Widget)op).destroy.connect(operation_closed);
+    ((Gtk.Widget)op).destroy.connect(operation_destroyed);
+    op.closing.connect(operation_closing);
     check_preferences_enabled();
     quit_action.set_enabled(false);
     operation_started();
 
-    if (get_app_window() != null) {
-      op.transient_for = get_app_window();
-      op.modal = true;
-      op.destroy_with_parent = true;
-      get_app_window().present();
-    }
-
-    // We show operation window if the main window is open, because that would
-    // just cause confusion to have a hidden operation window. This does steal
-    // focus by surfacing a new window though...
-    if (automatic && get_app_window() == null) {
+    if (automatic) {
       Notifications.automatic_backup_started();
     } else {
-      op.present();
+      activate();
     }
   }
 
@@ -411,8 +422,7 @@ public class DejaDupApp : Adw.Application
   public void start_custom_restore()
   {
     var assist = new AssistantLocation();
-    assist.transient_for = get_app_window();
-    assist.present();
+    assist.present(get_app_window());
   }
 
   public void search_custom_restore(DejaDup.Backend backend)

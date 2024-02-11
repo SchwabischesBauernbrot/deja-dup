@@ -146,6 +146,6 @@ public class AssistantBackup : AssistantOperation
     if (!automatic)
       flags |= Gtk.ApplicationInhibitFlags.LOGOUT;
 
-    return app.inhibit(this, flags, _("Backup in progress"));
+    return app.inhibit(this.root as Gtk.Window, flags, _("Backup in progress"));
   }
 }

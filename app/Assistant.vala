@@ -14,11 +14,10 @@ using GLib;
  * continuing to work when hidden is important for us, this is a
  * reimplementation of just the bits we use.
  */
-public class Assistant : Adw.Window
+public class Assistant : Adw.Dialog
 {
   public signal void response(int response);
   public signal void canceled();
-  public signal void closed();
   public signal void resumed();
   public signal void prepare(Gtk.Widget page);
   public signal void forward();
@@ -69,12 +68,12 @@ public class Assistant : Adw.Window
   {
     add_css_class("dialog");
 
-    default_width = 450;
-    deletable = false;
+    content_width = 450;
+    can_close = false;
     infos = new List<PageInfo>();
 
     var dialog_box = new Gtk.Box(Gtk.Orientation.VERTICAL, 0);
-    set_content(dialog_box);
+    set_child(dialog_box);
 
     header_bar = new Adw.HeaderBar();
     header_bar.show_start_title_buttons = false;
@@ -87,8 +86,6 @@ public class Assistant : Adw.Window
     dialog_box.append(page_box);
 
     response.connect(handle_response);
-
-    application = DejaDupApp.get_instance();
   }
 
   ~Assistant()
@@ -111,7 +108,7 @@ public class Assistant : Adw.Window
     case FORWARD: go_forward(); break;
     default:
     case CANCEL: canceled(); break;
-    case CLOSE: closed(); break;
+    case CLOSE: force_close(); break;
     case RESUME: resumed(); break;
     case CUSTOM_RESPONSE: break;
     }
@@ -235,6 +232,7 @@ public class Assistant : Adw.Window
         ((Gtk.Label)w).select_region(-1, -1);
     }
   }
+
   void button_clicked(Gtk.Button button)
   {
     response(button.get_data("response-id"));

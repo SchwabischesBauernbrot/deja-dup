@@ -78,6 +78,8 @@ public abstract class AssistantOperation : Assistant
 
   construct
   {
+    Application.get_default().hold();
+
     // This is a bit of a hack -- ideally we wouldn't rely on idle loop for this
     // sort of setup, but subclasses aren't ready to be called when we are
     // constructing ourselves. I need to properly refactor these classes.
@@ -99,8 +101,12 @@ public abstract class AssistantOperation : Assistant
     canceled.connect(do_cancel);
     closed.connect(do_delete);
     resumed.connect(do_delete);
-    close_request.connect(() => {do_delete(); return true;});
+    close_attempt.connect(do_delete);
     prepare.connect(do_prepare);
+  }
+
+  ~AssistantOperation() {
+    Application.get_default().release();
   }
 
   /*
@@ -665,7 +671,7 @@ public abstract class AssistantOperation : Assistant
   // Make Deja Dup invisible, used when we are shutting down or some such.
   public void hide_everything()
   {
-    hide();
+    force_close();
     Notifications.close_all();
   }
 
@@ -713,7 +719,7 @@ public abstract class AssistantOperation : Assistant
     }
 
     closing();
-    destroy();
+    force_close();
   }
 
   protected void get_passphrase()

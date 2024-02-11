@@ -83,7 +83,7 @@ public class MountOperationAssistant : MountOperation
   {
     // Rather than implement this code right now (not sure if/when it's ever
     // called to mount something), we just outsource to normal GtkMountOp.
-    var t = new Gtk.MountOperation(assist);
+    var t = new Gtk.MountOperation(assist.root as Gtk.Window);
     t.reply.connect((t, r) => {
       choice = t.choice;
       send_reply(r);

@@ -94,7 +94,7 @@ public abstract class Operation : Object
       if (detail == "")
         detail = null;
       raise_error(_("Custom tool setup failed."), detail);
-      done(false, false, null);
+      send_done(false, false);
       return;
     }
 
@@ -113,7 +113,7 @@ public abstract class Operation : Object
     string support_explanation;
     if (!DejaDup.get_tool().supports_backend(backend.kind, out support_explanation)) {
       raise_error(support_explanation, null);
-      done(false, false, null);
+      send_done(false, false);
       return;
     }
 
@@ -122,7 +122,7 @@ public abstract class Operation : Object
     }
     catch (Error e) {
       raise_error(e.message, null);
-      done(false, false, null);
+      send_done(false, false);
       return;
     }
 

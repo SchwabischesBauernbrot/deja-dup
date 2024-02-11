@@ -13,8 +13,6 @@ public class AssistantLocation : Assistant
   construct
   {
     default_title = _("Restore From Where?");
-    modal = true;
-    destroy_with_parent = true;
 
     var clamp = new Adw.Clamp();
     DejaDup.set_margins(clamp, 12);
@@ -31,7 +29,7 @@ public class AssistantLocation : Assistant
   {
     var backend = location_group.get_backend();
 
-    destroy();
+    force_close();
 
     if (resp == FORWARD) {
       DejaDupApp.get_instance().search_custom_restore(backend);
