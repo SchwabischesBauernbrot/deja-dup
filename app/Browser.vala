@@ -428,7 +428,7 @@ class Browser : Gtk.Grid
     if (!app_window.is_active || !app_window.visible)
       return false;
 
-    if (app_window.get_modals() != null)
+    if (app_window.visible_dialog != null)
       return false;
 
     return true;

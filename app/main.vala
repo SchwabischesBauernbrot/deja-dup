@@ -457,15 +457,15 @@ public class DejaDupApp : Adw.Application
     // dialogs. These should be closed if we're about to do something new like
     // a backup or restore operation.
     if (get_operation() != null && !get_operation().has_active_op()) {
-      get_operation().closed();
+      get_operation().stop();
       operation.set(null);
     }
 
     if (get_operation() != null || get_app_window() == null)
       return; // not safe or needed to continue closing modals
 
-    foreach (var window in get_app_window().get_modals()) {
-      window.destroy();
+    while (get_app_window().visible_dialog != null) {
+      get_app_window().visible_dialog.force_close();
     }
   }
 }
