@@ -36,6 +36,7 @@ app/RecentBackupRow.vala
 app/RestoreFileTester.vala
 app/RestoreHeaderBar.vala
 app/RestoreToolbarView.vala
+app/SavePasswordRow.vala
 app/ServerAddressHelp.vala
 app/SwitchRow.vala
 app/TimeCombo.vala

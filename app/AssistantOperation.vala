@@ -373,8 +373,7 @@ public abstract class AssistantOperation : Assistant
     group.add(confirm_entry);
     first_password_widgets.append(confirm_entry);
 
-    encrypt_remember = new SwitchRow();
-    encrypt_remember.title = _("_Remember password");
+    encrypt_remember = new SavePasswordRow();
     encrypt_enabled.bind_property("active", encrypt_remember, "sensitive", BindingFlags.SYNC_CREATE);
     group.add(encrypt_remember);
 
@@ -587,7 +586,16 @@ public abstract class AssistantOperation : Assistant
 
   protected void show_oauth_consent_page(string? message, string? url)
   {
-    consent_label.label = message;
+    show_oauth_consent_page_async.begin(message, url);
+  }
+
+  async void show_oauth_consent_page_async(string? message, string? url)
+  {
+    if (yield DejaDup.is_secret_service_available()) {
+      consent_label.label = message;
+    } else {
+      consent_label.label = message + DejaDup.get_oauth_libsecret_error();
+    }
     consent_url = url;
     if (url == null) {
       go_forward();

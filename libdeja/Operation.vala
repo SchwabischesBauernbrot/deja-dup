@@ -274,20 +274,6 @@ public abstract class Operation : Object
     yield subop.start();
   }
 
-  async string? lookup_keyring()
-  {
-    try {
-      return yield Secret.password_lookup(DejaDup.get_passphrase_schema(),
-                                          null,
-                                          "owner", Config.PACKAGE,
-                                          "type", "passphrase");
-    }
-    catch (Error e) {
-      warning("%s\n", e.message);
-      return null;
-    }
-  }
-
   void find_passphrase_sync()
   {
     // First, looks locally in keyring
@@ -301,8 +287,8 @@ public abstract class Operation : Object
 
       // First, try user's keyring
       var loop = new MainLoop(null);
-      lookup_keyring.begin((obj, res) => {
-        str = lookup_keyring.end(res);
+      DejaDup.lookup_passphrase.begin((obj, res) => {
+        str = DejaDup.lookup_passphrase.end(res);
         loop.quit();
       });
       loop.run();
