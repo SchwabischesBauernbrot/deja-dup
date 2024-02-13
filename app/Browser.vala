@@ -223,11 +223,16 @@ class Browser : Gtk.Grid
     operation.raise_error.disconnect(handle_operation_error);
   }
 
-  void switch_overlay_to_oauth_needed(string msg, string url) {
-    switch_overlay_to("auth");
+  async void switch_overlay_to_oauth_needed(string msg, string url)
+  {
+    if (yield DejaDup.is_secret_service_available()) {
+      auth_label.label = msg;
+    } else {
+      auth_label.label = msg + DejaDup.get_oauth_libsecret_error();
+    }
 
-    auth_label.label = msg;
     auth_url = url;
+    switch_overlay_to("auth");
   }
 
   void switch_overlay_to_passphrase() {
@@ -346,7 +351,7 @@ class Browser : Gtk.Grid
       if (url == null) {
         switch_overlay_to_spinner();
       } else {
-        switch_overlay_to_oauth_needed(msg, url);
+        switch_overlay_to_oauth_needed.begin(msg, url);
       }
     });
 

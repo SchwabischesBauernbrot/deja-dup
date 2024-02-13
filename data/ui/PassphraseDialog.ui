@@ -21,9 +21,7 @@ SPDX-FileCopyrightText: Michael Terry
           </object>
         </child>
         <child>
-          <object class="SwitchRow" id="remember">
-            <property name="title" translatable="yes">_Remember password</property>
-          </object>
+          <object class="SavePasswordRow" id="remember"/>
         </child>
       </object>
     </property>

@@ -39,8 +39,10 @@ SPDX-FileCopyrightText: Michael Terry
                         <property name="name">pause</property>
                         <property name="child">
                           <object class="GtkLabel" id="pause_label">
-                            <property name="wrap">1</property>
-                            <property name="max_width_chars">50</property>
+                            <property name="margin-end">16</property>
+                            <property name="margin-start">16</property>
+                            <property name="max-width-chars">50</property>
+                            <property name="wrap">true</property>
                           </object>
                         </property>
                       </object>
@@ -111,8 +113,10 @@ SPDX-FileCopyrightText: Michael Terry
                             <property name="row_spacing">12</property>
                             <child>
                               <object class="GtkLabel" id="error_label">
-                                <property name="wrap">1</property>
-                                <property name="max_width_chars">50</property>
+                                <property name="margin-end">16</property>
+                                <property name="margin-start">16</property>
+                                <property name="max-width-chars">50</property>
+                                <property name="wrap">true</property>
                                 <layout>
                                   <property name="column">0</property>
                                   <property name="row">0</property>
@@ -146,8 +150,10 @@ SPDX-FileCopyrightText: Michael Terry
                             <property name="row_spacing">12</property>
                             <child>
                               <object class="GtkLabel" id="auth_label">
-                                <property name="wrap">1</property>
-                                <property name="max_width_chars">50</property>
+                                <property name="margin-end">16</property>
+                                <property name="margin-start">16</property>
+                                <property name="max-width-chars">50</property>
+                                <property name="wrap">true</property>
                                 <layout>
                                   <property name="column">0</property>
                                   <property name="row">0</property>
@@ -182,8 +188,10 @@ SPDX-FileCopyrightText: Michael Terry
                             <child>
                               <object class="GtkLabel">
                                 <property name="label" translatable="yes">Encryption password needed</property>
-                                <property name="wrap">1</property>
-                                <property name="max_width_chars">50</property>
+                                <property name="margin-end">16</property>
+                                <property name="margin-start">16</property>
+                                <property name="max-width-chars">50</property>
+                                <property name="wrap">true</property>
                                 <layout>
                                   <property name="column">0</property>
                                   <property name="row">0</property>

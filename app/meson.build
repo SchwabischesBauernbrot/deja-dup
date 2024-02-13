@@ -48,6 +48,7 @@ deja_dup = executable(
   'RestoreFileTester.vala',
   'RestoreHeaderBar.vala',
   'RestoreToolbarView.vala',
+  'SavePasswordRow.vala',
   'ServerAddressHelp.vala',
   'SwitchRow.vala',
   'TimeCombo.vala',

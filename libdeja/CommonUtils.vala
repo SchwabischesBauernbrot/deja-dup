@@ -625,7 +625,22 @@ public async void store_passphrase(string passphrase, bool remember)
     }
   }
   catch (Error e) {
-    warning("%s\n", e.message);
+    warning("Could not save password: %s", e.message);
+  }
+}
+
+public async string? lookup_passphrase(out bool success = null)
+{
+  success = true;
+  try {
+    return yield Secret.password_lookup(DejaDup.get_passphrase_schema(),
+                                        null,
+                                        "owner", Config.PACKAGE,
+                                        "type", "passphrase");
+  } catch (Error e) {
+    warning("Could not retrieve saved password: %s", e.message);
+    success = false;
+    return null;
   }
 }
 
@@ -768,6 +783,13 @@ public VolumeMonitor get_volume_monitor()
   if (_monitor == null)
     _monitor = VolumeMonitor.get();
   return _monitor;
+}
+
+public async bool is_secret_service_available()
+{
+  bool success;
+  yield lookup_passphrase(out success);
+  return success;
 }
 
 // Block (but nicely) for a few seconds

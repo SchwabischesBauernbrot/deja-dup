@@ -21,8 +21,6 @@ public abstract class DejaDup.Backend : Object
 
   public signal void pause_op(string? header, string? msg);
 
-  // This signal might be too specific to the one backend that uses it (Google).
-  // Subject to change as we experiment with more oauth backends.
   public signal void show_oauth_consent_page(string? message, string? url);
 
   public MountOperation mount_op {get; set;}
