@@ -607,21 +607,21 @@ public async void store_passphrase(string passphrase, bool remember)
   try {
     if (remember) {
       // Save passphrase long term
-      yield Secret.password_store(get_passphrase_schema(),
-                                  Secret.COLLECTION_DEFAULT,
-                                  _("Backup encryption password"),
-                                  passphrase,
-                                  null,
-                                  "owner", Config.PACKAGE,
-                                  "type", "passphrase");
+      Secret.password_store_sync(get_passphrase_schema(),
+                                 Secret.COLLECTION_DEFAULT,
+                                 _("Backup encryption password"),
+                                 passphrase,
+                                 null,
+                                 "owner", Config.PACKAGE,
+                                 "type", "passphrase");
     }
     else {
       // If we weren't asked to save a password, clear it out. This
       // prevents any attempt to accidentally use an old password.
-      yield Secret.password_clear(get_passphrase_schema(),
-                                  null,
-                                  "owner", Config.PACKAGE,
-                                  "type", "passphrase");
+      Secret.password_clear_sync(get_passphrase_schema(),
+                                 null,
+                                 "owner", Config.PACKAGE,
+                                 "type", "passphrase");
     }
   }
   catch (Error e) {
@@ -633,10 +633,10 @@ public async string? lookup_passphrase(out bool success = null)
 {
   success = true;
   try {
-    return yield Secret.password_lookup(DejaDup.get_passphrase_schema(),
-                                        null,
-                                        "owner", Config.PACKAGE,
-                                        "type", "passphrase");
+    return Secret.password_lookup_sync(DejaDup.get_passphrase_schema(),
+                                       null,
+                                       "owner", Config.PACKAGE,
+                                       "type", "passphrase");
   } catch (Error e) {
     warning("Could not retrieve saved password: %s", e.message);
     success = false;
