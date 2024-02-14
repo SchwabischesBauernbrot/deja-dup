@@ -6,50 +6,50 @@
 # Copyright (C) 2015-2023 deja-dup's COPYRIGHT HOLDER
 # This file is distributed under the same license as the deja-dup package.
 #
-# Sabri Ünal <libreajans@gmail.com>, 2022, 2023.
-# Emin Tufan Çetin <etcetin@gmail.com>, 2020-2023.
+# Sabri Ünal <libreajans@gmail.com>, 2022-2024.
+# Emin Tufan Çetin <etcetin@gmail.com>, 2020-2024.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/issues\n"
-"POT-Creation-Date: 2023-11-28 05:04+0000\n"
-"PO-Revision-Date: 2023-11-28 18:50+0300\n"
-"Last-Translator: Sabri Ünal <libreajans@gmail.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
+"POT-Creation-Date: 2024-02-13 03:11+0000\n"
+"PO-Revision-Date: 2024-02-14 08:00+0300\n"
+"Last-Translator: Emin Tufan Çetin <etcetin@gmail.com>\n"
 "Language-Team: Türkçe <takim@gnome.org.tr>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.4.1\n"
+"X-Generator: Poedit 3.4.2\n"
 
-#: app/Assistant.vala:285
+#: app/Assistant.vala:283
 msgid "Co_ntinue"
 msgstr "S_ürdür"
 
-#: app/Assistant.vala:291
+#: app/Assistant.vala:289
 msgctxt "verb"
 msgid "_Test"
 msgstr "_Sına"
 
-#: app/Assistant.vala:326
+#: app/Assistant.vala:324
 msgid "_Resume Later"
 msgstr "_Daha Sonra Sürdür"
 
-#: app/Assistant.vala:332
+#: app/Assistant.vala:330
 msgid "_Back"
 msgstr "_Geri"
 
-#: app/Assistant.vala:334
+#: app/Assistant.vala:332
 msgid "_Close"
 msgstr "_Kapat"
 
-#: app/Assistant.vala:340 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:338 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "İ_ptal"
 
-#: app/Assistant.vala:350
+#: app/Assistant.vala:348
 msgid "_Forward"
 msgstr "_İleri"
 
@@ -107,7 +107,7 @@ msgstr "Yedekleniyor…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:844
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:858
 msgid "Backups needs your input to continue"
 msgstr "Yedekler, sürmek için girdinize gereksiniyor"
 
@@ -119,28 +119,28 @@ msgstr "Yedekleme sürüyor"
 msgid "Restore From Where?"
 msgstr "Nereden Geri Yükleme Yapılacak?"
 
-#: app/AssistantLocation.vala:25
+#: app/AssistantLocation.vala:23
 msgid "_Search"
 msgstr "_Ara"
 
-#: app/AssistantOperation.vala:160
+#: app/AssistantOperation.vala:166
 msgid "Scanning:"
 msgstr "Taranıyor:"
 
-#: app/AssistantOperation.vala:161
+#: app/AssistantOperation.vala:167
 msgid "Scanning…"
 msgstr "Taranıyor…"
 
-#: app/AssistantOperation.vala:265
+#: app/AssistantOperation.vala:271
 msgid "_Details"
 msgstr "_Ayrıntılar"
 
-#: app/AssistantOperation.vala:312 app/Browser.vala:274
+#: app/AssistantOperation.vala:318 app/Browser.vala:277
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "Sürdürmek için şu paketler kurulmalıdır:"
 
 #. always default to encrypted
-#: app/AssistantOperation.vala:346
+#: app/AssistantOperation.vala:352
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
@@ -148,25 +148,20 @@ msgstr ""
 "Dosyalarınızı geri yüklemek için parola gereklidir. Bunu bir yere yazmak "
 "isteyebilirsiniz."
 
-#: app/AssistantOperation.vala:347
+#: app/AssistantOperation.vala:353
 msgid "_Password-protect your backup"
 msgstr "_Yedeğinizi parolayla koruyun"
 
-#: app/AssistantOperation.vala:354 app/AssistantOperation.vala:398
-#: data/ui/PassphraseDialog.ui:16
+#: app/AssistantOperation.vala:360 app/AssistantOperation.vala:403
+#: data/ui/PassphraseDialog.ui:18
 msgid "E_ncryption password"
 msgstr "_Şifreleme parolası"
 
-#: app/AssistantOperation.vala:363
+#: app/AssistantOperation.vala:369
 msgid "Confir_m password"
 msgstr "Parolayı _doğrula"
 
-#: app/AssistantOperation.vala:371 app/MountOperationAssistant.vala:25
-#: data/ui/PassphraseDialog.ui:23
-msgid "_Remember password"
-msgstr "_Parolayı anımsa"
-
-#: app/AssistantOperation.vala:386
+#: app/AssistantOperation.vala:391
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
@@ -176,52 +171,52 @@ msgstr ""
 "lütfen şifreleme parolanızı yeniden girin ve kısa bir geri yükleme sınaması "
 "yapın."
 
-#: app/AssistantOperation.vala:405
+#: app/AssistantOperation.vala:410
 msgid "Test every two _months"
 msgstr "Her iki _ayda bir sına"
 
-#: app/AssistantOperation.vala:432
+#: app/AssistantOperation.vala:437
 msgid "_Grant Access"
 msgstr "_Erişime İzin Ver"
 
-#: app/AssistantOperation.vala:495
+#: app/AssistantOperation.vala:500
 msgid "Install Packages"
 msgstr "Paketleri Kur"
 
-#: app/AssistantOperation.vala:510
+#: app/AssistantOperation.vala:515
 msgid "Summary"
 msgstr "Özet"
 
-#: app/AssistantOperation.vala:532
+#: app/AssistantOperation.vala:537
 msgid "Restore Test"
 msgstr "Geri Yükleme Sınaması"
 
-#: app/AssistantOperation.vala:540
+#: app/AssistantOperation.vala:545
 msgid "Grant Access"
 msgstr "Erişime İzin Ver"
 
-#: app/AssistantOperation.vala:761
+#: app/AssistantOperation.vala:775
 msgid "Set Encryption Password"
 msgstr "Şifreleme Parolası Belirle"
 
-#: app/AssistantOperation.vala:763
+#: app/AssistantOperation.vala:777
 msgid "Require Password?"
 msgstr "Parola istesin mi?"
 
-#: app/AssistantOperation.vala:765
+#: app/AssistantOperation.vala:779
 msgid "Encryption Password Needed"
 msgstr "Şifreleme Parolası Gerekli"
 
-#: app/AssistantOperation.vala:812
+#: app/AssistantOperation.vala:826
 msgid "Backups needs your encryption password to continue"
 msgstr "Yedekler, sürmek için şifreleme parolanıza gereksiniyor"
 
-#: app/AssistantOperation.vala:886 data/ui/Browser.ui:232
+#: app/AssistantOperation.vala:900 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Kur"
 
-#: app/AssistantOperation.vala:891 app/Browser.vala:276
+#: app/AssistantOperation.vala:905 app/Browser.vala:279
 msgid "Backups needs to install packages to continue"
 msgstr "Yedekler, sürmek için paket kurulumuna gereksiniyor"
 
@@ -326,11 +321,11 @@ msgstr "Geri yükleme sürüyor"
 msgid "Cannot back up automatically"
 msgstr "Kendiliğinden yedeklenemez"
 
-#: app/Browser.vala:220
+#: app/Browser.vala:218
 msgid "Authentication needed"
 msgstr "Kimlik doğrulama gerekli"
 
-#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1067
+#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:996
 msgid "No backup files found"
 msgstr "Yedekleme dosyası bulunamadı"
 
@@ -470,6 +465,10 @@ msgstr "_Kullanıcı Adı"
 msgid "_Password"
 msgstr "_Parola"
 
+#: app/MountOperationAssistant.vala:25 app/SavePasswordRow.vala:14
+msgid "_Remember password"
+msgstr "_Parolayı anımsa"
+
 #: app/MountOperationAssistant.vala:62
 msgid "Location not available"
 msgstr "Konum uygun değil"
@@ -540,28 +539,28 @@ msgstr "Yeniden Gösterme"
 msgid "Open Backups"
 msgstr "Yedekleri Aç"
 
-#: app/PreferencesWindow.vala:28
+#: app/PreferencesDialog.vala:28
 msgid ""
 "Restic is a another backup tool that can be used under the hood instead of "
 "Duplicity."
 msgstr ""
 "Restic, Duplicity’nin yerine kullanılabilecek başka bir yedekleme aracıdır."
 
-#: app/PreferencesWindow.vala:29
+#: app/PreferencesDialog.vala:29
 msgid ""
 "It is hoped that Restic will enable new features more easily in the future."
 msgstr "Gelecekte Restic’in yeni özellikleri daha kolaylaşacağı umulmaktadır."
 
-#: app/PreferencesWindow.vala:31
+#: app/PreferencesDialog.vala:31
 msgid "This is an experimental feature and may be removed at any time."
 msgstr "Bu deneysel özelliktir ve her an kaldırılabilir."
 
-#: app/PreferencesWindow.vala:32
+#: app/PreferencesDialog.vala:32
 msgid "Use caution, but any testing you can manage is appreciated."
 msgstr "Dikkatli kullanın ancak yapacağınız her sınayış önemlidir."
 
 #. Translators: the %s formatting is a link start and end.
-#: app/PreferencesWindow.vala:35
+#: app/PreferencesDialog.vala:35
 #, c-format
 msgid "Please %sreport%s successes or failures when enabled."
 msgstr "Lütfen etkinleştirdiğinizde başarıları veya hataları %sbildirin%s."
@@ -597,6 +596,14 @@ msgstr "Geri"
 msgid "Search"
 msgstr "Ara"
 
+#: app/SavePasswordRow.vala:33
+msgid "Cannot remember password"
+msgstr "Parola anımsanmıyor"
+
+#: app/SavePasswordRow.vala:34
+msgid "Your desktop session does not support saving passwords."
+msgstr "Masaüstü oturumunuz parolaları kaydetmeyi desteklemiyor."
+
 #. Translators: %x is the current date, %X is the current time.
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
@@ -609,6 +616,14 @@ msgstr "%x %X"
 #: app/WidgetUtils.vala:15
 msgid "_OK"
 msgstr "_Tamam"
+
+#: app/WidgetUtils.vala:22
+msgid ""
+"(Note that you will have to grant access every time because your desktop "
+"session does not support saving credentials.)"
+msgstr ""
+"(Masaüstü oturumunuz kimlik bilgilerini kaydetmeyi desteklemediğinden "
+"her bir kez erişim izni vermeniz gerekecektir.)"
 
 #: app/main.vala:22 monitor/monitor.vala:19
 msgid "Show version"
@@ -630,7 +645,7 @@ msgstr "Lütfen geri yüklenecek dosyaları listeleyin"
 msgid "An operation is already in progress"
 msgstr "Bir işlem zaten sürüyor"
 
-#: app/main.vala:365
+#: app/main.vala:377
 msgid "translator-credits"
 msgstr "Emin Tufan Çetin <etcetin@gmail.com>"
 
@@ -639,7 +654,7 @@ msgstr "Emin Tufan Çetin <etcetin@gmail.com>"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:471 data/app.metainfo.xml.in:15
+#: app/main.vala:482 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Yedekleri"
 
@@ -647,7 +662,7 @@ msgstr "Déjà Dup Yedekleri"
 msgid "Backups"
 msgstr "Yedekler"
 
-#: data/app.desktop.in:7 data/app.metainfo.xml.in:16
+#: data/app.desktop.in:7 data/app.metainfo.xml.in:12
 msgid "Protect yourself from data loss"
 msgstr "Kendinizi veri yitiminden koruyun"
 
@@ -903,7 +918,7 @@ msgstr ""
 "Sürücünün takılı olduğu sürücüyü tanıması için kullanılan özgün dosya "
 "sistemi tanımlayıcısı."
 
-#: data/app.gschema.xml.in:150 data/ui/Browser.ui:305
+#: data/app.gschema.xml.in:150 data/ui/Browser.ui:313
 msgid "Name"
 msgstr "Ad"
 
@@ -942,7 +957,7 @@ msgstr ""
 "Yedeklerin depolandığı klasör hiyerarşisi. Yollar mutlak veya ana "
 "bilgisayara göre göreceli olabilir."
 
-#: data/app.metainfo.xml.in:18
+#: data/app.metainfo.xml.in:14
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
 "Right Way (encrypted, off-site, and regular) and uses duplicity as the "
@@ -952,29 +967,29 @@ msgstr ""
 "(şifreli, dışarıda ve düzenli) kolaylaştırır ve arkauç olarak duplicity "
 "kullanır."
 
-#: data/app.metainfo.xml.in:20
+#: data/app.metainfo.xml.in:16
 msgid ""
 "Support for local, remote, or cloud backup locations such as Google Drive"
 msgstr ""
 "Yerel, uzak veya Google Drive gibi bulut yedekleme konumlarını destekler"
 
-#: data/app.metainfo.xml.in:21
+#: data/app.metainfo.xml.in:17
 msgid "Securely encrypts and compresses your data"
 msgstr "Verinizi güvenle şifreler ve sıkıştırır"
 
-#: data/app.metainfo.xml.in:22
+#: data/app.metainfo.xml.in:18
 msgid "Incrementally backs up, letting you restore from any particular backup"
 msgstr "Adım adım yedekler, size herhangi bir yedekten geri yüklemeyi sağlar"
 
-#: data/app.metainfo.xml.in:23
+#: data/app.metainfo.xml.in:19
 msgid "Schedules regular backups"
 msgstr "Düzenli yedekleri planlar"
 
-#: data/app.metainfo.xml.in:24
+#: data/app.metainfo.xml.in:20
 msgid "Integrates well into your GNOME desktop"
 msgstr "Gnome masaüstünüzle sorunsuz tümleşir"
 
-#: data/app.metainfo.xml.in:26
+#: data/app.metainfo.xml.in:22
 msgid ""
 "Déjà Dup focuses on ease of use and recovering from personal, accidental "
 "data loss. If you need a full system backup or an archival program, you may "
@@ -984,21 +999,21 @@ msgstr ""
 "odaklanmıştır. Eğer tam sistem yedekleme veya arşivleme programına "
 "gereksiniyorsanız başka yeek uygulamalarını yeğleyebilirsiniz."
 
-#: data/app.metainfo.xml.in:107
+#: data/app.metainfo.xml.in:92
 msgid "Back up your files automatically — set it and forget it"
 msgstr "Dosyalarınızı kendiliğinden yedekleyin — ayarlayın ve unutun"
 
-#: data/app.metainfo.xml.in:111
+#: data/app.metainfo.xml.in:96
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr ""
 "Geri yüklemek çocuk oyuncağı — dosyalarınıza göz atın ve hangisinin geri "
 "yükleneceğini seçin"
 
-#: data/app.metainfo.xml.in:115
+#: data/app.metainfo.xml.in:100
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "Buluta, ağ sunucusuna veya yerel sürücüye yedekleyin"
 
-#: data/app.metainfo.xml.in:119
+#: data/app.metainfo.xml.in:104
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr ""
@@ -1016,48 +1031,48 @@ msgstr "Yedek Gözlemcisi"
 msgid "Schedules backups at regular intervals"
 msgstr "Düzenli aralıklarla planlanmış yedeklemeler"
 
-#: data/ui/Browser.ui:27 data/ui/Browser.ui:298
+#: data/ui/Browser.ui:27 data/ui/Browser.ui:306
 msgid "Files"
 msgstr "Dosyalar"
 
 #. Translators: this means scanning the storage location data files, not the source folders
-#: data/ui/Browser.ui:70
+#: data/ui/Browser.ui:72
 msgid "Scanning backup files…"
 msgstr "Yedek dosyaları taranıyor…"
 
-#: data/ui/Browser.ui:87
+#: data/ui/Browser.ui:89
 msgid "Folder is Empty"
 msgstr "Klasör Boş"
 
-#: data/ui/Browser.ui:98
+#: data/ui/Browser.ui:100
 msgid "No Results Found"
 msgstr "Sonuç Bulunamadı"
 
-#: data/ui/Browser.ui:99
+#: data/ui/Browser.ui:101
 msgid "Try a different search"
 msgstr "Başka arama dene"
 
-#: data/ui/Browser.ui:124
+#: data/ui/Browser.ui:128
 msgid "_Retry"
 msgstr "_Yeniden Dene"
 
-#: data/ui/Browser.ui:159
+#: data/ui/Browser.ui:165
 msgid "_Connect"
 msgstr "_Bağlan"
 
-#: data/ui/Browser.ui:184
+#: data/ui/Browser.ui:190
 msgid "Encryption password needed"
 msgstr "Şifreleme parolası gerekli"
 
-#: data/ui/Browser.ui:196
+#: data/ui/Browser.ui:204
 msgid "_Enter Password"
 msgstr "Parolayı _Gir"
 
-#: data/ui/Browser.ui:269
+#: data/ui/Browser.ui:277
 msgid "Installing packages…"
 msgstr "Paketler kuruluyor…"
 
-#: data/ui/Browser.ui:384
+#: data/ui/Browser.ui:392
 msgid "Location"
 msgstr "Konum"
 
@@ -1122,23 +1137,23 @@ msgstr "Şimdi _Yedekle"
 msgid "Con_tinue"
 msgstr "_Sürdür"
 
-#: data/ui/PreferencesWindow.ui:15
+#: data/ui/PreferencesDialog.ui:13
 msgid "General"
 msgstr "Genel"
 
-#: data/ui/PreferencesWindow.ui:21
+#: data/ui/PreferencesDialog.ui:19
 msgid "Schedule"
 msgstr "Zamanlama"
 
-#: data/ui/PreferencesWindow.ui:27
+#: data/ui/PreferencesDialog.ui:25
 msgid "Automatic Backup _Frequency"
 msgstr "Kendiliğinden Yedekleme _Sıklığı"
 
-#: data/ui/PreferencesWindow.ui:33
+#: data/ui/PreferencesDialog.ui:31
 msgid "_Keep Backups"
 msgstr "Yedekleri _Tut"
 
-#: data/ui/PreferencesWindow.ui:40
+#: data/ui/PreferencesDialog.ui:38
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
@@ -1146,11 +1161,11 @@ msgstr ""
 "Eğer konum alanı azsa en eski yedekler yine de silinecektir veya ilgili "
 "yedeklerin silinmesini önlemek için üç aya dek tutulacaktır."
 
-#: data/ui/PreferencesWindow.ui:61
+#: data/ui/PreferencesDialog.ui:59
 msgid "Labs"
 msgstr "Laboratuvar"
 
-#: data/ui/PreferencesWindow.ui:65
+#: data/ui/PreferencesDialog.ui:63
 msgid "Restic"
 msgstr "Restic"
 
@@ -1433,8 +1448,8 @@ msgid ""
 "Make sure Backups has permission to run in the background in your desktop "
 "session’s settings and try again."
 msgstr ""
-"Yedeklerʼin arka planda çalışma izni olduğuna masaüstü oturumunuzun ayarlarına "
-"bakarak emin olun ve yeniden deneyin."
+"Yedeklerʼin arka planda çalışma izni olduğuna masaüstü oturumunuzun "
+"ayarlarına bakarak emin olun ve yeniden deneyin."
 
 #. no portal support :(
 #: libdeja/InstallEnvFlatpak.vala:176
@@ -1457,9 +1472,9 @@ msgid "Listing files…"
 msgstr "Dosyalar listeleniyor…"
 
 #: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:377
-#: libdeja/duplicity/DuplicityJob.vala:388
-#: libdeja/duplicity/DuplicityJob.vala:424
+#: libdeja/duplicity/DuplicityJob.vala:309
+#: libdeja/duplicity/DuplicityJob.vala:320
+#: libdeja/duplicity/DuplicityJob.vala:356
 msgid "Preparing…"
 msgstr "Hazırlanıyor…"
 
@@ -1498,8 +1513,8 @@ msgstr ""
 "Yedeklemeniz bozulmuş gibi görünüyor. Yedeği silip yeniden denemeniz "
 "gerekiyor."
 
-#: libdeja/duplicity/DuplicityJob.vala:71
-#: libdeja/duplicity/DuplicityJob.vala:146
+#: libdeja/duplicity/DuplicityJob.vala:69
+#: libdeja/duplicity/DuplicityJob.vala:130
 msgid "Paused (no network)"
 msgstr "Duraklatıldı (ağ yok)"
 
@@ -1507,27 +1522,27 @@ msgstr "Duraklatıldı (ağ yok)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:555 libdeja/restic/ResticJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:484 libdeja/restic/ResticJob.vala:316
 msgid "Backup location is too small."
 msgstr "Yedekleme konumu çok küçük."
 
-#: libdeja/duplicity/DuplicityJob.vala:556 libdeja/restic/ResticJob.vala:320
+#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:317
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "En az %s alanlı bir konum kullanmayı deneyin."
 
-#: libdeja/duplicity/DuplicityJob.vala:557
+#: libdeja/duplicity/DuplicityJob.vala:486
 msgid "(Space for two full backups is required.)"
 msgstr "(İki tam yedekleme için alan gereklidir.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:578
+#: libdeja/duplicity/DuplicityJob.vala:507
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr "Yedekleme konumunda yeterli boş alan yok. En az %s boşaltmayı deneyin."
 
-#: libdeja/duplicity/DuplicityJob.vala:580
+#: libdeja/duplicity/DuplicityJob.vala:509
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1536,8 +1551,8 @@ msgstr ""
 "Yedekleme konumunda yeterli boş alan yok. En az %s boş alanlı bir konum "
 "kullanmayı deneyin."
 
-#: libdeja/duplicity/DuplicityJob.vala:600
-#: libdeja/duplicity/DuplicityJob.vala:614
+#: libdeja/duplicity/DuplicityJob.vala:529
+#: libdeja/duplicity/DuplicityJob.vala:543
 msgid "Cleaning up…"
 msgstr "Temizleniyor…"
 
@@ -1548,25 +1563,25 @@ msgstr "Temizleniyor…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:698
-#: libdeja/duplicity/DuplicityJob.vala:1086 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:627
+#: libdeja/duplicity/DuplicityJob.vala:1015 libdeja/libtool/ToolJoblet.vala:115
 msgid "Failed with an unknown error."
 msgstr "Bilinmeyen nedenden dolayı başarısız."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:901
+#: libdeja/duplicity/DuplicityJob.vala:830
 msgid "Bad encryption password."
 msgstr "Kötü şifreleme parolası."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:950
+#: libdeja/duplicity/DuplicityJob.vala:879
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "‘%s’ geri yüklenemedi: Dosya, yedek içerisinde bulunamadı"
 
-#: libdeja/duplicity/DuplicityJob.vala:961
+#: libdeja/duplicity/DuplicityJob.vala:890
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1576,66 +1591,66 @@ msgstr ""
 "Var olan yedek %s adında bilgisayarın, ama şu anki bilgisayarın adı %s. Eğer "
 "bu beklenmedikse başka konuma yedeklemelisiniz."
 
-#: libdeja/duplicity/DuplicityJob.vala:964
+#: libdeja/duplicity/DuplicityJob.vala:893
 msgid "Computer name changed"
 msgstr "Bilgisayar adı değişmiş"
 
-#: libdeja/duplicity/DuplicityJob.vala:999
+#: libdeja/duplicity/DuplicityJob.vala:928
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "‘%s’ oluşturmaya çalışılırken izin verilmedi."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:1003
-#: libdeja/duplicity/DuplicityJob.vala:1007
+#: libdeja/duplicity/DuplicityJob.vala:932
+#: libdeja/duplicity/DuplicityJob.vala:936
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "‘%s’ okunmaya çalışılırken izin verilmedi."
 
-#: libdeja/duplicity/DuplicityJob.vala:1011
+#: libdeja/duplicity/DuplicityJob.vala:940
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "‘%s’ silinmeye çalışılırken izin verilmedi."
 
-#: libdeja/duplicity/DuplicityJob.vala:1018
+#: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "‘%s’ yedekleme konumu yok."
 
-#: libdeja/duplicity/DuplicityJob.vala:1024
-#: libdeja/duplicity/DuplicityJob.vala:1057
+#: libdeja/duplicity/DuplicityJob.vala:953
+#: libdeja/duplicity/DuplicityJob.vala:986
 msgid "No space left."
 msgstr "Boş alan kalmadı."
 
-#: libdeja/duplicity/DuplicityJob.vala:1046
+#: libdeja/duplicity/DuplicityJob.vala:975
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "‘%s’ dosyası okunurken hata."
 
-#: libdeja/duplicity/DuplicityJob.vala:1048
+#: libdeja/duplicity/DuplicityJob.vala:977
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "‘%s’ dosyası yazılırken hata."
 
-#: libdeja/duplicity/DuplicityJob.vala:1059
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "‘%s’ içerisinde boş alan kalmadı."
 
-#: libdeja/duplicity/DuplicityJob.vala:1117
+#: libdeja/duplicity/DuplicityJob.vala:1046
 msgid "Uploading…"
 msgstr "Yükleniyor…"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:41
+#: libdeja/duplicity/DuplicityPlugin.vala:39
 msgid "Could not understand duplicity version."
 msgstr "Duplicity sürümü anlaşılamadı."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:52
+#: libdeja/duplicity/DuplicityPlugin.vala:50
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
 msgstr "Duplicity sürümü ‘%s’ anlaşılamadı."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:55
+#: libdeja/duplicity/DuplicityPlugin.vala:53
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
@@ -1644,12 +1659,7 @@ msgstr ""
 "Yedekler; en az %d.%d.%.2d sürümünde duplicity gerektirir, ancak yalnızca %d."
 "%d.%.2d sürümü bulunmuştur"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:99
-#: libdeja/restic/ResticPlugin.vala:91
-msgid "This storage location is not yet supported."
-msgstr "Bu depolama konumu henüz desteklenmiyor."
-
-#: libdeja/duplicity/DuplicityPlugin.vala:104
+#: libdeja/duplicity/DuplicityPlugin.vala:93
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
@@ -1674,6 +1684,10 @@ msgid ""
 msgstr ""
 "Yedekler, en az %d.%d.%d sürümünde restic gerektirir ancak yalnızca %d.%d.%d "
 "sürümü bulunmuştur"
+
+#: libdeja/restic/ResticPlugin.vala:91
+msgid "This storage location is not yet supported."
+msgstr "Bu depolama konumu henüz desteklenmiyor."
 
 #: monitor/ReadyWatcher.vala:151
 msgid "Backup will begin when power saver mode is no longer active."
