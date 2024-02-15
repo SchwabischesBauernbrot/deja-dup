@@ -6,9 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/issues\n"
-"POT-Creation-Date: 2021-09-22 14:29+0000\n"
-"PO-Revision-Date: 2022-01-09 15:56+0800\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
+"POT-Creation-Date: 2024-02-13 03:11+0000\n"
+"PO-Revision-Date: 2024-02-15 23:32+0800\n"
 "Last-Translator: Cheng-Chia Tseng <pswo10680@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <zh_TW@li.org>\n"
 "Language: zh_TW\n"
@@ -17,49 +17,668 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:15+0000\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.4.2\n"
 
-#. Translators: Monitor in this sense means something akin to 'watcher', not
-#. a computer screen.  This program acts like a daemon that kicks off
-#. backups at scheduled times.
-#: data/org.gnome.DejaDup.Monitor.desktop.in:6 monitor/monitor.vala:117
-msgid "Backup Monitor"
-msgstr "備份監視器"
+#: app/Assistant.vala:283
+msgid "Co_ntinue"
+msgstr "繼續(_N)"
 
-#: data/org.gnome.DejaDup.Monitor.desktop.in:7
-msgid "Schedules backups at regular intervals"
-msgstr "為定期備份排程"
+#: app/Assistant.vala:289
+msgctxt "verb"
+msgid "_Test"
+msgstr "測試(_T)"
 
-#: data/org.gnome.DejaDup.Monitor.desktop.in:9
-#: data/org.gnome.DejaDup.desktop.in:9
-msgid "@icon@"
-msgstr "@icon@"
+#: app/Assistant.vala:324
+msgid "_Resume Later"
+msgstr "稍後繼續(_R)"
 
-#: data/org.gnome.DejaDup.desktop.in:6 data/ui/MainHeaderBar.ui:20
-#: data/ui/MainWindow.ui:11
+#: app/Assistant.vala:330
+msgid "_Back"
+msgstr "返回(_B)"
+
+#: app/Assistant.vala:332
+msgid "_Close"
+msgstr "關閉(_C)"
+
+#: app/Assistant.vala:338 data/ui/PassphraseDialog.ui:29
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+#: app/Assistant.vala:348
+msgid "_Forward"
+msgstr "下一步(_F)"
+
+#: app/AssistantBackup.vala:21
+msgctxt "back up is verb"
+msgid "Back Up"
+msgstr "備份"
+
+#: app/AssistantBackup.vala:28
+msgctxt "back up is verb"
+msgid "_Back Up"
+msgstr "備份(_B)"
+
+#: app/AssistantBackup.vala:67
+msgid ""
+"The following folders cannot be backed up because Backups does not have "
+"access to them:"
+msgstr "無法備份下列資料夾，因為《備份》沒有其存取權："
+
+#: app/AssistantBackup.vala:83
+msgid "Creating the first backup.  This may take a while."
+msgstr "正在建立第一份備份。這會花上一些時間。"
+
+#: app/AssistantBackup.vala:84
+msgid ""
+"Creating a fresh backup to protect against backup corruption.  This will "
+"take longer than normal."
+msgstr "正在建立新鮮備份以保護備份免於損壞。這會比一般情況花上更多時間。"
+
+#. Translators:  This is the phrase 'Backing up' in the larger phrase
+#. "Backing up '%s'".  %s is a filename.
+#: app/AssistantBackup.vala:99
+msgid "Backing up:"
+msgstr "備份中："
+
+#: app/AssistantBackup.vala:108
+msgid "Backup Failed"
+msgstr "備份失敗"
+
+#: app/AssistantBackup.vala:111
+msgid "Backup Finished"
+msgstr "備份成功"
+
+#. Also leave ourselves up if we just finished a restore test.
+#: app/AssistantBackup.vala:115
+msgid "Your files were successfully backed up and tested."
+msgstr "您的檔案已成功備份並通過測試。"
+
+#: app/AssistantBackup.vala:122
+msgid "Backing Up…"
+msgstr "正在備份…"
+
+#. In the unlikely event the user turned on automatic backups but never
+#. made a backup, we should tell them if we start up and need to be
+#. configured for first time.
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:858
+msgid "Backups needs your input to continue"
+msgstr "備份需要您輸入以繼續"
+
+#: app/AssistantBackup.vala:149
+msgid "Backup in progress"
+msgstr "備份處理中"
+
+#: app/AssistantLocation.vala:15
+msgid "Restore From Where?"
+msgstr "從何處還原？"
+
+#: app/AssistantLocation.vala:23
+msgid "_Search"
+msgstr "搜尋(_S)"
+
+#: app/AssistantOperation.vala:166
+msgid "Scanning:"
+msgstr "掃描中："
+
+#: app/AssistantOperation.vala:167
+msgid "Scanning…"
+msgstr "正在掃描…"
+
+#: app/AssistantOperation.vala:271
+msgid "_Details"
+msgstr "詳細資料(_D)"
+
+#: app/AssistantOperation.vala:318 app/Browser.vala:277
+msgid "In order to continue, the following packages need to be installed:"
+msgstr "若要繼續，必須安裝下列軟體包："
+
+#. always default to encrypted
+#: app/AssistantOperation.vala:352
+msgid ""
+"You will need your password to restore your files. You might want to write "
+"it down."
+msgstr "您以後需要密碼才能還原檔案。您可能會想要把它抄下來。"
+
+#: app/AssistantOperation.vala:353
+msgid "_Password-protect your backup"
+msgstr "以密碼保護您的備份(_P)"
+
+#: app/AssistantOperation.vala:360 app/AssistantOperation.vala:403
+#: data/ui/PassphraseDialog.ui:18
+msgid "E_ncryption password"
+msgstr "加密密碼(_N)"
+
+#: app/AssistantOperation.vala:369
+msgid "Confir_m password"
+msgstr "確認密碼(_M)"
+
+#: app/AssistantOperation.vala:391
+msgid ""
+"In order to check that you will be able to retrieve your files in the case "
+"of an emergency, please enter your encryption password again to perform a "
+"brief restore test."
+msgstr ""
+"為了檢查您是否可以在緊急時刻取回您的檔案，請再次輸入您的加密密碼來執行一次簡"
+"快的還原測試。"
+
+#: app/AssistantOperation.vala:410
+msgid "Test every two _months"
+msgstr "每兩個月測試一次(_M)"
+
+#: app/AssistantOperation.vala:437
+msgid "_Grant Access"
+msgstr "授予存取權限(_G)"
+
+#: app/AssistantOperation.vala:500
+msgid "Install Packages"
+msgstr "安裝軟體包"
+
+#: app/AssistantOperation.vala:515
+msgid "Summary"
+msgstr "摘要"
+
+#: app/AssistantOperation.vala:537
+msgid "Restore Test"
+msgstr "還原測試"
+
+#: app/AssistantOperation.vala:545
+msgid "Grant Access"
+msgstr "授予存取權限"
+
+#: app/AssistantOperation.vala:775
+msgid "Set Encryption Password"
+msgstr "設定加密密碼"
+
+#: app/AssistantOperation.vala:777
+msgid "Require Password?"
+msgstr "是否需要密碼？"
+
+#: app/AssistantOperation.vala:779
+msgid "Encryption Password Needed"
+msgstr "需要加密密碼"
+
+#: app/AssistantOperation.vala:826
+msgid "Backups needs your encryption password to continue"
+msgstr "備份需要您的加密密碼以繼續"
+
+#: app/AssistantOperation.vala:900 data/ui/Browser.ui:240
+msgctxt "verb"
+msgid "_Install"
+msgstr "安裝(_I)"
+
+#: app/AssistantOperation.vala:905 app/Browser.vala:279
+msgid "Backups needs to install packages to continue"
+msgstr "備份需要安裝軟體以繼續"
+
+#: app/AssistantRestore.vala:59 data/ui/MainWindow.ui:38
+msgid "Restore"
+msgstr "還原"
+
+#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:35
+msgid "_Restore"
+msgstr "還原(_R)"
+
+#: app/AssistantRestore.vala:152
+msgid "Restore files to _original locations"
+msgstr "檔案還原至原始位置(_O)"
+
+#: app/AssistantRestore.vala:166
+msgid "Restore to _specific folder"
+msgstr "還原至指定資料夾(_S)"
+
+#: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
+#: data/ui/ConfigLocationGroup.ui:42 data/ui/ConfigLocationGroup.ui:81
+#: data/ui/ConfigLocationGroup.ui:90 data/ui/ConfigLocationGroup.ui:99
+msgid "_Folder"
+msgstr "資料夾(_F)"
+
+#: app/AssistantRestore.vala:201
+msgid "Backups does not have permission to restore the following files:"
+msgstr "備份無權還原下列檔案："
+
+#: app/AssistantRestore.vala:264
+msgid "Backup location"
+msgstr "備份位置"
+
+#. Translators: label for the date from which we are restoring
+#: app/AssistantRestore.vala:279
+msgid "Restore date"
+msgstr "還原日期"
+
+#. Translators: label for the folder into which we putting restored files
+#: app/AssistantRestore.vala:288
+msgid "Restore folder"
+msgstr "還原資料夾"
+
+#: app/AssistantRestore.vala:312
+msgid "Checking for Backups…"
+msgstr "正在檢查有否備份…"
+
+#: app/AssistantRestore.vala:320
+msgid "Restore From When?"
+msgstr "還原何時？"
+
+#: app/AssistantRestore.vala:331
+msgid "Restore to Where?"
+msgstr "還原至何處？"
+
+#. Translators:  This is the word 'Restoring' in the phrase
+#. "Restoring '%s'".  %s is a filename.
+#: app/AssistantRestore.vala:364
+msgid "Restoring:"
+msgstr "正在還原："
+
+#: app/AssistantRestore.vala:376
+msgid "No backups to restore"
+msgstr "沒有要還原的備份檔"
+
+#: app/AssistantRestore.vala:459
+msgid "Original location"
+msgstr "原始位置"
+
+#: app/AssistantRestore.vala:473
+msgid "File to restore"
+msgid_plural "Files to restore"
+msgstr[0] "要還原的檔案"
+
+#: app/AssistantRestore.vala:498
+msgid "Restore Failed"
+msgstr "還原失敗"
+
+#: app/AssistantRestore.vala:500
+msgid "Restore Finished"
+msgstr "還原完成"
+
+#. if it *is* visible, a header will be set already
+#: app/AssistantRestore.vala:503
+msgid "Your files were successfully restored."
+msgstr "您的檔案已成功還原。"
+
+#: app/AssistantRestore.vala:506
+msgid "Your file was successfully restored."
+msgid_plural "Your files were successfully restored."
+msgstr[0] "您的檔案已成功還原。"
+
+#: app/AssistantRestore.vala:513 libdeja/Operation.vala:49
+msgid "Restoring…"
+msgstr "正在還原…"
+
+#: app/AssistantRestore.vala:583
+msgid "Restore in progress"
+msgstr "還原處理中"
+
+#: app/Background.vala:79
+msgid "Cannot back up automatically"
+msgstr "無法自動備份"
+
+#: app/Browser.vala:218
+msgid "Authentication needed"
+msgstr "需要通過身分核對"
+
+#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:996
+msgid "No backup files found"
+msgstr "找不到備份檔案"
+
+#: app/ConfigAutoBackupRow.vala:21
+msgid "Back Up _Automatically"
+msgstr "自動備份(_A)"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:37
+msgid "Next backup is today."
+msgstr "下次備份在今日。"
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:39
+msgid "Next backup would be today."
+msgstr "下次備份該在今日。"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:46
+msgid "Next backup is tomorrow."
+msgstr "下次備份在明日。"
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:48
+msgid "Next backup would be tomorrow."
+msgstr "下次備份該在明日。"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:56
+#, c-format
+msgid "Next backup is %d day from now."
+msgid_plural "Next backup is %d days from now."
+msgstr[0] "下次備份在 %d 日之後。"
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:61
+#, c-format
+msgid "Next backup would be %d day from now."
+msgid_plural "Next backup would be %d days from now."
+msgstr[0] "下次備份該在 %d 日之後。"
+
+#: app/ConfigDeleteRow.vala:12
+msgid "At least three months"
+msgstr "至少三個月"
+
+#: app/ConfigDeleteRow.vala:13
+msgid "At least six months"
+msgstr "至少六個月"
+
+#: app/ConfigDeleteRow.vala:14
+msgid "At least a year"
+msgstr "至少一年"
+
+#: app/ConfigDeleteRow.vala:15
+msgid "Forever"
+msgstr "永遠"
+
+#: app/ConfigDeleteRow.vala:22
+#, c-format
+msgid "At least %d day"
+msgid_plural "At least %d days"
+msgstr[0] "至少 %d 日"
+
+#. *** Basic entries ***
+#: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
+msgid "Google Drive"
+msgstr "Google 雲端硬碟"
+
+#: app/ConfigLocationRow.vala:54 libdeja/BackendMicrosoft.vala:70
+msgid "Microsoft OneDrive"
+msgstr "Microsoft OneDrive"
+
+#: app/ConfigLocationRow.vala:56
+msgid "Local Folder"
+msgstr "本地端資料夾"
+
+#: app/ConfigLocationRow.vala:58
+msgid "Network Server"
+msgstr "網路伺服器"
+
+#. *** Old deprecated cloud entries, kept just for a kinder migration ***
+#: app/ConfigLocationRow.vala:63
+msgid "Google Cloud Storage"
+msgstr "Google Cloud Storage"
+
+#: app/ConfigLocationRow.vala:65
+msgid "OpenStack Swift"
+msgstr "OpenStack Swift"
+
+#: app/ConfigLocationRow.vala:67
+msgid "Rackspace Cloud Files"
+msgstr "Rackspace Cloud Files"
+
+#: app/ConfigLocationRow.vala:69
+msgid "Amazon S3"
+msgstr "Amazon S3"
+
+#: app/ConfigPeriodRow.vala:19
+msgid "Daily"
+msgstr "每天"
+
+#: app/ConfigPeriodRow.vala:22
+msgid "Weekly"
+msgstr "每週"
+
+#: app/ConfigPeriodRow.vala:29
+#, c-format
+msgid "Every %d day"
+msgid_plural "Every %d days"
+msgstr[0] "每 %d 天"
+
+#: app/ConfigResticRow.vala:12
+msgid "Use _Restic instead of Duplicity"
+msgstr "採用 _Restic 取代 Duplicity"
+
+#: app/FileStore.vala:196
+msgid "File"
+msgstr "檔案"
+
+#: app/FileStore.vala:198
+msgid "Link"
+msgstr "連結"
+
+#: app/FileStore.vala:200
+msgid "Folder"
+msgstr "資料夾"
+
+#: app/FolderChooserButton.vala:21
+msgid "Choose Folder"
+msgstr "選擇資料夾"
+
+#: app/MountOperationAssistant.vala:23
+msgid "_Username"
+msgstr "使用者名稱(_U)"
+
+#: app/MountOperationAssistant.vala:24
+msgid "_Password"
+msgstr "密碼(_P)"
+
+#: app/MountOperationAssistant.vala:25 app/SavePasswordRow.vala:14
+msgid "_Remember password"
+msgstr "記住密碼(_R)"
+
+#: app/MountOperationAssistant.vala:62
+msgid "Location not available"
+msgstr "位置不可用"
+
+#: app/MountOperationAssistant.vala:77
+msgid "Backups needs your password to continue"
+msgstr "備份需要您的密碼繼續"
+
+#: app/MountOperationAssistant.vala:143
+msgid "Connect _anonymously"
+msgstr "匿名連線(_A)"
+
+#: app/MountOperationAssistant.vala:148
+msgid "Connect as u_ser"
+msgstr "以此使用者連線(_S)"
+
+#. Translators: this is a Windows networking domain
+#: app/MountOperationAssistant.vala:192
+msgid "_Domain"
+msgstr "網域(_D)"
+
+#: app/Notifications.vala:13
+msgid "Starting scheduled backup"
+msgstr "正在啟動備份排程"
+
+#: app/Notifications.vala:18
+msgid "Scheduled backup delayed"
+msgstr "排定的備份已延遲"
+
+#: app/Notifications.vala:25
+msgid "Backup completed"
+msgstr "備份已完成"
+
+#: app/Notifications.vala:30
+msgid "Backup finished"
+msgstr "備份完成"
+
+#: app/Notifications.vala:31
+msgid "But not all files were successfully backed up."
+msgstr "並非所有檔案皆成功備。"
+
+#: app/Notifications.vala:38
+msgid "Backup failed"
+msgstr "備份失敗"
+
+#: app/Notifications.vala:50
+msgid "Restore failed"
+msgstr "還原失敗"
+
+#: app/Notifications.vala:76
+msgid "Keep your files safe by backing up regularly"
+msgstr "定期備份來保護檔案安全"
+
+#: app/Notifications.vala:77
+msgid ""
+"Important documents, data, and settings can be protected by storing them in "
+"a backup. In the case of a disaster, you would be able to recover them from "
+"that backup."
+msgstr ""
+"重要的文件、資料、設定可以透過備份的儲存而受到保護。若發生意外，您可以從該備"
+"份檔將它們還原。"
+
+#: app/Notifications.vala:82
+msgid "Don’t Show Again"
+msgstr "不要再顯示"
+
+#: app/Notifications.vala:83
+msgid "Open Backups"
+msgstr "開啟備份"
+
+#: app/PreferencesDialog.vala:28
+msgid ""
+"Restic is a another backup tool that can be used under the hood instead of "
+"Duplicity."
+msgstr "Restic 是另一個時下最新的備份工具，可以取代 Duplicity。"
+
+#: app/PreferencesDialog.vala:29
+msgid ""
+"It is hoped that Restic will enable new features more easily in the future."
+msgstr "願 Restic 能在未來更輕鬆引入新功能。"
+
+#: app/PreferencesDialog.vala:31
+msgid "This is an experimental feature and may be removed at any time."
+msgstr "這是個實驗中的功能，隨時都可能移除。"
+
+#: app/PreferencesDialog.vala:32
+msgid "Use caution, but any testing you can manage is appreciated."
+msgstr "請小心使用，但您能力所及能處理得來的任何測試皆歡迎。"
+
+#. Translators: the %s formatting is a link start and end.
+#: app/PreferencesDialog.vala:35
+#, c-format
+msgid "Please %sreport%s successes or failures when enabled."
+msgstr "當啟用後，請 %sreport%s 成功或失敗。"
+
+#. Check for some really simple/common friendly names
+#: app/RecentBackupRow.vala:43
+msgid "Today"
+msgstr "今日"
+
+#: app/RecentBackupRow.vala:45
+msgid "Yesterday"
+msgstr "昨日"
+
+#. Translators: sentence case
+#: app/RecentBackupRow.vala:54
+#, c-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d 日前"
+
+#. Translators: this is used like "Most Recent Backup: None"
+#: app/RecentBackupRow.vala:65
+msgctxt "backups"
+msgid "None"
+msgstr "無"
+
+#: app/RestoreHeaderBar.vala:19 app/RestoreHeaderBar.vala:20
+msgid "Back"
+msgstr "往回"
+
+#: app/RestoreHeaderBar.vala:26 app/RestoreHeaderBar.vala:27
+#: data/ui/RestoreToolbarView.ui:22
+msgid "Search"
+msgstr "搜尋"
+
+#: app/SavePasswordRow.vala:33
+msgid "Cannot remember password"
+msgstr "無法記住密碼"
+
+#: app/SavePasswordRow.vala:34
+msgid "Your desktop session does not support saving passwords."
+msgstr "您的桌面作業階段不支援密碼儲存。"
+
+#. Translators: %x is the current date, %X is the current time.
+#. This will be in a list with other strings that just have %x (the
+#. current date).  So make sure if you change this, it still makes
+#. sense in that context.
+#: app/TimeCombo.vala:82
+#, c-format
+msgid "%x %X"
+msgstr "%x %X"
+
+#: app/WidgetUtils.vala:15
+msgid "_OK"
+msgstr "確定(_O)"
+
+#: app/WidgetUtils.vala:22
+msgid ""
+"(Note that you will have to grant access every time because your desktop "
+"session does not support saving credentials.)"
+msgstr ""
+"（請注意，您的桌面作業階段不支援憑證儲存，所以每次執行時都必須再次授予存取"
+"權）"
+
+#: app/main.vala:22 monitor/monitor.vala:19
+msgid "Show version"
+msgstr "顯示版本"
+
+#: app/main.vala:23
+msgid "Restore given files"
+msgstr "還原給定的檔案"
+
+#: app/main.vala:24
+msgid "Immediately start a backup"
+msgstr "立刻開始備份"
+
+#: app/main.vala:90
+msgid "Please list files to restore"
+msgstr "請列出要還原的檔案"
+
+#: app/main.vala:96 app/main.vala:109
+msgid "An operation is already in progress"
+msgstr "有項作業已經在處理中"
+
+#: app/main.vala:377
+msgid "translator-credits"
+msgstr ""
+"Launchpad Contributions:\n"
+"  Cheng-Chia Tseng https://launchpad.net/~zerng07\n"
+"  Michael Terry https://launchpad.net/~mterry\n"
+"  Pin-hsien Lee https://launchpad.net/~plesry\n"
+"  Rex Tsai https://launchpad.net/~chihchun\n"
+"  Roy Chan https://launchpad.net/~roy-chan-linux\n"
+"  Walter Cheuk https://launchpad.net/~wwycheuk\n"
+"  Xilwen Wang https://launchpad.net/~v72807647\n"
+"  louies https://launchpad.net/~louies0623"
+
+#. Translators: The name is a play on the French phrase "déjà vu" meaning
+#. "already seen", but with the "vu" replaced with "dup".  "Dup" in this
+#. context is itself a reference to both the underlying command line tool
+#. "duplicity" and the act of duplicating data for backup.  As a whole, the
+#. phrase "Déjà Dup" may not be very translatable.
+#: app/main.vala:482 data/app.metainfo.xml.in:11
+msgid "Déjà Dup Backups"
+msgstr "Déjà Dup 備份"
+
+#: data/app.desktop.in:6 data/ui/MainWindow.ui:9
 msgid "Backups"
 msgstr "備份"
 
-#: data/org.gnome.DejaDup.desktop.in:7
-#: data/org.gnome.DejaDup.metainfo.xml.in:16
+#: data/app.desktop.in:7 data/app.metainfo.xml.in:12
 msgid "Protect yourself from data loss"
 msgstr "保護您的資料不流失"
 
 #. Translators: Add whatever keywords you want in your language, separated by semicolons
 #. These keywords are used when searching for applications in dashes, etc.
-#: data/org.gnome.DejaDup.desktop.in:21
+#: data/app.desktop.in:29
 msgid "déjà;deja;dup;"
 msgstr "déjà;deja;dup;備份;backup;"
 
-#: data/org.gnome.DejaDup.desktop.in:28
+#: data/app.desktop.in:37
 msgid "Back Up"
 msgstr "備份"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:13
+#: data/app.gschema.xml.in:25
 msgid "Folders to save"
 msgstr "要儲存的資料夾"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:14
+#: data/app.gschema.xml.in:26
 msgid ""
 "This list of directories will be backed up. Reserved values $HOME, $DESKTOP, "
 "$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, "
@@ -74,11 +693,11 @@ msgstr ""
 "subdir)。保留的值 $USER 則會以使用者的使用者名稱替換，且可以放在路徑中的任何"
 "地方。相對路徑條目則是相對於使用者的家目錄。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:18
+#: data/app.gschema.xml.in:30
 msgid "Folders to ignore"
 msgstr "要忽略的資料夾"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:19
+#: data/app.gschema.xml.in:31
 msgid ""
 "This list of directories will not be backed up. Reserved values $HOME, "
 "$DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, "
@@ -93,58 +712,58 @@ msgstr ""
 "subdir)。保留的值 $USER 則會以使用者的使用者名稱替換，且可以放在路徑中的任何"
 "地方。相對路徑條目則是相對於使用者的家目錄。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:23
+#: data/app.gschema.xml.in:35
 msgid "The last time Déjà Dup was run"
 msgstr "上次執行 Déjà Dup 的時間"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:24
+#: data/app.gschema.xml.in:36
 msgid ""
 "The last time Déjà Dup was successfully run. This time should be in ISO 8601 "
 "format."
 msgstr "上次 Déjà Dup 成功執行的時間。此時間應以 ISO 8601 格式表示。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:28
+#: data/app.gschema.xml.in:40
 msgid "The last time Déjà Dup backed up"
 msgstr "上次 Déjà Dup 備份的時間"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:29
+#: data/app.gschema.xml.in:41
 msgid ""
 "The last time Déjà Dup successfully completed a backup. This time should be "
 "in ISO 8601 format."
 msgstr "上次 Déjà Dup 成功完成備份的時間。此時間應以 ISO 8601 格式表示。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:33
+#: data/app.gschema.xml.in:45
 msgid "The last time Déjà Dup restored"
 msgstr "上次 Déjà Dup 還原的時間"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:34
+#: data/app.gschema.xml.in:46
 msgid ""
 "The last time Déjà Dup successfully completed a restore. This time should be "
 "in ISO 8601 format."
 msgstr "上次 Déjà Dup 成功完成還原的時間。此時間應以 ISO 8601 格式表示。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:38
+#: data/app.gschema.xml.in:50
 msgid "Whether to periodically back up"
 msgstr "是否要定期備份"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:39
+#: data/app.gschema.xml.in:51
 msgid "Whether to automatically back up on a regular schedule."
 msgstr "是否自動定期備份。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:43
+#: data/app.gschema.xml.in:55
 msgid "How often to periodically back up"
 msgstr "要多久 (定期) 備份一次"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:44
+#: data/app.gschema.xml.in:56
 msgid "The number of days between backups."
 msgstr "備份間隔日數。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:48
+#: data/app.gschema.xml.in:60
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about backing up"
 msgstr "上次  Déjà Dup 檢查是否應提醒您備份的時間"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:49
+#: data/app.gschema.xml.in:61
 msgid ""
 "When a user logs in, the Déjà Dup monitor checks whether it should prompt "
 "about backing up. This is used to increase discoverability for users that "
@@ -155,12 +774,12 @@ msgstr ""
 "道備份是什麼的使用者的發現率。這裡的時間可以是「disabled」表示關閉檢查，或是"
 "採用 ISO 8601 格式的時間。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:53
+#: data/app.gschema.xml.in:65
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
 msgstr "上次  Déjà Dup 檢查是否應提醒您密碼的時間"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:54
+#: data/app.gschema.xml.in:66
 msgid ""
 "In order to prevent you from forgetting your passwords, Déjà Dup will "
 "occasionally notify you to confirm the password. This time should be either "
@@ -169,11 +788,11 @@ msgstr ""
 "為了避免您遺忘您的密碼， Déjà Dup 偶爾會通知您確認一下密碼。這裡的時間可以是"
 "「disabled」代表關閉檢查，或是採用 ISO 8601 格式的時間。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:58
+#: data/app.gschema.xml.in:70
 msgid "How long to keep backup files"
 msgstr "保留備份多久"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:59
+#: data/app.gschema.xml.in:71
 msgid ""
 "The number of days to keep backup files on the backup location. A value of 0 "
 "means forever. This is a minimum number of days; the files may be kept "
@@ -182,106 +801,131 @@ msgstr ""
 "保留備份檔案之日數；如為 0 指永遠保留。這是最小的保留日數，檔案實際上可能會保"
 "留更久一些。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:63
+#: data/app.gschema.xml.in:75
 msgid "How long to wait between full backups"
 msgstr "在完整備份之間要隔多久"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:64
+#: data/app.gschema.xml.in:76
 msgid ""
 "Déjà Dup needs to occasionally make fresh full backups. This is the number "
 "of days to wait between full backups."
 msgstr "Déjà Dup 需要偶爾製作新鮮的完整備份。這是完整備份之間間隔的日數。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:68
+#: data/app.gschema.xml.in:80
 msgid "Whether to use metered networks"
 msgstr "是否要使用計價網路"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:69
+#: data/app.gschema.xml.in:81
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups over metered network "
 "connections (like 4G)."
 msgstr "若否，Déjà Dup 不會以計價網路連線（如 4G）執行排程的備份。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:97
+#: data/app.gschema.xml.in:85
+msgid "Command to run before the backup tool"
+msgstr "在備份工具動作前要執行的命令"
+
+#: data/app.gschema.xml.in:86
+msgid ""
+"Useful if you need to manually mount a folder, for example. If this command "
+"fails, the backup won't start."
+msgstr ""
+"舉例來說，如果您需要先手動掛載資料夾的話，這會很方便。如果這個命令執行失敗，"
+"那麼備份就不會開始。"
+
+#: data/app.gschema.xml.in:90
+msgid "Command to run after the backup tool"
+msgstr "在備份工具動作後要執行的命令"
+
+#: data/app.gschema.xml.in:91
+msgid ""
+"Useful if you need to clean up after your setup command. Failures are "
+"ignored."
+msgstr "如果在您的設置命令之後還需要清理的話，這會很方便。失敗會被忽略。"
+
+#: data/app.gschema.xml.in:95
+msgid "Command to run around the backup tool"
+msgstr "在備份工具動作同時執行的命令"
+
+#: data/app.gschema.xml.in:96
+msgid ""
+"Useful if you need to limit resources or otherwise wrap the execution of the "
+"tool command. An example value might be 'trickle -u 500' which would result "
+"in deja-dup running 'trickle -u 500 duplicity …'."
+msgstr ""
+"如果您需要限制資源，或者是將工具命令的執行包裝起來的話，這會很方便。範例值也"
+"許像「trickle -u 500」這樣，可以讓 defa-dup 執行「trickle -u 500 duplicity "
+"…」。"
+
+#: data/app.gschema.xml.in:124
 msgid "Type of location to store backup"
 msgstr "要儲存備份的位置類型"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:98
+#: data/app.gschema.xml.in:125
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
 msgstr "備份位置的類型。若為「自動」，預設會基於目前哪些可用來選取。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:110
-#: data/org.gnome.DejaDup.gschema.xml.in:133
-#: data/org.gnome.DejaDup.gschema.xml.in:146
-#: data/org.gnome.DejaDup.gschema.xml.in:154
-#: data/org.gnome.DejaDup.gschema.xml.in:161
+#: data/app.gschema.xml.in:137 data/app.gschema.xml.in:160
+#: data/app.gschema.xml.in:173 data/app.gschema.xml.in:181
+#: data/app.gschema.xml.in:188
 msgid "The folder where backups are stored"
 msgstr "備份的儲存目錄"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:111
+#: data/app.gschema.xml.in:138
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
 msgstr "備份要儲存的資料夾階層。路徑可以是絕對路徑或相對於您家目錄的路徑。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:118
+#: data/app.gschema.xml.in:145
 msgid "UUID"
 msgstr "UUID"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:119
+#: data/app.gschema.xml.in:146
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
 msgstr "裝置的獨一檔案系統辨識碼，用來辨別插入的裝置。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:123 data/ui/Browser.ui:250
+#: data/app.gschema.xml.in:150 data/ui/Browser.ui:313
 msgid "Name"
 msgstr "名稱"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:124
+#: data/app.gschema.xml.in:151
 msgid "The name of the external drive."
 msgstr "外接裝置的名稱。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:128
+#: data/app.gschema.xml.in:155
 msgid "Icon"
 msgstr "圖示"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:129
+#: data/app.gschema.xml.in:156
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "外接裝置的圖示，為序列化 GIcon。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:134
+#: data/app.gschema.xml.in:161
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
 msgstr "備份儲存的資料夾階層。路徑採裝置的相對路徑。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:141
+#: data/app.gschema.xml.in:168
 msgid "The server address"
 msgstr "伺服器位址"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:142
+#: data/app.gschema.xml.in:169
 msgid "The URI of the remote server location."
 msgstr "遠端伺服器位址的 URI。"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:147
+#: data/app.gschema.xml.in:174
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
 msgstr "備份儲存的資料夾階層。路徑可以是絕對路徑，或是相對於主機的路徑。"
 
-#. Translators: The name is a play on the French phrase "déjà vu" meaning
-#. "already seen", but with the "vu" replaced with "dup".  "Dup" in this
-#. context is itself a reference to both the underlying command line tool
-#. "duplicity" and the act of duplicating data for backup.  As a whole, the
-#. phrase "Déjà Dup" may not be very translatable.
-#: data/org.gnome.DejaDup.metainfo.xml.in:15 deja-dup/main.vala:392
-msgid "Déjà Dup Backups"
-msgstr "Déjà Dup 備份"
-
-#: data/org.gnome.DejaDup.metainfo.xml.in:18
+#: data/app.metainfo.xml.in:14
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
 "Right Way (encrypted, off-site, and regular) and uses duplicity as the "
@@ -290,28 +934,28 @@ msgstr ""
 "Déjà Dup 是個簡易備份工具。其將備份背後的複雜性 (加密、離站、定期) 隱藏得很"
 "好，並以 dupicity 作為後端程式。"
 
-#: data/org.gnome.DejaDup.metainfo.xml.in:20
+#: data/app.metainfo.xml.in:16
 msgid ""
 "Support for local, remote, or cloud backup locations such as Google Drive"
 msgstr "支援本機、遠端備份，以及 Google Drive 之類的雲端備份"
 
-#: data/org.gnome.DejaDup.metainfo.xml.in:21
+#: data/app.metainfo.xml.in:17
 msgid "Securely encrypts and compresses your data"
 msgstr "安全地加密並儲存您的資料"
 
-#: data/org.gnome.DejaDup.metainfo.xml.in:22
+#: data/app.metainfo.xml.in:18
 msgid "Incrementally backs up, letting you restore from any particular backup"
 msgstr "增量式備份，讓您可從任何一個備份還原資料"
 
-#: data/org.gnome.DejaDup.metainfo.xml.in:23
+#: data/app.metainfo.xml.in:19
 msgid "Schedules regular backups"
 msgstr "定期備份"
 
-#: data/org.gnome.DejaDup.metainfo.xml.in:24
+#: data/app.metainfo.xml.in:20
 msgid "Integrates well into your GNOME desktop"
 msgstr "與 GNOME 桌面緊密整合"
 
-#: data/org.gnome.DejaDup.metainfo.xml.in:26
+#: data/app.metainfo.xml.in:22
 msgid ""
 "Déjà Dup focuses on ease of use and recovering from personal, accidental "
 "data loss. If you need a full system backup or an archival program, you may "
@@ -321,73 +965,80 @@ msgstr ""
 "原。如果您需要完整的系統備份功能，或是封存檔案用的程式，您可能要參考其他備份"
 "軟體。"
 
-#: data/org.gnome.DejaDup.metainfo.xml.in:92
+#: data/app.metainfo.xml.in:92
 msgid "Back up your files automatically — set it and forget it"
 msgstr "自動備份您的檔案 — 設定好就可以拋到腦後"
 
-#: data/org.gnome.DejaDup.metainfo.xml.in:96
+#: data/app.metainfo.xml.in:96
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr "還原有如春風拂面 —瀏覽您的檔案，並選取想還原的項目"
 
-#: data/org.gnome.DejaDup.metainfo.xml.in:100
+#: data/app.metainfo.xml.in:100
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "備份至雲端、網路伺服器、本地裝置等"
 
-#: data/org.gnome.DejaDup.metainfo.xml.in:104
+#: data/app.metainfo.xml.in:104
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr "掌握您的備份，選擇您實際想納入那些資料夾"
 
-#: data/ui/Browser.ui:14 data/ui/MainHeaderBar.ui:50
-#: data/ui/MainHeaderBar.ui:52
-msgid "Search"
-msgstr "搜尋"
+#. Translators: Monitor in this sense means something akin to 'watcher', not
+#. a computer screen.  This program acts like a daemon that kicks off
+#. backups at scheduled times.
+#: data/monitor.desktop.in:6 monitor/monitor.vala:132
+msgid "Backup Monitor"
+msgstr "備份監視器"
 
-#: data/ui/Browser.ui:82
+#: data/monitor.desktop.in:7
+msgid "Schedules backups at regular intervals"
+msgstr "為定期備份排程"
+
+#: data/ui/Browser.ui:27 data/ui/Browser.ui:306
+msgid "Files"
+msgstr "檔案"
+
+#. Translators: this means scanning the storage location data files, not the source folders
+#: data/ui/Browser.ui:72
 msgid "Scanning backup files…"
 msgstr "正在搜尋備份檔案…"
 
-#: data/ui/Browser.ui:99
+#: data/ui/Browser.ui:89
 msgid "Folder is Empty"
 msgstr "空的資料夾"
 
-#: data/ui/Browser.ui:113
+#: data/ui/Browser.ui:100
 msgid "No Results Found"
 msgstr "找不到結果"
 
-#: data/ui/Browser.ui:114
+#: data/ui/Browser.ui:101
 msgid "Try a different search"
 msgstr "試試不同的搜尋"
 
-#: data/ui/Browser.ui:142
+#: data/ui/Browser.ui:128
 msgid "_Retry"
 msgstr "重試(_R)"
 
-#: data/ui/Browser.ui:177
+#: data/ui/Browser.ui:165
 msgid "_Connect"
 msgstr "連接(_C)"
 
-#: data/ui/Browser.ui:202
+#: data/ui/Browser.ui:190
 msgid "Encryption password needed"
 msgstr "需要加密密碼"
 
-#: data/ui/Browser.ui:213
+#: data/ui/Browser.ui:204
 msgid "_Enter Password"
 msgstr "輸入密碼(_E)"
 
-#: data/ui/Browser.ui:296
+#: data/ui/Browser.ui:277
+msgid "Installing packages…"
+msgstr "安裝軟體包…"
+
+#: data/ui/Browser.ui:392
 msgid "Location"
 msgstr "位置"
 
-#: data/ui/Browser.ui:342 deja-dup/AssistantRestore.vala:65
-msgid "_Restore"
-msgstr "還原(_R)"
-
-#: data/ui/ConfigAutoBackupRow.ui:10
-msgid "Back Up _Automatically"
-msgstr "自動備份(_A)"
-
-#: data/ui/ConfigFolderList.ui:21 deja-dup/ConfigFolderList.vala:66
+#: data/ui/ConfigFolderGroup.ui:22
 msgid "Add"
 msgstr "加入"
 
@@ -399,7 +1050,11 @@ msgstr "資料夾"
 msgid "Folders to Back Up"
 msgstr "備份的資料夾"
 
-#: data/ui/ConfigFolderPage.ui:20
+#: data/ui/ConfigFolderPage.ui:24
+msgid "These folders are always ignored:"
+msgstr "以下資料夾將永遠忽略："
+
+#: data/ui/ConfigFolderPage.ui:56
 msgid "Folders to Ignore"
 msgstr "要忽略的資料夾"
 
@@ -408,104 +1063,59 @@ msgid ""
 "This folder cannot be backed up because Backups does not have access to it."
 msgstr "無法備份這個資料夾，因為《備份》軟體沒有資料夾的存取權。"
 
-#: data/ui/ConfigFolderRow.ui:27
+#: data/ui/ConfigFolderRow.ui:30
 msgid "Remove"
 msgstr "移除"
 
-#. Translators: storage as in "where to store the backup"
-#: data/ui/ConfigLocationGrid.ui:19
-msgid "_Storage Location"
-msgstr "儲存位置(_S)"
-
-#: data/ui/ConfigLocationGrid.ui:41 data/ui/ConfigLocationGrid.ui:91
-#: data/ui/ConfigLocationGrid.ui:163 data/ui/ConfigLocationGrid.ui:197
-#: data/ui/ConfigLocationGrid.ui:256
-msgid "_Folder"
-msgstr "資料夾(_F)"
-
-#: data/ui/ConfigLocationGrid.ui:65 data/ui/ConfigLocationGrid.ui:115
-msgid "_Reset Account Access"
-msgstr "重設帳號存取權(_R)"
-
-#: data/ui/ConfigLocationGrid.ui:141
-msgid "_Network Location"
-msgstr "網路位置(_N)"
-
-#: data/ui/MainHeaderBar.ui:28 data/ui/MainHeaderBar.ui:30
-msgid "Back"
-msgstr "往回"
-
-#: data/ui/MainHeaderBar.ui:40 data/ui/MainHeaderBar.ui:42
-msgid "Main Menu"
-msgstr "主選單"
-
-#: data/ui/MainHeaderBar.ui:69
-msgid "_Select All"
-msgstr "全部選取(_A)"
-
-#: data/ui/MainHeaderBar.ui:76
-msgid "_Preferences"
-msgstr "偏好設定(_P)"
-
-#: data/ui/MainHeaderBar.ui:80
-msgid "_Keyboard Shortcuts"
-msgstr "鍵盤快捷鍵(_K)"
-
-#: data/ui/MainHeaderBar.ui:84
-msgid "_Help"
-msgstr "幫助(_H)"
-
-#: data/ui/MainHeaderBar.ui:88
-msgid "_About Backups"
-msgstr "關於《備份》(_A)"
-
-#: data/ui/MainWindow.ui:26
-msgid "Overview"
-msgstr "概覽"
-
-#: data/ui/MainWindow.ui:53 deja-dup/AssistantRestore.vala:61
-msgid "Restore"
-msgstr "還原"
-
-#: data/ui/OverviewPage.ui:31
-msgid "_Back Up Now"
-msgstr "立刻備份(_B)"
-
-#: data/ui/PassphraseDialog.ui:15 deja-dup/Assistant.vala:348
-msgid "_Cancel"
-msgstr "取消(_C)"
-
-#: data/ui/PassphraseDialog.ui:22
-msgid "Con_tinue"
-msgstr "繼續(_T)"
-
-#: data/ui/PassphraseDialog.ui:49 deja-dup/AssistantOperation.vala:380
-#: deja-dup/AssistantOperation.vala:441
-msgid "E_ncryption password"
-msgstr "加密密碼(_N)"
-
-#: data/ui/PassphraseDialog.ui:71 deja-dup/AssistantOperation.vala:408
-#: deja-dup/MountOperationAssistant.vala:25
-msgid "_Remember password"
-msgstr "記住密碼(_R)"
-
-#: data/ui/PreferencesWindow.ui:17
-msgid "General"
-msgstr "一般"
-
-#: data/ui/PreferencesWindow.ui:20
+#: data/ui/ConfigLocationGroup.ui:9
 msgid "Storage"
 msgstr "儲存處"
 
-#: data/ui/PreferencesWindow.ui:23
+#: data/ui/ConfigLocationGroup.ui:29 data/ui/ConfigLocationGroup.ui:52
+msgid "_Reset Account Access"
+msgstr "重設帳號存取權(_R)"
+
+#: data/ui/ConfigLocationGroup.ui:66
+msgid "Ser_ver Address"
+msgstr "伺服器位址(_V)"
+
+#: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
 msgstr "位置(_L)"
 
-#: data/ui/PreferencesWindow.ui:40
+#: data/ui/HelpButton.ui:28
+msgid "Help"
+msgstr "求助"
+
+#: data/ui/MainWindow.ui:27
+msgid "Overview"
+msgstr "概覽"
+
+#: data/ui/OverviewPage.ui:34
+msgid "_Back Up Now"
+msgstr "立刻備份(_B)"
+
+#: data/ui/PassphraseDialog.ui:30
+msgid "Con_tinue"
+msgstr "繼續(_T)"
+
+#: data/ui/PreferencesDialog.ui:13
+msgid "General"
+msgstr "一般"
+
+#: data/ui/PreferencesDialog.ui:19
+msgid "Schedule"
+msgstr "排程"
+
+#: data/ui/PreferencesDialog.ui:25
+msgid "Automatic Backup _Frequency"
+msgstr "自動備份頻率(_F)"
+
+#: data/ui/PreferencesDialog.ui:31
 msgid "_Keep Backups"
 msgstr "保留備份(_K)"
 
-#: data/ui/PreferencesWindow.ui:49
+#: data/ui/PreferencesDialog.ui:38
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
@@ -513,94 +1123,105 @@ msgstr ""
 "如果備份位置空間緊縮時，會優先刪除最舊的備份，或者是至多保留三個月，來避免刪"
 "除相關備份。"
 
-#: data/ui/PreferencesWindow.ui:58
-msgid "Schedule"
-msgstr "排程"
-
-#: data/ui/PreferencesWindow.ui:64
-msgid "Automatic Backup _Frequency"
-msgstr "自動備份頻率(_F)"
-
-#: data/ui/PreferencesWindow.ui:79
+#: data/ui/PreferencesDialog.ui:59
 msgid "Labs"
 msgstr "實驗中"
 
-#: data/ui/PreferencesWindow.ui:83
-#| msgid "Restoring:"
+#: data/ui/PreferencesDialog.ui:63
 msgid "Restic"
 msgstr "Restic"
 
-#: data/ui/PreferencesWindow.ui:87
-msgid "Use _Restic instead of Duplicity"
-msgstr "採用 _Restic 取代 Duplicity"
+#: data/ui/PrimaryMenuButton.ui:15
+msgid "Main Menu"
+msgstr "主選單"
+
+#: data/ui/PrimaryMenuButton.ui:22
+msgid "_Select All"
+msgstr "全部選取(_A)"
+
+#: data/ui/PrimaryMenuButton.ui:29
+msgid "_Preferences"
+msgstr "偏好設定(_P)"
+
+#: data/ui/PrimaryMenuButton.ui:33
+msgid "_Keyboard Shortcuts"
+msgstr "鍵盤快捷鍵(_K)"
+
+#: data/ui/PrimaryMenuButton.ui:37
+msgid "_Help"
+msgstr "求助(_H)"
+
+#: data/ui/PrimaryMenuButton.ui:41
+msgid "_About Backups"
+msgstr "關於《備份》(_A)"
 
 #: data/ui/RecentBackupRow.ui:9
 msgid "Most Recent Backup"
 msgstr "最近的備份"
 
-#: data/ui/ServerHintPopover.ui:17
-msgid "Network Locations"
-msgstr "網路位置"
+#: data/ui/ServerAddressHelp.ui:15
+msgid "Server Addresses"
+msgstr "伺服器位址"
 
 #. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
-#: data/ui/ServerHintPopover.ui:29
+#: data/ui/ServerAddressHelp.ui:27
 msgid ""
-"Network locations are made up of a protocol prefix, an address, and "
-"sometimes a path depending on the protocol. Examples:"
-msgstr "網路位置要由協定前綴、位址組成，有時視協定還要提供路徑。範例："
+"Server addresses are made up of a protocol prefix, an address, and sometimes "
+"a path depending on the protocol. Examples:"
+msgstr "伺服器位址要由協定前綴、位址組成，有時視協定而定還要提供路徑。範例："
 
-#: data/ui/ServerHintPopover.ui:55
+#: data/ui/ServerAddressHelp.ui:53
 msgid "Available Protocols"
 msgstr "可用的協定"
 
-#: data/ui/ServerHintPopover.ui:68
+#: data/ui/ServerAddressHelp.ui:66
 msgid "AppleTalk"
 msgstr "AppleTalk"
 
-#: data/ui/ServerHintPopover.ui:78
+#: data/ui/ServerAddressHelp.ui:76
 msgid "File Transfer Protocol"
 msgstr "檔案傳輸協定"
 
-#: data/ui/ServerHintPopover.ui:88
+#: data/ui/ServerAddressHelp.ui:86
 msgid "Network File System"
 msgstr "網路檔案協定"
 
-#: data/ui/ServerHintPopover.ui:98
+#: data/ui/ServerAddressHelp.ui:96
 msgid "Samba"
 msgstr "Samba"
 
-#: data/ui/ServerHintPopover.ui:108
+#: data/ui/ServerAddressHelp.ui:106
 msgid "SSH File Transfer Protocol"
 msgstr "SSH 檔案傳輸協定"
 
-#: data/ui/ServerHintPopover.ui:118
+#: data/ui/ServerAddressHelp.ui:116
 msgid "WebDAV"
 msgstr "WebDAV"
 
-#: data/ui/ServerHintPopover.ui:128
+#: data/ui/ServerAddressHelp.ui:126
 msgid "Prefix"
 msgstr "前綴"
 
 #. Translators: do not translate ftp:// and ftps://
-#: data/ui/ServerHintPopover.ui:151
+#: data/ui/ServerAddressHelp.ui:149
 msgid "ftp:// or ftps://"
 msgstr "ftp:// 或 ftps://"
 
-#: data/ui/ServerHintPopover.ui:171
+#: data/ui/ServerAddressHelp.ui:169
 msgid "smb://"
 msgstr "smb://"
 
 #. Translators: do not translate sftp:// and ssh://
-#: data/ui/ServerHintPopover.ui:181
+#: data/ui/ServerAddressHelp.ui:179
 msgid "sftp:// or ssh://"
 msgstr "sftp:// 或 ssh://"
 
 #. Translators: do not translate dav:// and davs://
-#: data/ui/ServerHintPopover.ui:191
+#: data/ui/ServerAddressHelp.ui:189
 msgid "dav:// or davs://"
 msgstr "dav:// 或 davs://"
 
-#: data/ui/TimeCombo.ui:13
+#: data/ui/TimeCombo.ui:15
 msgid "_Date"
 msgstr "日期(_D)"
 
@@ -608,11 +1229,11 @@ msgstr "日期(_D)"
 msgid "Welcome to Backups"
 msgstr "歡迎備份"
 
-#: data/ui/WelcomePage.ui:22
+#: data/ui/WelcomePage.ui:36
 msgid "Create Your First _Backup"
 msgstr "建立您的第一個備份(_B)"
 
-#: data/ui/WelcomePage.ui:33
+#: data/ui/WelcomePage.ui:57
 msgid "_Restore From a Previous Backup"
 msgstr "從先前的備份還原(_R)"
 
@@ -638,594 +1259,33 @@ msgstr "退出"
 
 #: data/ui/help-overlay.ui:38
 msgctxt "shortcut window"
+msgid "Preferences"
+msgstr "偏好設定"
+
+#: data/ui/help-overlay.ui:44
+msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "鍵盤快捷鍵"
 
-#: data/ui/help-overlay.ui:45
+#: data/ui/help-overlay.ui:51
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "瀏覽備份檔案"
 
-#: data/ui/help-overlay.ui:49
+#: data/ui/help-overlay.ui:55
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "搜尋"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/help-overlay.ui:61
 msgctxt "shortcut window"
 msgid "Go back"
 msgstr "返回"
 
-#: deja-dup/Assistant.vala:293
-msgid "Co_ntinue"
-msgstr "繼續(_N)"
-
-#: deja-dup/Assistant.vala:299
-msgctxt "verb"
-msgid "_Test"
-msgstr "測試(_T)"
-
-#: deja-dup/Assistant.vala:334
-msgid "_Resume Later"
-msgstr "稍後繼續(_R)"
-
-#: deja-dup/Assistant.vala:340
-msgid "_Back"
-msgstr "返回(_B)"
-
-#: deja-dup/Assistant.vala:342
-msgid "_Close"
-msgstr "關閉(_C)"
-
-#: deja-dup/Assistant.vala:359
-msgid "_Forward"
-msgstr "下一步(_F)"
-
-#: deja-dup/AssistantBackup.vala:21
-msgctxt "back up is verb"
-msgid "Back Up"
-msgstr "備份"
-
-#: deja-dup/AssistantBackup.vala:28
-msgctxt "back up is verb"
-msgid "_Back Up"
-msgstr "備份(_B)"
-
-#: deja-dup/AssistantBackup.vala:64
-msgid ""
-"The following folders cannot be backed up because Backups does not have "
-"access to them:"
-msgstr "無法備份下列資料夾，因為《備份》沒有其存取權。"
-
-#: deja-dup/AssistantBackup.vala:80
-msgid "Creating the first backup.  This may take a while."
-msgstr "正在建立第一份備份。這會花上一些時間。"
-
-#: deja-dup/AssistantBackup.vala:81
-msgid ""
-"Creating a fresh backup to protect against backup corruption.  This will "
-"take longer than normal."
-msgstr "正在建立新鮮備份以保護備份免於損壞。這會比一般情況花上更多時間。"
-
-#. Translators:  This is the phrase 'Backing up' in the larger phrase
-#. "Backing up '%s'".  %s is a filename.
-#: deja-dup/AssistantBackup.vala:96
-msgid "Backing up:"
-msgstr "備份中："
-
-#: deja-dup/AssistantBackup.vala:105
-msgid "Backup Failed"
-msgstr "備份失敗"
-
-#: deja-dup/AssistantBackup.vala:108
-msgid "Backup Finished"
-msgstr "備份成功"
-
-#. Also leave ourselves up if we just finished a restore test.
-#: deja-dup/AssistantBackup.vala:112
-msgid "Your files were successfully backed up and tested."
-msgstr "您的檔案已成功備份並通過測試。"
-
-#: deja-dup/AssistantBackup.vala:119
-msgid "Backing Up…"
-msgstr "正在備份…"
-
-#. In the unlikely event the user turned on automatic backups but never
-#. made a backup, we should tell them if we start up and need to be
-#. configured for first time.
-#: deja-dup/AssistantBackup.vala:125 deja-dup/AssistantOperation.vala:879
-msgid "Backups needs your input to continue"
-msgstr "備份需要您輸入以繼續"
-
-#: deja-dup/AssistantBackup.vala:146
-msgid "Backup in progress"
-msgstr "備份處理中"
-
-#: deja-dup/AssistantLocation.vala:15
-msgid "Restore From Where?"
-msgstr "從何處還原？"
-
-#: deja-dup/AssistantLocation.vala:21
-msgid "_Backup location"
-msgstr "備份位置(_B)"
-
-#: deja-dup/AssistantLocation.vala:22
-msgid "_Search"
-msgstr "搜尋(_S)"
-
-#: deja-dup/AssistantOperation.vala:160
-msgid "Scanning:"
-msgstr "掃描中："
-
-#: deja-dup/AssistantOperation.vala:161
-msgid "Scanning…"
-msgstr "正在掃描…"
-
-#: deja-dup/AssistantOperation.vala:265
-msgid "_Details"
-msgstr "詳細資料(_D)"
-
-#: deja-dup/AssistantOperation.vala:312
-msgid "In order to continue, the following packages need to be installed:"
-msgstr "若要繼續，必須安裝下列軟體包："
-
-#: deja-dup/AssistantOperation.vala:346
-msgid "_Allow restoring without a password"
-msgstr "允許不用密碼就能還原(_A)"
-
-#: deja-dup/AssistantOperation.vala:351
-msgid "_Password-protect your backup"
-msgstr "以密碼保護您的備份(_P)"
-
-#: deja-dup/AssistantOperation.vala:364
-msgid ""
-"You will need your password to restore your files. You might want to write "
-"it down."
-msgstr "您以後需要密碼才能還原檔案。您可能會想要把它抄下來。"
-
-#: deja-dup/AssistantOperation.vala:396
-msgid "Confir_m password"
-msgstr "確認密碼(_M)"
-
-#: deja-dup/AssistantOperation.vala:427
-msgid ""
-"In order to check that you will be able to retrieve your files in the case "
-"of an emergency, please enter your encryption password again to perform a "
-"brief restore test."
-msgstr ""
-"為了檢查您是否可以在緊急時刻取回您的檔案，請再次輸入您的加密密碼來執行一次簡"
-"快的還原測試。"
-
-#: deja-dup/AssistantOperation.vala:449
-msgid "Test every two _months"
-msgstr "每兩個月測試一次(_M)"
-
-#: deja-dup/AssistantOperation.vala:480
-msgid "_Grant Access"
-msgstr "授予存取權限(_G)"
-
-#: deja-dup/AssistantOperation.vala:542
-msgid "Install Packages"
-msgstr "安裝軟體包"
-
-#: deja-dup/AssistantOperation.vala:557
-msgid "Summary"
-msgstr "摘要"
-
-#: deja-dup/AssistantOperation.vala:579
-msgid "Restore Test"
-msgstr "還原測試"
-
-#: deja-dup/AssistantOperation.vala:587
-msgid "Grant Access"
-msgstr "授予存取權限"
-
-#: deja-dup/AssistantOperation.vala:796
-msgid "Set Encryption Password"
-msgstr "設定加密密碼"
-
-#: deja-dup/AssistantOperation.vala:798
-msgid "Require Password?"
-msgstr "是否需要密碼？"
-
-#: deja-dup/AssistantOperation.vala:800
-msgid "Encryption Password Needed"
-msgstr "需要加密密碼"
-
-#: deja-dup/AssistantOperation.vala:847
-msgid "Backups needs your encryption password to continue"
-msgstr "備份需要您的加密密碼以繼續"
-
-#: deja-dup/AssistantOperation.vala:919
-msgctxt "verb"
-msgid "_Install"
-msgstr "安裝(_I)"
-
-#: deja-dup/AssistantOperation.vala:924
-msgid "Backups needs to install packages to continue"
-msgstr "備份需要安裝軟體以繼續"
-
-#: deja-dup/AssistantRestore.vala:139
-msgid "Restore files to _original locations"
-msgstr "檔案還原至原始位置(_O)"
-
-#: deja-dup/AssistantRestore.vala:150
-msgid "Restore to _specific folder"
-msgstr "還原至指定資料夾(_S)"
-
-#: deja-dup/AssistantRestore.vala:178
-msgid "Restore to _specific folder:"
-msgstr "還原至指定資料夾(_S)："
-
-#: deja-dup/AssistantRestore.vala:187
-msgid "Backups does not have permission to restore the following files:"
-msgstr "備份無權還原下列檔案："
-
-#: deja-dup/AssistantRestore.vala:251
-msgid "Backup location"
-msgstr "備份位置"
-
-#. Translators: label for the date from which we are restoring
-#: deja-dup/AssistantRestore.vala:266
-msgid "Restore date"
-msgstr "還原日期"
-
-#. Translators: label for the folder into which we putting restored files
-#: deja-dup/AssistantRestore.vala:275
-msgid "Restore folder"
-msgstr "還原資料夾"
-
-#: deja-dup/AssistantRestore.vala:299
-msgid "Checking for Backups…"
-msgstr "正在檢查有否備份…"
-
-#: deja-dup/AssistantRestore.vala:307
-msgid "Restore From When?"
-msgstr "還原何時？"
-
-#: deja-dup/AssistantRestore.vala:318
-msgid "Restore to Where?"
-msgstr "還原至何處？"
-
-#. Translators:  This is the word 'Restoring' in the phrase
-#. "Restoring '%s'".  %s is a filename.
-#: deja-dup/AssistantRestore.vala:351
-msgid "Restoring:"
-msgstr "正在還原："
-
-#: deja-dup/AssistantRestore.vala:363
-msgid "No backups to restore"
-msgstr "沒有要還原的備份檔"
-
-#: deja-dup/AssistantRestore.vala:446
-msgid "Original location"
-msgstr "原始位置"
-
-#: deja-dup/AssistantRestore.vala:460
-msgid "File to restore"
-msgid_plural "Files to restore"
-msgstr[0] "要還原的檔案"
-
-#: deja-dup/AssistantRestore.vala:485
-msgid "Restore Failed"
-msgstr "還原失敗"
-
-#: deja-dup/AssistantRestore.vala:487
-msgid "Restore Finished"
-msgstr "還原完成"
-
-#. if it *is* visible, a header will be set already
-#: deja-dup/AssistantRestore.vala:490
-msgid "Your files were successfully restored."
-msgstr "您的檔案已成功還原。"
-
-#: deja-dup/AssistantRestore.vala:493
-msgid "Your file was successfully restored."
-msgid_plural "Your files were successfully restored."
-msgstr[0] "您的檔案已成功還原。"
-
-#: deja-dup/AssistantRestore.vala:500 libdeja/Operation.vala:49
-msgid "Restoring…"
-msgstr "正在還原…"
-
-#: deja-dup/AssistantRestore.vala:570
-msgid "Restore in progress"
-msgstr "還原處理中"
-
-#: deja-dup/Background.vala:77
-msgid "Cannot back up automatically"
-msgstr "無法自動備份"
-
-#: deja-dup/Browser.vala:252
-msgid "Authentication needed"
-msgstr "需要通過身分核對"
-
-#: deja-dup/Browser.vala:371 libdeja/duplicity/DuplicityJob.vala:1079
-msgid "No backup files found"
-msgstr "找不到備份檔案"
-
-#. Translators: this is used when automatic updates are enabled
-#: deja-dup/ConfigAutoBackupRow.vala:34
-msgid "Next backup is today."
-msgstr "下次備份在今日。"
-
-#. Translators: this is used when automatic updates are disabled
-#: deja-dup/ConfigAutoBackupRow.vala:36
-msgid "Next backup would be today."
-msgstr "下次備份該在今日。"
-
-#. Translators: this is used when automatic updates are enabled
-#: deja-dup/ConfigAutoBackupRow.vala:43
-msgid "Next backup is tomorrow."
-msgstr "下次備份在明日。"
-
-#. Translators: this is used when automatic updates are disabled
-#: deja-dup/ConfigAutoBackupRow.vala:45
-msgid "Next backup would be tomorrow."
-msgstr "下次備份該在明日。"
-
-#. Translators: this is used when automatic updates are enabled
-#: deja-dup/ConfigAutoBackupRow.vala:53
-#, c-format
-msgid "Next backup is %d day from now."
-msgid_plural "Next backup is %d days from now."
-msgstr[0] "下次備份在 %d 日之後。"
-
-#. Translators: this is used when automatic updates are disabled
-#: deja-dup/ConfigAutoBackupRow.vala:58
-#, c-format
-msgid "Next backup would be %d day from now."
-msgid_plural "Next backup would be %d days from now."
-msgstr[0] "下次備份該在 %d 日之後。"
-
-#: deja-dup/ConfigDeleteRow.vala:12
-msgid "At least three months"
-msgstr "至少三個月"
-
-#: deja-dup/ConfigDeleteRow.vala:13
-msgid "At least six months"
-msgstr "至少六個月"
-
-#: deja-dup/ConfigDeleteRow.vala:14
-msgid "At least a year"
-msgstr "至少一年"
-
-#: deja-dup/ConfigDeleteRow.vala:15
-msgid "Forever"
-msgstr "永遠"
-
-#: deja-dup/ConfigDeleteRow.vala:22
-#, c-format
-msgid "At least %d day"
-msgid_plural "At least %d days"
-msgstr[0] "至少 %d 日"
-
-#: deja-dup/ConfigFolderList.vala:63
-msgid "Choose Folders"
-msgstr "選擇資料夾"
-
-#. *** Basic entries ***
-#: deja-dup/ConfigLocationCombo.vala:59 libdeja/BackendGoogle.vala:62
-msgid "Google Drive"
-msgstr "Google 雲端硬碟"
-
-#: deja-dup/ConfigLocationCombo.vala:61 libdeja/BackendMicrosoft.vala:64
-msgid "Microsoft OneDrive"
-msgstr "Microsoft OneDrive"
-
-#: deja-dup/ConfigLocationCombo.vala:63
-msgid "Local Folder"
-msgstr "本地端資料夾"
-
-#: deja-dup/ConfigLocationCombo.vala:65
-msgid "Network Server"
-msgstr "網路伺服器"
-
-#. *** Old deprecated cloud entries, kept just for a kinder migration ***
-#: deja-dup/ConfigLocationCombo.vala:70
-msgid "Google Cloud Storage"
-msgstr "Google Cloud Storage"
-
-#: deja-dup/ConfigLocationCombo.vala:72
-msgid "OpenStack Swift"
-msgstr "OpenStack Swift"
-
-#: deja-dup/ConfigLocationCombo.vala:74
-msgid "Rackspace Cloud Files"
-msgstr "Rackspace Cloud Files"
-
-#: deja-dup/ConfigLocationCombo.vala:76
-msgid "Amazon S3"
-msgstr "Amazon S3"
-
-#: deja-dup/ConfigPeriodRow.vala:19
-msgid "Daily"
-msgstr "每天"
-
-#: deja-dup/ConfigPeriodRow.vala:20
-msgid "Weekly"
-msgstr "每週"
-
-#: deja-dup/ConfigPeriodRow.vala:27
-#, c-format
-msgid "Every %d day"
-msgid_plural "Every %d days"
-msgstr[0] "每 %d 天"
-
-#: deja-dup/FolderChooserButton.vala:18
-msgid "_Choose Folder…"
-msgstr "選擇資料夾(_C)…"
-
-#: deja-dup/FolderChooserButton.vala:26
-msgid "Choose Folder"
-msgstr "選擇資料夾"
-
-#: deja-dup/MountOperationAssistant.vala:23
-msgid "_Username"
-msgstr "使用者名稱(_U)"
-
-#: deja-dup/MountOperationAssistant.vala:24
-msgid "_Password"
-msgstr "密碼(_P)"
-
-#: deja-dup/MountOperationAssistant.vala:62
-msgid "Location not available"
-msgstr "位置不可用"
-
-#: deja-dup/MountOperationAssistant.vala:77
-msgid "Backups needs your password to continue"
-msgstr "備份需要您的密碼繼續"
-
-#: deja-dup/MountOperationAssistant.vala:143
-msgid "Connect _anonymously"
-msgstr "匿名連線(_A)"
-
-#: deja-dup/MountOperationAssistant.vala:148
-msgid "Connect as u_ser"
-msgstr "以此使用者連線(_S)"
-
-#. Translators: this is a Windows networking domain
-#: deja-dup/MountOperationAssistant.vala:192
-msgid "_Domain"
-msgstr "網域(_D)"
-
-#: deja-dup/Notifications.vala:13
-msgid "Starting scheduled backup"
-msgstr "正在啟動備份排程"
-
-#: deja-dup/Notifications.vala:18
-msgid "Scheduled backup delayed"
-msgstr "排定的備份已延遲"
-
-#: deja-dup/Notifications.vala:25
-msgid "Backup completed"
-msgstr "備份已完成"
-
-#: deja-dup/Notifications.vala:30
-msgid "Backup finished"
-msgstr "備份完成"
-
-#: deja-dup/Notifications.vala:31
-msgid "But not all files were successfully backed up."
-msgstr "並非所有檔案皆成功備。"
-
-#: deja-dup/Notifications.vala:38
-msgid "Backup failed"
-msgstr "備份失敗"
-
-#: deja-dup/Notifications.vala:50
-msgid "Restore failed"
-msgstr "還原失敗"
-
-#: deja-dup/Notifications.vala:71
-msgid "Keep your files safe by backing up regularly"
-msgstr "定期備份來保護檔案安全"
-
-#: deja-dup/Notifications.vala:72
-msgid ""
-"Important documents, data, and settings can be protected by storing them in "
-"a backup. In the case of a disaster, you would be able to recover them from "
-"that backup."
-msgstr ""
-"重要的文件、資料、設定可以透過備份的儲存而受到保護。若發生意外，您可以從該備"
-"份檔將它們還原。"
-
-#: deja-dup/Notifications.vala:77
-msgid "Don’t Show Again"
-msgstr "不要再顯示"
-
-#: deja-dup/Notifications.vala:78
-msgid "Open Backups"
-msgstr "開啟備份"
-
-#: deja-dup/PreferencesWindow.vala:36
-msgid ""
-"Restic is a another backup tool that can be used under the hood instead of "
-"Duplicity."
-msgstr "Restic 是另一個時下最新的備份工具，可以取代 Duplicity。"
-
-#: deja-dup/PreferencesWindow.vala:37
-msgid ""
-"It is hoped that Restic will enable new features more easily in the future."
-msgstr "願 Restic 能在未來更輕鬆引入新功能。"
-
-#: deja-dup/PreferencesWindow.vala:39
-msgid "This is an experimental feature and may be removed at any time."
-msgstr "這是個實驗中的功能，隨時都可能移除。"
-
-#: deja-dup/PreferencesWindow.vala:40
-msgid "Use caution, but any testing you can manage is appreciated."
-msgstr "請小心使用，但您能力所及能處理得來的任何測試皆歡迎。"
-
-#. Translators: the %s formatting is a link start and end.
-#: deja-dup/PreferencesWindow.vala:43
-#, c-format
-msgid "Please %sreport%s successes or failures when enabled."
-msgstr "當啟用後，請 %sreport%s 成功或失敗。"
-
-#. Check for some really simple/common friendly names
-#: deja-dup/RecentBackupRow.vala:43
-msgid "Today"
-msgstr "今日"
-
-#: deja-dup/RecentBackupRow.vala:45
-msgid "Yesterday"
-msgstr "昨日"
-
-#. Translators: sentence case
-#: deja-dup/RecentBackupRow.vala:54
-#, c-format
-msgid "%d day ago"
-msgid_plural "%d days ago"
-msgstr[0] "%d 日前"
-
-#. Translators: this is used like "Most Recent Backup: None"
-#: deja-dup/RecentBackupRow.vala:65
-msgctxt "backups"
-msgid "None"
-msgstr "無"
-
-#. Translators: %x is the current date, %X is the current time.
-#. This will be in a list with other strings that just have %x (the
-#. current date).  So make sure if you change this, it still makes
-#. sense in that context.
-#: deja-dup/TimeCombo.vala:80
-#, c-format
-msgid "%x %X"
-msgstr "%x %X"
-
-#: deja-dup/main.vala:22 monitor/monitor.vala:17
-msgid "Show version"
-msgstr "顯示版本"
-
-#: deja-dup/main.vala:23
-msgid "Restore given files"
-msgstr "還原給定的檔案"
-
-#: deja-dup/main.vala:24
-msgid "Immediately start a backup"
-msgstr "立刻開始備份"
-
-#: deja-dup/main.vala:86
-msgid "Please list files to restore"
-msgstr "請列出要還原的檔案"
-
-#: deja-dup/main.vala:92 deja-dup/main.vala:106
-msgid "An operation is already in progress"
-msgstr "有項作業已經在處理中"
-
-#: deja-dup/main.vala:286
-msgid "translator-credits"
-msgstr ""
-"Launchpad Contributions:\n"
-"  Cheng-Chia Tseng https://launchpad.net/~zerng07\n"
-"  Michael Terry https://launchpad.net/~mterry\n"
-"  Pin-hsien Lee https://launchpad.net/~plesry\n"
-"  Rex Tsai https://launchpad.net/~chihchun\n"
-"  Roy Chan https://launchpad.net/~roy-chan-linux\n"
-"  Walter Cheuk https://launchpad.net/~wwycheuk\n"
-"  Xilwen Wang https://launchpad.net/~v72807647\n"
-"  louies https://launchpad.net/~louies0623"
+#: data/ui/help-overlay.ui:67
+msgctxt "shortcut window"
+msgid "Select all"
+msgstr "全部選取"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
@@ -1239,45 +1299,45 @@ msgstr "%2$s 上的 %1$s"
 msgid "Backup will begin when %s is connected."
 msgstr "備份將在連上 %s 時開始。"
 
-#: libdeja/BackendDrive.vala:223 libdeja/BackendRemote.vala:165
+#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:153
 msgid "Storage location not available"
 msgstr "儲存位置無法使用"
 
-#: libdeja/BackendDrive.vala:223
+#: libdeja/BackendDrive.vala:250
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
 msgstr "正在等候「%s」完成連接…"
 
-#: libdeja/BackendGoogle.vala:50 libdeja/BackendMicrosoft.vala:52
-#: monitor/ReadyWatcher.vala:154
+#: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
+#: monitor/ReadyWatcher.vala:160
 msgid "Backup will begin when a network connection becomes available."
 msgstr "當網路連線可用時備份將開始。"
 
 #. Translators: %s is a folder.
-#: libdeja/BackendGoogle.vala:65
+#: libdeja/BackendGoogle.vala:77
 #, c-format
 msgid "%s on Google Drive"
 msgstr "Google Drive 的 %s 資料夾"
 
 #. Translators: %s is a folder.
-#: libdeja/BackendMicrosoft.vala:67
+#: libdeja/BackendMicrosoft.vala:73
 #, c-format
 msgid "%s on Microsoft OneDrive"
 msgstr "Microsoft OneDrive 的 %s 資料夾"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:106
+#: libdeja/BackendMicrosoft.vala:111
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "您必須提供 Microsoft OneDrive 資料夾。"
 
 #. Translators: %s is a brand name like Microsoft or Google
-#: libdeja/BackendOAuth.vala:69
+#: libdeja/BackendOAuth.vala:93
 #, c-format
 msgid "Could not log into %s servers."
 msgstr "無法登入 %s 伺服器。"
 
 #. Translators: %s is a brand name like Google or Microsoft
-#: libdeja/BackendOAuth.vala:145
+#: libdeja/BackendOAuth.vala:169
 #, c-format
 msgid "%s credentials for Déjà Dup"
 msgstr "用於 Déjà Dup 的 %s 登入身份"
@@ -1286,30 +1346,30 @@ msgstr "用於 Déjà Dup 的 %s 登入身份"
 #. to get random strings, but they are only 37 chars long. So just add two.
 #. And show the oauth consent page finally
 #. Translators: %s is a brand name like Google or Microsoft
-#: libdeja/BackendOAuth.vala:247
+#: libdeja/BackendOAuth.vala:228
 #, c-format
 msgid "You first need to allow Backups to access your %s account."
 msgstr "您需要先允許《備份》存取您的 %s 帳號。"
 
-#: libdeja/BackendRemote.vala:106
+#: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
 msgstr "網路伺服器無法使用"
 
-#: libdeja/BackendRemote.vala:166
+#: libdeja/BackendRemote.vala:154
 msgid "Waiting for a network connection…"
 msgstr "正在等候網路連線…"
 
-#: libdeja/BackendRemote.vala:179
+#: libdeja/BackendRemote.vala:166
 msgid "Could not mount storage location."
 msgstr "無法掛載儲存位置。"
 
-#: libdeja/BackendRemote.vala:183
+#: libdeja/BackendRemote.vala:170
 msgid ""
 "The server’s network location needs to be specified in the storage location "
 "preferences."
 msgstr "需要在儲存位置偏好設定中指定伺服器的網路位置。"
 
-#: libdeja/BackendRemote.vala:188
+#: libdeja/BackendRemote.vala:175
 #, c-format
 msgid ""
 "The server’s network location ‘%s’ does not look like a network location."
@@ -1318,45 +1378,42 @@ msgstr "伺服器的網路位置「%s」看起來不像是網路位置。"
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:196
+#: libdeja/BackendRemote.vala:183
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr "Samba 網路位置必須包含主機名稱和共享名稱。"
 
-#: libdeja/CommonUtils.vala:458
-msgid "Access Granted"
-msgstr "已授予存取權限"
-
-#: libdeja/CommonUtils.vala:459
-msgid "Backups will now continue. You can close this page."
-msgstr "現在會繼續備份。您可以關閉本頁面。"
-
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:538
+#: libdeja/CommonUtils.vala:540
 #, c-format
 msgid "Home (%s)"
 msgstr "家屋 (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:543
+#: libdeja/CommonUtils.vala:545
 msgid "Home"
 msgstr "家屋資料夾"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:548
+#: libdeja/CommonUtils.vala:550
 msgid "Trash"
 msgstr "垃圾桶"
 
-#: libdeja/CommonUtils.vala:610
+#: libdeja/CommonUtils.vala:612
 msgid "Backup encryption password"
 msgstr "備份加密密碼"
 
-#: libdeja/InstallEnvFlatpak.vala:92
+#: libdeja/InstallEnvFlatpak.vala:111
 msgid ""
-"Make sure Backups has permission to run in the background in Settings → "
-"Applications → Backups and try again."
+"Make sure Backups has permission to run in the background in your desktop "
+"session’s settings and try again."
 msgstr ""
-"請前往「設定值 → 應用程式 → 備份」中確認《備份》有權在背景中執行，並重試一"
-"次。"
+"請在您的桌面作業階段的設定中，確認《備份》有權在背景中執行，並重試一次。"
+
+#. no portal support :(
+#: libdeja/InstallEnvFlatpak.vala:176
+msgid ""
+"Your desktop session does not support automatically starting Flatpak apps."
+msgstr "您的桌面作業階段不支援自動啟動 Flatpak App。"
 
 #: libdeja/Operation.vala:47
 msgid "Backing up…"
@@ -1371,13 +1428,23 @@ msgid "Listing files…"
 msgstr "正在列出檔案…"
 
 #: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:381
-#: libdeja/duplicity/DuplicityJob.vala:392
-#: libdeja/duplicity/DuplicityJob.vala:428
+#: libdeja/duplicity/DuplicityJob.vala:309
+#: libdeja/duplicity/DuplicityJob.vala:320
+#: libdeja/duplicity/DuplicityJob.vala:356
 msgid "Preparing…"
 msgstr "正在準備…"
 
-#: libdeja/OperationBackup.vala:40 libdeja/OperationVerify.vala:42
+#: libdeja/Operation.vala:96
+msgid "Custom tool setup failed."
+msgstr "自訂工具設置失敗。"
+
+#: libdeja/OperationBackup.vala:29
+msgid ""
+"Could not back up the following files.  Please make sure you are able to "
+"open them."
+msgstr "無法備份下列檔案。請確認您可以開啟它們。"
+
+#: libdeja/OperationBackup.vala:55 libdeja/OperationVerify.vala:42
 msgid "Verifying backup…"
 msgstr "正在核驗備份…"
 
@@ -1385,52 +1452,58 @@ msgstr "正在核驗備份…"
 msgid "Restoring files…"
 msgstr "正在還原檔案…"
 
+#: libdeja/OperationRestore.vala:54
+msgid ""
+"Could not restore the following files.  Please make sure you are able to "
+"write to them."
+msgstr "無法還原以下的檔案。請確認您是否能夠寫入它們。"
+
 #: libdeja/OperationVerify.vala:81
 msgid ""
 "Your backup appears to be corrupted.  You should delete the backup and try "
 "again."
 msgstr "您的備份似乎已損毀。您應該刪除備份並且再試一次。"
 
-#: libdeja/duplicity/DuplicityJob.vala:79
-#: libdeja/duplicity/DuplicityJob.vala:149
+#: libdeja/duplicity/DuplicityJob.vala:69
+#: libdeja/duplicity/DuplicityJob.vala:130
 msgid "Paused (no network)"
 msgstr "已暫停 (無網路)"
 
+#. Is the disk not even big enough to possibly hold what we need?
+#. Don't bother checking whether this is first or later backup.
+#. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:538 libdeja/restic/ResticJob.vala:287
-#, c-format
-msgid "Backup location is too small. Try using one with at least %s."
-msgstr "備份位置空間太小。請嘗試使用至少 %s 的位置。"
+#: libdeja/duplicity/DuplicityJob.vala:484 libdeja/restic/ResticJob.vala:316
+msgid "Backup location is too small."
+msgstr "備份位置空間過小。"
 
-#: libdeja/duplicity/DuplicityJob.vala:563
+#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:317
+#, c-format
+msgid "Try using a location with at least %s."
+msgstr "請嘗試使用至少 %s 的位置。"
+
+#: libdeja/duplicity/DuplicityJob.vala:486
+msgid "(Space for two full backups is required.)"
+msgstr "（必須要有兩份完整備份的空間。）"
+
+#. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
+#: libdeja/duplicity/DuplicityJob.vala:507
 #, c-format
 msgid ""
-"Backup location does not have enough free space. Try using one with at least "
-"%s."
-msgstr "備份位置沒有足夠的可用空間。請嘗試使用至少 %s 的位置。"
+"Backup location does not have enough free space. Please free up at least %s."
+msgstr "備份位置沒有足夠的可用空間。請嘗試釋出至少 %s 的空間。"
 
-#: libdeja/duplicity/DuplicityJob.vala:584
-#: libdeja/duplicity/DuplicityJob.vala:598
+#: libdeja/duplicity/DuplicityJob.vala:509
+#, c-format
+msgid ""
+"Backup location does not have enough free space. Try using a location with "
+"at least %s free."
+msgstr "備份位置沒有足夠的可用空間。請嘗試使用至少有 %s 可用的位置。"
+
+#: libdeja/duplicity/DuplicityJob.vala:529
+#: libdeja/duplicity/DuplicityJob.vala:543
 msgid "Cleaning up…"
 msgstr "正在清理…"
-
-#. OK, we succeeded yay!  But some files didn't make it into the backup
-#. because we couldn't read them.  So tell the user so they don't think
-#. everything is hunky dory.
-#: libdeja/duplicity/DuplicityJob.vala:678
-msgid ""
-"Could not back up the following files.  Please make sure you are able to "
-"open them."
-msgstr "無法備份下列檔案。請確認您可以開啟它們。"
-
-#. OK, we succeeded yay!  But some files didn't actually restore
-#. because we couldn't write to them.  So tell the user so they
-#. don't think everything is hunky dory.
-#: libdeja/duplicity/DuplicityJob.vala:694
-msgid ""
-"Could not restore the following files.  Please make sure you are able to "
-"write to them."
-msgstr "無法還原以下的檔案。請確認您是否能夠寫入它們。"
 
 #. For most, don't do anything special.  Show generic 'unknown error'
 #. message, but provide the exception text for better bug reports.
@@ -1439,25 +1512,25 @@ msgstr "無法還原以下的檔案。請確認您是否能夠寫入它們。"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:714
-#: libdeja/duplicity/DuplicityJob.vala:1098 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:627
+#: libdeja/duplicity/DuplicityJob.vala:1015 libdeja/libtool/ToolJoblet.vala:115
 msgid "Failed with an unknown error."
 msgstr "失敗伴隨未知錯誤。"
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:917
+#: libdeja/duplicity/DuplicityJob.vala:830
 msgid "Bad encryption password."
 msgstr "加密密碼不對。"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:962
+#: libdeja/duplicity/DuplicityJob.vala:879
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "無法還原「%s」：在備份內找不到檔案"
 
-#: libdeja/duplicity/DuplicityJob.vala:973
+#: libdeja/duplicity/DuplicityJob.vala:890
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1467,53 +1540,53 @@ msgstr ""
 "現存的備份其電腦名稱為 %s，但是目前的電腦名稱為 %s。若這是您未預期的問題，建"
 "議您應該備份至不同位置。"
 
-#: libdeja/duplicity/DuplicityJob.vala:976
+#: libdeja/duplicity/DuplicityJob.vala:893
 msgid "Computer name changed"
 msgstr "電腦名稱已變更"
 
-#: libdeja/duplicity/DuplicityJob.vala:1011
+#: libdeja/duplicity/DuplicityJob.vala:928
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "當嘗試建立「%s」時未獲許可。"
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:1015
-#: libdeja/duplicity/DuplicityJob.vala:1019
+#: libdeja/duplicity/DuplicityJob.vala:932
+#: libdeja/duplicity/DuplicityJob.vala:936
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "當嘗試讀取「%s」時未獲許可。"
 
-#: libdeja/duplicity/DuplicityJob.vala:1023
+#: libdeja/duplicity/DuplicityJob.vala:940
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "當嘗試刪除「%s」時未獲許可。"
 
-#: libdeja/duplicity/DuplicityJob.vala:1030
+#: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "備份位置「%s」不存在。"
 
-#: libdeja/duplicity/DuplicityJob.vala:1036
-#: libdeja/duplicity/DuplicityJob.vala:1069
+#: libdeja/duplicity/DuplicityJob.vala:953
+#: libdeja/duplicity/DuplicityJob.vala:986
 msgid "No space left."
 msgstr "沒有剩餘空間。"
 
-#: libdeja/duplicity/DuplicityJob.vala:1058
+#: libdeja/duplicity/DuplicityJob.vala:975
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "讀取「%s」檔案發生錯誤。"
 
-#: libdeja/duplicity/DuplicityJob.vala:1060
+#: libdeja/duplicity/DuplicityJob.vala:977
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "寫入「%s」檔案發生錯誤。"
 
-#: libdeja/duplicity/DuplicityJob.vala:1071
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "「%s」內沒有剩餘空間。"
 
-#: libdeja/duplicity/DuplicityJob.vala:1129
+#: libdeja/duplicity/DuplicityJob.vala:1046
 msgid "Uploading…"
 msgstr "正在上傳…"
 
@@ -1521,12 +1594,12 @@ msgstr "正在上傳…"
 msgid "Could not understand duplicity version."
 msgstr "無法理解 duplicity 版本。"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:49
+#: libdeja/duplicity/DuplicityPlugin.vala:50
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
 msgstr "無法理解 duplicity 版本「%s」。"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:52
+#: libdeja/duplicity/DuplicityPlugin.vala:53
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
@@ -1534,12 +1607,7 @@ msgid ""
 msgstr ""
 "備份需要 duplicity 至少是 %d.%d.%.2d 以上的版本，但只找到 %d.%d.%.2d 版"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:94
-#: libdeja/restic/ResticPlugin.vala:91
-msgid "This storage location is not yet supported."
-msgstr "尚未支援這個儲存位置類型。"
-
-#: libdeja/duplicity/DuplicityPlugin.vala:99
+#: libdeja/duplicity/DuplicityPlugin.vala:93
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
@@ -1558,14 +1626,55 @@ msgstr "無法理解 restic 版本「%s」。"
 #: libdeja/restic/ResticPlugin.vala:52
 #, c-format
 msgid ""
-"Backups requires at least version %d.%d.%.2d of restic, but only found "
-"version %d.%d.%.2d"
-msgstr "備份需要 restic 至少是 %d.%d.%.2d 以上的版本，但只找到 %d.%d.%.2d 版"
+"Backups requires at least version %d.%d.%d of restic, but only found version "
+"%d.%d.%d"
+msgstr "備份需要 restic 至少是 %d.%d.%d 以上的版本，但只找到 %d.%d.%d 版"
 
-#: monitor/ReadyWatcher.vala:159
+#: libdeja/restic/ResticPlugin.vala:91
+msgid "This storage location is not yet supported."
+msgstr "尚未支援這個儲存位置類型。"
+
+#: monitor/ReadyWatcher.vala:151
+msgid "Backup will begin when power saver mode is no longer active."
+msgstr "備份將在電源節省模式不再作用時開始。"
+
+#: monitor/ReadyWatcher.vala:165
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "當有非計價網路連線時會開始備份。"
+
+#~ msgid "@icon@"
+#~ msgstr "@icon@"
+
+#~ msgid "_Storage Location"
+#~ msgstr "儲存位置(_S)"
+
+#~ msgid "_Network Location"
+#~ msgstr "網路位置(_N)"
+
+#~ msgid "Network Locations"
+#~ msgstr "網路位置"
+
+#~ msgid "_Backup location"
+#~ msgstr "備份位置(_B)"
+
+#~ msgid "_Allow restoring without a password"
+#~ msgstr "允許不用密碼就能還原(_A)"
+
+#~ msgid "Restore to _specific folder:"
+#~ msgstr "還原至指定資料夾(_S)："
+
+#~ msgid "Choose Folders"
+#~ msgstr "選擇資料夾"
+
+#~ msgid "_Choose Folder…"
+#~ msgstr "選擇資料夾(_C)…"
+
+#~ msgid "Access Granted"
+#~ msgstr "已授予存取權限"
+
+#~ msgid "Backups will now continue. You can close this page."
+#~ msgstr "現在會繼續備份。您可以關閉本頁面。"
 
 #~ msgid "Keep your important documents safe from disaster"
 #~ msgstr "讓您的重要資料遠離意外"
@@ -1599,9 +1708,6 @@ msgstr "當有非計價網路連線時會開始備份。"
 #~ msgid "Excludes"
 #~ msgstr "排除"
 
-#~ msgid "Preferences"
-#~ msgstr "偏好設定"
-
 #~ msgid "Choose destination for restored files"
 #~ msgstr "為還原的檔案選擇目的地"
 
@@ -1620,9 +1726,6 @@ msgstr "當有非計價網路連線時會開始備份。"
 
 #~ msgid "_Add"
 #~ msgstr "加入(_A)"
-
-#~ msgid "_OK"
-#~ msgstr "確定(_O)"
 
 #~ msgid "Last backup was today."
 #~ msgstr "上次備份在今日。"
@@ -1652,9 +1755,6 @@ msgstr "當有非計價網路連線時會開始備份。"
 
 #~ msgid "Could not display %s"
 #~ msgstr "無法顯示 %s"
-
-#~ msgid "File"
-#~ msgstr "檔案"
 
 #~ msgid "Categories"
 #~ msgstr "類別"
@@ -1819,10 +1919,6 @@ msgstr "當有非計價網路連線時會開始備份。"
 #~ msgstr "須要有特權才能將檔案還原至系統層級的位置上"
 
 #~ msgctxt "shortcut window"
-#~ msgid "Help"
-#~ msgstr "求助"
-
-#~ msgctxt "shortcut window"
 #~ msgid "Shortcuts"
 #~ msgstr "快捷鍵"
 
@@ -1977,8 +2073,8 @@ msgstr "當有非計價網路連線時會開始備份。"
 #~ msgstr "未獲許可"
 
 #~ msgid ""
-#~ "You can sign up for a Rackspace Cloud Files account <a href=\"%s"
-#~ "\">online</a>."
+#~ "You can sign up for a Rackspace Cloud Files account <a "
+#~ "href=\"%s\">online</a>."
 #~ msgstr "您可以<a href=\"%s\">線上</a>註冊 Rackspace Cloud Files 帳號。"
 
 #~ msgid "Connect to Rackspace Cloud Files"
@@ -2022,9 +2118,6 @@ msgstr "當有非計價網路連線時會開始備份。"
 
 #~ msgid "Backup tool is broken.  Your installation is incomplete."
 #~ msgstr "備份工具已損壞。您的安裝可能不完整。"
-
-#~ msgid "Could not start backup tool"
-#~ msgstr "無法啟動備份工具"
 
 #~ msgid "Invalid ID."
 #~ msgstr "ID 無效。"
