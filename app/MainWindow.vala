@@ -31,8 +31,8 @@ public class MainWindow : Adw.ApplicationWindow
     // Set a few icons that are hardcoded in ui files
     backups_page.icon_name = Config.ICON_NAME + "-symbolic";
 
-    //if (Config.PROFILE == "Devel")
-    //  add_css_class("devel"); // changes look of headerbars usually
+    if (Config.PROFILE == "Devel")
+      add_css_class("devel"); // changes look of headerbars usually
 
     var settings = DejaDup.get_settings();
     settings.bind(DejaDup.WINDOW_WIDTH_KEY, this, "default-width", SettingsBindFlags.DEFAULT);
