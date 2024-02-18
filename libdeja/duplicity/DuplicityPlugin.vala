@@ -29,21 +29,7 @@ public class DuplicityPlugin : DejaDup.ToolPlugin
     if (has_been_setup)
       return;
 
-    string stderr, stdout;
-    Process.spawn_sync(null, {duplicity_command(), "--version"}, null,
-                       SpawnFlags.SEARCH_PATH, null, out stdout, out stderr);
-
-    var tokens = stdout.split(" ");
-    if (tokens == null || tokens.length < 2) {
-      warning("%s\n%s", stderr, stdout);
-      throw new SpawnError.FAILED(_("Could not understand duplicity version."));
-    }
-
-    // In version 0.6.25, the output from duplicity --version changed and the
-    // string "duplicity major.minor.micro" is now preceded by a deprecation
-    // warning.  As a consequence, the substring "major.minor.micro" is now
-    // always the penultimate token (the last one always being null).
-    this.version = tokens[tokens.length - 1].strip();
+    this.version = this.find_and_parse_version();
 
     int major, minor, micro;
     if (!DejaDup.parse_version(version, out major, out minor, out micro))
@@ -56,6 +42,33 @@ public class DuplicityPlugin : DejaDup.ToolPlugin
     }
 
     has_been_setup = true;
+  }
+
+  string find_and_parse_version() throws SpawnError
+  {
+    string stderr, stdout;
+    Process.spawn_sync(null, {duplicity_command(), "--version"}, null,
+                       SpawnFlags.SEARCH_PATH, null, out stdout, out stderr);
+
+    // In older versions (circa 0.6.25), there might be a deprecation warning
+    // printed above the version.
+    //
+    // In later versions (2.2+) the output includes a build date after the
+    // version (e.g. "duplicity 2.2.2 February 03, 2024").
+    //
+    // So to try to handle that kind of variety, we take the last line that
+    // starts with "duplicity " and take the second token.
+
+    var lines = stdout.split("\n");
+    for (int i = lines.length - 1; i >= 0; i--) {
+      var tokens = lines[i].split(" ");
+      if (tokens.length >= 2 && tokens[0] == "duplicity") {
+        return tokens[1].strip();
+      }
+    }
+
+    warning("%s\n%s", stderr, stdout);
+    throw new SpawnError.FAILED(_("Could not understand duplicity version."));
   }
 
   public override string get_version() throws Error
