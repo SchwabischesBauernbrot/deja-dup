@@ -66,8 +66,6 @@ public class Assistant : Adw.Dialog
 
   construct
   {
-    add_css_class("dialog");
-
     content_width = 450;
     can_close = false;
     infos = new List<PageInfo>();

@@ -152,16 +152,16 @@ class BaseTest(unittest.TestCase):
         return obj.parent.child(**kwargs)
 
     def walk_initial_backup(self, app, password=None, wait=True, remember=False):
-        window = app.window("Back Up")
+        window = self.get_dialog(app, "Back Up")
         window.button("Forward").click()  # folders
         window.button("Forward").click()  # storage location
 
         # window might have closed if auto-launched, so regrab it
         if self.restic:
-            window = app.window("Set Encryption Password")
+            window = self.get_dialog(app, "Set Encryption Password")
             password = password or "resticpassword"
         else:
-            window = app.window("Require Password?")
+            window = self.get_dialog(app, "Require Password?")
         if password:
             window.child(roleName="text", label="Encryption password").text = password
             window.child(roleName="text", label="Confirm password").text = password
@@ -184,13 +184,13 @@ class BaseTest(unittest.TestCase):
         if self.restic:
             password = password or "resticpassword"
         if password:
-            window = app.window(title or "Encryption Password Needed")
+            window = self.get_dialog(app, title or "Encryption Password Needed")
             window.child(roleName="text", label="Encryption password").typeText(
                 password
             )
             window.button("Forward").click()
         else:
-            window = app.window(title or "Backing Up…")
+            window = self.get_dialog(app, title or "Backing Up…")
 
         if wait:
             self.wait_for(lambda: window.dead)
@@ -220,6 +220,9 @@ class BaseTest(unittest.TestCase):
         dlg.child(roleName="panel").click()
 
         return dlg
+
+    def get_dialog(self, app, name):
+        return app.child(roleName="panel", name=name)
 
     def click_restore_button(self, parent):
         buttons = parent.findChildren(GenericPredicate(roleName="push button", name="Restore"))

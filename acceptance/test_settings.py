@@ -17,19 +17,18 @@ class PreferencesTest(BaseTest):
     def setUp(self):
         super().setUp()
         self.app = self.cmd()
-        self.app.child(name="Main Menu").click()
-        self.app.childNamed("Preferences").click()
+        keyCombo("<Control>comma")
 
     def get_auto_check(self, root):
-        box = root.child(roleName="list item", name="Back Up Automatically")
+        box = root.child(roleName="list item", name="Back Up _Automatically")
         return box.child(roleName="check box")
 
     def get_preferences_window(self):
-        return self.app.child(roleName="frame", name="Preferences")
+        return self.get_dialog("Preferences")
 
     def test_general(self):
         # Test that there's a special first time welcome screen
-        self.app.childNamed("Create Your First Backup")
+        self.app.childNamed("Create Your First _Backup")
 
         # Grab switch from main window, set last-run time so the switch shows up
         now = GLib.DateTime.new_now_utc().format_iso8601()
@@ -57,7 +56,7 @@ class PreferencesTest(BaseTest):
         self.wait_for(lambda: self.refresh(periodic_main).checked)
 
         # Period to settings
-        period = prefs.child(roleName="combo box", name="Automatic Backup Frequency")
+        period = prefs.child(roleName="combo box", name="Automatic Backup _Frequency")
         period.click()
         prefs.child(name="Daily").click()
         self.assertEqual(self.get_int("periodic-period"), 1)
@@ -71,7 +70,7 @@ class PreferencesTest(BaseTest):
         self.refresh(period).child(name="Every 10 days")  # just test existence
 
         # Delete After to settings
-        delete = prefs.child(roleName="combo box", name="Keep Backups")
+        delete = prefs.child(roleName="combo box", name="_Keep Backups")
         delete.click()
         prefs.child(name="At least a year").click()
         self.assertEqual(self.get_int("delete-after"), 365)
