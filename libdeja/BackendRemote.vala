@@ -176,6 +176,26 @@ public class BackendRemote : BackendFile
       ).printf(root.get_uri()));
     }
 
+    if (root.get_uri_scheme() == "file") {
+      // Check if someone put it a local path. This is kinder than the
+      // "volume doesn't implement mount" message they'd get otherwise.
+      var orig_uri = settings.get_string(REMOTE_URI_KEY);
+      var scheme = Uri.peek_scheme(orig_uri);
+      if (scheme == null || scheme == "file") {
+        throw new IOError.FAILED("%s", _(
+          "‘%s’ does not appear to be a network location."
+        ).printf(orig_uri));
+      }
+
+      // This means that we either couldn't talk to the gvfs daemon or the
+      // specific backend we need isn't installed - for whatever reason, the
+      // real scheme isn't being used and a path like the following is being
+      // used instead: file:///home/xxx/ftp:/example.com/
+      throw new IOError.FAILED("%s", _(
+        "You must first install a gvfs backend that can connect to ‘%s’ network locations."
+      ).printf(scheme));
+    }
+
     if (root.get_uri_scheme() == "smb" && root.get_uri().split("/").length < 5) {
       // Special sanity check for some edge cases like smb:// where if the user
       // just puts in smb://server/ as the root, GIO thinks it's a valid root,
