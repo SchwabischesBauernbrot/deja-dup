@@ -749,7 +749,7 @@ internal class DuplicityJob : DejaDup.ToolJob
       return;
 
     var cachedir = Path.build_filename(dir, Config.PACKAGE);
-    var del = new DejaDup.RecursiveDelete(File.new_for_path(cachedir), "metadata", only);
+    var del = new DejaDup.RecursiveDelete(File.new_for_path(cachedir), null, only);
     del.start();
   }
 

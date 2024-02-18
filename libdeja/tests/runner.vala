@@ -37,6 +37,7 @@ void backup_setup()
 
   Environment.set_variable("DEJA_DUP_TEST_MOCKSCRIPT", Path.build_filename(dir, "mockscript"), true);
   Environment.set_variable("XDG_CACHE_HOME", Path.build_filename(dir, "cache"), true);
+  Environment.set_variable("XDG_DATA_HOME", Path.build_filename(dir, "data"), true);
   Environment.set_variable("PATH",
                            get_srcdir() + "/mock:" +
                              Environment.get_variable("DEJA_DUP_TEST_PATH"),
@@ -45,6 +46,10 @@ void backup_setup()
   var tempdir = Path.build_filename(dir, "tmp");
   DejaDup.ensure_directory_exists(tempdir);
   Environment.set_variable("DEJA_DUP_TEMPDIR", tempdir, true);
+
+  // Add a couple cache folders to confirm that we always exclude them.
+  DejaDup.ensure_directory_exists(Path.build_filename(dir, "cache"));
+  DejaDup.ensure_directory_exists(Path.build_filename(dir, "cache", Config.PACKAGE));
 
   var settings = DejaDup.get_settings();
   settings.set_string(DejaDup.BACKEND_KEY, "local");
@@ -87,6 +92,7 @@ void backup_teardown()
 
   Environment.unset_variable("DEJA_DUP_TEST_MOCKSCRIPT");
   Environment.unset_variable("XDG_CACHE_HOME");
+  Environment.unset_variable("XDG_DATA_HOME");
 }
 
 public enum Mode {
@@ -107,6 +113,7 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
                       bool tmp_archive = false, int remove_n = -1, string? file_to_restore = null)
 {
   var cachedir = Environment.get_variable("XDG_CACHE_HOME");
+  var datadir = Environment.get_variable("XDG_DATA_HOME");
   var test_home = Environment.get_variable("DEJA_DUP_TEST_HOME");
   var backupdir = Path.build_filename(test_home, "backup");
   var restoredir = Path.build_filename(test_home, "restore");
@@ -137,7 +144,7 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
   else if (mode == Mode.VERIFY) {
     var constant_args = "'--no-restore-ownership' '--force'";
     return "%s 'restore' '--path-to-restore=%s/deja-dup/metadata' %s 'gio+file://%s' '%s/deja-dup/metadata' %s"
-      .printf(logfd, cachedir.substring(1), constant_args, backupdir, cachedir, end_str);
+      .printf(logfd, datadir.substring(1), constant_args, backupdir, datadir, end_str);
   }
   else if (mode == Mode.LIST)
     return "%s 'list-current-files' %s'gio+file://%s' %s".printf(logfd, extra, backupdir, end_str);
@@ -162,7 +169,7 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
 
   string includes = "";
   if (mode == Mode.DRY || mode == Mode.BACKUP) {
-    includes += "'--include=%s/deja-dup/metadata' ".printf(cachedir);
+    includes += "'--include=%s/deja-dup/metadata' ".printf(datadir);
     includes += "'--exclude=%s/snap/*/*/.cache' ".printf(Environment.get_home_dir());
     includes += "'--exclude=%s/.var/app/*/cache' ".printf(Environment.get_home_dir());
 
@@ -375,6 +382,7 @@ string replace_keywords(string in)
   var user = Environment.get_user_name();
   var mockdir = get_srcdir() + "/mock";
   var cachedir = Environment.get_variable("XDG_CACHE_HOME");
+  var datadir = Environment.get_variable("XDG_DATA_HOME");
   var test_home = Environment.get_variable("DEJA_DUP_TEST_HOME");
   var path = Environment.get_variable("PATH");
   return in.replace("@HOME@", home).
@@ -383,6 +391,7 @@ string replace_keywords(string in)
             replace("@USER@", user).
             replace("@APPID@", Config.APPLICATION_ID).
             replace("@XDG_CACHE_HOME@", cachedir).
+            replace("@XDG_DATA_HOME@", datadir).
             replace("@TEST_HOME@", test_home);
 }
 
@@ -573,7 +582,7 @@ void process_duplicity_run_block(KeyFile keyfile, string run, BackupRunner br) t
   else
     assert_not_reached();
 
-  var cachedir = Environment.get_variable("XDG_CACHE_HOME");
+  var datadir = Environment.get_variable("XDG_DATA_HOME");
 
   var dupscript = "ARGS: " + duplicity_args(br, mode, encrypted, extra_args, include_args, exclude_args,
                                           tmp_archive, remove_n, file_to_restore);
@@ -600,7 +609,7 @@ void process_duplicity_run_block(KeyFile keyfile, string run, BackupRunner br) t
 
   var verify_script = ("mkdir -p %s/deja-dup/metadata && " +
                        "echo 'This folder can be safely deleted.' > %s/deja-dup/metadata/README && " +
-                       "echo -n '0' >> %s/deja-dup/metadata/README").printf(cachedir, cachedir, cachedir);
+                       "echo -n '0' >> %s/deja-dup/metadata/README").printf(datadir, datadir, datadir);
   if (mode == Mode.VERIFY)
     dupscript += "\n" + "SCRIPT: " + verify_script;
   if (script != null) {
@@ -805,7 +814,7 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
 
       // includes
       string[] includes = {
-        "$CACHEDIR/deja-dup/metadata",
+        "$DATADIR/deja-dup/metadata",
         "$HOME"
       };
       foreach (var path in includes) {
@@ -850,7 +859,7 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
     case "verify":
       args.append("restore");
       args.append("--target=/");
-      args.append("--include=" + parse_path("$CACHEDIR/deja-dup/metadata"));
+      args.append("--include=" + parse_path("$DATADIR/deja-dup/metadata"));
       args.append("latest");
       break;
 
@@ -916,7 +925,7 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
       snapshot = get_string_field(keyfile, group, "Snapshot");
   }
 
-  var cachedir = Environment.get_variable("XDG_CACHE_HOME");
+  var datadir = Environment.get_variable("XDG_DATA_HOME");
 
   var dupscript = "ARGS: " + restic_args(br, mode, excludes, sym_target_excludes,
                                          includes, keep_within, file_to_restore,
@@ -941,7 +950,7 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
 
   var verify_script = ("mkdir -p %s/deja-dup/metadata && " +
                        "echo 'This folder can be safely deleted.' > %s/deja-dup/metadata/README && " +
-                       "echo -n '0' >> %s/deja-dup/metadata/README").printf(cachedir, cachedir, cachedir);
+                       "echo -n '0' >> %s/deja-dup/metadata/README").printf(datadir, datadir, datadir);
   if (mode == "verify")
     dupscript += "\n" + "SCRIPT: " + verify_script;
   if (script != null) {

@@ -6,6 +6,53 @@
 
 using GLib;
 
+void metadir_ignored()
+{
+  var tree = new DejaDup.FileTree();
+
+  tree.add("random/file", FileType.REGULAR);
+
+  // Current location
+  tree.add(
+    Path.build_filename(
+      DejaDup.get_metadir().get_path(),
+      "README"
+    ),
+    FileType.REGULAR
+  );
+
+  // Old location
+  tree.add(
+    Path.build_filename(
+      Environment.get_user_cache_dir(),
+      Config.PACKAGE,
+      "metadata",
+      "README"
+    ),
+    FileType.REGULAR
+  );
+
+  // Confirm we don't remove dirs with more content than we expect
+  tree.add(
+    Path.build_filename("multiple", Config.PACKAGE, "metadata", "README"),
+    FileType.REGULAR
+  );
+  tree.add(
+    Path.build_filename("multiple", Config.PACKAGE, "metadata", "hello.txt"),
+    FileType.REGULAR
+  );
+
+  // Confirm that we start with 3 roots - /random, /multiple, and /home-root
+  assert(tree.root.children.size() == 3);
+
+  tree.finish();
+
+  // OK confirm the tree filters out the home entry
+  assert(tree.root.children.size() == 2);
+  assert(tree.root.children.contains("multiple"));
+  assert(tree.root.children.contains("random"));
+}
+
 void parse_one_dir (string to_parse, string? result)
 {
   if (result != null)
@@ -135,6 +182,7 @@ int main(string[] args)
                            true);
 
   var unit = new TestSuite("libdeja");
+  unit.add(new TestCase("metadir-ignored", setup, metadir_ignored, teardown));
   unit.add(new TestCase("parse-dir", setup, parse_dir, teardown));
   unit.add(new TestCase("parse-version", setup, parse_version, teardown));
   unit.add(new TestCase("prompt", setup, prompt, teardown));

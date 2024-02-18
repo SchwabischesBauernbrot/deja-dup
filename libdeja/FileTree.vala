@@ -28,6 +28,9 @@ public class DejaDup.FileTree : Object
     }
   }
 
+  // possible canary files in the tree, to be filtered out
+  List<Node> readmes = null;
+
   construct {
     root = new DejaDup.FileTree.Node(null, "", FileType.DIRECTORY);
   }
@@ -110,6 +113,10 @@ public class DejaDup.FileTree : Object
       }
     }
 
+    if (file.has_suffix(Config.PACKAGE + "/metadata/README")) {
+      this.readmes.append(iter);
+    }
+
     return iter;
   }
 
@@ -120,7 +127,6 @@ public class DejaDup.FileTree : Object
     clear_metadir();
 
     rewrite_single_home();
-    clear_metadir(); // clear again in case it came from new home
 
     var old_root = root; // keep reference for duration of this method
 
@@ -153,9 +159,14 @@ public class DejaDup.FileTree : Object
 
   void clear_metadir()
   {
-    var metadir_node = file_to_node(DejaDup.get_metadir().get_child("README"), true);
-    if (metadir_node != null)
-      erase_node_and_parents(metadir_node);
+    foreach (var node in this.readmes) {
+      if (node.parent.children.size() == 1) {
+        // Has the right path and only has this README... Let's assume it's
+        // our canary file. Best we can do without looking at file contents.
+        erase_node_and_parents(node);
+      }
+    }
+    this.readmes = null;
   }
 
   // If a user is restoring into a new setup, their old username (and thus

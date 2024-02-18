@@ -10,11 +10,11 @@ Error=Your backup appears to be corrupted.  You should delete the backup and try
 Runs=status;dry;backup;status-restore;verify;
 
 [Duplicity verify]
-Script=echo 'Nope' > @XDG_CACHE_HOME@/deja-dup/metadata/README
+Script=echo 'Nope' > @XDG_DATA_HOME@/deja-dup/metadata/README
 
 # RESTIC-VERIFY: Disabled for now until we can fix verify
 #[Restic]
 #Runs=unlock;backup;verify;
 #
 #[Restic verify]
-#Script=echo 'Nope' > @XDG_CACHE_HOME@/deja-dup/metadata/README
+#Script=echo 'Nope' > @XDG_DATA_HOME@/deja-dup/metadata/README

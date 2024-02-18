@@ -8,11 +8,14 @@ using GLib;
 
 namespace DejaDup {
 
-// The path of the canary metadata dir we insert into our backups (with a "README" file)
+// The path of the canary metadata dir we insert into our backups (with a "README" file).
+// This dir must never be excluded, or we'll end up complaining to the user.
+// So do not put it somewhere that might get excluded (like with a CACHEDIR.TAG file).
+// Notably, this used to be in cachedir, but we hit that problem.
 public File get_metadir()
 {
-  var cachedir = Environment.get_user_cache_dir();
-  var pkgdir = try_realpath(Path.build_filename(cachedir, Config.PACKAGE));
+  var datadir = Environment.get_user_data_dir();
+  var pkgdir = try_realpath(Path.build_filename(datadir, Config.PACKAGE));
   return File.new_for_path(Path.build_filename(pkgdir, "metadata"));
 }
 
