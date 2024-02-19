@@ -29,7 +29,7 @@ pkglibexecdir = join_paths(libexecdir, meson.project_name())
 
 # Dependencies
 adwaita_dep = dependency('libadwaita-1', version: '>= 1.5')
-gio_dep = dependency('gio-2.0', version: '>= 2.70')
+gio_dep = dependency('gio-2.0', version: '>= 2.76')
 gio_unix_dep = dependency('gio-unix-2.0')
 gpg_error_dep = dependency('gpg-error', version: '>= 1.33')
 gtk_dep = dependency('gtk4', version: '>= 4.12')
@@ -59,7 +59,7 @@ endif
 add_project_arguments(
   '--pkg=config',
   '--pkg=posix',
-  '--target-glib=2.70',
+  '--target-glib=2.76',
   '--vapidir', join_paths(meson.project_source_root(), 'vapi'),
   language: 'vala',
 )
