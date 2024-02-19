@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-02-13 03:11+0000\n"
-"PO-Revision-Date: 2024-02-13 15:42+0200\n"
+"POT-Creation-Date: 2024-02-18 21:32+0000\n"
+"PO-Revision-Date: 2024-02-19 21:50+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -20,32 +20,32 @@ msgstr ""
 "X-Launchpad-Export-Date: 2020-06-23 06:15+0000\n"
 "X-Generator: Lokalize 23.04.1\n"
 
-#: app/Assistant.vala:283
+#: app/Assistant.vala:281
 msgid "Co_ntinue"
 msgstr "Про_довжити"
 
-#: app/Assistant.vala:289
+#: app/Assistant.vala:287
 msgctxt "verb"
 msgid "_Test"
 msgstr "_Тест"
 
-#: app/Assistant.vala:324
+#: app/Assistant.vala:322
 msgid "_Resume Later"
 msgstr "Про_довжити пізніше"
 
-#: app/Assistant.vala:330
+#: app/Assistant.vala:328
 msgid "_Back"
 msgstr "_Назад"
 
-#: app/Assistant.vala:332
+#: app/Assistant.vala:330
 msgid "_Close"
 msgstr "_Закрити"
 
-#: app/Assistant.vala:338 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:336 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Скасувати"
 
-#: app/Assistant.vala:348
+#: app/Assistant.vala:346
 msgid "_Forward"
 msgstr "_Вперед"
 
@@ -615,13 +615,10 @@ msgid "Search"
 msgstr "Пошук"
 
 #: app/SavePasswordRow.vala:33
-#| msgid "_Remember password"
 msgid "Cannot remember password"
 msgstr "Не вдалося згадати пароль"
 
 #: app/SavePasswordRow.vala:34
-#| msgid ""
-#| "Your desktop session does not support automatically starting Flatpak apps."
 msgid "Your desktop session does not support saving passwords."
 msgstr ""
 "У вашому стільничному сеансі не передбачено підтримки збереження паролів."
@@ -644,9 +641,8 @@ msgid ""
 "(Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials.)"
 msgstr ""
-"(Зауважте, що вам доведеться надавати доступ кожного разу, оскільки у вашому"
-" стільничному сеансі не передбачено підтримки збереження реєстраційних"
-" даних.)"
+"(Зауважте, що вам доведеться надавати доступ кожного разу, оскільки у вашому "
+"стільничному сеансі не передбачено підтримки збереження реєстраційних даних.)"
 
 #: app/main.vala:22 monitor/monitor.vala:19
 msgid "Show version"
@@ -1473,10 +1469,30 @@ msgstr ""
 "Здається, розташування сервера у мережі «%s» вказано не у форматі адреси "
 "мережі."
 
+#: libdeja/BackendRemote.vala:186
+#, c-format
+#| msgid ""
+#| "The server’s network location ‘%s’ does not look like a network location."
+msgid "‘%s’ does not appear to be a network location."
+msgstr "Здається, «%s» не є адресою у мережі."
+
+#. This means that we either couldn't talk to the gvfs daemon or the
+#. specific backend we need isn't installed - for whatever reason, the
+#. real scheme isn't being used and a path like the following is being
+#. used instead: file:///home/xxx/ftp:/example.com/
+#: libdeja/BackendRemote.vala:195
+#, c-format
+msgid ""
+"You must first install a gvfs backend that can connect to ‘%s’ network "
+"locations."
+msgstr ""
+"Вам слід спочатку встановити модуль gvfs, який може встановлювати з'єднання"
+" із адресами «%s» у мережі."
+
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:183
+#: libdeja/BackendRemote.vala:203
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr ""
 "Мережеві розташування Samba мають містити і назву вузла, і назву спільного "
@@ -1704,16 +1720,12 @@ msgstr "Не лишилось вільного місця в ‘%s’."
 msgid "Uploading…"
 msgstr "Вивантаження..."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:39
-msgid "Could not understand duplicity version."
-msgstr "Неможливо визначити версію duplicity."
-
-#: libdeja/duplicity/DuplicityPlugin.vala:50
+#: libdeja/duplicity/DuplicityPlugin.vala:36
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
 msgstr "Неможливо визначити версію duplicity ‘%s’."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:53
+#: libdeja/duplicity/DuplicityPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
@@ -1722,7 +1734,11 @@ msgstr ""
 "Для роботи «Резервних копій» потрібна принаймні версія %d.%d.%.2d duplicity. "
 "Втім, виявлено лише версію %d.%d.%.2d"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:93
+#: libdeja/duplicity/DuplicityPlugin.vala:71
+msgid "Could not understand duplicity version."
+msgstr "Неможливо визначити версію duplicity."
+
+#: libdeja/duplicity/DuplicityPlugin.vala:106
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
