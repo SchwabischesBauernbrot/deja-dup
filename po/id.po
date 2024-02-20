@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-02-13 03:11+0000\n"
-"PO-Revision-Date: 2024-02-15 14:22+0700\n"
+"POT-Creation-Date: 2024-02-18 21:32+0000\n"
+"PO-Revision-Date: 2024-02-20 19:10+0700\n"
 "Last-Translator: Kukuh Syafaat <kukuhsyafaat@gnome.org>\n"
 "Language-Team: Indonesian <id@li.org>\n"
 "Language: id\n"
@@ -20,32 +20,32 @@ msgstr ""
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
 "X-Generator: Poedit 3.4.2\n"
 
-#: app/Assistant.vala:283
+#: app/Assistant.vala:281
 msgid "Co_ntinue"
 msgstr "La_njutkan"
 
-#: app/Assistant.vala:289
+#: app/Assistant.vala:287
 msgctxt "verb"
 msgid "_Test"
 msgstr "_Uji"
 
-#: app/Assistant.vala:324
+#: app/Assistant.vala:322
 msgid "_Resume Later"
 msgstr "Te_ruskan Nanti"
 
-#: app/Assistant.vala:330
+#: app/Assistant.vala:328
 msgid "_Back"
 msgstr "Mun_dur"
 
-#: app/Assistant.vala:332
+#: app/Assistant.vala:330
 msgid "_Close"
 msgstr "_Tutup"
 
-#: app/Assistant.vala:338 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:336 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Batal"
 
-#: app/Assistant.vala:348
+#: app/Assistant.vala:346
 msgid "_Forward"
 msgstr "Ma_ju"
 
@@ -1430,10 +1430,28 @@ msgid ""
 "The server’s network location ‘%s’ does not look like a network location."
 msgstr "Lokasi jaringan peladen '%s' tidak terlihat seperti lokasi jaringan."
 
+#: libdeja/BackendRemote.vala:186
+#, c-format
+msgid "‘%s’ does not appear to be a network location."
+msgstr "'%s' tampaknya bukan lokasi jaringan."
+
+#. This means that we either couldn't talk to the gvfs daemon or the
+#. specific backend we need isn't installed - for whatever reason, the
+#. real scheme isn't being used and a path like the following is being
+#. used instead: file:///home/xxx/ftp:/example.com/
+#: libdeja/BackendRemote.vala:195
+#, c-format
+msgid ""
+"You must first install a gvfs backend that can connect to ‘%s’ network "
+"locations."
+msgstr ""
+"Anda harus memasang backend gvfs terlebih dahulu yang dapat terhubung ke "
+"lokasi jaringan '%s'."
+
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:183
+#: libdeja/BackendRemote.vala:203
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr "Lokasi jaringan Samba harus menyertakan nama host dan nama share."
 
@@ -1658,16 +1676,12 @@ msgstr "Tidak ada ruang tersisa pada '%s'."
 msgid "Uploading…"
 msgstr "Mengunggah…"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:39
-msgid "Could not understand duplicity version."
-msgstr "Tidak dapat mengenali versi duplicity."
-
-#: libdeja/duplicity/DuplicityPlugin.vala:50
+#: libdeja/duplicity/DuplicityPlugin.vala:36
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
 msgstr "Tidak dapat mengenali versi duplicity ‘%s’."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:53
+#: libdeja/duplicity/DuplicityPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
@@ -1676,7 +1690,11 @@ msgstr ""
 "Pencadangan memerlukan minimal versi %d.%d.%.2d dari duplicity, tetapi hanya "
 "ditemukan versi %d.%d.%.2d"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:93
+#: libdeja/duplicity/DuplicityPlugin.vala:71
+msgid "Could not understand duplicity version."
+msgstr "Tidak dapat mengenali versi duplicity."
+
+#: libdeja/duplicity/DuplicityPlugin.vala:106
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
