@@ -421,7 +421,7 @@ public abstract class AssistantOperation : Assistant
     int rows = 0;
 
     var page = new Gtk.Grid();
-    page.row_spacing = 36;
+    page.row_spacing = 24;
     page.column_spacing = 6;
     page.halign = Gtk.Align.CENTER;
     DejaDup.set_margins(page, 12);
@@ -435,6 +435,7 @@ public abstract class AssistantOperation : Assistant
     consent_label = l;
 
     var b = new Gtk.Button.with_mnemonic(_("_Grant Access"));
+    b.add_css_class("suggested-action");
     b.clicked.connect((button) => {
       var launcher = new Gtk.UriLauncher(consent_url);
       launcher.launch.begin(button.root as Gtk.Window, null);

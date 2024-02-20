@@ -18,6 +18,7 @@ finish-args:
   - --share=network
   - --socket=fallback-x11
   - --socket=wayland
+  - --talk-name=org.gtk.MountOperationHandler # allows certain gvfs mount prompts on shell-side
   - --talk-name=org.gtk.vfs.*
 
 modules:

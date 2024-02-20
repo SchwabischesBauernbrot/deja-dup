@@ -1,64 +1,71 @@
 /* -*- Mode: Vala; indent-tabs-mode: nil; tab-width: 2 -*-
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Canonical Ltd
  * SPDX-FileCopyrightText: Michael Terry
  */
 
 using GLib;
 
-/**
- * This class can be used by backends in one of two ways:
- * 1) Traditional way, by having this ask the user for info and then sending
- *    a reply signal.
- * 2) Or by driving the authentication themselves in some secret way.  If so,
- *    they will ask for a button to be shown to start the authentication.
- *    When they are done, they will set the 'go_forward' property to true.
- *    This was used by the U1 backend.
- */
+// This class exists just to be a buffer between a mount action which might not
+// be user-initiated (like for an automatic backup) and a window popping up for
+// the user. We don't want sudden windows appearing on the user's desktop.
+//
+// So instead, we interrupt the assistant and offer a button that then pops up
+// the mount password window. Very similar to the oauth consent page.
 
 public class MountOperationAssistant : MountOperation
 {
-  public string label_help {get; set;}
-  public string label_username {get; set; default = _("_Username");}
-  public string label_password {get; set; default = _("_Password");}
-  public string label_remember_password {get; set; default = _("_Remember password");}
-  public bool go_forward {get; set; default = false;} // set by backends if they want to move on
   public bool retry_mode {get; set; default = false;} // skip any questions, send existing data back
 
   unowned AssistantOperation assist;
-  Gtk.Box password_page;
-  Gtk.Box layout;
-  Gtk.Grid table;
-  Gtk.CheckButton anonymous_w;
-  Gtk.CheckButton remember_w;
-  Gtk.Entry username_w;
-  Gtk.Entry domain_w;
-  Gtk.PasswordEntry password_w;
-  MainLoop loop;
+  Gtk.Widget button_page;
+  Gtk.Label message_label;
+  Gtk.Button button;
+  Gtk.MountOperation _inner_op;
+
+  enum OperationMode {
+    PASSWORD,
+    QUESTION,
+    PROCESSES,
+  }
+
+  OperationMode op_mode;
+  string message;
+  string default_user;
+  string default_domain;
+  AskPasswordFlags flags;
+  string[] choices;
+  Array<Pid> processes;
 
   public MountOperationAssistant(AssistantOperation assist)
   {
     this.assist = assist;
-    assist.prepare.connect(do_prepare);
     assist.backward.connect(do_backward);
-    assist.forward.connect(do_forward);
     assist.closing.connect(do_close);
-    add_password_page();
+    button_page = add_button_page();
   }
 
-  construct {
-    notify["go-forward"].connect(go_forward_changed);
-  }
-
-  void go_forward_changed()
+  Gtk.MountOperation get_inner_op()
   {
-    if (go_forward)
-      assist.go_forward();
+    if (_inner_op == null) {
+      _inner_op = new Gtk.MountOperation(this.assist.root as Gtk.Window);
+      _inner_op.bind_property("anonymous", this, "anonymous", BindingFlags.DEFAULT);
+      _inner_op.bind_property("choice", this, "choice", BindingFlags.DEFAULT);
+      _inner_op.bind_property("domain", this, "domain", BindingFlags.DEFAULT);
+      _inner_op.bind_property("is-tcrypt-hidden-volume", this, "is-tcrypt-hidden-volume", BindingFlags.DEFAULT);
+      _inner_op.bind_property("is-tcrypt-system-volume", this, "is-tcrypt-system-volume", BindingFlags.DEFAULT);
+      _inner_op.bind_property("password", this, "password", BindingFlags.DEFAULT);
+      _inner_op.bind_property("password-save", this, "password-save", BindingFlags.DEFAULT);
+      _inner_op.bind_property("pim", this, "pim", BindingFlags.DEFAULT);
+      _inner_op.bind_property("username", this, "username", BindingFlags.DEFAULT);
+      _inner_op.reply.connect(got_reply);
+    }
+    return _inner_op;
   }
 
   public override void aborted()
   {
+    warning("MIKE: got aborted signal");
     assist.show_error(_("Location not available"), null);
   }
 
@@ -70,223 +77,114 @@ public class MountOperationAssistant : MountOperation
       return;
     }
 
-    flesh_out_password_page(message, default_user, default_domain, flags);
-    assist.interrupt(password_page);
-    loop = new MainLoop(null);
-    check_valid_inputs();
-    Notifications.attention_needed(assist, _("Backups needs your password to continue"));
-    loop.run(); // enter new loop so that we don't return until user hits next
+    this.op_mode = OperationMode.PASSWORD;
+    this.message = message;
+    this.default_user = default_user;
+    this.default_domain = default_domain;
+    this.flags = flags;
+
+    switch_to_page(get_first_line(message));
   }
 
-  public override void ask_question(string message,
-                                    [CCode (array_length = false)] string[] choices)
+  public override void ask_question(
+    string message,
+    [CCode (array_length = false, array_null_terminated = true)] string[] choices
+  )
   {
-    // Rather than implement this code right now (not sure if/when it's ever
-    // called to mount something), we just outsource to normal GtkMountOp.
-    var t = new Gtk.MountOperation(assist.root as Gtk.Window);
-    t.reply.connect((t, r) => {
-      choice = t.choice;
-      send_reply(r);
-    });
-    loop = new MainLoop(null);
-    t.ask_question(message, choices);
-    loop.run(); // enter new loop so that we don't return until user hits next
+    this.op_mode = OperationMode.QUESTION;
+    this.message = message;
+    this.choices = strdupv(choices);
+
+    switch_to_page(get_first_line(message));
   }
 
-  void add_password_page()
+  public override void show_processes(
+    string message,
+    Array<Pid> processes,
+    [CCode (array_length = false, array_null_terminated = true)] string[] choices
+  )
   {
-    var page = new Gtk.Box(Gtk.Orientation.VERTICAL, 0);
-    assist.append_page(page, Assistant.Type.INTERRUPT);
-    password_page = page;
+    this.op_mode = OperationMode.PROCESSES;
+    this.message = message;
+    this.processes = processes.copy();
+    this.choices = strdupv(choices);
+
+    switch_to_page(get_first_line(message));
   }
 
-  void flesh_out_password_page(string message, string default_user,
-                               string default_domain, AskPasswordFlags flags)
+  string get_first_line(string message)
   {
-    if (layout != null)
-      password_page.remove(layout);
+    var tokens = message.split("\n", 2);
+    if (tokens.length > 0)
+      return tokens[0];
+    else
+      return "";
+  }
 
-    layout = new Gtk.Box(Gtk.Orientation.VERTICAL, 6);
-    DejaDup.set_margins(layout, 12);
+  void switch_to_page(string header)
+  {
+    message_label.label = header;
+    assist.interrupt(button_page, false);
+    assist.set_default_widget(button);
+    Notifications.attention_needed(assist, header);
+  }
 
-    table = new Gtk.Grid();
-    table.hexpand = true;
-    table.vexpand = true;
-    table.row_spacing = 6;
-    table.column_spacing = 6;
+  void button_clicked()
+  {
+    if (op_mode == OperationMode.PASSWORD) {
+      get_inner_op().ask_password(message, default_user, default_domain, flags);
+    } else if (op_mode == OperationMode.QUESTION) {
+      get_inner_op().ask_question(message, choices);
+    } else if (op_mode == OperationMode.PROCESSES) {
+      get_inner_op().show_processes(message, processes, choices);
+    } else {
+      warning("Unknown mount operation mode '%d'", op_mode);
+    }
+  }
 
-    password_page.append(layout);
-
+  Gtk.Widget add_button_page()
+  {
     int rows = 0;
-    int ucol = 0;
-    Gtk.Label label;
 
-    assist.set_page_title(password_page, "");
+    var page = new Gtk.Grid();
+    page.row_spacing = 24;
+    page.column_spacing = 6;
+    page.halign = Gtk.Align.CENTER;
+    DejaDup.set_margins(page, 12);
 
-    label = new Gtk.Label(message);
-    label.xalign = 0.0f;
-    label.wrap = true;
-    label.max_width_chars = 25;
-    layout.append(label);
+    message_label = new Gtk.Label("");
+    message_label.xalign = 0.0f;
+    message_label.max_width_chars = 35;
+    message_label.wrap = true;
+    page.attach(message_label, 0, rows, 3, 1);
+    ++rows;
 
-    if (label_help != null) {
-      label = new Gtk.Label(label_help);
-      label.use_markup = true;
-      label.xalign = 0;
-      layout.append(label);
-    }
+    button = new Gtk.Button.with_mnemonic(_("Co_ntinue"));
+    button.add_css_class("suggested-action");
+    button.clicked.connect(button_clicked);
+    page.attach(button, 1, rows, 1, 1);
+    ++rows;
 
-    // Buffer
-    label.margin_bottom = 6;
+    assist.append_page(page, Assistant.Type.INTERRUPT);
+    return page;
+  }
 
-    if ((flags & AskPasswordFlags.ANONYMOUS_SUPPORTED) != 0) {
-      anonymous_w = new Gtk.CheckButton.with_mnemonic(_("Connect _anonymously"));
-      anonymous_w.toggled.connect((b) => {check_valid_inputs();});
-      anonymous_w.active = true;
-      layout.append(anonymous_w);
-
-      var w = new Gtk.CheckButton.with_mnemonic(_("Connect as u_ser"));
-      w.group = anonymous_w;
-      anonymous_w.toggled.connect((b) => {
-        table.sensitive = !b.active;
-      });
-      table.sensitive = false; // starts inactive
-      layout.append(w);
-
-      var hbox = new Gtk.Box(Gtk.Orientation.HORIZONTAL, 0);
-      hbox.append(new Gtk.Label("    "));
-      hbox.append(table);
-      layout.append(hbox);
-
-      ucol = 1;
-    }
-    else {
-      anonymous_w = null;
-      layout.append(table);
-    }
-
-    if ((flags & AskPasswordFlags.NEED_USERNAME) != 0) {
-      username_w = new Gtk.Entry();
-      username_w.set("activates-default", true,
-                     "text", default_user);
-      username_w.hexpand = true;
-      username_w.changed.connect((e) => {check_valid_inputs();});
-      label = new Gtk.Label(label_username);
-      label.set("mnemonic-widget", username_w,
-                "use-underline", true,
-                "xalign", 1.0f);
-      table.attach(label, ucol, rows, 1, 1);
-      table.attach(username_w, ucol + 1, rows, 2 - ucol, 1);
-      ++rows;
-    }
+  void got_reply(MountOperationResult result)
+  {
+    if (result == MountOperationResult.HANDLED)
+      this.assist.go_forward();
     else
-      username_w = null;
-
-    if ((flags & AskPasswordFlags.NEED_DOMAIN) != 0) {
-      domain_w = new Gtk.Entry();
-      domain_w.set("activates-default", true,
-                   "text", default_domain);
-      domain_w.hexpand = true;
-      domain_w.changed.connect((e) => {check_valid_inputs();});
-      // Translators: this is a Windows networking domain
-      label = new Gtk.Label(_("_Domain"));
-      label.set("mnemonic-widget", domain_w,
-                "use-underline", true,
-                "xalign", 1.0f);
-      table.attach(label, ucol, rows, 1, 1);
-      table.attach(domain_w, ucol + 1, rows, 2 - ucol, 1);
-      ++rows;
-    }
-    else
-      domain_w = null;
-
-    if ((flags & AskPasswordFlags.NEED_PASSWORD) != 0) {
-      password_w = new Gtk.PasswordEntry();
-      password_w.activates_default = true;
-      password_w.show_peek_icon = true;
-      password_w.hexpand = true;
-      label = new Gtk.Label(label_password);
-      label.set("mnemonic-widget", password_w,
-                "use-underline", true,
-                "xalign", 1.0f);
-      table.attach(label, ucol, rows, 1, 1);
-      table.attach(password_w, ucol + 1, rows, 2 - ucol, 1);
-      ++rows;
-    }
-    else
-      password_w = null;
-
-    if ((flags & AskPasswordFlags.SAVING_SUPPORTED) != 0) {
-      remember_w = new Gtk.CheckButton.with_mnemonic(label_remember_password);
-      table.attach(remember_w, ucol + 1, rows, 2 - ucol, 1);
-      ++rows;
-    }
-    else
-      remember_w = null;
+      this.assist.canceled();
+    reply(result);
   }
 
-  bool is_valid_entry(Gtk.Entry? e)
+  void do_close()
   {
-    return e == null || (e.text != null && e.text != "");
+    reply(MountOperationResult.ABORTED);
   }
 
-  bool is_anonymous()
+  void do_backward()
   {
-    return anonymous_w != null && anonymous_w.active;
-  }
-
-  void check_valid_inputs()
-  {
-    var valid = is_anonymous() ||
-                (is_valid_entry(username_w) &&
-                 is_valid_entry(domain_w));
-    assist.allow_forward(valid);
-  }
-
-  void send_reply(MountOperationResult result)
-  {
-    if (loop != null) {
-      loop.quit();
-      loop = null;
-      reply(result);
-    }
-  }
-
-  void do_close(AssistantOperation op)
-  {
-    send_reply(MountOperationResult.ABORTED);
-  }
-
-  void do_backward(Assistant assist)
-  {
-    send_reply(MountOperationResult.ABORTED);
-  }
-
-  void do_forward(Assistant assist)
-  {
-  }
-
-  void do_prepare(Assistant assist, Gtk.Widget page)
-  {
-    if (loop != null) {
-      // This signal happens before a prepare, when going forward
-      if (username_w != null) {
-        var txt = username_w.get_text();
-        username = txt.strip();
-      }
-      if (domain_w != null) {
-        var txt = domain_w.get_text();
-        domain = txt.strip();
-      }
-      if (password_w != null) {
-        var txt = password_w.get_text();
-        password = txt.strip();
-      }
-      if (anonymous_w != null)
-        anonymous = anonymous_w.get_active();
-      if (remember_w != null)
-        password_save = remember_w.get_active() ? PasswordSave.PERMANENTLY : PasswordSave.NEVER;
-      send_reply(MountOperationResult.HANDLED);
-    }
+    reply(MountOperationResult.ABORTED);
   }
 }

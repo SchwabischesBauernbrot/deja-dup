@@ -40,6 +40,8 @@ run:
 		--devel \
 		--talk-name=com.feralinteractive.GameMode \
 		--talk-name=org.freedesktop.Notifications \
+		--talk-name=org.gtk.MountOperationHandler \
+		--talk-name=org.gtk.vfs.* \
 		org.gnome.DejaDupDevel//master \
 		run-bash
 
@@ -58,6 +60,8 @@ devenv:
 		--own-name=org.gnome.DejaDup \
 		--talk-name=com.feralinteractive.GameMode \
 		--talk-name=org.freedesktop.Notifications \
+		--talk-name=org.gtk.MountOperationHandler \
+		--talk-name=org.gtk.vfs.* \
 		org.gnome.DejaDupDevel//master \
 		devenv-bash
 
