@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-02-13 03:11+0000\n"
-"PO-Revision-Date: 2024-02-17 08:14+0800\n"
+"POT-Creation-Date: 2024-02-18 21:32+0000\n"
+"PO-Revision-Date: 2024-02-20 08:32+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese - China <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -21,32 +21,32 @@ msgstr ""
 "X-Launchpad-Export-Date: 2020-06-23 06:15+0000\n"
 "X-Generator: Gtranslator 45.3\n"
 
-#: app/Assistant.vala:283
+#: app/Assistant.vala:281
 msgid "Co_ntinue"
 msgstr "继续(_N)"
 
-#: app/Assistant.vala:289
+#: app/Assistant.vala:287
 msgctxt "verb"
 msgid "_Test"
 msgstr "测试(_T)"
 
-#: app/Assistant.vala:324
+#: app/Assistant.vala:322
 msgid "_Resume Later"
 msgstr "稍后继续(_R)"
 
-#: app/Assistant.vala:330
+#: app/Assistant.vala:328
 msgid "_Back"
 msgstr "后退(_B)"
 
-#: app/Assistant.vala:332
+#: app/Assistant.vala:330
 msgid "_Close"
 msgstr "关闭(_C)"
 
-#: app/Assistant.vala:338 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:336 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "取消(_C)"
 
-#: app/Assistant.vala:348
+#: app/Assistant.vala:346
 msgid "_Forward"
 msgstr "前进(_F)"
 
@@ -1384,10 +1384,26 @@ msgid ""
 "The server’s network location ‘%s’ does not look like a network location."
 msgstr "服务器网络位置“%s”看起来不是网络位置。"
 
+#: libdeja/BackendRemote.vala:186
+#, c-format
+msgid "‘%s’ does not appear to be a network location."
+msgstr "“%s”看起来不是网络位置。"
+
+#. This means that we either couldn't talk to the gvfs daemon or the
+#. specific backend we need isn't installed - for whatever reason, the
+#. real scheme isn't being used and a path like the following is being
+#. used instead: file:///home/xxx/ftp:/example.com/
+#: libdeja/BackendRemote.vala:195
+#, c-format
+msgid ""
+"You must first install a gvfs backend that can connect to ‘%s’ network "
+"locations."
+msgstr "您必须首先安装可以连接到“%s”网络位置的 gvfs 后端。"
+
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:183
+#: libdeja/BackendRemote.vala:203
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr "Samba 网络位置必须包含主机名和共享名称。"
 
@@ -1598,23 +1614,23 @@ msgstr "“%s”中没有剩余空间。"
 msgid "Uploading…"
 msgstr "正在上传…"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:39
-msgid "Could not understand duplicity version."
-msgstr "无法确定 duplicity 的版本。"
-
-#: libdeja/duplicity/DuplicityPlugin.vala:50
+#: libdeja/duplicity/DuplicityPlugin.vala:36
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
 msgstr "无法确定 duplicity 的版本“%s”。"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:53
+#: libdeja/duplicity/DuplicityPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
 "version %d.%d.%.2d"
 msgstr "备份需要至少 %d.%d.%.2d 版本的 duplicity，但只找到了 %d.%d.%.2d 版本"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:93
+#: libdeja/duplicity/DuplicityPlugin.vala:71
+msgid "Could not understand duplicity version."
+msgstr "无法确定 duplicity 的版本。"
+
+#: libdeja/duplicity/DuplicityPlugin.vala:106
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
