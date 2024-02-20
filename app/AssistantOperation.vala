@@ -100,7 +100,7 @@ public abstract class AssistantOperation : Assistant
 
     canceled.connect(do_cancel);
     closed.connect(do_delete);
-    resumed.connect(do_delete);
+    paused.connect(do_delete);
     close_attempt.connect(do_delete);
     prepare.connect(do_prepare);
   }

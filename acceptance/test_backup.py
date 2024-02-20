@@ -171,7 +171,7 @@ class BackupTest(BaseTest):
         with self.new_files():
             self.wait_for(mid_progress)
             sleep(0.2)  # give time for duplicity to write a .part file
-            app.button("Resume Later").click()
+            app.button("Pause").click()
             self.wait_for(lambda: window.dead)
 
         assert last_backup == self.get_string("last-backup")

@@ -19,7 +19,7 @@ public class AssistantBackup : AssistantOperation
   construct
   {
     default_title = C_("back up is verb", "Back Up");
-    can_resume = true;
+    can_pause = true;
   }
 
   Gtk.Widget include_exclude_page;

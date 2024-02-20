@@ -18,7 +18,7 @@ public class Assistant : Adw.Dialog
 {
   public signal void response(int response);
   public signal void canceled();
-  public signal void resumed();
+  public signal void paused();
   public signal void prepare(Gtk.Widget page);
   public signal void forward();
   public signal void backward();
@@ -34,7 +34,7 @@ public class Assistant : Adw.Dialog
   protected Gtk.Widget forward_button;
   Gtk.Widget cancel_button;
   Gtk.Widget close_button;
-  Gtk.Widget resume_button;
+  Gtk.Widget pause_button;
   Gtk.Widget apply_button;
   protected Gtk.Stack page_box;
   uint inhibit_id;
@@ -50,7 +50,7 @@ public class Assistant : Adw.Dialog
   bool interrupted_from_hidden = false;
   weak List<PageInfo> interrupted;
 
-  protected bool can_resume = false;
+  protected bool can_pause = false;
 
   public weak List<PageInfo> first_shown = null;
   public weak List<PageInfo> current;
@@ -62,7 +62,7 @@ public class Assistant : Adw.Dialog
   protected const int FORWARD = 3;
   protected const int CANCEL = 4;
   protected const int CLOSE = 5;
-  protected const int RESUME = 6;
+  protected const int PAUSE = 6;
 
   construct
   {
@@ -107,7 +107,7 @@ public class Assistant : Adw.Dialog
     default:
     case CANCEL: canceled(); break;
     case CLOSE: force_close(); break;
-    case RESUME: resumed(); break;
+    case PAUSE: paused(); break;
     case CUSTOM_RESPONSE: break;
     }
   }
@@ -263,7 +263,7 @@ public class Assistant : Adw.Dialog
     weak PageInfo info = current.data;
 
     bool show_cancel = false, show_back = false, show_forward = false,
-         show_close = false, show_resume = false;
+         show_close = false, show_pause = false;
     bool has_default = false;
     string forward_text = info.forward_text;
 
@@ -287,9 +287,10 @@ public class Assistant : Adw.Dialog
       forward_text = C_("verb", "_Test");
       break;
     case Type.PROGRESS:
-      show_cancel = true;
-      if (can_resume)
-        show_resume = true;
+      if (can_pause)
+        show_pause = true;
+      else
+        show_cancel = true;
       break;
     case Type.FINISH:
       show_close = true;
@@ -305,8 +306,8 @@ public class Assistant : Adw.Dialog
       area.remove(close_button); close_button = null;}
     if (back_button != null) {
       area.remove(back_button); back_button = null;}
-    if (resume_button != null) {
-      area.remove(resume_button); resume_button = null;}
+    if (pause_button != null) {
+      area.remove(pause_button); pause_button = null;}
     if (forward_button != null) {
       area.remove(forward_button); forward_button = null;}
     if (apply_button != null) {
@@ -318,11 +319,8 @@ public class Assistant : Adw.Dialog
         make_button_default(forward_button);
       has_default = true;
     }
-    if (show_resume) {
-      resume_button = add_button(_("_Resume Later"), RESUME);
-      if (!has_default)
-        make_button_default(resume_button);
-      has_default = true;
+    if (show_pause) {
+      pause_button = add_button(_("_Pause"), PAUSE);
     }
     if (show_back)
       back_button = add_button(_("_Back"), BACK);
