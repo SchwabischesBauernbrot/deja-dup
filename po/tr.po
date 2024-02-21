@@ -13,9 +13,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-02-13 03:11+0000\n"
-"PO-Revision-Date: 2024-02-14 08:00+0300\n"
-"Last-Translator: Emin Tufan Çetin <etcetin@gmail.com>\n"
+"POT-Creation-Date: 2024-02-18 21:32+0000\n"
+"PO-Revision-Date: 2024-02-19 18:56+0300\n"
+"Last-Translator: Sabri Ünal <libreajans@gmail.com>\n"
 "Language-Team: Türkçe <takim@gnome.org.tr>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
@@ -24,32 +24,32 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.4.2\n"
 
-#: app/Assistant.vala:283
+#: app/Assistant.vala:281
 msgid "Co_ntinue"
 msgstr "S_ürdür"
 
-#: app/Assistant.vala:289
+#: app/Assistant.vala:287
 msgctxt "verb"
 msgid "_Test"
 msgstr "_Sına"
 
-#: app/Assistant.vala:324
+#: app/Assistant.vala:322
 msgid "_Resume Later"
 msgstr "_Daha Sonra Sürdür"
 
-#: app/Assistant.vala:330
+#: app/Assistant.vala:328
 msgid "_Back"
 msgstr "_Geri"
 
-#: app/Assistant.vala:332
+#: app/Assistant.vala:330
 msgid "_Close"
 msgstr "_Kapat"
 
-#: app/Assistant.vala:338 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:336 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "İ_ptal"
 
-#: app/Assistant.vala:348
+#: app/Assistant.vala:346
 msgid "_Forward"
 msgstr "_İleri"
 
@@ -622,8 +622,8 @@ msgid ""
 "(Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials.)"
 msgstr ""
-"(Masaüstü oturumunuz kimlik bilgilerini kaydetmeyi desteklemediğinden "
-"her bir kez erişim izni vermeniz gerekecektir.)"
+"(Masaüstü oturumunuz kimlik bilgilerini kaydetmeyi desteklemediğinden her "
+"bir kez erişim izni vermeniz gerekecektir.)"
 
 #: app/main.vala:22 monitor/monitor.vala:19
 msgid "Show version"
@@ -1415,10 +1415,27 @@ msgid ""
 "The server’s network location ‘%s’ does not look like a network location."
 msgstr "Sunucunun ağ konumu ‘%s’ bir ağ konumu gibi görünmüyor."
 
+#: libdeja/BackendRemote.vala:186
+#, c-format
+msgid "‘%s’ does not appear to be a network location."
+msgstr "%s’ bir ağ konumu gibi görünmüyor."
+
+#. This means that we either couldn't talk to the gvfs daemon or the
+#. specific backend we need isn't installed - for whatever reason, the
+#. real scheme isn't being used and a path like the following is being
+#. used instead: file:///home/xxx/ftp:/example.com/
+#: libdeja/BackendRemote.vala:195
+#, c-format
+msgid ""
+"You must first install a gvfs backend that can connect to ‘%s’ network "
+"locations."
+msgstr ""
+"Öncelikle ‘%s’ ağ konumlarına bağlanabilen bir gvfs arka ucu kurmalısınız."
+
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:183
+#: libdeja/BackendRemote.vala:203
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr ""
 "Samba ağ konumları, hem ana bilgisayar adı hem de paylaşım adı içermelidir."
@@ -1641,16 +1658,12 @@ msgstr "‘%s’ içerisinde boş alan kalmadı."
 msgid "Uploading…"
 msgstr "Yükleniyor…"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:39
-msgid "Could not understand duplicity version."
-msgstr "Duplicity sürümü anlaşılamadı."
-
-#: libdeja/duplicity/DuplicityPlugin.vala:50
+#: libdeja/duplicity/DuplicityPlugin.vala:36
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
 msgstr "Duplicity sürümü ‘%s’ anlaşılamadı."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:53
+#: libdeja/duplicity/DuplicityPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
@@ -1659,7 +1672,11 @@ msgstr ""
 "Yedekler; en az %d.%d.%.2d sürümünde duplicity gerektirir, ancak yalnızca %d."
 "%d.%.2d sürümü bulunmuştur"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:93
+#: libdeja/duplicity/DuplicityPlugin.vala:71
+msgid "Could not understand duplicity version."
+msgstr "Duplicity sürümü anlaşılamadı."
+
+#: libdeja/duplicity/DuplicityPlugin.vala:106
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
