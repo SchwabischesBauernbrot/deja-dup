@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-02-13 03:11+0000\n"
-"PO-Revision-Date: 2024-02-16 01:11+0330\n"
+"POT-Creation-Date: 2024-02-26 12:04+0000\n"
+"PO-Revision-Date: 2024-03-02 23:53+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <fa@li.org>\n"
 "Language: fa\n"
@@ -19,32 +19,32 @@ msgstr ""
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
 "X-Generator: Poedit 3.4.2\n"
 
-#: app/Assistant.vala:283
+#: app/Assistant.vala:281
 msgid "Co_ntinue"
 msgstr "_ادامه"
 
-#: app/Assistant.vala:289
+#: app/Assistant.vala:287
 msgctxt "verb"
 msgid "_Test"
 msgstr "_آزمودن"
 
-#: app/Assistant.vala:324
+#: app/Assistant.vala:322
 msgid "_Resume Later"
 msgstr "بعداً ا_ز سر گرفته شود"
 
-#: app/Assistant.vala:330
+#: app/Assistant.vala:328
 msgid "_Back"
 msgstr "_قبلی"
 
-#: app/Assistant.vala:332
+#: app/Assistant.vala:330
 msgid "_Close"
 msgstr "_بستن"
 
-#: app/Assistant.vala:338 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:336 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_لغو"
 
-#: app/Assistant.vala:348
+#: app/Assistant.vala:346
 msgid "_Forward"
 msgstr "_پیشروی"
 
@@ -593,7 +593,7 @@ msgstr "نمی‌توان گذرواژه را به یاد سپرد"
 
 #: app/SavePasswordRow.vala:34
 msgid "Your desktop session does not support saving passwords."
-msgstr "نشست میزکارتان از ذخیرهٔ گذرواژه‌ها پشتیبانی نمی‌کند"
+msgstr "نشست میزکارتان از ذخیرهٔ گذرواژه‌ها پشتیبانی نمی‌کند."
 
 #. Translators: %x is the current date, %X is the current time.
 #. This will be in a list with other strings that just have %x (the
@@ -613,6 +613,8 @@ msgid ""
 "(Note that you will have to grant access every time because your desktop session does not "
 "support saving credentials.)"
 msgstr ""
+"(توجّه داشته باشید که به دلیل پشتیبانی نکردن نشست میزکارتان از ذخیرهٔ گواهی‌ها باید هر بار "
+"دسترسی بدهید)"
 
 #: app/main.vala:22 monitor/monitor.vala:19
 msgid "Show version"
@@ -758,6 +760,9 @@ msgid ""
 "up. This is used to increase discoverability for users that don’t know about backups. "
 "This time should be either ‘disabled’ to turn off this check or in ISO 8601 format."
 msgstr ""
+"وقتی کاربری وارد می‌شود، دژا داپ این که باید دربارهٔ پشتیان گیری اعلان داده شود یا نه را "
+"بررسی می‌کند. این کار برای افزایش کشف‌پذیری برای کاربرانیست که در بارهٔ پشتیبان‌ها نمی‌دانند. "
+"این زمان باید به قالب ایزو ۸۶۰۱ یا برای خاموش کردن این بررسی disabled باشد"
 
 #: data/app.gschema.xml.in:65
 msgid "The last time Déjà Dup checked whether it should prompt about your password"
@@ -769,6 +774,8 @@ msgid ""
 "you to confirm the password. This time should be either ‘disabled’ to turn off this check "
 "or in ISO 8601 format."
 msgstr ""
+"دژا داپ برای جلوگیری از فراموشی گذرواژه‌تان به طور متناوب برای تأیید گذرواژه آگاهتان "
+"می‌کند. این زمان باید به قالب ایزو ۸۶۰۱ یا برای خاموش کردن این بررسی disabled باشد"
 
 #: data/app.gschema.xml.in:70
 msgid "How long to keep backup files"
@@ -779,6 +786,8 @@ msgid ""
 "The number of days to keep backup files on the backup location. A value of 0 means "
 "forever. This is a minimum number of days; the files may be kept longer."
 msgstr ""
+"تعداد روزهای نگه‌داری پرونده‌ها روی مکان پشتیبان گیری. مقدار 0 یعنی برای همیشه. این کمینهٔ "
+"تعداد روزهاست. ممکن است پرونده‌ها بیش‌تر نگه داشته شوند."
 
 #: data/app.gschema.xml.in:75
 msgid "How long to wait between full backups"
@@ -812,6 +821,7 @@ msgid ""
 "Useful if you need to manually mount a folder, for example. If this command fails, the "
 "backup won't start."
 msgstr ""
+"مناسب مثلاً در صورت سوار کردن دستی شاخه. اگر این فرمان شکست بخورد، پشتیبان آغاز نخواهد شد."
 
 #: data/app.gschema.xml.in:90
 msgid "Command to run after the backup tool"
@@ -819,7 +829,7 @@ msgstr "فرمان برای اجرا پس از ابزار پشتیبان گیر
 
 #: data/app.gschema.xml.in:91
 msgid "Useful if you need to clean up after your setup command. Failures are ignored."
-msgstr ""
+msgstr "مناسب در صورت نیاز به پاک سازی پس از فرمان برپایی. شکست‌ها چشم‌پوشی می‌شوند."
 
 #: data/app.gschema.xml.in:95
 msgid "Command to run around the backup tool"
@@ -831,6 +841,8 @@ msgid ""
 "command. An example value might be 'trickle -u 500' which would result in deja-dup "
 "running 'trickle -u 500 duplicity …'."
 msgstr ""
+"مناسب در صورت نیاز به محدود کردن منابع یا پیچیدن اجرای فرمان ابزار. مقداری نمونه می‌تواند "
+"trickle -u 500 باشد که نتیجه‌اش اجرای ‪trickle -u 500 duplicity …‬ به دست دژاداپ خواهد بود."
 
 #: data/app.gschema.xml.in:124
 msgid "Type of location to store backup"
@@ -840,7 +852,7 @@ msgstr "گونهٔ مکان نگه‌داری پشتیبان"
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on what is "
 "available."
-msgstr ""
+msgstr "گونهٔ مکان پشتیبان. اگر auto باشد، پیش‌گزیده‌ای بر پایهٔ آن‌چه موجود است گزیده خواهد شد."
 
 #: data/app.gschema.xml.in:137 data/app.gschema.xml.in:160 data/app.gschema.xml.in:173
 #: data/app.gschema.xml.in:181 data/app.gschema.xml.in:188
@@ -1338,14 +1350,28 @@ msgstr ""
 #: libdeja/BackendRemote.vala:175
 #, c-format
 msgid "The server’s network location ‘%s’ does not look like a network location."
-msgstr ""
+msgstr "مکان شبکه‌ای کارساز «%s» شبیه مکان‌های شبکه‌ای نیست."
+
+#: libdeja/BackendRemote.vala:186
+#, c-format
+msgid "‘%s’ does not appear to be a network location."
+msgstr "به نظر «%s» یک مکان شبکه‌ای نیست."
+
+#. This means that we either couldn't talk to the gvfs daemon or the
+#. specific backend we need isn't installed - for whatever reason, the
+#. real scheme isn't being used and a path like the following is being
+#. used instead: file:///home/xxx/ftp:/example.com/
+#: libdeja/BackendRemote.vala:195
+#, c-format
+msgid "You must first install a gvfs backend that can connect to ‘%s’ network locations."
+msgstr "نخست باید پسانهٔ gvfsای که بتواند به مکان‌های شبکه‌ای «%s» وصل شود نصب کنید."
 
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:183
+#: libdeja/BackendRemote.vala:203
 msgid "Samba network locations must include both a hostname and a share name."
-msgstr ""
+msgstr "مکن‌های شبکه‌ای سامبا باید نام میزبان و نام هم‌رسانی داشته باشند."
 
 #. Translators: this is the home folder and %s is the user's username
 #: libdeja/CommonUtils.vala:540
@@ -1539,16 +1565,12 @@ msgstr "فضایی در «%s» باقی نمانده."
 msgid "Uploading…"
 msgstr "بارگذاری…"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:39
-msgid "Could not understand duplicity version."
-msgstr "نتوانست نگارش داپلیسیتی را بفهمد."
-
-#: libdeja/duplicity/DuplicityPlugin.vala:50
+#: libdeja/duplicity/DuplicityPlugin.vala:36
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
 msgstr "نتوانست نگارش «%s» داپلیسیتی را بفهمد."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:53
+#: libdeja/duplicity/DuplicityPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found version %d.%d."
@@ -1557,7 +1579,11 @@ msgstr ""
 "پشتیبان‌ها نیاز به کمینهٔ نگارش %Id.%Id.%I.2d داپلیسیتی دارد، ولی نگارش %Id.%Id.%I.2d پیدا "
 "شد"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:93
+#: libdeja/duplicity/DuplicityPlugin.vala:71
+msgid "Could not understand duplicity version."
+msgstr "نتوانست نگارش داپلیسیتی را بفهمد."
+
+#: libdeja/duplicity/DuplicityPlugin.vala:106
 msgid ""
 "This storage location is no longer supported. You can still use duplicity directly to "
 "back up or restore your files."
