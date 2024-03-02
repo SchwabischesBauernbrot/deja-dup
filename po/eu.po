@@ -11,9 +11,9 @@
 #
 msgid ""
 msgstr "Project-Id-Version: deja-dup\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/issues\n"
-"POT-Creation-Date: 2023-11-27 22:52+0000\n"
-"PO-Revision-Date: 2024-01-02 06:00+0100\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
+"POT-Creation-Date: 2024-02-26 12:04+0000\n"
+"PO-Revision-Date: 2024-03-02 06:00+0100\n"
 "Last-Translator: Asier Sarasua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
@@ -22,32 +22,32 @@ msgstr "Project-Id-Version: deja-dup\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: app/Assistant.vala:285
+#: app/Assistant.vala:281
 msgid "Co_ntinue"
 msgstr "_Jarraitu"
 
-#: app/Assistant.vala:291
+#: app/Assistant.vala:287
 msgctxt "verb"
 msgid "_Test"
 msgstr "_Probatu"
 
-#: app/Assistant.vala:326
+#: app/Assistant.vala:322
 msgid "_Resume Later"
 msgstr "_Berrekin geroago"
 
-#: app/Assistant.vala:332
+#: app/Assistant.vala:328
 msgid "_Back"
 msgstr "At_zera"
 
-#: app/Assistant.vala:334
+#: app/Assistant.vala:330
 msgid "_Close"
 msgstr "It_xi"
 
-#: app/Assistant.vala:340 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:336 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Utzi"
 
-#: app/Assistant.vala:350
+#: app/Assistant.vala:346
 msgid "_Forward"
 msgstr "A_urrera"
 
@@ -103,7 +103,7 @@ msgstr "Babeskopia egiten..."
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:844
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:858
 msgid "Backups needs your input to continue"
 msgstr "Babeskopiak aplikazioak zure ekintza bat behar du jarraitzeko"
 
@@ -115,104 +115,99 @@ msgstr "Babeskopia lanean"
 msgid "Restore From Where?"
 msgstr "Nondik leheneratu?"
 
-#: app/AssistantLocation.vala:25
+#: app/AssistantLocation.vala:23
 msgid "_Search"
 msgstr "B_ilatu"
 
-#: app/AssistantOperation.vala:160
+#: app/AssistantOperation.vala:166
 msgid "Scanning:"
 msgstr "Eskaneatzen:"
 
-#: app/AssistantOperation.vala:161
+#: app/AssistantOperation.vala:167
 msgid "Scanning…"
 msgstr "Eskaneatzen..."
 
-#: app/AssistantOperation.vala:265
+#: app/AssistantOperation.vala:271
 msgid "_Details"
 msgstr "_Xehetasunak"
 
-#: app/AssistantOperation.vala:312 app/Browser.vala:274
+#: app/AssistantOperation.vala:318 app/Browser.vala:277
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "Aurrera egiteko, honako pakete hauek instalatu beharko dituzu:"
 
 #. always default to encrypted
-#: app/AssistantOperation.vala:346
+#: app/AssistantOperation.vala:352
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
 msgstr "Zure pasahitza beharko duzu fitxategiak leheneratzeko. Agian hobe da nonbait idazten baduzu."
 
-#: app/AssistantOperation.vala:347
+#: app/AssistantOperation.vala:353
 msgid "_Password-protect your backup"
 msgstr "Babestu zure kopia _pasahitzez"
 
-#: app/AssistantOperation.vala:354 app/AssistantOperation.vala:398
-#: data/ui/PassphraseDialog.ui:16
+#: app/AssistantOperation.vala:360 app/AssistantOperation.vala:403
+#: data/ui/PassphraseDialog.ui:18
 msgid "E_ncryption password"
 msgstr "Zifratze-pasahit_za"
 
-#: app/AssistantOperation.vala:363
+#: app/AssistantOperation.vala:369
 msgid "Confir_m password"
 msgstr "Baie_ztatu pasahitza"
 
-#: app/AssistantOperation.vala:371 app/MountOperationAssistant.vala:25
-#: data/ui/PassphraseDialog.ui:23
-msgid "_Remember password"
-msgstr "_Gogoratu pasahitza"
-
-#: app/AssistantOperation.vala:386
+#: app/AssistantOperation.vala:391
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
 "brief restore test."
 msgstr "Larrialdi kasu batean fitxategiak berreskuratzeko gai izango garela egiaztatu ahal izateko, sartu zifratze-pasahitza berriro, berreskuratzeko proba txiki bat egin dezagun."
 
-#: app/AssistantOperation.vala:405
+#: app/AssistantOperation.vala:410
 msgid "Test every two _months"
 msgstr "Probatu _bi hilabetetik behin"
 
-#: app/AssistantOperation.vala:432
+#: app/AssistantOperation.vala:437
 msgid "_Grant Access"
 msgstr "Baimendu _sarbidea"
 
-#: app/AssistantOperation.vala:495
+#: app/AssistantOperation.vala:500
 msgid "Install Packages"
 msgstr "Instalatu paketeak"
 
-#: app/AssistantOperation.vala:510
+#: app/AssistantOperation.vala:515
 msgid "Summary"
 msgstr "Laburpena"
 
-#: app/AssistantOperation.vala:532
+#: app/AssistantOperation.vala:537
 msgid "Restore Test"
 msgstr "Leheneratu proba"
 
-#: app/AssistantOperation.vala:540
+#: app/AssistantOperation.vala:545
 msgid "Grant Access"
 msgstr "Baimendu sarbidea"
 
-#: app/AssistantOperation.vala:761
+#: app/AssistantOperation.vala:775
 msgid "Set Encryption Password"
 msgstr "Ezarri zifratze-pasahitza"
 
-#: app/AssistantOperation.vala:763
+#: app/AssistantOperation.vala:777
 msgid "Require Password?"
 msgstr "Pasahitza beharrezko egin?"
 
-#: app/AssistantOperation.vala:765
+#: app/AssistantOperation.vala:779
 msgid "Encryption Password Needed"
 msgstr "Zifratze-pasahitza behar da"
 
-#: app/AssistantOperation.vala:812
+#: app/AssistantOperation.vala:826
 msgid "Backups needs your encryption password to continue"
 msgstr "Babeskopiak aplikazioak zure zifratze-pasahitza behar du jarraitzeko"
 
-#: app/AssistantOperation.vala:886 data/ui/Browser.ui:232
+#: app/AssistantOperation.vala:900 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Instalatu"
 
-#: app/AssistantOperation.vala:891 app/Browser.vala:276
+#: app/AssistantOperation.vala:905 app/Browser.vala:279
 msgid "Backups needs to install packages to continue"
 msgstr "Babeskopiak aplikazioak zenbait pakete instalatu behar ditu jarraitzeko"
 
@@ -319,11 +314,11 @@ msgstr "Leheneratzea lanean"
 msgid "Cannot back up automatically"
 msgstr "Babeskopia ezin da automatikoki egin"
 
-#: app/Browser.vala:220
+#: app/Browser.vala:218
 msgid "Authentication needed"
 msgstr "Autentifikazioa behar da"
 
-#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1067
+#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:996
 msgid "No backup files found"
 msgstr "Ez da aurkitu babeskopiaren fitxategirik"
 
@@ -467,6 +462,10 @@ msgstr "E_rabiltzaile-izena"
 msgid "_Password"
 msgstr "_Pasahitza"
 
+#: app/MountOperationAssistant.vala:25 app/SavePasswordRow.vala:14
+msgid "_Remember password"
+msgstr "_Gogoratu pasahitza"
+
 #: app/MountOperationAssistant.vala:62
 msgid "Location not available"
 msgstr "Kokapena ez dago eskuragarri"
@@ -535,27 +534,27 @@ msgstr "Ez erakutsi berriro"
 msgid "Open Backups"
 msgstr "Ireki Babeskopiak"
 
-#: app/PreferencesWindow.vala:28
+#: app/PreferencesDialog.vala:28
 msgid ""
 "Restic is a another backup tool that can be used under the hood instead of "
 "Duplicity."
 msgstr "Restic babeskopiak egiteko beste tresna bat da, Duplicity ordez erabili daitekeena motor gisa."
 
-#: app/PreferencesWindow.vala:29
+#: app/PreferencesDialog.vala:29
 msgid ""
 "It is hoped that Restic will enable new features more easily in the future."
 msgstr "Espero da Restic-ek eginbide berriak errazago gaituko dituela etorkizunean."
 
-#: app/PreferencesWindow.vala:31
+#: app/PreferencesDialog.vala:31
 msgid "This is an experimental feature and may be removed at any time."
 msgstr "Hori eginbide esperimentala da eta edozein momentutan kendu daiteke."
 
-#: app/PreferencesWindow.vala:32
+#: app/PreferencesDialog.vala:32
 msgid "Use caution, but any testing you can manage is appreciated."
 msgstr "Erabili kontuz, baina eskertuko genizuke probatuko bazenu."
 
 #. Translators: the %s formatting is a link start and end.
-#: app/PreferencesWindow.vala:35
+#: app/PreferencesDialog.vala:35
 #, c-format
 msgid "Please %sreport%s successes or failures when enabled."
 msgstr "%sJakinarazi%s arrakastak eta hutsegiteak gaituta dagoenean."
@@ -592,6 +591,14 @@ msgstr "Atzera"
 msgid "Search"
 msgstr "Bilatu"
 
+#: app/SavePasswordRow.vala:33
+msgid "Cannot remember password"
+msgstr "Ezin da pasahitza gogoratu"
+
+#: app/SavePasswordRow.vala:34
+msgid "Your desktop session does not support saving passwords."
+msgstr "Zure mahaigaineko saioak ez du onartzen pasahitzak gordetzea."
+
 #. Translators: %x is the current date, %X is the current time.
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
@@ -604,6 +611,12 @@ msgstr "%x %X"
 #: app/WidgetUtils.vala:15
 msgid "_OK"
 msgstr "_Ados"
+
+#: app/WidgetUtils.vala:22
+msgid ""
+"(Note that you will have to grant access every time because your desktop "
+"session does not support saving credentials.)"
+msgstr "(Kontuan izan sarbidea eskuratu beharko duzula aldi bakoitzean, zure mahaigaineko saioak ez baitu onartzen kredentzialak gordetzea.)"
 
 #: app/main.vala:22 monitor/monitor.vala:19
 msgid "Show version"
@@ -625,7 +638,7 @@ msgstr "Zerrendatu leheneratuko diren fitxategiak"
 msgid "An operation is already in progress"
 msgstr "eragiketa bat martxan dabil une honetan"
 
-#: app/main.vala:365
+#: app/main.vala:377
 msgid "translator-credits"
 msgstr "translator-credits"
 
@@ -634,7 +647,7 @@ msgstr "translator-credits"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:471 data/app.metainfo.xml.in:15
+#: app/main.vala:482 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup babeskopiak"
 
@@ -642,7 +655,7 @@ msgstr "Déjà Dup babeskopiak"
 msgid "Backups"
 msgstr "Babeskopiak"
 
-#: data/app.desktop.in:7 data/app.metainfo.xml.in:16
+#: data/app.desktop.in:7 data/app.metainfo.xml.in:12
 msgid "Protect yourself from data loss"
 msgstr "Babestu zure datuak, ez daitezela galdu"
 
@@ -849,7 +862,7 @@ msgid ""
 "when it is plugged in."
 msgstr "Unitatearen fitxategi-sistemaren identifikatzaile bakarra, unitatea konektatuta dagoenean hura ezagutzeko erabiltzen dena."
 
-#: data/app.gschema.xml.in:150 data/ui/Browser.ui:305
+#: data/app.gschema.xml.in:150 data/ui/Browser.ui:313
 msgid "Name"
 msgstr "Izena"
 
@@ -885,54 +898,54 @@ msgid ""
 "relative to the host."
 msgstr "Babeskopiak gordetzen diren karpeten hierarkia. Bide-izenak absolutuak edo ostalariari erlatiboak izan daitezke."
 
-#: data/app.metainfo.xml.in:18
+#: data/app.metainfo.xml.in:14
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
 "Right Way (encrypted, off-site, and regular) and uses duplicity as the "
 "backend."
 msgstr "Déjà Dup babeskopiak sortzeko tresna erabilerraza da. Babeskopiak behar bezala (zifratuta, kanpoko kokalekuan, eta maiztasunez) egitearen konplexutasuna barnean ezkutatzen du, backend gisa duplicity erabiliz."
 
-#: data/app.metainfo.xml.in:20
+#: data/app.metainfo.xml.in:16
 msgid ""
 "Support for local, remote, or cloud backup locations such as Google Drive"
 msgstr "Babeskopien kokaleku lokalak, urrunekoak eta hodeikoak, adibidez Google Drive, onartzen ditu"
 
-#: data/app.metainfo.xml.in:21
+#: data/app.metainfo.xml.in:17
 msgid "Securely encrypts and compresses your data"
 msgstr "Zure datuak modu seguruan zifratu eta trinkotzen ditu"
 
-#: data/app.metainfo.xml.in:22
+#: data/app.metainfo.xml.in:18
 msgid "Incrementally backs up, letting you restore from any particular backup"
 msgstr "Babeskopia inkrementalak egiten ditu, edozein kopiatatik berreskuratzen utziz"
 
-#: data/app.metainfo.xml.in:23
+#: data/app.metainfo.xml.in:19
 msgid "Schedules regular backups"
 msgstr "Babeskopien maiztasuna programatzen du"
 
-#: data/app.metainfo.xml.in:24
+#: data/app.metainfo.xml.in:20
 msgid "Integrates well into your GNOME desktop"
 msgstr "Ondo integratzen da zure GNOME mahaigainean"
 
-#: data/app.metainfo.xml.in:26
+#: data/app.metainfo.xml.in:22
 msgid ""
 "Déjà Dup focuses on ease of use and recovering from personal, accidental "
 "data loss. If you need a full system backup or an archival program, you may "
 "prefer other backup apps."
 msgstr "Déjà Dup erabiltzeko erraza da eta datu pertsonalen galera nahigabekotik datuak berreskuratzen laguntzen du. Sistemaren babeskopia osoa edo artxiborako programa bat behar baduzu, agian beste aplikazioaren bat erabili beharko zenuke."
 
-#: data/app.metainfo.xml.in:107
+#: data/app.metainfo.xml.in:92
 msgid "Back up your files automatically — set it and forget it"
 msgstr "Egin zure fitxategien babeskopia automatikoki - konfiguratu eta ahaztu"
 
-#: data/app.metainfo.xml.in:111
+#: data/app.metainfo.xml.in:96
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr "Leheneratzea erraz-erraza da - arakatu zure fitxategiak eta hautatu zein leheneratuko den"
 
-#: data/app.metainfo.xml.in:115
+#: data/app.metainfo.xml.in:100
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "Egin babeskopia hodeian, sareko zerbitzari batean edo unitate lokal batean"
 
-#: data/app.metainfo.xml.in:119
+#: data/app.metainfo.xml.in:104
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr "Hartu zure babeskopien kontrola, aukeratu zein karpeta zehatz sartuko den kopian"
@@ -948,48 +961,48 @@ msgstr "Babeskopien monitorea"
 msgid "Schedules backups at regular intervals"
 msgstr "Babeskopiak tarte finkoetan programatzen du"
 
-#: data/ui/Browser.ui:27 data/ui/Browser.ui:298
+#: data/ui/Browser.ui:27 data/ui/Browser.ui:306
 msgid "Files"
 msgstr "Fitxategiak"
 
 #. Translators: this means scanning the storage location data files, not the source folders
-#: data/ui/Browser.ui:70
+#: data/ui/Browser.ui:72
 msgid "Scanning backup files…"
 msgstr "Babeskopia-fitxategiak eskaneatzen…"
 
-#: data/ui/Browser.ui:87
+#: data/ui/Browser.ui:89
 msgid "Folder is Empty"
 msgstr "Karpeta hutsik dago"
 
-#: data/ui/Browser.ui:98
+#: data/ui/Browser.ui:100
 msgid "No Results Found"
 msgstr "Ez da emaitzarik aurkitu"
 
-#: data/ui/Browser.ui:99
+#: data/ui/Browser.ui:101
 msgid "Try a different search"
 msgstr "Saiatu bestelako bilaketa bat"
 
-#: data/ui/Browser.ui:124
+#: data/ui/Browser.ui:128
 msgid "_Retry"
 msgstr "_Saiatu berriro"
 
-#: data/ui/Browser.ui:159
+#: data/ui/Browser.ui:165
 msgid "_Connect"
 msgstr "_Konektatu"
 
-#: data/ui/Browser.ui:184
+#: data/ui/Browser.ui:190
 msgid "Encryption password needed"
 msgstr "Zifratze-pasahitza behar da"
 
-#: data/ui/Browser.ui:196
+#: data/ui/Browser.ui:204
 msgid "_Enter Password"
 msgstr "Sartu _pasahitza"
 
-#: data/ui/Browser.ui:269
+#: data/ui/Browser.ui:277
 msgid "Installing packages…"
 msgstr "Paketeak instalatzen…"
 
-#: data/ui/Browser.ui:384
+#: data/ui/Browser.ui:392
 msgid "Location"
 msgstr "Kokalekua"
 
@@ -1054,33 +1067,33 @@ msgstr "Egin babeskopia _orain"
 msgid "Con_tinue"
 msgstr "_Jarraitu"
 
-#: data/ui/PreferencesWindow.ui:15
+#: data/ui/PreferencesDialog.ui:13
 msgid "General"
 msgstr "Orokorra"
 
-#: data/ui/PreferencesWindow.ui:21
+#: data/ui/PreferencesDialog.ui:19
 msgid "Schedule"
 msgstr "Programazioa"
 
-#: data/ui/PreferencesWindow.ui:27
+#: data/ui/PreferencesDialog.ui:25
 msgid "Automatic Backup _Frequency"
 msgstr "Babeskopia automatikoaren _maiztasuna"
 
-#: data/ui/PreferencesWindow.ui:33
+#: data/ui/PreferencesDialog.ui:31
 msgid "_Keep Backups"
 msgstr "_Mantendu babeskopiak"
 
-#: data/ui/PreferencesWindow.ui:40
+#: data/ui/PreferencesDialog.ui:38
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
 msgstr "Babeskopia zaharrenak lehenago ezabatuko dira kokalekuak toki gutxi badu, edo hiru hilabete arte mantenduko dira haiei lotutako babeskopiak ezabatzea eragozteko."
 
-#: data/ui/PreferencesWindow.ui:61
+#: data/ui/PreferencesDialog.ui:59
 msgid "Labs"
 msgstr "Labs"
 
-#: data/ui/PreferencesWindow.ui:65
+#: data/ui/PreferencesDialog.ui:63
 msgid "Restic"
 msgstr "Restic"
 
@@ -1328,10 +1341,26 @@ msgid ""
 "The server’s network location ‘%s’ does not look like a network location."
 msgstr "Zerbitzariaren sareko ‘%s’ kokalekuak ez dirudi sareko kokaleku bat denik."
 
+#: libdeja/BackendRemote.vala:186
+#, c-format
+msgid "‘%s’ does not appear to be a network location."
+msgstr "Ez dirudi ‘%s’ sareko kokaleku bat denik."
+
+#. This means that we either couldn't talk to the gvfs daemon or the
+#. specific backend we need isn't installed - for whatever reason, the
+#. real scheme isn't being used and a path like the following is being
+#. used instead: file:///home/xxx/ftp:/example.com/
+#: libdeja/BackendRemote.vala:195
+#, c-format
+msgid ""
+"You must first install a gvfs backend that can connect to ‘%s’ network "
+"locations."
+msgstr "Hasteko, gvfs motor bat instalatu beharko duzu ‘%s’ sareko kokalekuekin konektatzeko."
+
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:183
+#: libdeja/BackendRemote.vala:203
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr "Samba sarearen kokalekuek ostatu-izena eta partekatzeko izena, biak eduki behar dute."
 
@@ -1380,9 +1409,9 @@ msgid "Listing files…"
 msgstr "Fitxategiak zerrendatzen..."
 
 #: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:377
-#: libdeja/duplicity/DuplicityJob.vala:388
-#: libdeja/duplicity/DuplicityJob.vala:424
+#: libdeja/duplicity/DuplicityJob.vala:309
+#: libdeja/duplicity/DuplicityJob.vala:320
+#: libdeja/duplicity/DuplicityJob.vala:356
 msgid "Preparing…"
 msgstr "Prestatzen..."
 
@@ -1416,8 +1445,8 @@ msgid ""
 "again."
 msgstr "Zure babeskopia hondatuta dagoela dirudi. Babeskopia ezabatu eta berriro saiatu beharko zenuke."
 
-#: libdeja/duplicity/DuplicityJob.vala:71
-#: libdeja/duplicity/DuplicityJob.vala:146
+#: libdeja/duplicity/DuplicityJob.vala:69
+#: libdeja/duplicity/DuplicityJob.vala:130
 msgid "Paused (no network)"
 msgstr "Pausatua (sarerik ez)"
 
@@ -1425,35 +1454,35 @@ msgstr "Pausatua (sarerik ez)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:555 libdeja/restic/ResticJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:484 libdeja/restic/ResticJob.vala:316
 msgid "Backup location is too small."
 msgstr "Babeskopiarako kokalekua txikiegia da."
 
-#: libdeja/duplicity/DuplicityJob.vala:556 libdeja/restic/ResticJob.vala:320
+#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:317
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Saiatu gutxienez %s libre duen kokaleku bat erabiltzen."
 
-#: libdeja/duplicity/DuplicityJob.vala:557
+#: libdeja/duplicity/DuplicityJob.vala:486
 msgid "(Space for two full backups is required.)"
 msgstr "(Bi babeskopia osorako lekua behar da.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:578
+#: libdeja/duplicity/DuplicityJob.vala:507
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr "Babeskopiaren kokalekuak ez du nahiko toki librerik. Saiatu gutxienez %s liberatzen."
 
-#: libdeja/duplicity/DuplicityJob.vala:580
+#: libdeja/duplicity/DuplicityJob.vala:509
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
 "at least %s free."
 msgstr "Babeskopiaren kokalekuak ez du aski tokirik. Saiatu beste kokaleku bat erabilita, gutxienez %s libre duena."
 
-#: libdeja/duplicity/DuplicityJob.vala:600
-#: libdeja/duplicity/DuplicityJob.vala:614
+#: libdeja/duplicity/DuplicityJob.vala:529
+#: libdeja/duplicity/DuplicityJob.vala:543
 msgid "Cleaning up…"
 msgstr "Garbitzen..."
 
@@ -1464,25 +1493,25 @@ msgstr "Garbitzen..."
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:698
-#: libdeja/duplicity/DuplicityJob.vala:1086 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:627
+#: libdeja/duplicity/DuplicityJob.vala:1015 libdeja/libtool/ToolJoblet.vala:115
 msgid "Failed with an unknown error."
 msgstr "Huts egin du errore ezezagunarengatik."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:901
+#: libdeja/duplicity/DuplicityJob.vala:830
 msgid "Bad encryption password."
 msgstr "Zifratze-pasahitz okerra."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:950
+#: libdeja/duplicity/DuplicityJob.vala:879
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Ezin izan da ‘%s’ leheneratu: Fitxategia ez da aurkitu babeskopian"
 
-#: libdeja/duplicity/DuplicityJob.vala:961
+#: libdeja/duplicity/DuplicityJob.vala:890
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1490,78 +1519,73 @@ msgid ""
 "location."
 msgstr "Existitzen den babeskopia %s deitutako ordenagailu batena da, bain uneko ordenagailuaren izena %s da. Hau espero ez bazenuen, beste kokapen batean egin beharko zenuke babeskopia."
 
-#: libdeja/duplicity/DuplicityJob.vala:964
+#: libdeja/duplicity/DuplicityJob.vala:893
 msgid "Computer name changed"
 msgstr "Ordenagailuaren izena aldatu da"
 
-#: libdeja/duplicity/DuplicityJob.vala:999
+#: libdeja/duplicity/DuplicityJob.vala:928
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Baimena ukatu da ‘%s’ sortzen saiatzean."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:1003
-#: libdeja/duplicity/DuplicityJob.vala:1007
+#: libdeja/duplicity/DuplicityJob.vala:932
+#: libdeja/duplicity/DuplicityJob.vala:936
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Baimena ukatu da ‘%s’ irakurtzen saiatzean."
 
-#: libdeja/duplicity/DuplicityJob.vala:1011
+#: libdeja/duplicity/DuplicityJob.vala:940
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Baimena ukatu da ‘%s’ ezabatzen saiatzean."
 
-#: libdeja/duplicity/DuplicityJob.vala:1018
+#: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "Babeskopiaren ‘%s’ kokapena ez da existitzen."
 
-#: libdeja/duplicity/DuplicityJob.vala:1024
-#: libdeja/duplicity/DuplicityJob.vala:1057
+#: libdeja/duplicity/DuplicityJob.vala:953
+#: libdeja/duplicity/DuplicityJob.vala:986
 msgid "No space left."
 msgstr "Ez dago espaziorik."
 
-#: libdeja/duplicity/DuplicityJob.vala:1046
+#: libdeja/duplicity/DuplicityJob.vala:975
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Errorea ‘%s’ fitxategia irakurtzean."
 
-#: libdeja/duplicity/DuplicityJob.vala:1048
+#: libdeja/duplicity/DuplicityJob.vala:977
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Errorea ‘%s’ fitxategia idaztean."
 
-#: libdeja/duplicity/DuplicityJob.vala:1059
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Ez dago lekurik ‘%s’-(e)n."
 
-#: libdeja/duplicity/DuplicityJob.vala:1117
+#: libdeja/duplicity/DuplicityJob.vala:1046
 msgid "Uploading…"
 msgstr "Kargatzen..."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:41
-msgid "Could not understand duplicity version."
-msgstr "Ezin da duplicity bertsioa ulertu."
-
-#: libdeja/duplicity/DuplicityPlugin.vala:52
+#: libdeja/duplicity/DuplicityPlugin.vala:36
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
 msgstr "Ezin izan da ulertu duplicity ‘%s’ bertsioa."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:55
+#: libdeja/duplicity/DuplicityPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
 "version %d.%d.%.2d"
 msgstr "Babeskopiak aplikazioak duplicity aplikazioaren %d.%d.%.2d bertsioa behar du gutxienez, baina %d.%d.%.2d aurkitu da"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:99
-#: libdeja/restic/ResticPlugin.vala:91
-msgid "This storage location is not yet supported."
-msgstr "Biltegiratze-kokaleku hau ez da oraindik onartzen."
+#: libdeja/duplicity/DuplicityPlugin.vala:71
+msgid "Could not understand duplicity version."
+msgstr "Ezin da duplicity bertsioa ulertu."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:104
+#: libdeja/duplicity/DuplicityPlugin.vala:106
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
@@ -1582,6 +1606,10 @@ msgid ""
 "Backups requires at least version %d.%d.%d of restic, but only found version "
 "%d.%d.%d"
 msgstr "Babeskopiak aplikazioak restic aplikazioaren %d.%d.%d bertsioa behar du gutxienez, baina %d.%d.%d aurkitu da"
+
+#: libdeja/restic/ResticPlugin.vala:91
+msgid "This storage location is not yet supported."
+msgstr "Biltegiratze-kokaleku hau ez da oraindik onartzen."
 
 #: monitor/ReadyWatcher.vala:151
 msgid "Backup will begin when power saver mode is no longer active."
