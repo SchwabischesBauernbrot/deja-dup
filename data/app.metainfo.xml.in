@@ -64,7 +64,7 @@ SPDX-FileCopyrightText: Michael Terry
   <url type="vcs-browser">https://gitlab.gnome.org/World/deja-dup</url>
   <url type="contribute">https://welcome.gnome.org/app/DejaDup/</url>
 
-  <developer id="mterry.name">
+  <developer id="name.mterry">
     <name translatable="no">Michael Terry</name>
   </developer>
 
