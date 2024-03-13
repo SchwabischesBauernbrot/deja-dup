@@ -61,16 +61,28 @@ SPDX-FileCopyrightText: Michael Terry
   </developer>
 
   <branding>
-    <!-- Some blueish colors, which seem like a good background for our gray icon.
-     For dark mode (with light text): dark blue 406785
-     For light mode (with dark text): light blue 7bc9ff-->
-    <color type="primary" scheme_preference="dark">#406785</color>
+    <!--
+     See https://gitlab.gnome.org/GNOME/gnome-software/-/wikis/Software-metadata
+     for tips on defining these and ensuring good contrast.
+
+     Ideal goals:
+     - Dark theme color should have:
+       - 7:1 contrast with #ffffff (Adw window_fg_color)
+       - 3:1 contrast with #9a9996 (icon inner gray)
+     - Light theme color should have:
+       - 7:1 contrast with #2e2e2e (Adw window_fg_color)
+       - 3:1 contrast with #5e5c64ff (icon outer gray)
+
+     We're currently using some calm blue colors, which seem like
+     pleasant backgrounds against our gray icon.
+    -->
+    <color type="primary" scheme_preference="dark">#304d64</color>
     <color type="primary" scheme_preference="light">#7bc9ff</color>
   </branding>
 
   <custom>
     <!-- copies of above <branding> values; remove after support is widespread -->
-    <value key="GnomeSoftware::key-colors">[(64, 103, 133), (123, 201, 255)]</value>
+    <value key="GnomeSoftware::key-colors">[(48, 77, 100), (123, 201, 255)]</value>
   </custom>
 
   <!-- Run ./demo.sh to recreate these screenshots -->
