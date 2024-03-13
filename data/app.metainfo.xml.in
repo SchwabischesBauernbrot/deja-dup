@@ -22,14 +22,6 @@ SPDX-FileCopyrightText: Michael Terry
     <p>Déjà Dup focuses on ease of use and recovering from personal, accidental data loss. If you need a full system backup or an archival program, you may prefer other backup apps.</p>
   </description>
 
-  <kudos>
-    <kudo>HiDpiIcon</kudo>
-    <kudo>HighContrast</kudo>
-    <kudo>ModernToolkit</kudo>
-    <kudo>Notifications</kudo>
-    <kudo>UserDocs</kudo>
-  </kudos>
-
   <recommends>
     <control>keyboard</control>
     <control>pointing</control>
