@@ -2,13 +2,13 @@
 # Copyright (c) 2014 Rosetta Contributors and Canonical Ltd 2014
 # SPDX-License-Identifier: GPL-3.0-or-later
 # scootergrisen, 2017, 2020-2021.
-# Alan Mortensen <alanmortensen.am@gmail.com>, 2022-23.
+# Alan Mortensen <alanmortensen.am@gmail.com>, 2022-24.
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/issues\n"
-"POT-Creation-Date: 2023-09-02 20:04+0000\n"
-"PO-Revision-Date: 2023-09-11 08:06+0200\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
+"POT-Creation-Date: 2024-02-26 12:04+0000\n"
+"PO-Revision-Date: 2024-03-05 19:15+0100\n"
 "Last-Translator: Alan Mortensen <alanmortensen.am@gmail.com>\n"
 "Language-Team: Danish <dansk@dansk-gruppen.dk>\n"
 "Language: da\n"
@@ -18,32 +18,32 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.0.1\n"
 
-#: app/Assistant.vala:285
+#: app/Assistant.vala:281
 msgid "Co_ntinue"
 msgstr "F_ortsæt"
 
-#: app/Assistant.vala:291
+#: app/Assistant.vala:287
 msgctxt "verb"
 msgid "_Test"
 msgstr "_Test"
 
-#: app/Assistant.vala:326
+#: app/Assistant.vala:322
 msgid "_Resume Later"
 msgstr "Genoptag sene_re"
 
-#: app/Assistant.vala:332
+#: app/Assistant.vala:328
 msgid "_Back"
 msgstr "_Tilbage"
 
-#: app/Assistant.vala:334
+#: app/Assistant.vala:330
 msgid "_Close"
 msgstr "_Luk"
 
-#: app/Assistant.vala:340 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:336 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Annuller"
 
-#: app/Assistant.vala:350
+#: app/Assistant.vala:346
 msgid "_Forward"
 msgstr "_Fremad"
 
@@ -103,7 +103,7 @@ msgstr "Sikkerhedskopierer …"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:844
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:858
 msgid "Backups needs your input to continue"
 msgstr "Sikkerhedskopieringer har brug for dit input for at fortsætte"
 
@@ -115,28 +115,28 @@ msgstr "Igangværende sikkerhedskopiering"
 msgid "Restore From Where?"
 msgstr "Genopret hvorfra?"
 
-#: app/AssistantLocation.vala:25
+#: app/AssistantLocation.vala:23
 msgid "_Search"
 msgstr "_Søg"
 
-#: app/AssistantOperation.vala:160
+#: app/AssistantOperation.vala:166
 msgid "Scanning:"
 msgstr "Skanner:"
 
-#: app/AssistantOperation.vala:161
+#: app/AssistantOperation.vala:167
 msgid "Scanning…"
 msgstr "Skanner …"
 
-#: app/AssistantOperation.vala:265
+#: app/AssistantOperation.vala:271
 msgid "_Details"
 msgstr "_Detaljer"
 
-#: app/AssistantOperation.vala:312
+#: app/AssistantOperation.vala:318 app/Browser.vala:277
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "For at kunne fortsætte skal følgende pakker være installeret:"
 
 #. always default to encrypted
-#: app/AssistantOperation.vala:346
+#: app/AssistantOperation.vala:352
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
@@ -144,25 +144,20 @@ msgstr ""
 "Du får brug for din adgangskode til at genoprette dine filer. Du bør måske "
 "skrive den ned."
 
-#: app/AssistantOperation.vala:347
+#: app/AssistantOperation.vala:353
 msgid "_Password-protect your backup"
 msgstr "_Beskyt din sikkerhedskopi med en adgangskode"
 
-#: app/AssistantOperation.vala:354 app/AssistantOperation.vala:398
-#: data/ui/PassphraseDialog.ui:16
+#: app/AssistantOperation.vala:360 app/AssistantOperation.vala:403
+#: data/ui/PassphraseDialog.ui:18
 msgid "E_ncryption password"
 msgstr "Adgangskode til _kryptering"
 
-#: app/AssistantOperation.vala:363
+#: app/AssistantOperation.vala:369
 msgid "Confir_m password"
 msgstr "Bekræft a_dgangskode"
 
-#: app/AssistantOperation.vala:371 app/MountOperationAssistant.vala:25
-#: data/ui/PassphraseDialog.ui:23
-msgid "_Remember password"
-msgstr "_Husk adgangskode"
-
-#: app/AssistantOperation.vala:386
+#: app/AssistantOperation.vala:391
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
@@ -172,54 +167,54 @@ msgstr ""
 "genoprettelsestest som tjekker om du vil være i stand til at hente dine "
 "filer i nødstilfælde."
 
-#: app/AssistantOperation.vala:405
+#: app/AssistantOperation.vala:410
 msgid "Test every two _months"
 msgstr "Test hver anden _måned"
 
-#: app/AssistantOperation.vala:432
+#: app/AssistantOperation.vala:437
 msgid "_Grant Access"
 msgstr "_Giv adgang"
 
-#: app/AssistantOperation.vala:495
+#: app/AssistantOperation.vala:500
 msgid "Install Packages"
 msgstr "Installer pakker"
 
-#: app/AssistantOperation.vala:510
+#: app/AssistantOperation.vala:515
 msgid "Summary"
 msgstr "Oversigt"
 
-#: app/AssistantOperation.vala:532
+#: app/AssistantOperation.vala:537
 msgid "Restore Test"
 msgstr "Genoprettelsestest"
 
-#: app/AssistantOperation.vala:540
+#: app/AssistantOperation.vala:545
 msgid "Grant Access"
 msgstr "Giv adgang"
 
-#: app/AssistantOperation.vala:761
+#: app/AssistantOperation.vala:775
 msgid "Set Encryption Password"
 msgstr "Angiv krypteringsadgangskode"
 
-#: app/AssistantOperation.vala:763
+#: app/AssistantOperation.vala:777
 msgid "Require Password?"
 msgstr "Kræv adgangskode?"
 
-#: app/AssistantOperation.vala:765
+#: app/AssistantOperation.vala:779
 msgid "Encryption Password Needed"
 msgstr "Der kræves adgangskode til kryptering"
 
-#: app/AssistantOperation.vala:812
+#: app/AssistantOperation.vala:826
 msgid "Backups needs your encryption password to continue"
 msgstr ""
 "Sikkerhedskopieringer har brug for din krypteringsadgangskode for at "
 "fortsætte"
 
-#: app/AssistantOperation.vala:886
+#: app/AssistantOperation.vala:900 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Installer"
 
-#: app/AssistantOperation.vala:891
+#: app/AssistantOperation.vala:905 app/Browser.vala:279
 msgid "Backups needs to install packages to continue"
 msgstr ""
 "Sikkerhedskopieringer har brug for at installere pakker for at fortsætte"
@@ -232,107 +227,107 @@ msgstr "Genopret"
 msgid "_Restore"
 msgstr "_Genopret"
 
-#: app/AssistantRestore.vala:162
+#: app/AssistantRestore.vala:152
 msgid "Restore files to _original locations"
 msgstr "Genopret filer til _oprindelige placeringer"
 
-#: app/AssistantRestore.vala:176
+#: app/AssistantRestore.vala:166
 msgid "Restore to _specific folder"
 msgstr "Genopret til _specifik mappe"
 
-#: app/AssistantRestore.vala:191 data/ui/ConfigLocationGroup.ui:19
+#: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
 #: data/ui/ConfigLocationGroup.ui:42 data/ui/ConfigLocationGroup.ui:81
 #: data/ui/ConfigLocationGroup.ui:90 data/ui/ConfigLocationGroup.ui:99
 msgid "_Folder"
 msgstr "_Mappe"
 
-#: app/AssistantRestore.vala:211
+#: app/AssistantRestore.vala:201
 msgid "Backups does not have permission to restore the following files:"
 msgstr ""
 "Sikkerhedskopieringer har ikke tilladelse til at genoprette følgende filer:"
 
-#: app/AssistantRestore.vala:274
+#: app/AssistantRestore.vala:264
 msgid "Backup location"
 msgstr "Placering af sikkerhedskopi"
 
 #. Translators: label for the date from which we are restoring
-#: app/AssistantRestore.vala:289
+#: app/AssistantRestore.vala:279
 msgid "Restore date"
 msgstr "Genopret dato"
 
 #. Translators: label for the folder into which we putting restored files
-#: app/AssistantRestore.vala:298
+#: app/AssistantRestore.vala:288
 msgid "Restore folder"
 msgstr "Genopret mappe"
 
-#: app/AssistantRestore.vala:322
+#: app/AssistantRestore.vala:312
 msgid "Checking for Backups…"
 msgstr "Søger efter sikkerhedskopier …"
 
-#: app/AssistantRestore.vala:330
+#: app/AssistantRestore.vala:320
 msgid "Restore From When?"
 msgstr "Genopret fra hvornår?"
 
-#: app/AssistantRestore.vala:341
+#: app/AssistantRestore.vala:331
 msgid "Restore to Where?"
 msgstr "Hvortil skal der genoprettes?"
 
 #. Translators:  This is the word 'Restoring' in the phrase
 #. "Restoring '%s'".  %s is a filename.
-#: app/AssistantRestore.vala:374
+#: app/AssistantRestore.vala:364
 msgid "Restoring:"
 msgstr "Genopretter:"
 
-#: app/AssistantRestore.vala:386
+#: app/AssistantRestore.vala:376
 msgid "No backups to restore"
 msgstr "Ingen sikkerhedskopier at genoprette"
 
-#: app/AssistantRestore.vala:469
+#: app/AssistantRestore.vala:459
 msgid "Original location"
 msgstr "Oprindelig placering"
 
-#: app/AssistantRestore.vala:483
+#: app/AssistantRestore.vala:473
 msgid "File to restore"
 msgid_plural "Files to restore"
 msgstr[0] "Fil som vil blive genoprettet"
 msgstr[1] "Filer som vil blive genoprettet"
 
-#: app/AssistantRestore.vala:508
+#: app/AssistantRestore.vala:498
 msgid "Restore Failed"
 msgstr "Genoprettelse mislykkedes"
 
-#: app/AssistantRestore.vala:510
+#: app/AssistantRestore.vala:500
 msgid "Restore Finished"
 msgstr "Genoprettelse fuldført"
 
 #. if it *is* visible, a header will be set already
-#: app/AssistantRestore.vala:513
+#: app/AssistantRestore.vala:503
 msgid "Your files were successfully restored."
 msgstr "Dine filer blev genoprettet."
 
-#: app/AssistantRestore.vala:516
+#: app/AssistantRestore.vala:506
 msgid "Your file was successfully restored."
 msgid_plural "Your files were successfully restored."
 msgstr[0] "Din fil blev genoprettet."
 msgstr[1] "Dine filer blev genoprettet."
 
-#: app/AssistantRestore.vala:523 libdeja/Operation.vala:49
+#: app/AssistantRestore.vala:513 libdeja/Operation.vala:49
 msgid "Restoring…"
 msgstr "Genopretter …"
 
-#: app/AssistantRestore.vala:593
+#: app/AssistantRestore.vala:583
 msgid "Restore in progress"
 msgstr "Igangværende genoprettelse"
 
-#: app/Background.vala:73
+#: app/Background.vala:79
 msgid "Cannot back up automatically"
 msgstr "Kan ikke sikkerhedskopiere automatisk"
 
-#: app/Browser.vala:213
+#: app/Browser.vala:218
 msgid "Authentication needed"
 msgstr "Der kræves autentifikation"
 
-#: app/Browser.vala:334 libdeja/duplicity/DuplicityJob.vala:1067
+#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:996
 msgid "No backup files found"
 msgstr "Ingen sikkerhedskopier fundet"
 
@@ -452,6 +447,18 @@ msgstr[1] "Hver %d. dag"
 msgid "Use _Restic instead of Duplicity"
 msgstr "Brug _Restic i stedet for Duplicity"
 
+#: app/FileStore.vala:196
+msgid "File"
+msgstr "Fil"
+
+#: app/FileStore.vala:198
+msgid "Link"
+msgstr "Link"
+
+#: app/FileStore.vala:200
+msgid "Folder"
+msgstr "Mappe"
+
 #: app/FolderChooserButton.vala:21
 msgid "Choose Folder"
 msgstr "Vælg mappe"
@@ -463,6 +470,10 @@ msgstr "_Brugernavn"
 #: app/MountOperationAssistant.vala:24
 msgid "_Password"
 msgstr "_Adgangskode"
+
+#: app/MountOperationAssistant.vala:25 app/SavePasswordRow.vala:14
+msgid "_Remember password"
+msgstr "_Husk adgangskode"
 
 #: app/MountOperationAssistant.vala:62
 msgid "Location not available"
@@ -535,7 +546,7 @@ msgstr "Vis ikke igen"
 msgid "Open Backups"
 msgstr "Åbn Sikkerhedskopieringer"
 
-#: app/PreferencesWindow.vala:28
+#: app/PreferencesDialog.vala:28
 msgid ""
 "Restic is a another backup tool that can be used under the hood instead of "
 "Duplicity."
@@ -543,24 +554,24 @@ msgstr ""
 "Restic er et andet værktøj til sikkerhedskopiering, som kan bruges i "
 "baggrunden i stedet for Duplicity."
 
-#: app/PreferencesWindow.vala:29
+#: app/PreferencesDialog.vala:29
 msgid ""
 "It is hoped that Restic will enable new features more easily in the future."
 msgstr ""
 "Vi håber, at Restic vil lette tilføjelsen af nye funktioner i fremtiden."
 
-#: app/PreferencesWindow.vala:31
+#: app/PreferencesDialog.vala:31
 msgid "This is an experimental feature and may be removed at any time."
 msgstr ""
 "Dette er en eksperimentel funktion og kan til ethvert tidspunkt blive "
 "fjernet."
 
-#: app/PreferencesWindow.vala:32
+#: app/PreferencesDialog.vala:32
 msgid "Use caution, but any testing you can manage is appreciated."
 msgstr "Vær forsigtig. Men al afprøvning, du kan klare, er værdsat."
 
 #. Translators: the %s formatting is a link start and end.
-#: app/PreferencesWindow.vala:35
+#: app/PreferencesDialog.vala:35
 #, c-format
 msgid "Please %sreport%s successes or failures when enabled."
 msgstr "%sRapportér%s venligst successer og fejl, når den er aktiveret."
@@ -593,9 +604,17 @@ msgid "Back"
 msgstr "Tilbage"
 
 #: app/RestoreHeaderBar.vala:26 app/RestoreHeaderBar.vala:27
-#: data/ui/RestoreToolbarView.ui:19
+#: data/ui/RestoreToolbarView.ui:22
 msgid "Search"
 msgstr "Søg"
+
+#: app/SavePasswordRow.vala:33
+msgid "Cannot remember password"
+msgstr "Kan ikke huske adgangskode"
+
+#: app/SavePasswordRow.vala:34
+msgid "Your desktop session does not support saving passwords."
+msgstr "Din skrivebordssession understøtter ikke, at adgangskoder kan gemmes."
 
 #. Translators: %x is the current date, %X is the current time.
 #. This will be in a list with other strings that just have %x (the
@@ -609,6 +628,15 @@ msgstr "%x %X"
 #: app/WidgetUtils.vala:15
 msgid "_OK"
 msgstr "_OK"
+
+#: app/WidgetUtils.vala:22
+msgid ""
+"(Note that you will have to grant access every time because your desktop "
+"session does not support saving credentials.)"
+msgstr ""
+"(Bemærk, at du bliver nødt til at give adgang hver gang, fordi din "
+"skrivebordssession ikke understøtter, at legitimationsoplysninger kan "
+"gemmes)."
 
 #: app/main.vala:22 monitor/monitor.vala:19
 msgid "Show version"
@@ -630,7 +658,7 @@ msgstr "Vis venligst filer som skal genoprettes"
 msgid "An operation is already in progress"
 msgstr "En handling er allerede i gang"
 
-#: app/main.vala:380
+#: app/main.vala:377
 msgid "translator-credits"
 msgstr ""
 "Launchpad-bidrag:\n"
@@ -658,7 +686,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:486 data/app.metainfo.xml.in:15
+#: app/main.vala:482 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup-sikkerhedskopieringer"
 
@@ -666,17 +694,17 @@ msgstr "Déjà Dup-sikkerhedskopieringer"
 msgid "Backups"
 msgstr "Sikkerhedskopieringer"
 
-#: data/app.desktop.in:7 data/app.metainfo.xml.in:16
+#: data/app.desktop.in:7 data/app.metainfo.xml.in:12
 msgid "Protect yourself from data loss"
 msgstr "Beskyt dig selv mod tab af data"
 
 #. Translators: Add whatever keywords you want in your language, separated by semicolons
 #. These keywords are used when searching for applications in dashes, etc.
-#: data/app.desktop.in:27
+#: data/app.desktop.in:29
 msgid "déjà;deja;dup;"
 msgstr "déjà;deja;dup;"
 
-#: data/app.desktop.in:35
+#: data/app.desktop.in:37
 msgid "Back Up"
 msgstr "Sikkerhedskopiér"
 
@@ -924,7 +952,7 @@ msgstr ""
 "Det unikke filsystem-identifikator til drevet, der bruges til at genkende "
 "drevet når det er tilsluttet."
 
-#: data/app.gschema.xml.in:150 data/ui/Browser.ui:229
+#: data/app.gschema.xml.in:150 data/ui/Browser.ui:313
 msgid "Name"
 msgstr "Navn"
 
@@ -963,7 +991,7 @@ msgstr ""
 "Mappehierarkiet hvor sikkerhedskopier lagres. Stier kan være absolutte eller "
 "relative til værten."
 
-#: data/app.metainfo.xml.in:18
+#: data/app.metainfo.xml.in:14
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
 "Right Way (encrypted, off-site, and regular) and uses duplicity as the "
@@ -973,32 +1001,32 @@ msgstr ""
 "kompleksiteten ved sikkerhedskopiering på den rette måde (krypteret, "
 "andetsteds og regelmæssigt), og bruger duplicity som sin motor."
 
-#: data/app.metainfo.xml.in:20
+#: data/app.metainfo.xml.in:16
 msgid ""
 "Support for local, remote, or cloud backup locations such as Google Drive"
 msgstr ""
 "Understøttelse af placering af sikkerhedskopi lokalt, fjernt eller i skyen "
 "såsom Google Drive"
 
-#: data/app.metainfo.xml.in:21
+#: data/app.metainfo.xml.in:17
 msgid "Securely encrypts and compresses your data"
 msgstr "Krypterer og komprimerer dine data sikkert"
 
-#: data/app.metainfo.xml.in:22
+#: data/app.metainfo.xml.in:18
 msgid "Incrementally backs up, letting you restore from any particular backup"
 msgstr ""
 "Trinvis sikkerhedskopiering, lader dig genoprette fra hver enkelt "
 "sikkerhedskopi"
 
-#: data/app.metainfo.xml.in:23
+#: data/app.metainfo.xml.in:19
 msgid "Schedules regular backups"
 msgstr "Planlæg regelmæssige sikkerhedskopieringer"
 
-#: data/app.metainfo.xml.in:24
+#: data/app.metainfo.xml.in:20
 msgid "Integrates well into your GNOME desktop"
 msgstr "Integrerer godt med dit GNOME-skrivebord"
 
-#: data/app.metainfo.xml.in:26
+#: data/app.metainfo.xml.in:22
 msgid ""
 "Déjà Dup focuses on ease of use and recovering from personal, accidental "
 "data loss. If you need a full system backup or an archival program, you may "
@@ -1009,24 +1037,24 @@ msgstr ""
 "arkiveringsprogram, så kan det være du vil foretrække andre "
 "sikkerhedskopieringsprogrammer."
 
-#: data/app.metainfo.xml.in:98
+#: data/app.metainfo.xml.in:92
 msgid "Back up your files automatically — set it and forget it"
 msgstr ""
 "Foretag automatisk sikkerhedskopiering af dine filer — indstil og lad det "
 "køre"
 
-#: data/app.metainfo.xml.in:102
+#: data/app.metainfo.xml.in:96
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr ""
 "Gendannelse er pærenemt — gennemse dine filer og vælg dem, der skal "
 "genoprettes"
 
-#: data/app.metainfo.xml.in:106
+#: data/app.metainfo.xml.in:100
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr ""
 "Gem sikkerhedskopien i skyen, på en netværksserver eller et lokalt drev"
 
-#: data/app.metainfo.xml.in:110
+#: data/app.metainfo.xml.in:104
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr ""
@@ -1044,44 +1072,52 @@ msgstr "Overvågning af sikkerhedskopiering"
 msgid "Schedules backups at regular intervals"
 msgstr "Planlægger sikkerhedskopieringer med regelmæssige mellemrum"
 
+#: data/ui/Browser.ui:27 data/ui/Browser.ui:306
+msgid "Files"
+msgstr "Filer"
+
 #. Translators: this means scanning the storage location data files, not the source folders
-#: data/ui/Browser.ui:67
+#: data/ui/Browser.ui:72
 msgid "Scanning backup files…"
 msgstr "Skanner sikkerhedskopier …"
 
-#: data/ui/Browser.ui:84
+#: data/ui/Browser.ui:89
 msgid "Folder is Empty"
 msgstr "Mappen er tom"
 
-#: data/ui/Browser.ui:95
+#: data/ui/Browser.ui:100
 msgid "No Results Found"
 msgstr "Ingen resultater fundet"
 
-#: data/ui/Browser.ui:96
+#: data/ui/Browser.ui:101
 msgid "Try a different search"
 msgstr "Prøv en anden søgning"
 
-#: data/ui/Browser.ui:121
+#: data/ui/Browser.ui:128
 msgid "_Retry"
 msgstr "_Prøv igen"
 
-#: data/ui/Browser.ui:156
+#: data/ui/Browser.ui:165
 msgid "_Connect"
 msgstr "_Opret forbindelse"
 
-#: data/ui/Browser.ui:181
+#: data/ui/Browser.ui:190
 msgid "Encryption password needed"
 msgstr "Der kræves adgangskode til kryptering"
 
-#: data/ui/Browser.ui:192
+#: data/ui/Browser.ui:204
 msgid "_Enter Password"
 msgstr "_Indtast adgangskode"
 
-#: data/ui/Browser.ui:292
+#: data/ui/Browser.ui:277
+msgid "Installing packages…"
+msgstr "Installerer pakker …"
+
+#: data/ui/Browser.ui:392
 msgid "Location"
 msgstr "Placering"
 
-#: data/ui/ConfigFolderGroup.ui:16
+#: data/ui/ConfigFolderGroup.ui:22
 msgid "Add"
 msgstr "Tilføj"
 
@@ -1124,9 +1160,13 @@ msgstr "_Nultil kontoadgang"
 msgid "Ser_ver Address"
 msgstr "Ser_veradresse"
 
-#: data/ui/ConfigLocationRow.ui:47
+#: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
 msgstr "_Placering"
+
+#: data/ui/HelpButton.ui:28
+msgid "Help"
+msgstr "Hjælp"
 
 #: data/ui/MainWindow.ui:27
 msgid "Overview"
@@ -1140,23 +1180,23 @@ msgstr "_Sikkerhedskopiér nu"
 msgid "Con_tinue"
 msgstr "_Fortsæt"
 
-#: data/ui/PreferencesWindow.ui:15
+#: data/ui/PreferencesDialog.ui:13
 msgid "General"
 msgstr "Generelt"
 
-#: data/ui/PreferencesWindow.ui:21
+#: data/ui/PreferencesDialog.ui:19
 msgid "Schedule"
 msgstr "Planlægning"
 
-#: data/ui/PreferencesWindow.ui:27
+#: data/ui/PreferencesDialog.ui:25
 msgid "Automatic Backup _Frequency"
 msgstr "_Interval for automatisk sikkerhedskopiering"
 
-#: data/ui/PreferencesWindow.ui:33
+#: data/ui/PreferencesDialog.ui:31
 msgid "_Keep Backups"
 msgstr "_Behold sikkerhedskopier"
 
-#: data/ui/PreferencesWindow.ui:40
+#: data/ui/PreferencesDialog.ui:38
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
@@ -1165,11 +1205,11 @@ msgstr ""
 "ved at løbe tør for plads, eller beholdes i op til 3 måneder længere for at "
 "undgå sletning af relaterede sikkerhedskopier."
 
-#: data/ui/PreferencesWindow.ui:61
+#: data/ui/PreferencesDialog.ui:59
 msgid "Labs"
 msgstr "Labs"
 
-#: data/ui/PreferencesWindow.ui:65
+#: data/ui/PreferencesDialog.ui:63
 msgid "Restic"
 msgstr "Restic"
 
@@ -1200,10 +1240,6 @@ msgstr "_Om Sikkerhedskopieringer"
 #: data/ui/RecentBackupRow.ui:9
 msgid "Most Recent Backup"
 msgstr "Nyeste sikkerhedskopi"
-
-#: data/ui/RestoreToolbarView.ui:31
-msgid "Actions"
-msgstr "Handlinger"
 
 #: data/ui/ServerAddressHelp.ui:15
 msgid "Server Addresses"
@@ -1430,10 +1466,28 @@ msgstr ""
 "Serverens netværksplacering “%s” ser ikke ud til at være en "
 "netværksplacering."
 
+#: libdeja/BackendRemote.vala:186
+#, c-format
+msgid "‘%s’ does not appear to be a network location."
+msgstr "“%s” ser ikke ud til at være en netværksplacering."
+
+#. This means that we either couldn't talk to the gvfs daemon or the
+#. specific backend we need isn't installed - for whatever reason, the
+#. real scheme isn't being used and a path like the following is being
+#. used instead: file:///home/xxx/ftp:/example.com/
+#: libdeja/BackendRemote.vala:195
+#, c-format
+msgid ""
+"You must first install a gvfs backend that can connect to ‘%s’ network "
+"locations."
+msgstr ""
+"Du skal først installere en gvfs-backend, der kan oprette forbindelse til "
+"“%s”-netværksplaceringer."
+
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:183
+#: libdeja/BackendRemote.vala:203
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr ""
 "Samba-netværksplaceringer skal både indeholde et værtsnavn og et share-navn."
@@ -1458,14 +1512,21 @@ msgstr "Papirkurv"
 msgid "Backup encryption password"
 msgstr "Adgangskode til kryptering af sikkerhedskopi"
 
-#: libdeja/InstallEnvFlatpak.vala:110
+#: libdeja/InstallEnvFlatpak.vala:111
 msgid ""
-"Make sure Backups has permission to run in the background in Settings → "
-"Applications → Backups and try again."
+"Make sure Backups has permission to run in the background in your desktop "
+"session’s settings and try again."
 msgstr ""
-"Sørg venligst for at Sikkerhedskopieringer har tilladelse til at køre i "
-"baggrunden, i Indstillinger → Programmer → Sikkerhedskopieringer, og prøv "
-"igen."
+"Sørg for, at Sikkerhedskopieringer har tilladelse til at køre i baggrunden i "
+"din skrivebordssessions indstillinger, og prøv igen."
+
+#. no portal support :(
+#: libdeja/InstallEnvFlatpak.vala:176
+msgid ""
+"Your desktop session does not support automatically starting Flatpak apps."
+msgstr ""
+"Din skrivebordssession understøtter ikke automatisk start af Flatpak-"
+"programmer."
 
 #: libdeja/Operation.vala:47
 msgid "Backing up…"
@@ -1480,9 +1541,9 @@ msgid "Listing files…"
 msgstr "Opretter liste over filer …"
 
 #: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:377
-#: libdeja/duplicity/DuplicityJob.vala:388
-#: libdeja/duplicity/DuplicityJob.vala:424
+#: libdeja/duplicity/DuplicityJob.vala:309
+#: libdeja/duplicity/DuplicityJob.vala:320
+#: libdeja/duplicity/DuplicityJob.vala:356
 msgid "Preparing…"
 msgstr "Forbereder …"
 
@@ -1522,8 +1583,8 @@ msgstr ""
 "Din sikkerhedskopi synes at være beskadiget. Du bør slette den og forsøge "
 "igen."
 
-#: libdeja/duplicity/DuplicityJob.vala:71
-#: libdeja/duplicity/DuplicityJob.vala:146
+#: libdeja/duplicity/DuplicityJob.vala:69
+#: libdeja/duplicity/DuplicityJob.vala:130
 msgid "Paused (no network)"
 msgstr "På pause (intet netværk)"
 
@@ -1531,28 +1592,28 @@ msgstr "På pause (intet netværk)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:555 libdeja/restic/ResticJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:484 libdeja/restic/ResticJob.vala:316
 msgid "Backup location is too small."
 msgstr "Placering af sikkerhedskopi er for lille."
 
-#: libdeja/duplicity/DuplicityJob.vala:556 libdeja/restic/ResticJob.vala:320
+#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:317
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Prøv at bruge en med mindst %s ledig."
 
-#: libdeja/duplicity/DuplicityJob.vala:557
+#: libdeja/duplicity/DuplicityJob.vala:486
 msgid "(Space for two full backups is required.)"
 msgstr "(Der kræves plads nok til to fulde sikkerhedskopier.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:578
+#: libdeja/duplicity/DuplicityJob.vala:507
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr ""
 "Placering af sikkerhedskopi har ikke nok ledig plads. Frigør mindst %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:580
+#: libdeja/duplicity/DuplicityJob.vala:509
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1561,8 +1622,8 @@ msgstr ""
 "Placering af sikkerhedskopi har ikke nok ledig plads. Prøv at bruge en med "
 "mindst %s ledig."
 
-#: libdeja/duplicity/DuplicityJob.vala:600
-#: libdeja/duplicity/DuplicityJob.vala:614
+#: libdeja/duplicity/DuplicityJob.vala:529
+#: libdeja/duplicity/DuplicityJob.vala:543
 msgid "Cleaning up…"
 msgstr "Rydder op …"
 
@@ -1573,25 +1634,25 @@ msgstr "Rydder op …"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:698
-#: libdeja/duplicity/DuplicityJob.vala:1086 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:627
+#: libdeja/duplicity/DuplicityJob.vala:1015 libdeja/libtool/ToolJoblet.vala:115
 msgid "Failed with an unknown error."
 msgstr "Mislykkedes med en ukendt fejl."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:901
+#: libdeja/duplicity/DuplicityJob.vala:830
 msgid "Bad encryption password."
 msgstr "Forkert krypteringsadgangskode."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:950
+#: libdeja/duplicity/DuplicityJob.vala:879
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Kunne ikke genoprette “%s”: Fil ikke fundet i sikkerhedskopi"
 
-#: libdeja/duplicity/DuplicityJob.vala:961
+#: libdeja/duplicity/DuplicityJob.vala:890
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1602,66 +1663,62 @@ msgstr ""
 "nuværende computers navn er %s. Hvis dette er uventet bør du "
 "sikkerhedskopiere til en anden placering."
 
-#: libdeja/duplicity/DuplicityJob.vala:964
+#: libdeja/duplicity/DuplicityJob.vala:893
 msgid "Computer name changed"
 msgstr "Computernavn ændret"
 
-#: libdeja/duplicity/DuplicityJob.vala:999
+#: libdeja/duplicity/DuplicityJob.vala:928
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Adgang nægtet under forsøget på at skabe “%s”."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:1003
-#: libdeja/duplicity/DuplicityJob.vala:1007
+#: libdeja/duplicity/DuplicityJob.vala:932
+#: libdeja/duplicity/DuplicityJob.vala:936
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Adgang nægtet under forsøget på at læse “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1011
+#: libdeja/duplicity/DuplicityJob.vala:940
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Adgang nægtet under forsøget på at slette “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1018
+#: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "Placering af sikkerhedskopi “%s” findes ikke."
 
-#: libdeja/duplicity/DuplicityJob.vala:1024
-#: libdeja/duplicity/DuplicityJob.vala:1057
+#: libdeja/duplicity/DuplicityJob.vala:953
+#: libdeja/duplicity/DuplicityJob.vala:986
 msgid "No space left."
 msgstr "Ingen plads tilbage."
 
-#: libdeja/duplicity/DuplicityJob.vala:1046
+#: libdeja/duplicity/DuplicityJob.vala:975
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Fejl under læsning af fil “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1048
+#: libdeja/duplicity/DuplicityJob.vala:977
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Fejl under skrivning til fil “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1059
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Ingen ledig plads i “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1117
+#: libdeja/duplicity/DuplicityJob.vala:1046
 msgid "Uploading…"
 msgstr "Uploader …"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:41
-msgid "Could not understand duplicity version."
-msgstr "Kunne ikke fortolke duplicity-version."
-
-#: libdeja/duplicity/DuplicityPlugin.vala:52
+#: libdeja/duplicity/DuplicityPlugin.vala:36
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
 msgstr "Kunne ikke fortolke duplicity-versionen “%s”."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:55
+#: libdeja/duplicity/DuplicityPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
@@ -1670,12 +1727,11 @@ msgstr ""
 "Sikkerhedskopieringer kræver mindst version %d.%d.%.2d af duplicity, men "
 "fandt kun version %d.%d.%.2d"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:99
-#: libdeja/restic/ResticPlugin.vala:91
-msgid "This storage location is not yet supported."
-msgstr "Denne lagringsplacering understøttes endnu ikke."
+#: libdeja/duplicity/DuplicityPlugin.vala:71
+msgid "Could not understand duplicity version."
+msgstr "Kunne ikke fortolke duplicity-version."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:104
+#: libdeja/duplicity/DuplicityPlugin.vala:106
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
@@ -1701,6 +1757,10 @@ msgstr ""
 "Sikkerhedskopieringer kræver mindst version %d.%d.%d af restic, men fandt "
 "kun version %d.%d.%d"
 
+#: libdeja/restic/ResticPlugin.vala:91
+msgid "This storage location is not yet supported."
+msgstr "Denne lagringsplacering understøttes endnu ikke."
+
 #: monitor/ReadyWatcher.vala:151
 msgid "Backup will begin when power saver mode is no longer active."
 msgstr ""
@@ -1713,6 +1773,9 @@ msgid ""
 msgstr ""
 "Sikkerhedskopiering vil begynde når en forbindelse hvor der ikke betales "
 "efter forbrug bliver tilgængelig."
+
+#~ msgid "Actions"
+#~ msgstr "Handlinger"
 
 #~ msgid "Choose Folders"
 #~ msgstr "Vælg mapper"
