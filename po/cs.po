@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-02-18 21:32+0000\n"
-"PO-Revision-Date: 2024-02-19 20:14+0100\n"
+"POT-Creation-Date: 2024-03-13 01:11+0000\n"
+"PO-Revision-Date: 2024-03-14 11:56+0100\n"
 "Last-Translator: Daniel Rusek <mail@asciiwolf.com>\n"
 "Language-Team: Czech <gnome-cs-list@gnome.org>\n"
 "Language: cs\n"
@@ -20,7 +20,7 @@ msgstr ""
 "X-Launchpad-Export-Date: 2020-06-23 06:13+0000\n"
 "X-Generator: Poedit 3.4.2\n"
 
-#: app/Assistant.vala:281
+#: app/Assistant.vala:281 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
 msgstr "Pokračo_vat"
 
@@ -29,23 +29,23 @@ msgctxt "verb"
 msgid "_Test"
 msgstr "Vyzkouše_t"
 
-#: app/Assistant.vala:322
-msgid "_Resume Later"
-msgstr "Pok_račovat později"
+#: app/Assistant.vala:323
+msgid "_Pause"
+msgstr "_Pozastavit"
 
-#: app/Assistant.vala:328
+#: app/Assistant.vala:326
 msgid "_Back"
 msgstr "Z_pět"
 
-#: app/Assistant.vala:330
+#: app/Assistant.vala:328
 msgid "_Close"
 msgstr "Z_avřít"
 
-#: app/Assistant.vala:336 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:334 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Zrušit"
 
-#: app/Assistant.vala:346
+#: app/Assistant.vala:344
 msgid "_Forward"
 msgstr "Vpře_d"
 
@@ -105,7 +105,7 @@ msgstr "Zálohuje se…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:858
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:859
 msgid "Backups needs your input to continue"
 msgstr "Zálohy potřebují vstup z vaší strany, aby mohly pokračovat"
 
@@ -176,44 +176,44 @@ msgstr "Vyzkoušet každé dva _měsíce"
 msgid "_Grant Access"
 msgstr "Schválit přístup"
 
-#: app/AssistantOperation.vala:500
+#: app/AssistantOperation.vala:501
 msgid "Install Packages"
 msgstr "Nainstalovat balíčky"
 
-#: app/AssistantOperation.vala:515
+#: app/AssistantOperation.vala:516
 msgid "Summary"
 msgstr "Souhrn"
 
-#: app/AssistantOperation.vala:537
+#: app/AssistantOperation.vala:538
 msgid "Restore Test"
 msgstr "Zkouška obnovení"
 
-#: app/AssistantOperation.vala:545
+#: app/AssistantOperation.vala:546
 msgid "Grant Access"
 msgstr "Schválit přístup"
 
-#: app/AssistantOperation.vala:775
+#: app/AssistantOperation.vala:776
 msgid "Set Encryption Password"
 msgstr "Nastavit šifrovací heslo"
 
-#: app/AssistantOperation.vala:777
+#: app/AssistantOperation.vala:778
 msgid "Require Password?"
 msgstr "Vyžadovat heslo?"
 
-#: app/AssistantOperation.vala:779
+#: app/AssistantOperation.vala:780
 msgid "Encryption Password Needed"
 msgstr "Je zapotřebí šifrovací heslo"
 
-#: app/AssistantOperation.vala:826
+#: app/AssistantOperation.vala:827
 msgid "Backups needs your encryption password to continue"
 msgstr "Aplikace Zálohy potřebuje vaše šifrovací heslo, aby mohla pokračovat"
 
-#: app/AssistantOperation.vala:900 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:901 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "Na_instalovat"
 
-#: app/AssistantOperation.vala:905 app/Browser.vala:279
+#: app/AssistantOperation.vala:906 app/Browser.vala:279
 msgid "Backups needs to install packages to continue"
 msgstr "Aplikace Zálohy potřebuje nainstalovat balíčky, aby mohla pokračovat"
 
@@ -466,38 +466,9 @@ msgstr "Složka"
 msgid "Choose Folder"
 msgstr "Vybrat složku"
 
-#: app/MountOperationAssistant.vala:23
-msgid "_Username"
-msgstr "_Uživatelské jméno"
-
-#: app/MountOperationAssistant.vala:24
-msgid "_Password"
-msgstr "_Heslo"
-
-#: app/MountOperationAssistant.vala:25 app/SavePasswordRow.vala:14
-msgid "_Remember password"
-msgstr "_Zapamatovat heslo"
-
-#: app/MountOperationAssistant.vala:62
+#: app/MountOperationAssistant.vala:69
 msgid "Location not available"
 msgstr "Umístění není k dispozici"
-
-#: app/MountOperationAssistant.vala:77
-msgid "Backups needs your password to continue"
-msgstr "Aplikace Zálohy potřebuje vaše heslo, aby mohla pokračovat"
-
-#: app/MountOperationAssistant.vala:143
-msgid "Connect _anonymously"
-msgstr "Připojit _anonymně"
-
-#: app/MountOperationAssistant.vala:148
-msgid "Connect as u_ser"
-msgstr "Připojit _se jako uživatel"
-
-#. Translators: this is a Windows networking domain
-#: app/MountOperationAssistant.vala:192
-msgid "_Domain"
-msgstr "_Doména"
 
 #: app/Notifications.vala:13
 msgid "Starting scheduled backup"
@@ -608,6 +579,10 @@ msgstr "Zpět"
 #: data/ui/RestoreToolbarView.ui:22
 msgid "Search"
 msgstr "Hledání"
+
+#: app/SavePasswordRow.vala:14
+msgid "_Remember password"
+msgstr "_Zapamatovat heslo"
 
 #: app/SavePasswordRow.vala:33
 msgid "Cannot remember password"
@@ -1036,20 +1011,20 @@ msgstr ""
 "uživatelských dat. Pokud potřebujete zálohu celého systému nebo archivační "
 "program, jsou vhodnější jiné zálohovací aplikace."
 
-#: data/app.metainfo.xml.in:92
+#: data/app.metainfo.xml.in:84
 msgid "Back up your files automatically — set it and forget it"
 msgstr "Zálohujte soubory automaticky — nastavte a zapomeňte na to"
 
-#: data/app.metainfo.xml.in:96
+#: data/app.metainfo.xml.in:88
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr ""
 "Obnovení je hračka — procházejte soubory a vyberte ty, které chcete obnovit"
 
-#: data/app.metainfo.xml.in:100
+#: data/app.metainfo.xml.in:92
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "Zálohujte do cloudu, na síťový server nebo místní disk"
 
-#: data/app.metainfo.xml.in:104
+#: data/app.metainfo.xml.in:96
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr "Mějte kontrolu nad zálohováním tak, že vyberete, které složky zahrnout"
@@ -1753,6 +1728,27 @@ msgid ""
 msgstr ""
 "Zálohování začne, jakmile bude k dispozici připojení neúčtované podle objemu "
 "přenesených dat."
+
+#~ msgid "_Resume Later"
+#~ msgstr "Pok_račovat později"
+
+#~ msgid "_Username"
+#~ msgstr "_Uživatelské jméno"
+
+#~ msgid "_Password"
+#~ msgstr "_Heslo"
+
+#~ msgid "Backups needs your password to continue"
+#~ msgstr "Aplikace Zálohy potřebuje vaše heslo, aby mohla pokračovat"
+
+#~ msgid "Connect _anonymously"
+#~ msgstr "Připojit _anonymně"
+
+#~ msgid "Connect as u_ser"
+#~ msgstr "Připojit _se jako uživatel"
+
+#~ msgid "_Domain"
+#~ msgstr "_Doména"
 
 #~ msgid "Actions"
 #~ msgstr "Akce"
