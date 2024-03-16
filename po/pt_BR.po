@@ -48,24 +48,24 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-02-18 21:32+0000\n"
-"PO-Revision-Date: 2024-02-29 10:18-0300\n"
-"Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
+"POT-Creation-Date: 2024-03-13 01:11+0000\n"
+"PO-Revision-Date: 2024-03-13 12:56-0300\n"
+"Last-Translator: Leônidas Araújo <leorusvellt@hotmail.com>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n > 1)\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:15+0000\n"
-"X-Generator: Gtranslator 45.3\n"
+"X-Generator: Poedit 3.3.1\n"
 "X-DL-Team: pt_BR\n"
 "X-DL-Module: deja-dup\n"
 "X-DL-Branch: main\n"
 "X-DL-Domain: po\n"
 "X-DL-State: Translating\n"
 
-#: app/Assistant.vala:281
+#: app/Assistant.vala:281 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
 msgstr "Co_ntinuar"
 
@@ -74,23 +74,23 @@ msgctxt "verb"
 msgid "_Test"
 msgstr "_Testar"
 
-#: app/Assistant.vala:322
-msgid "_Resume Later"
-msgstr "_Prosseguir mais tarde"
+#: app/Assistant.vala:323
+msgid "_Pause"
+msgstr "_Pausar"
 
-#: app/Assistant.vala:328
+#: app/Assistant.vala:326
 msgid "_Back"
 msgstr "_Voltar"
 
-#: app/Assistant.vala:330
+#: app/Assistant.vala:328
 msgid "_Close"
 msgstr "_Fechar"
 
-#: app/Assistant.vala:336 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:334 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Cancelar"
 
-#: app/Assistant.vala:346
+#: app/Assistant.vala:344
 msgid "_Forward"
 msgstr "A_vançar"
 
@@ -150,7 +150,7 @@ msgstr "Fazendo backup…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:858
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:859
 msgid "Backups needs your input to continue"
 msgstr "Backups precisa de uma entrada sua para continuar"
 
@@ -222,44 +222,44 @@ msgstr "Testar a cada dois _meses"
 msgid "_Grant Access"
 msgstr "Conceder _acesso"
 
-#: app/AssistantOperation.vala:500
+#: app/AssistantOperation.vala:501
 msgid "Install Packages"
 msgstr "Instalar pacotes"
 
-#: app/AssistantOperation.vala:515
+#: app/AssistantOperation.vala:516
 msgid "Summary"
 msgstr "Resumo"
 
-#: app/AssistantOperation.vala:537
+#: app/AssistantOperation.vala:538
 msgid "Restore Test"
 msgstr "Teste de restauração"
 
-#: app/AssistantOperation.vala:545
+#: app/AssistantOperation.vala:546
 msgid "Grant Access"
 msgstr "Conceder acesso"
 
-#: app/AssistantOperation.vala:775
+#: app/AssistantOperation.vala:776
 msgid "Set Encryption Password"
 msgstr "Definir senha de criptografia"
 
-#: app/AssistantOperation.vala:777
+#: app/AssistantOperation.vala:778
 msgid "Require Password?"
 msgstr "Exigir senha?"
 
-#: app/AssistantOperation.vala:779
+#: app/AssistantOperation.vala:780
 msgid "Encryption Password Needed"
 msgstr "Senha de criptografia necessária"
 
-#: app/AssistantOperation.vala:826
+#: app/AssistantOperation.vala:827
 msgid "Backups needs your encryption password to continue"
 msgstr "Backups precisa de sua senha de criptografia para continuar"
 
-#: app/AssistantOperation.vala:900 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:901 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Instalar"
 
-#: app/AssistantOperation.vala:905 app/Browser.vala:279
+#: app/AssistantOperation.vala:906 app/Browser.vala:279
 msgid "Backups needs to install packages to continue"
 msgstr "Backups precisa instalar pacotes para continuar"
 
@@ -507,38 +507,9 @@ msgstr "Pasta"
 msgid "Choose Folder"
 msgstr "Escolher pasta"
 
-#: app/MountOperationAssistant.vala:23
-msgid "_Username"
-msgstr "Nome de _usuário"
-
-#: app/MountOperationAssistant.vala:24
-msgid "_Password"
-msgstr "_Senha"
-
-#: app/MountOperationAssistant.vala:25 app/SavePasswordRow.vala:14
-msgid "_Remember password"
-msgstr "Lemb_rar senha"
-
-#: app/MountOperationAssistant.vala:62
+#: app/MountOperationAssistant.vala:69
 msgid "Location not available"
 msgstr "Local não disponível"
-
-#: app/MountOperationAssistant.vala:77
-msgid "Backups needs your password to continue"
-msgstr "Backups precisa de sua senha para continuar"
-
-#: app/MountOperationAssistant.vala:143
-msgid "Connect _anonymously"
-msgstr "Conectar _anonimamente"
-
-#: app/MountOperationAssistant.vala:148
-msgid "Connect as u_ser"
-msgstr "Conectar como o u_suário"
-
-#. Translators: this is a Windows networking domain
-#: app/MountOperationAssistant.vala:192
-msgid "_Domain"
-msgstr "_Domínio"
 
 #: app/Notifications.vala:13
 msgid "Starting scheduled backup"
@@ -650,6 +621,10 @@ msgstr "Voltar"
 #: data/ui/RestoreToolbarView.ui:22
 msgid "Search"
 msgstr "Pesquisar"
+
+#: app/SavePasswordRow.vala:14
+msgid "_Remember password"
+msgstr "Lemb_rar senha"
 
 #: app/SavePasswordRow.vala:33
 msgid "Cannot remember password"
@@ -1100,20 +1075,20 @@ msgstr ""
 "pessoais e acidentais. Se você precisar de um backup completo do sistema ou "
 "de um programa de arquivamento, pode preferir outros aplicativos de backup."
 
-#: data/app.metainfo.xml.in:92
+#: data/app.metainfo.xml.in:84
 msgid "Back up your files automatically — set it and forget it"
 msgstr "Backup automático de seus arquivos — configure e não se preocupe"
 
-#: data/app.metainfo.xml.in:96
+#: data/app.metainfo.xml.in:88
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr ""
 "Restaurar é moleza — navegue por seus arquivos e selecione quais restaurar"
 
-#: data/app.metainfo.xml.in:100
+#: data/app.metainfo.xml.in:92
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "Faça backup para a nuvem, um servidor de rede ou uma unidade local"
 
-#: data/app.metainfo.xml.in:104
+#: data/app.metainfo.xml.in:96
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr ""
@@ -1831,6 +1806,27 @@ msgid ""
 msgstr ""
 "O backup será iniciado quando uma conexão de rede não limitada ficar "
 "disponível."
+
+#~ msgid "_Resume Later"
+#~ msgstr "_Prosseguir mais tarde"
+
+#~ msgid "_Username"
+#~ msgstr "Nome de _usuário"
+
+#~ msgid "_Password"
+#~ msgstr "_Senha"
+
+#~ msgid "Backups needs your password to continue"
+#~ msgstr "Backups precisa de sua senha para continuar"
+
+#~ msgid "Connect _anonymously"
+#~ msgstr "Conectar _anonimamente"
+
+#~ msgid "Connect as u_ser"
+#~ msgstr "Conectar como o u_suário"
+
+#~ msgid "_Domain"
+#~ msgstr "_Domínio"
 
 #~ msgid "Choose Folders"
 #~ msgstr "Escolher pastas"
