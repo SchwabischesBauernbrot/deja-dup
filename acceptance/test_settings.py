@@ -24,7 +24,7 @@ class PreferencesTest(BaseTest):
         return box.child(roleName="check box")
 
     def get_preferences_window(self):
-        return self.get_dialog("Preferences")
+        return self.get_dialog(self.app)
 
     def test_general(self):
         # Test that there's a special first time welcome screen

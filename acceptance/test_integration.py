@@ -8,6 +8,7 @@ import glob
 import os
 
 from dogtail import tree
+from dogtail.rawinput import keyCombo
 from gi.repository import Gio, GLib, Gtk
 
 from . import BaseTest
@@ -29,7 +30,7 @@ class IntegrationTest(BaseTest):
         app.childNamed("Menu principal").click()
 
         self.addCleanup(self.kill_bus, "org.gnome.Yelp")
-        app.child(roleName="menu item", name="Aide").click()
+        keyCombo("F1")
 
         yelp = tree.root.application("yelp")
         assert yelp.childNamed("Sauvegarder")

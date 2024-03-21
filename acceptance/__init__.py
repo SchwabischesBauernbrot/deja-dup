@@ -152,27 +152,27 @@ class BaseTest(unittest.TestCase):
         return obj.parent.child(**kwargs)
 
     def walk_initial_backup(self, app, password=None, wait=True, remember=False):
-        window = self.get_dialog(app, "Back Up")
-        window.button("Forward").click()  # folders
-        window.button("Forward").click()  # storage location
+        window = self.get_dialog(app)
+        window.button("_Forward").click()  # folders
+        window.button("_Forward").click()  # storage location
 
         # window might have closed if auto-launched, so regrab it
         if self.restic:
-            window = self.get_dialog(app, "Set Encryption Password")
+            window = self.get_dialog(app)
             password = password or "resticpassword"
         else:
-            window = self.get_dialog(app, "Require Password?")
+            window = self.get_dialog(app)
         if password:
-            window.child(roleName="text", label="Encryption password").text = password
-            window.child(roleName="text", label="Confirm password").text = password
+            window.child(roleName="text", label="E_ncryption password").text = password
+            window.child(roleName="text", label="Confir_m password").text = password
             if remember:
-                window.child(roleName="check box", name="Remember password").click()
+                window.child(roleName="check box", name="_Remember password").click()
         else:
             window.child(
-                roleName="check box", name="Password-protect your backup"
+                roleName="check box", name="_Password-protect your backup"
             ).click()
 
-        window.button("Forward").click()
+        window.button("_Forward").click()
 
         if wait:
             self.wait_for(lambda: window.dead, timeout=60)
@@ -184,13 +184,13 @@ class BaseTest(unittest.TestCase):
         if self.restic:
             password = password or "resticpassword"
         if password:
-            window = self.get_dialog(app, title or "Encryption Password Needed")
-            window.child(roleName="text", label="Encryption password").typeText(
+            window = self.get_dialog(app)
+            window.child(roleName="text", label="E_ncryption password").typeText(
                 password
             )
-            window.button("Forward").click()
+            window.button("_Forward").click()
         else:
-            window = self.get_dialog(app, title or "Backing Up…")
+            window = self.get_dialog(app)
 
         if wait:
             self.wait_for(lambda: window.dead)
@@ -202,16 +202,16 @@ class BaseTest(unittest.TestCase):
         # I'm having trouble with Enter Password appearing visible to dogtail,
         # but not really being rendered. So let's click it and see if a dialog appears.
         def click_and_see():
-            app.button("Enter Password").click()
+            app.button("_Enter Password").click()
             return app.findChild(
-                GenericPredicate(roleName="text entry", label="Encryption password"),
+                GenericPredicate(roleName="text entry", label="E_ncryption password"),
                 retry=False,
                 requireResult=False,
             )
 
         self.wait_for(click_and_see)
-        app.child(roleName="text entry", label="Encryption password").typeText(password)
-        app.button("Continue").click()
+        app.child(roleName="text entry", label="E_ncryption password").typeText(password)
+        app.button("Con_tinue").click()
 
     def get_file_chooser(self, name):
         dlg = Gtk4Node(tree.root).child(roleName="dialog", name=name)
@@ -221,11 +221,11 @@ class BaseTest(unittest.TestCase):
 
         return dlg
 
-    def get_dialog(self, app, name):
-        return app.child(roleName="panel", name=name)
+    def get_dialog(self, app):
+        return app.child(roleName="dialog")
 
     def click_restore_button(self, parent):
-        buttons = parent.findChildren(GenericPredicate(roleName="push button", name="Restore"))
+        buttons = parent.findChildren(GenericPredicate(roleName="push button", name="_Restore"))
         self.assertEqual(len(buttons), 2)  # first is top tab, second is bottom button
         buttons[1].click()
 

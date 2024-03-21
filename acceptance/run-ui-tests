@@ -14,6 +14,7 @@ fi
 export LANG=C.UTF
 export TZ=HST # hawaii time zone
 export DEJA_DUP_TEST_FAST_FAIL=1
+export GDK_DEBUG=no-portals
 
 if [ "$1" = "--snap" ]; then
   shift

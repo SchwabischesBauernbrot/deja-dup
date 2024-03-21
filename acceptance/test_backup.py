@@ -60,12 +60,12 @@ class BackupTest(BaseTest):
 
     def test_from_main_window(self):
         app = self.cmd()
-        app.childNamed("Create Your First Backup").click()
+        app.childNamed("Create Your First _Backup").click()
         with self.new_files():
             self.walk_initial_backup(app)
 
         with self.new_files():
-            app.button("Back Up Now").click()
+            app.button("_Back Up Now").click()
             self.walk_incremental_backup(app)
 
         self.assert_encrypted(False)
@@ -104,11 +104,11 @@ class BackupTest(BaseTest):
         os.chmod(self.rootdir, stat.S_IRUSR | stat.S_IXUSR)
         app = self.cmd("--backup")
         with self.new_files(False):
-            window = app.window("Back Up")
-            window.button("Forward").click()  # folders
-            window.button("Forward").click()  # storage location
+            window = self.get_dialog(app)
+            window.button("_Forward").click()  # folders
+            window.button("_Forward").click()  # storage location
             window.childNamed("Backup Failed")
-            window.button("Close").click()
+            window.button("_Close").click()
 
     def test_encrypted(self):
         app = self.cmd("--backup")
@@ -140,8 +140,8 @@ class BackupTest(BaseTest):
 
         app = self.cmd("--backup")
         with self.new_files():
-            window = app.window("Computer name changed")
-            window.button("Forward").click()
+            window = self.get_dialog(app)
+            window.button("_Forward").click()
             self.walk_incremental_backup(app)
 
     @ddt.data(True, False)
@@ -171,7 +171,7 @@ class BackupTest(BaseTest):
         with self.new_files():
             self.wait_for(mid_progress)
             sleep(0.2)  # give time for duplicity to write a .part file
-            app.button("Pause").click()
+            app.button("_Pause").click()
             self.wait_for(lambda: window.dead)
 
         assert last_backup == self.get_string("last-backup")
@@ -232,7 +232,7 @@ class BackupTest(BaseTest):
         # Wait for prompt (a little longer to appear than normal dogtail timeouts)
         self.wait_for(
             lambda: app.findChild(
-                lambda x: x.roleName == "text" and x.name == "Encryption password",
+                lambda x: x.roleName == "text" and x.name == "E_ncryption password",
                 requireResult=False,
                 retry=False,
             )
@@ -243,7 +243,7 @@ class BackupTest(BaseTest):
         self.walk_incremental_backup(
             app, password="t", title="Restore Test", wait=False
         )
-        app.button("Close").click()  # we have a confirmation screen after nag
+        app.button("_Close").click()  # we have a confirmation screen after nag
 
         assert self.get_string("nag-check") != months_ago
 

@@ -123,12 +123,12 @@ class BrowserTest(BaseTest):
 
     def start_restore(self):
         self.click_restore_button(self.app)
-        self.window = self.app.window("Restore to Where?")
+        self.window = self.get_dialog(self.app)
 
     def select_location(self, where):
         self.addCleanup(shutil.rmtree, where, ignore_errors=True)
         self.window.child(
-            roleName="list item", name="Restore to specific folder"
+            roleName="list item", name="Restore to _specific folder"
         ).click()
         self.window.child(roleName="push button", name="Choose Folder").click()
         os.makedirs(where, exist_ok=True)
@@ -143,13 +143,13 @@ class BrowserTest(BaseTest):
         if where:
             self.select_location(where)
 
-        self.window.button("Restore").click()  # to where
+        self.window.button("_Restore").click()  # to where
 
         if self.password:
             self.window.child(
-                roleName="text", label="Encryption password"
+                roleName="text", label="E_ncryption password"
             ).text = self.password
-            self.window.button("Forward").click()
+            self.window.button("_Forward").click()
 
         title = "Restore Failed" if error else "Restore Finished"
         self.wait_for(
@@ -158,7 +158,7 @@ class BrowserTest(BaseTest):
             ),
             timeout=60,
         )
-        self.window.button("Close").click()
+        self.window.button("_Close").click()
 
     def check_files(self, *file_args, where=None):
         if not where:
@@ -212,8 +212,7 @@ class BrowserTest(BaseTest):
         icons = restore_panel.findChildren(lambda x: x.roleName == "table cell")
         assert len(icons) == 4 and len([i for i in icons if i.selected]) == 0
 
-        self.app.childNamed("Main Menu").click()
-        self.app.childNamed("Select All").click()
+        keyCombo("<Control>a")
 
         assert len([i for i in icons if i.selected]) == 4
 
@@ -255,7 +254,7 @@ class BrowserTest(BaseTest):
         assert len(view.children) == 3
 
         # test time combo
-        dates_combo = self.app.child(roleName="combo box", label="Date")
+        dates_combo = self.app.child(roleName="combo box", label="_Date")
         dates_combo.click()
         popover = dates_combo.child(roleName="scroll pane")
         dates = [
@@ -295,7 +294,7 @@ class BrowserTest(BaseTest):
         self.scan_dir1()
         self.select("four.txt", "dir1")
         self.start_restore()
-        button = self.window.button("Restore")
+        button = self.window.button("_Restore")
 
         # Test can't backup
         self.app.findChild(findPermissionLabel)
@@ -312,7 +311,7 @@ class BrowserTest(BaseTest):
         assert label is None
         assert button.sensitive
 
-        self.window.button("Cancel").click()
+        self.window.button("_Cancel").click()
 
 
 class ResticBrowserTest(ResticMixin, BrowserTest):

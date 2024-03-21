@@ -70,6 +70,10 @@ public class Assistant : Adw.Dialog
     can_close = false;
     infos = new List<PageInfo>();
 
+    // Adwaita doesn't seem to set this for us?
+    // This is especially useful to set, for our acceptance tests.
+    set_accessible_role(Gtk.AccessibleRole.DIALOG);
+
     var dialog_box = new Gtk.Box(Gtk.Orientation.VERTICAL, 0);
     set_child(dialog_box);
 

@@ -9,6 +9,7 @@ import shutil
 from datetime import datetime
 
 from dogtail.predicate import GenericPredicate
+from dogtail.rawinput import keyCombo
 from gi.repository import GLib
 
 from . import BaseTest, ResticMixin
@@ -27,37 +28,37 @@ class RestoreTest(BaseTest):
         open(self.filename, "w").write(self.contents)
 
     def walk_backup(self, app):
-        window = app.window("Back Up")
-        window.button("Forward").click()  # folders
-        window.button("Forward").click()  # storage location
+        window = self.get_dialog(app)
+        window.button("_Forward").click()  # folders
+        window.button("_Forward").click()  # storage location
 
         self.wait_for(
-            lambda: lambda: window.findChild(
-                GenericPredicate(roleName="text", label="Encryption password"),
+            lambda: window.findChild(
+                GenericPredicate(roleName="text", label="E_ncryption password"),
                 retry=False,
                 requireResult=False,
             ),
             timeout=300,
         )
-        window.child(roleName="text", label="Encryption password").text = "test-restore"
+        window.child(roleName="text", label="E_ncryption password").text = "test-restore"
 
         # Confirm password if we are doing an initial backup
         confirm = window.findChild(
-            GenericPredicate(roleName="text", label="Confirm password"),
+            GenericPredicate(roleName="text", label="Confir_m password"),
             retry=False,
             requireResult=False,
         )
         if confirm:
             confirm.text = "test-restore"
 
-        window.button("Forward").click()
+        window.button("_Forward").click()
         self.wait_for(lambda: window.dead, timeout=300)
 
     def walk_restore(self, app):
         shutil.rmtree(self.srcdir)
 
-        window = app.window("Restore From Where?")
-        window.button("Search").click()  # from where
+        window = self.get_dialog(app)
+        window.button("_Search").click()  # from where
         search = app.child(roleName="toggle button", name="Search")
 
         # Switched to restore pane. Enter password if using restic, which
@@ -67,16 +68,15 @@ class RestoreTest(BaseTest):
 
         # Now select all.
         self.wait_for(lambda: search.sensitive, timeout=300)
-        app.childNamed("Main Menu").click()
-        app.childNamed("Select All").click()
+        keyCombo("<Control>a")
 
         # And start restore
         self.click_restore_button(app)
-        window = app.window("Restore to Where?")
-        window.button("Restore").click()  # to where
+        window = self.get_dialog(app)
+        window.button("_Restore").click()  # to where
 
-        window.child(roleName="text", label="Encryption password").text = "test-restore"
-        window.button("Forward").click()
+        window.child(roleName="text", label="E_ncryption password").text = "test-restore"
+        window.button("_Forward").click()
 
         title = "Restore Finished"
         self.wait_for(
@@ -85,7 +85,7 @@ class RestoreTest(BaseTest):
             ),
             timeout=60,
         )
-        window.button("Close").click()
+        window.button("_Close").click()
 
         test_file = open(self.filename, "r")
         assert test_file.read(None) == self.contents
