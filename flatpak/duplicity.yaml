@@ -9,8 +9,5 @@ build-commands:
     --prefix=${FLATPAK_DEST} "duplicity" --no-build-isolation
 sources:
   - type: file
-    url: https://files.pythonhosted.org/packages/48/98/7c5ba07fdd930079bc20ea73b53428acf99cd9e2a60d5eb885b0fe47bfba/duplicity-2.1.5.tar.gz
-    sha256: 676c14e1b0029396954a054ddc2e9f12c939dfcfa95a4fb79b27ec396d6c15d1
-  - type: file
-    url: https://files.pythonhosted.org/packages/61/bf/fd60001b3abc5222d8eaa4a204cd8c0ae78e75adc688f33ce4bf25b7fafa/fasteners-0.19-py3-none-any.whl
-    sha256: 758819cb5d94cdedf4e836988b74de396ceacb8e2794d21f82d131fd9ee77237
+    url: https://files.pythonhosted.org/packages/a6/49/6647fc22bd816946fb195d0192cee3a3f679a272f6b83488166fc5d1ca7b/duplicity-2.2.3.tar.gz
+    sha256: 4ad43f93601b1a41fb5f642bdda1706a1fb75f8ef1d6d482dd7f23107eaee87d

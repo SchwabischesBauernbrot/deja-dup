@@ -31,6 +31,7 @@ modules:
         commit: e364852674780e43d578e4239128ff7014190ed3
 
   - ./duplicity.yaml
+  - ./fasteners.yaml # duplicity doesn't depend on this, though it should
   - ./rclone.yaml
   - ./restic.yaml
 

@@ -103,7 +103,7 @@ flatpak:
 .PHONY: flatpak-update
 flatpak-update:
 	cd flatpak; \
-	for p in duplicity; do \
+	for p in fasteners duplicity; do \
 		name=$$(echo $$p | grep -oE '[^[:space:]]+$$'); \
 		echo $$name; \
 		../../flatpak-builder-tools/pip/flatpak-pip-generator --yaml --runtime org.gnome.Sdk//master --output $$name $$p; \
