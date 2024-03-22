@@ -479,19 +479,20 @@ public abstract class AssistantOperation : Assistant
     detail_text_view.editable = false;
     detail_text_view.wrap_mode = Gtk.WrapMode.WORD;
     detail_text_view.height_request = 150;
-
-    var scroll = new Gtk.ScrolledWindow();
-    scroll.child = detail_text_view;
-    scroll.vexpand = true;
-    scroll.visible = false; // only will be shown if an error occurs
-    detail_widget = scroll;
+    detail_text_view.visible = false; // only will be shown if an error occurs
+    detail_widget = detail_text_view;
 
     var page = new Gtk.Box(Gtk.Orientation.VERTICAL, 6);
-    DejaDup.set_margins(page, 12);
     page.append(summary_label);
-    page.append(detail_widget);
+    page.append(detail_text_view);
 
-    return page;
+    var scroll = new Gtk.ScrolledWindow();
+    scroll.child = page;
+    scroll.vexpand = true;
+
+    DejaDup.set_margins(scroll, 12);
+
+    return scroll;
   }
 
   void add_backend_install_page()
