@@ -12,9 +12,9 @@ build-commands:
 sources:
   - type: archive
     only-arches: [x86_64]
-    url: https://github.com/rclone/rclone/releases/download/v1.66.0/rclone-v1.66.0-linux-amd64.zip
-    sha256: b4d304b1dc76001b1d3bb820ae8d1ae60a072afbd3296be904a3ee00b3d4fab9
+    url: https://beta.rclone.org/v1.67.0-beta.7794.070cff8a6/rclone-v1.67.0-beta.7794.070cff8a6-linux-amd64.zip
+    sha256: 0f28bf0b16464e515cfd3f6ecf2e9f0af85cc590efe291231d193d3651a67f3b
   - type: archive
     only-arches: [aarch64]
-    url: https://github.com/rclone/rclone/releases/download/v1.66.0/rclone-v1.66.0-linux-arm64.zip
+    url: https://beta.rclone.org/v1.67.0-beta.7794.070cff8a6/rclone-v1.67.0-beta.7794.070cff8a6-linux-arm64.zip
     sha256: c50a3ab93082f21788f9244393b19f2426edeeb896eec2e3e05ffb2e8727e075
