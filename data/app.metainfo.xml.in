@@ -110,7 +110,7 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
-    <release version="46.0">
+    <release version="46.0" date="2024-03-23">
       <description translatable="no">
         <p>Use modern Adwaita dialogs and various small UI improvements</p>
       </description>
