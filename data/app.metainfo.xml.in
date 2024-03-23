@@ -110,6 +110,12 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
+    <release version="46.0">
+      <description translatable="no">
+        <p>Use modern Adwaita dialogs and various small UI improvements</p>
+      </description>
+      <url>https://gitlab.gnome.org/World/deja-dup/-/releases/46.0</url>
+    </release>
     <release version="45.2" date="2023-12-22">
       <description translatable="no">
         <p>Fixed not being prompted for packagekit installs during a restore</p>

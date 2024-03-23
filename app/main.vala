@@ -361,17 +361,14 @@ public class DejaDupApp : Adw.Application
     dialog.issue_url = "https://gitlab.gnome.org/World/deja-dup/-/issues/new";
     dialog.license_type = Gtk.License.GPL_3_0;
     dialog.release_notes = """
-      <p>45.2</p>
+      <p>46.0</p>
       <ul>
-        <li>Fixed not being prompted for packagekit installs during a restore</li>
-      </ul>
-      <p>45.1</p>
-      <ul>
-        <li>Fixed a build error</li>
-      </ul>
-      <p>45.0</p>
-      <ul>
-        <li>Updated UI to use the new flat header style</li>
+        <li>Use modern Adwaita dialogs</li>
+        <li>Show a nice warning if we can't connect to a secrets service or gvfs</li>
+        <li>Stop showing an error when your cache dir has a CACHEDIR.TAG file</li>
+        <li>Handle a wider variety of odd gvfs mount options during backups</li>
+        <li><Rename "Resume Later" to "Pause" during backups to reduce confusion/li>
+        <li>Use rclone to connect to Microsoft OneDrive and Google Drive, for better reliability</li>
       </ul>
     """;
     dialog.translator_credits = _("translator-credits");

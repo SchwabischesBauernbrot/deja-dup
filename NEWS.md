@@ -4,17 +4,25 @@ SPDX-FileCopyrightText: Michael Terry
 -->
 
 # 46.0
-- Use new Adwaita dialogs
+- Use modern Adwaita dialogs
+- Show a nice warning if we can't connect to a secrets service or gvfs
+- Stop showing an error when your cache dir has a CACHEDIR.TAG file
+- Handle a wider variety of odd gvfs mount options during backups
+- Rename "Resume Later" to "Pause" during backups to reduce confusion
+- Use rclone to connect to Microsoft OneDrive and Google Drive, for better
+  reliability
+- Updated translations
 
 ##### Packaging
 - Require libadwaita 1.5+
 - Require duplicity 2.0.0+
-- Duplicity cloud support will now be provided by Rclone (like we do when
-  using Restic)
+- Duplicity cloud support is now provided by Rclone (like we do when using
+  Restic)
   - Meson options `pydrive_pkgs` and `requests_oauthlib_pkgs` are both
     deprecated and ignored
   - You can remove any runtime dependencies for pydrive or oauthlib
-  - You should add a runtime dependency on `rclone`
+  - You should add a runtime dependency on `rclone` (ideally 1.67+, as that
+    version fixes a critical bug with some Microsoft OneDrive servers)
 
 # 45.2
 - Fix not being prompted for packagekit installs during a restore
