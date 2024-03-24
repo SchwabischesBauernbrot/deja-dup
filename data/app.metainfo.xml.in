@@ -100,11 +100,11 @@ SPDX-FileCopyrightText: Michael Terry
       <caption>Restoring is a breeze — browse your files and select which to restore</caption>
     </screenshot>
     <screenshot>
-      <image type="source" width="772" height="622">https://gitlab.gnome.org/World/deja-dup/raw/453b20263528e2a05ba9e8b36bacb8eebe62da70/data/screenshots/3-preferences.png</image>
+      <image type="source" width="772" height="622">https://gitlab.gnome.org/World/deja-dup/raw/5a66640ebe36799c7c51452394b063a9524721f8/data/screenshots/3-preferences.png</image>
       <caption>Back up to the cloud, a network server, or a local drive</caption>
     </screenshot>
     <screenshot>
-      <image type="source" width="772" height="622">https://gitlab.gnome.org/World/deja-dup/raw/453b20263528e2a05ba9e8b36bacb8eebe62da70/data/screenshots/4-folders.png</image>
+      <image type="source" width="772" height="622">https://gitlab.gnome.org/World/deja-dup/raw/5a66640ebe36799c7c51452394b063a9524721f8/data/screenshots/4-folders.png</image>
       <caption>Take control of your backup by choosing exactly which folders to include</caption>
     </screenshot>
   </screenshots>
