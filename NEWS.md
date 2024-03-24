@@ -3,7 +3,7 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
-# 46.0
+# 46.beta
 - Use modern Adwaita dialogs
 - Show a nice warning if we can't connect to a secrets service or gvfs
 - Stop showing an error when your cache dir has a CACHEDIR.TAG file
@@ -13,6 +13,12 @@ SPDX-FileCopyrightText: Michael Terry
   reliability
 - Updated translations
 
+##### Known Bugs
+- Microsoft OneDrive does not work unless you're using the beta of 1.67,
+  which will fix a blocking bug with downloading files from that service.
+  The full release of 1.67 is expected next month, and that's when I'll
+  likely cut the final 46.0 release.
+
 ##### Packaging
 - Require libadwaita 1.5+
 - Require duplicity 2.0.0+
@@ -21,8 +27,7 @@ SPDX-FileCopyrightText: Michael Terry
   - Meson options `pydrive_pkgs` and `requests_oauthlib_pkgs` are both
     deprecated and ignored
   - You can remove any runtime dependencies for pydrive or oauthlib
-  - You should add a runtime dependency on `rclone` (ideally 1.67+, as that
-    version fixes a critical bug with some Microsoft OneDrive servers)
+  - You should add a runtime dependency on `rclone`
 
 # 45.2
 - Fix not being prompted for packagekit installs during a restore

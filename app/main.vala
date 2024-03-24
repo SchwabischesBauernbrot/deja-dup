@@ -361,7 +361,7 @@ public class DejaDupApp : Adw.Application
     dialog.issue_url = "https://gitlab.gnome.org/World/deja-dup/-/issues/new";
     dialog.license_type = Gtk.License.GPL_3_0;
     dialog.release_notes = """
-      <p>46.0</p>
+      <p>46.beta</p>
       <ul>
         <li>Use modern Adwaita dialogs</li>
         <li>Show a nice warning if we can't connect to a secrets service or gvfs</li>
