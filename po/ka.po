@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-03-13 01:11+0000\n"
-"PO-Revision-Date: 2024-03-24 02:07+0100\n"
+"POT-Creation-Date: 2024-03-24 01:08+0000\n"
+"PO-Revision-Date: 2024-03-25 05:48+0100\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <ka@li.org>\n"
 "Language: ka\n"
@@ -18,32 +18,32 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.3.2\n"
 
-#: app/Assistant.vala:281 app/MountOperationAssistant.vala:162
+#: app/Assistant.vala:285 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
 msgstr "_გაგრძელება"
 
-#: app/Assistant.vala:287
+#: app/Assistant.vala:291
 msgctxt "verb"
 msgid "_Test"
 msgstr "_ტესტი"
 
-#: app/Assistant.vala:323
+#: app/Assistant.vala:327
 msgid "_Pause"
 msgstr "_გაჩერება"
 
-#: app/Assistant.vala:326
+#: app/Assistant.vala:330
 msgid "_Back"
 msgstr "_უკან"
 
-#: app/Assistant.vala:328
+#: app/Assistant.vala:332
 msgid "_Close"
 msgstr "და_კეტვა"
 
-#: app/Assistant.vala:334 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:338 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "გაუქმება"
 
-#: app/Assistant.vala:344
+#: app/Assistant.vala:348
 msgid "_Forward"
 msgstr "_გადაგზავნა"
 
@@ -103,7 +103,7 @@ msgstr "მარქაფი…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:859
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:860
 msgid "Backups needs your input to continue"
 msgstr "მარქაფის გასაგრძელებლად თქვენი ყურადღებაა საჭირო"
 
@@ -173,44 +173,44 @@ msgstr "ტესტირება _ყოველ ორ თვეში"
 msgid "_Grant Access"
 msgstr "წვდომის _მინიჭება"
 
-#: app/AssistantOperation.vala:501
+#: app/AssistantOperation.vala:502
 msgid "Install Packages"
 msgstr "პაკეტების დაყენება"
 
-#: app/AssistantOperation.vala:516
+#: app/AssistantOperation.vala:517
 msgid "Summary"
 msgstr "შეჯამება"
 
-#: app/AssistantOperation.vala:538
+#: app/AssistantOperation.vala:539
 msgid "Restore Test"
 msgstr "აღდგენის ტესტი"
 
-#: app/AssistantOperation.vala:546
+#: app/AssistantOperation.vala:547
 msgid "Grant Access"
 msgstr "უარი წვდომაზე"
 
-#: app/AssistantOperation.vala:776
+#: app/AssistantOperation.vala:777
 msgid "Set Encryption Password"
 msgstr "დაშიფვრის პაროლის დაყენება"
 
-#: app/AssistantOperation.vala:778
+#: app/AssistantOperation.vala:779
 msgid "Require Password?"
 msgstr "მოვითხოვო პაროლი?"
 
-#: app/AssistantOperation.vala:780
+#: app/AssistantOperation.vala:781
 msgid "Encryption Password Needed"
 msgstr "საჭიროა დაშიფვრის პაროლი"
 
-#: app/AssistantOperation.vala:827
+#: app/AssistantOperation.vala:828
 msgid "Backups needs your encryption password to continue"
 msgstr "მარქაფის გასაგრძელებლად თქვენი დაშიფვრის პაროლია საჭირო"
 
-#: app/AssistantOperation.vala:901 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:902 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_დაყენება"
 
-#: app/AssistantOperation.vala:906 app/Browser.vala:279
+#: app/AssistantOperation.vala:907 app/Browser.vala:279
 msgid "Backups needs to install packages to continue"
 msgstr "მარქაფის გასაგრძელებლად საჭიროა შემდეგი პაკეტების დაყენება"
 
@@ -593,6 +593,9 @@ msgid ""
 "(Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials.)"
 msgstr ""
+"(დაიმახსოვრეთ, რომ წვდომის უფლების მინიჭება ყოველ ჯერზე მოგიწევთ, რადგან "
+"თქვენი სამუშაო მაგიდის სესიას ავტორიზაციის დეტალების შენახვის მხარდაჭერა არ "
+"გააჩნია.)"
 
 #: app/main.vala:22 monitor/monitor.vala:19
 msgid "Show version"
@@ -614,7 +617,7 @@ msgstr "მიუთითეთ აღსადგენი ფაილებ�
 msgid "An operation is already in progress"
 msgstr "ოპერაცია უკვე მიმდინარეობს"
 
-#: app/main.vala:377
+#: app/main.vala:374
 msgid "translator-credits"
 msgstr "მთარგმნელის შესახებ"
 
@@ -623,7 +626,7 @@ msgstr "მთარგმნელის შესახებ"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:482 data/app.metainfo.xml.in:11
+#: app/main.vala:479 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup მარქაფები"
 
@@ -753,6 +756,11 @@ msgid ""
 "don’t know about backups. This time should be either ‘disabled’ to turn off "
 "this check or in ISO 8601 format."
 msgstr ""
+"როცა მომხმარებელი შედის, Deja Dup-ის მონიტორი ამოწმებს, უნდა გკითხოთ თუ არა "
+"მარქაფის შესახებ. ეს გამოიყენება, რომ გაიზარდოს აღმოჩენადობა "
+"მომხმარებლებისთვის, რომლებმაც მარქაფის არსებობის შესახებ არ იციან. ამჯერად "
+"ეს უნდა იყოს ან 'disabled', რომ ეს შემოწმება გაითიშოს, ან დრო ISO 8601 "
+"ფორმატში."
 
 #: data/app.gschema.xml.in:65
 msgid ""
@@ -766,6 +774,9 @@ msgid ""
 "occasionally notify you to confirm the password. This time should be either "
 "‘disabled’ to turn off this check or in ISO 8601 format."
 msgstr ""
+"იმისათვის, რომ ხელი შეგიშალოთ თქვენი პაროლების დავიწყებაში, Deja Dup "
+"ხანდახან გთხოვთ, რომ პაროლი შეიყვანოთ. ამჯერად ეს უნდა იყოს ან 'disabled', "
+"რომ გამორთოთ ეს შემოწმება, ან დრო ISO 8601 ფორმატში."
 
 #: data/app.gschema.xml.in:70
 msgid "How long to keep backup files"
@@ -777,6 +788,9 @@ msgid ""
 "means forever. This is a minimum number of days; the files may be kept "
 "longer."
 msgstr ""
+"დღეებს რაოდენობა, რომლის განმავლობაში მარქაფის მდებარეობაზე მარქაფები "
+"შენახული იქნება. 0 ნიშნავს სამუდამოდ. ეს დღეების მინიმალური რაოდენობაა, "
+"მაგრამ ფაილები, შეიძლება, უფრო დიდხანსაც არ წაიშალოს."
 
 #: data/app.gschema.xml.in:75
 msgid "How long to wait between full backups"
@@ -787,6 +801,8 @@ msgid ""
 "Déjà Dup needs to occasionally make fresh full backups. This is the number "
 "of days to wait between full backups."
 msgstr ""
+"Deja Dup-ს ხანდახან ახალი სრული მარქაფების აღება სჭირდება. ეს დღეების "
+"რაოდენობაა სრულ მარქაფებს შორის."
 
 #: data/app.gschema.xml.in:80
 msgid "Whether to use metered networks"
@@ -797,6 +813,8 @@ msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups over metered network "
 "connections (like 4G)."
 msgstr ""
+"თუ ცრუა, Deja Dup უარს განაცხადებს დაგეგმილი მარქაფის გაშვებაზე გაზომვად "
+"ქსელურ მიერთებებზე (მაგ: 4G)."
 
 #: data/app.gschema.xml.in:85
 msgid "Command to run before the backup tool"
@@ -807,6 +825,8 @@ msgid ""
 "Useful if you need to manually mount a folder, for example. If this command "
 "fails, the backup won't start."
 msgstr ""
+"გამოგადგებათ, თუ გჭირდებათ, მაგალითად, საქაღალდე ხელით მიამაგროთ. თუ ეს "
+"ბრძანება ჩავარდება, მარქაფის პროცესი არ დაიწყება."
 
 #: data/app.gschema.xml.in:90
 msgid "Command to run after the backup tool"
@@ -817,6 +837,8 @@ msgid ""
 "Useful if you need to clean up after your setup command. Failures are "
 "ignored."
 msgstr ""
+"გამოგადგებათ, თუ თქვენი მორგების ბრძანების შემდეგ მოსუფთავებაა საჭირო. "
+"ჩავარდნებს ყურადღება არ ექცევა."
 
 #: data/app.gschema.xml.in:95
 msgid "Command to run around the backup tool"
@@ -828,6 +850,10 @@ msgid ""
 "tool command. An example value might be 'trickle -u 500' which would result "
 "in deja-dup running 'trickle -u 500 duplicity …'."
 msgstr ""
+"გამოგადგებათ, თუ გჭირდებათ, შეზღუდოთ რესურსები, ან სხვანაირად შეზღუდოთ "
+"ბრძანების შესრულება. მაგალითად, მნიშვნელობა შეიძლება იყოს 'trickle -u 500', "
+"რომელიც გამოიწვევს იმას, რომ deja-dup გაუშვებს ბრძანებას 'trickle -u 500 "
+"duplicity ….'."
 
 #: data/app.gschema.xml.in:124
 msgid "Type of location to store backup"
@@ -852,6 +878,8 @@ msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
 msgstr ""
+"საქაღალდის იერარქია, სადაც მარქაფებია შენახული. ბილიკები, შეძლება, "
+"აბსოლუტური, ან შედარებითი იყოს თქვენს საწყის საქაღალდესთან შეფარდებით."
 
 #: data/app.gschema.xml.in:145
 msgid "UUID"
@@ -862,6 +890,8 @@ msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
 msgstr ""
+"ფაილური სისტემის უნიკალური იდენტიფიკატორი დისკისთვის, რომელიც გამოიყენება "
+"მის საცნობად, როცა შეაერთებთ."
 
 #: data/app.gschema.xml.in:150 data/ui/Browser.ui:313
 msgid "Name"
@@ -900,6 +930,8 @@ msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
 msgstr ""
+"საქაღალდის იერარქია, სადაც მარქაფებია შენახული. ბილიკები, შეძლება, "
+"აბსოლუტური, ან შედარებითი იყოს ჰოსტთან შედარებით."
 
 #: data/app.metainfo.xml.in:14
 msgid ""
@@ -907,6 +939,9 @@ msgid ""
 "Right Way (encrypted, off-site, and regular) and uses duplicity as the "
 "backend."
 msgstr ""
+"Deja Dup მარტივი მარქაფის ხელსაწყოა. ის მალავს მარქაფების სწორად გაკეთების "
+"სირთულეს (დაშიფრული, გატანილი, ჩვეულებრივი) და უკანაბოლოდ duplicity-ის "
+"იყენებს."
 
 #: data/app.metainfo.xml.in:16
 msgid ""
@@ -937,20 +972,25 @@ msgid ""
 "data loss. If you need a full system backup or an archival program, you may "
 "prefer other backup apps."
 msgstr ""
+"Deja Dup-ის ფოკუსი მის სიადვილეზეა პირადი, შემთხვევითი მონაცემების კარგვის "
+"შემთხვევაში მათი აღდგენისას. თუ გჭირდებათ სრული სისტემის მარქაფი ან "
+"დაარქივების პროგრამა, სხვა მარქაფის პროგრამები დაგჭირდებათ."
 
-#: data/app.metainfo.xml.in:84
+#: data/app.metainfo.xml.in:96
 msgid "Back up your files automatically — set it and forget it"
 msgstr "დაამარქაფეთ თქვენი ფაილები ავტომატურად — დააყენეთ და დაივიწყეთ"
 
-#: data/app.metainfo.xml.in:88
+#: data/app.metainfo.xml.in:100
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr ""
+"აღდგენა ნიავივითაა - დაათვალიერეთ თქვენი ფაილები და აირჩიეთ, რისი აღდგენა "
+"გსურთ"
 
-#: data/app.metainfo.xml.in:92
+#: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "დაამარქაფეთ ღრუბელში, ქსელურ სერვერზე ან ლოკალურ დისკზე"
 
-#: data/app.metainfo.xml.in:96
+#: data/app.metainfo.xml.in:108
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr ""
@@ -1548,6 +1588,9 @@ msgid ""
 "name is %s.  If this is unexpected, you should back up to a different "
 "location."
 msgstr ""
+"არსებული მარქაფი მიეკუთვნება კომპიუტერს სახელად %s, მაგრამ მიმდინარე "
+"კომპიუტერის სახელია %s.   თუ ეს მოულოდნელია, მარქაფი სხვა ადგილას უნდა "
+"შეინახოთ."
 
 #: libdeja/duplicity/DuplicityJob.vala:893
 msgid "Computer name changed"
@@ -1610,6 +1653,8 @@ msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
 "version %d.%d.%.2d"
 msgstr ""
+"მარქაფს ესაჭიროება dupliciyu-ის ვერსიის მინიმუმი %d.%d.%.2d, მაგრამ "
+"აღმოჩენილია ვერსია %d.%d.%.2d"
 
 #: libdeja/duplicity/DuplicityPlugin.vala:71
 msgid "Could not understand duplicity version."
