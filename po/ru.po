@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-02-18 21:32+0000\n"
-"PO-Revision-Date: 2024-02-19 16:20+0300\n"
+"POT-Creation-Date: 2024-03-13 01:11+0000\n"
+"PO-Revision-Date: 2024-03-13 11:00+0300\n"
 "Last-Translator: Artur So <arturios2005@mail.ru>\n"
 "Language-Team: Russian <ru@li.org>\n"
 "Language: ru\n"
@@ -20,7 +20,7 @@ msgstr ""
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
 "X-Generator: Poedit 3.4.2\n"
 
-#: app/Assistant.vala:281
+#: app/Assistant.vala:281 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
 msgstr "_Продолжить"
 
@@ -29,23 +29,23 @@ msgctxt "verb"
 msgid "_Test"
 msgstr "_Проверить"
 
-#: app/Assistant.vala:322
-msgid "_Resume Later"
-msgstr "П_родолжить позже"
+#: app/Assistant.vala:323
+msgid "_Pause"
+msgstr "Пр_иостановить"
 
-#: app/Assistant.vala:328
+#: app/Assistant.vala:326
 msgid "_Back"
 msgstr "_Назад"
 
-#: app/Assistant.vala:330
+#: app/Assistant.vala:328
 msgid "_Close"
 msgstr "_Закрыть"
 
-#: app/Assistant.vala:336 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:334 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Отменить"
 
-#: app/Assistant.vala:346
+#: app/Assistant.vala:344
 msgid "_Forward"
 msgstr "_Далее"
 
@@ -106,7 +106,7 @@ msgstr "Резервное копирование…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:858
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:859
 msgid "Backups needs your input to continue"
 msgstr "Резервные копии нуждаются в вашем участии для продолжения работы"
 
@@ -178,44 +178,44 @@ msgstr "Проверять каждые два _месяца"
 msgid "_Grant Access"
 msgstr "_Разрешить доступ"
 
-#: app/AssistantOperation.vala:500
+#: app/AssistantOperation.vala:501
 msgid "Install Packages"
 msgstr "Установить пакеты"
 
-#: app/AssistantOperation.vala:515
+#: app/AssistantOperation.vala:516
 msgid "Summary"
 msgstr "Сводка"
 
-#: app/AssistantOperation.vala:537
+#: app/AssistantOperation.vala:538
 msgid "Restore Test"
 msgstr "Проверка восстановления"
 
-#: app/AssistantOperation.vala:545
+#: app/AssistantOperation.vala:546
 msgid "Grant Access"
 msgstr "_Разрешить доступ"
 
-#: app/AssistantOperation.vala:775
+#: app/AssistantOperation.vala:776
 msgid "Set Encryption Password"
 msgstr "Установка пароля шифрования"
 
-#: app/AssistantOperation.vala:777
+#: app/AssistantOperation.vala:778
 msgid "Require Password?"
 msgstr "Хотите ли вы установить пароль?"
 
-#: app/AssistantOperation.vala:779
+#: app/AssistantOperation.vala:780
 msgid "Encryption Password Needed"
 msgstr "Требуется пароль шифрования"
 
-#: app/AssistantOperation.vala:826
+#: app/AssistantOperation.vala:827
 msgid "Backups needs your encryption password to continue"
 msgstr "Для продолжения резервного копирования необходим пароль шифрования"
 
-#: app/AssistantOperation.vala:900 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:901 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Установить"
 
-#: app/AssistantOperation.vala:905 app/Browser.vala:279
+#: app/AssistantOperation.vala:906 app/Browser.vala:279
 msgid "Backups needs to install packages to continue"
 msgstr "Для продолжения резервного копирования необходимо установить пакеты"
 
@@ -468,38 +468,9 @@ msgstr "Папка"
 msgid "Choose Folder"
 msgstr "Выберите папку"
 
-#: app/MountOperationAssistant.vala:23
-msgid "_Username"
-msgstr "_Имя пользователя"
-
-#: app/MountOperationAssistant.vala:24
-msgid "_Password"
-msgstr "_Пароль"
-
-#: app/MountOperationAssistant.vala:25 app/SavePasswordRow.vala:14
-msgid "_Remember password"
-msgstr "_Запомнить пароль"
-
-#: app/MountOperationAssistant.vala:62
+#: app/MountOperationAssistant.vala:69
 msgid "Location not available"
 msgstr "Расположение не доступно"
-
-#: app/MountOperationAssistant.vala:77
-msgid "Backups needs your password to continue"
-msgstr "Для продолжения резервного копирования требуется ваш пароль"
-
-#: app/MountOperationAssistant.vala:143
-msgid "Connect _anonymously"
-msgstr "Подключиться _анонимно"
-
-#: app/MountOperationAssistant.vala:148
-msgid "Connect as u_ser"
-msgstr "Подключиться как п_ользователь"
-
-#. Translators: this is a Windows networking domain
-#: app/MountOperationAssistant.vala:192
-msgid "_Domain"
-msgstr "_Домен"
 
 #: app/Notifications.vala:13
 msgid "Starting scheduled backup"
@@ -613,6 +584,10 @@ msgstr "Назад"
 #: data/ui/RestoreToolbarView.ui:22
 msgid "Search"
 msgstr "Поиск"
+
+#: app/SavePasswordRow.vala:14
+msgid "_Remember password"
+msgstr "_Запомнить пароль"
 
 #: app/SavePasswordRow.vala:33
 msgid "Cannot remember password"
@@ -1051,21 +1026,21 @@ msgstr ""
 "копирование системы или программа архивации, рассмотрите другие варианты "
 "программ резервного копирования."
 
-#: data/app.metainfo.xml.in:92
+#: data/app.metainfo.xml.in:84
 msgid "Back up your files automatically — set it and forget it"
 msgstr "Сохраняйте резервные копии автоматически - настройте и забудьте"
 
-#: data/app.metainfo.xml.in:96
+#: data/app.metainfo.xml.in:88
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr ""
 "Восстановление в один момент — просмотрите свои файлы и выберите, что "
 "восстановить"
 
-#: data/app.metainfo.xml.in:100
+#: data/app.metainfo.xml.in:92
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "Сохраняйте в облако, сетевой сервер или локальный диск"
 
-#: data/app.metainfo.xml.in:104
+#: data/app.metainfo.xml.in:96
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr ""
@@ -1487,8 +1462,8 @@ msgid ""
 "You must first install a gvfs backend that can connect to ‘%s’ network "
 "locations."
 msgstr ""
-"Сначала необходимо установить внутренний интерфейс gvfs, "
-"который может подключаться к сетевым расположениям '%s'."
+"Сначала необходимо установить внутренний интерфейс gvfs, который может "
+"подключаться к сетевым расположениям '%s'."
 
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
@@ -1780,6 +1755,27 @@ msgid ""
 msgstr ""
 "Резервное копирование начнется, когда будет доступно безлимитное сетевое "
 "соединение."
+
+#~ msgid "_Resume Later"
+#~ msgstr "П_родолжить позже"
+
+#~ msgid "_Username"
+#~ msgstr "_Имя пользователя"
+
+#~ msgid "_Password"
+#~ msgstr "_Пароль"
+
+#~ msgid "Backups needs your password to continue"
+#~ msgstr "Для продолжения резервного копирования требуется ваш пароль"
+
+#~ msgid "Connect _anonymously"
+#~ msgstr "Подключиться _анонимно"
+
+#~ msgid "Connect as u_ser"
+#~ msgstr "Подключиться как п_ользователь"
+
+#~ msgid "_Domain"
+#~ msgstr "_Домен"
 
 #~ msgid "Actions"
 #~ msgstr "Действия"
