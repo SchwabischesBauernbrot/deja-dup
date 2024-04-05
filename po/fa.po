@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-03-13 01:11+0000\n"
-"PO-Revision-Date: 2024-03-21 01:45+0330\n"
+"POT-Creation-Date: 2024-03-20 22:16+0000\n"
+"PO-Revision-Date: 2024-04-05 16:28+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <fa@li.org>\n"
 "Language: fa\n"
@@ -839,6 +839,7 @@ msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or relative to your "
 "home directory."
 msgstr ""
+"سلسه مراتب شاخهٔ ذخیرهٔ پشتیبان‌ها. مسیرها می‌توانند مطلق یا نسبت به شاخهٔ خانگیتان باشند."
 
 #: data/app.gschema.xml.in:145
 msgid "UUID"
@@ -849,6 +850,7 @@ msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive when it is "
 "plugged in."
 msgstr ""
+"شناساگر سامانه پروندهٔ یکتای گرداننده. استفاده شده برای شناخت گرداننده هنگام وصل شدنش."
 
 #: data/app.gschema.xml.in:150 data/ui/Browser.ui:313
 msgid "Name"
@@ -868,7 +870,7 @@ msgstr "نقشک گردانندهٔ خارجی به صورت GIcon سریال ش
 
 #: data/app.gschema.xml.in:161
 msgid "The folder hierarchy where backups are stored. Paths are relative to the drive."
-msgstr ""
+msgstr "سلسه مراتب شاخهٔ ذخیرهٔ پشتیبان‌ها. مسیرها نسبت به گرداننده هستند."
 
 #: data/app.gschema.xml.in:168
 msgid "The server address"
@@ -882,7 +884,7 @@ msgstr "نشانی مکان کارساز دوردست."
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or relative to the "
 "host."
-msgstr ""
+msgstr "سلسه مراتب شاخهٔ ذخیرهٔ پشتیبان‌ها. مسیرها می‌توانند مطلق یا نسبت به میزبان باشند."
 
 #: data/app.metainfo.xml.in:14
 msgid ""
@@ -922,22 +924,22 @@ msgstr ""
 "اگر نیاز به یک برنامهٔ بایگانی یا پشتیبان گیری سامانه‌ای کامل دارید، شاید دیگر کاره‌های "
 "پشتیبان گیری را ترجیح دهید."
 
-#: data/app.metainfo.xml.in:84
+#: data/app.metainfo.xml.in:96
 msgid "Back up your files automatically — set it and forget it"
 msgstr "پشتیبان گیری خودکار از پرونده‌هایتان — تنظیمش کرده و فراموشش کنید"
 
-#: data/app.metainfo.xml.in:88
+#: data/app.metainfo.xml.in:100
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr ""
 "بازگردانی آب خوردن است — پرونده‌هایتان را مرور کرده و آنچه می‌خواهید بازگردانید را برگزینید"
 
-#: data/app.metainfo.xml.in:92
+#: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "پشتیبانی در ابرواره، کارساز شبکه یا گردانندهٔ محلی"
 
-#: data/app.metainfo.xml.in:96
+#: data/app.metainfo.xml.in:108
 msgid "Take control of your backup by choosing exactly which folders to include"
-msgstr ""
+msgstr "واپایش پشتیبانتان با گزینش دقیق شاخه‌های شامل"
 
 #. Translators: Monitor in this sense means something akin to 'watcher', not
 #. a computer screen.  This program acts like a daemon that kicks off
@@ -1076,6 +1078,8 @@ msgid ""
 "The oldest backups will still be deleted earlier if the location is low on space or kept "
 "up to three months longer to avoid deleting related backups."
 msgstr ""
+"قدیمی‌ترین پشتیبان‌ها همچنان در صورت کم شدن فضای مکان زودتر حذف شده یا برای پیشگیری از حذف "
+"پشتیبان‌های مرتبط تا سه ماه بیش‌تر نگه‌داری می‌شوند."
 
 #: data/ui/PreferencesDialog.ui:59
 msgid "Labs"
@@ -1123,6 +1127,8 @@ msgid ""
 "Server addresses are made up of a protocol prefix, an address, and sometimes a path "
 "depending on the protocol. Examples:"
 msgstr ""
+"نشانی‌های کارساز از پیشوند شیوه‌نامه، نشانی و گاهی بسته به شیوه‌نامه، مسیر ساخته می‌شوند. "
+"نمونه:"
 
 #: data/ui/ServerAddressHelp.ui:53
 msgid "Available Protocols"
@@ -1320,7 +1326,7 @@ msgstr "نتوانست مکان ذخیره را سوار کند."
 #: libdeja/BackendRemote.vala:170
 msgid ""
 "The server’s network location needs to be specified in the storage location preferences."
-msgstr ""
+msgstr "مکان شبکه‌ای کارساز باید در ترجیحات مکان ذخیره‌سازی مشخّص شده باشد."
 
 #: libdeja/BackendRemote.vala:175
 #, c-format
@@ -1373,6 +1379,8 @@ msgid ""
 "Make sure Backups has permission to run in the background in your desktop session’s "
 "settings and try again."
 msgstr ""
+"مطمئن شوید پشتیبان‌ها در تنظیمات نشست میزکارتان اجازهٔ اجرا در پس‌زمینه را داشته و دوباره "
+"تلاش کنید."
 
 #. no portal support :(
 #: libdeja/InstallEnvFlatpak.vala:176
@@ -1403,7 +1411,7 @@ msgstr "برپایی ابزار سفارشی شکست خورد."
 
 #: libdeja/OperationBackup.vala:29
 msgid "Could not back up the following files.  Please make sure you are able to open them."
-msgstr ""
+msgstr "نمی‌توان از پرونده‌های زیر پشتیبان گرفت.  لطفاً مطمئن شوید می‌توانید بگشاییدشان."
 
 #: libdeja/OperationBackup.vala:55 libdeja/OperationVerify.vala:42
 msgid "Verifying backup…"
@@ -1416,11 +1424,11 @@ msgstr "بازیابی پرونده‌ها…"
 #: libdeja/OperationRestore.vala:54
 msgid ""
 "Could not restore the following files.  Please make sure you are able to write to them."
-msgstr ""
+msgstr "نمی‌توان پرونده‌های زیر را بازگرداند.  لطفاً مطمئن شوید می‌توانید رویشان بنویسید."
 
 #: libdeja/OperationVerify.vala:81
 msgid "Your backup appears to be corrupted.  You should delete the backup and try again."
-msgstr ""
+msgstr "پشتیبانتان خراب به نظر می‌رسد.  باید پشتیبان را حرف کرده و دوباره تلاش کنید."
 
 #: libdeja/duplicity/DuplicityJob.vala:69 libdeja/duplicity/DuplicityJob.vala:130
 msgid "Paused (no network)"
@@ -1447,14 +1455,14 @@ msgstr "(برای برای دو پشتیبان کامل لازم است.)"
 #: libdeja/duplicity/DuplicityJob.vala:507
 #, c-format
 msgid "Backup location does not have enough free space. Please free up at least %s."
-msgstr ""
+msgstr "مکان پشتیبان فضای آزاد کافی ندارد. لطفاُ کمینه %s آزاد کنید."
 
 #: libdeja/duplicity/DuplicityJob.vala:509
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with at least %s "
 "free."
-msgstr ""
+msgstr "مکان پشتیبان فضای آزاد کافی ندارد. لطفاُ از مکانی با کمینه %s آزاد استفاده کنید."
 
 #: libdeja/duplicity/DuplicityJob.vala:529 libdeja/duplicity/DuplicityJob.vala:543
 msgid "Cleaning up…"
@@ -1491,6 +1499,8 @@ msgid ""
 "The existing backup is of a computer named %s, but the current computer’s name is %s.  If "
 "this is unexpected, you should back up to a different location."
 msgstr ""
+"پشتیبان موجود از رایانه‌ای با نام %s بوده ولی نام این رایانه %s است. در صورت نامنتظره بودن "
+"باید در مکانی دیگر پشتیبان بگیرید."
 
 #: libdeja/duplicity/DuplicityJob.vala:893
 msgid "Computer name changed"
