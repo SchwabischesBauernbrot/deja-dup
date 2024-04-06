@@ -367,7 +367,7 @@ public class DejaDupApp : Adw.Application
         <li>Show a nice warning if we can't connect to a secrets service or gvfs</li>
         <li>Stop showing an error when your cache dir has a CACHEDIR.TAG file</li>
         <li>Handle a wider variety of odd gvfs mount options during backups</li>
-        <li><Rename "Resume Later" to "Pause" during backups to reduce confusion/li>
+        <li>Rename "Resume Later" to "Pause" during backups to reduce confusion</li>
         <li>Use rclone to connect to Microsoft OneDrive and Google Drive, for better reliability</li>
       </ul>
     """;
