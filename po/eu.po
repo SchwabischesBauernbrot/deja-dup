@@ -12,8 +12,8 @@
 msgid ""
 msgstr "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-02-26 12:04+0000\n"
-"PO-Revision-Date: 2024-03-02 06:00+0100\n"
+"POT-Creation-Date: 2024-03-13 01:11+0000\n"
+"PO-Revision-Date: 2024-04-06 06:00+0100\n"
 "Last-Translator: Asier Sarasua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
@@ -22,7 +22,7 @@ msgstr "Project-Id-Version: deja-dup\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: app/Assistant.vala:281
+#: app/Assistant.vala:281 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
 msgstr "_Jarraitu"
 
@@ -31,25 +31,25 @@ msgctxt "verb"
 msgid "_Test"
 msgstr "_Probatu"
 
-#: app/Assistant.vala:322
-msgid "_Resume Later"
-msgstr "_Berrekin geroago"
+#: app/Assistant.vala:323
+msgid "_Pause"
+msgstr "Pau_satu"
 
-#: app/Assistant.vala:328
+#: app/Assistant.vala:326
 msgid "_Back"
 msgstr "At_zera"
 
-#: app/Assistant.vala:330
+#: app/Assistant.vala:328
 msgid "_Close"
 msgstr "It_xi"
 
-#: app/Assistant.vala:336 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:334 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Utzi"
 
-#: app/Assistant.vala:346
+#: app/Assistant.vala:344
 msgid "_Forward"
-msgstr "A_urrera"
+msgstr "Au_rrera"
 
 #: app/AssistantBackup.vala:21
 msgctxt "back up is verb"
@@ -103,7 +103,7 @@ msgstr "Babeskopia egiten..."
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:858
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:859
 msgid "Backups needs your input to continue"
 msgstr "Babeskopiak aplikazioak zure ekintza bat behar du jarraitzeko"
 
@@ -170,44 +170,44 @@ msgstr "Probatu _bi hilabetetik behin"
 msgid "_Grant Access"
 msgstr "Baimendu _sarbidea"
 
-#: app/AssistantOperation.vala:500
+#: app/AssistantOperation.vala:501
 msgid "Install Packages"
 msgstr "Instalatu paketeak"
 
-#: app/AssistantOperation.vala:515
+#: app/AssistantOperation.vala:516
 msgid "Summary"
 msgstr "Laburpena"
 
-#: app/AssistantOperation.vala:537
+#: app/AssistantOperation.vala:538
 msgid "Restore Test"
 msgstr "Leheneratu proba"
 
-#: app/AssistantOperation.vala:545
+#: app/AssistantOperation.vala:546
 msgid "Grant Access"
 msgstr "Baimendu sarbidea"
 
-#: app/AssistantOperation.vala:775
+#: app/AssistantOperation.vala:776
 msgid "Set Encryption Password"
 msgstr "Ezarri zifratze-pasahitza"
 
-#: app/AssistantOperation.vala:777
+#: app/AssistantOperation.vala:778
 msgid "Require Password?"
 msgstr "Pasahitza beharrezko egin?"
 
-#: app/AssistantOperation.vala:779
+#: app/AssistantOperation.vala:780
 msgid "Encryption Password Needed"
 msgstr "Zifratze-pasahitza behar da"
 
-#: app/AssistantOperation.vala:826
+#: app/AssistantOperation.vala:827
 msgid "Backups needs your encryption password to continue"
 msgstr "Babeskopiak aplikazioak zure zifratze-pasahitza behar du jarraitzeko"
 
-#: app/AssistantOperation.vala:900 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:901 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Instalatu"
 
-#: app/AssistantOperation.vala:905 app/Browser.vala:279
+#: app/AssistantOperation.vala:906 app/Browser.vala:279
 msgid "Backups needs to install packages to continue"
 msgstr "Babeskopiak aplikazioak zenbait pakete instalatu behar ditu jarraitzeko"
 
@@ -454,38 +454,9 @@ msgstr "Karpeta"
 msgid "Choose Folder"
 msgstr "Hautatu karpeta"
 
-#: app/MountOperationAssistant.vala:23
-msgid "_Username"
-msgstr "E_rabiltzaile-izena"
-
-#: app/MountOperationAssistant.vala:24
-msgid "_Password"
-msgstr "_Pasahitza"
-
-#: app/MountOperationAssistant.vala:25 app/SavePasswordRow.vala:14
-msgid "_Remember password"
-msgstr "_Gogoratu pasahitza"
-
-#: app/MountOperationAssistant.vala:62
+#: app/MountOperationAssistant.vala:69
 msgid "Location not available"
 msgstr "Kokapena ez dago eskuragarri"
-
-#: app/MountOperationAssistant.vala:77
-msgid "Backups needs your password to continue"
-msgstr "Babeskopiak zure pasahitza behar du jarraitzeko"
-
-#: app/MountOperationAssistant.vala:143
-msgid "Connect _anonymously"
-msgstr "Konektatu _anonimoki"
-
-#: app/MountOperationAssistant.vala:148
-msgid "Connect as u_ser"
-msgstr "Konektatu era_biltzaile gisa"
-
-#. Translators: this is a Windows networking domain
-#: app/MountOperationAssistant.vala:192
-msgid "_Domain"
-msgstr "_Domeinua"
 
 #: app/Notifications.vala:13
 msgid "Starting scheduled backup"
@@ -590,6 +561,10 @@ msgstr "Atzera"
 #: data/ui/RestoreToolbarView.ui:22
 msgid "Search"
 msgstr "Bilatu"
+
+#: app/SavePasswordRow.vala:14
+msgid "_Remember password"
+msgstr "_Gogoratu pasahitza"
 
 #: app/SavePasswordRow.vala:33
 msgid "Cannot remember password"
@@ -933,19 +908,19 @@ msgid ""
 "prefer other backup apps."
 msgstr "Déjà Dup erabiltzeko erraza da eta datu pertsonalen galera nahigabekotik datuak berreskuratzen laguntzen du. Sistemaren babeskopia osoa edo artxiborako programa bat behar baduzu, agian beste aplikazioaren bat erabili beharko zenuke."
 
-#: data/app.metainfo.xml.in:92
+#: data/app.metainfo.xml.in:84
 msgid "Back up your files automatically — set it and forget it"
 msgstr "Egin zure fitxategien babeskopia automatikoki - konfiguratu eta ahaztu"
 
-#: data/app.metainfo.xml.in:96
+#: data/app.metainfo.xml.in:88
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr "Leheneratzea erraz-erraza da - arakatu zure fitxategiak eta hautatu zein leheneratuko den"
 
-#: data/app.metainfo.xml.in:100
+#: data/app.metainfo.xml.in:92
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "Egin babeskopia hodeian, sareko zerbitzari batean edo unitate lokal batean"
 
-#: data/app.metainfo.xml.in:104
+#: data/app.metainfo.xml.in:96
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr "Hartu zure babeskopien kontrola, aukeratu zein karpeta zehatz sartuko den kopian"
@@ -1619,6 +1594,27 @@ msgstr "Babeskopia hasiko da energia aurrezteko modua aktibo ez dagoenean."
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "Babeskopiaren prozesua hasiko da hain mugatua ez den Internet konexio bat eskuragarri dagoenean."
+
+#~ msgid "_Resume Later"
+#~ msgstr "_Berrekin geroago"
+
+#~ msgid "_Username"
+#~ msgstr "E_rabiltzaile-izena"
+
+#~ msgid "_Password"
+#~ msgstr "_Pasahitza"
+
+#~ msgid "Backups needs your password to continue"
+#~ msgstr "Babeskopiak zure pasahitza behar du jarraitzeko"
+
+#~ msgid "Connect _anonymously"
+#~ msgstr "Konektatu _anonimoki"
+
+#~ msgid "Connect as u_ser"
+#~ msgstr "Konektatu era_biltzaile gisa"
+
+#~ msgid "_Domain"
+#~ msgstr "_Domeinua"
 
 #~ msgid "Actions"
 #~ msgstr "Ekintzak"
