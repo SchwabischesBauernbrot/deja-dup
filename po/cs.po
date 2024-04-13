@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-03-13 01:11+0000\n"
-"PO-Revision-Date: 2024-03-14 11:56+0100\n"
+"POT-Creation-Date: 2024-03-14 11:00+0000\n"
+"PO-Revision-Date: 2024-04-13 02:18+0200\n"
 "Last-Translator: Daniel Rusek <mail@asciiwolf.com>\n"
 "Language-Team: Czech <gnome-cs-list@gnome.org>\n"
 "Language: cs\n"
@@ -1011,20 +1011,20 @@ msgstr ""
 "uživatelských dat. Pokud potřebujete zálohu celého systému nebo archivační "
 "program, jsou vhodnější jiné zálohovací aplikace."
 
-#: data/app.metainfo.xml.in:84
+#: data/app.metainfo.xml.in:96
 msgid "Back up your files automatically — set it and forget it"
 msgstr "Zálohujte soubory automaticky — nastavte a zapomeňte na to"
 
-#: data/app.metainfo.xml.in:88
+#: data/app.metainfo.xml.in:100
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr ""
 "Obnovení je hračka — procházejte soubory a vyberte ty, které chcete obnovit"
 
-#: data/app.metainfo.xml.in:92
+#: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "Zálohujte do cloudu, na síťový server nebo místní disk"
 
-#: data/app.metainfo.xml.in:96
+#: data/app.metainfo.xml.in:108
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr "Mějte kontrolu nad zálohováním tak, že vyberete, které složky zahrnout"
@@ -1201,7 +1201,7 @@ msgstr "_Nápověda"
 
 #: data/ui/PrimaryMenuButton.ui:41
 msgid "_About Backups"
-msgstr "O _aplikaci Zálohování"
+msgstr "O _aplikaci Zálohy"
 
 #: data/ui/RecentBackupRow.ui:9
 msgid "Most Recent Backup"
