@@ -13,7 +13,7 @@ Runs=status;dry;backup;cleanup;
 Cancel=true
 
 [Restic]
-Runs=unlock;backup;prune;
+Runs=unlock;status;backup;prune;
 
 [Restic backup]
 Cancel=true

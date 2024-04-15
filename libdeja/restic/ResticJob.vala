@@ -8,7 +8,6 @@ using GLib;
 
 /**
  * FIXME:
- * - need to delete older as we run out of space
  * - enable verify operation (blocked by nested includes/excludes)
  * - removing old versions of duplicity as we make restic ones (wait until out of beta?)
  */
@@ -161,39 +160,18 @@ internal class ResticJoblet : DejaDup.ToolJoblet
       return null;
     return Path.build_filename(dir, Config.PACKAGE, "restic");
   }
-}
 
-internal class ResticMakeSpaceJoblet : ResticJoblet
-{
-  protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
+  // We keep this property on the chain, across joblets.
+  // -1 means "unset"
+  protected int chain_get_num_snapshots()
   {
-    base.prepare_args(ref argv, ref envp);
-    argv.append("stats");
-    argv.append("--tag=deja-dup");
-    argv.append("--mode=raw-data");
+    // Subtract one to distinguish null from a set value
+    return int.from_pointer(chain.get_data("num-snapshots")) - 1;
   }
-
-  protected override bool process_message(string? msgid, Json.Reader reader)
+  protected void chain_set_num_snapshots(int num)
   {
-    if (msgid == null)
-      return process_stats(reader);
-
-    return false;
-  }
-
-  protected bool process_stats(Json.Reader reader)
-  {
-
-    return true;
-  }
-
-  protected override void handle_done(bool success, bool cancelled)
-  {
-    if (success) {
-      //chain.prepend_to_chain(...);
-    }
-
-    base.handle_done(success, cancelled);
+    num += 1; // secretly store 1 higher (to distinguish unset null value)
+    chain.set_data("num-snapshots", num.to_pointer());
   }
 }
 
@@ -265,6 +243,28 @@ internal class ResticBackupJoblet : ResticJoblet
     base.handle_done(success, cancelled);
   }
 
+  protected override void handle_fatal_error(string msg)
+  {
+    // FIXME: make this more official with a json output line or return code.
+    // Restic behavior when low on space:
+    // - If zero bytes are available, it can't create a lock file and errors out.
+    //   (With a bare stdout message, so we don't detect and report the message.)
+    // - If there isn't enough space for a chunk of data, it reports a fatal
+    //   "no space left on device" error. Which we catch here. We can resume
+    //   the backup from the last index written, once we free up some space.
+    // - Although sometimes it instead jumps to 100% and sits there forever... 🤷
+    // - If there isn't enough space to even prune (because it repacks some data),
+    //   then... I'm not fully sure, it's hard to reproduce.
+    if (msg.has_suffix(": no space left on device") && chain_get_num_snapshots() > 1) {
+      chain.prepend_to_chain(new ResticBackupJoblet()); // 2nd
+      chain.prepend_to_chain(new ResticDeleteOldestBackupJoblet()); // 1st
+      ignore_errors = true; // ignore the non-zero exit status
+      return;
+    }
+
+    base.handle_fatal_error(msg);
+  }
+
   protected override async void prepare() throws Error
   {
     yield base.prepare();
@@ -285,7 +285,9 @@ internal class ResticBackupJoblet : ResticJoblet
     tag = "latest"; // for the restore check's benefit, at end of backup
 
     argv.append("backup");
+    argv.append("--host=" + Environment.get_host_name());
     argv.append("--tag=deja-dup");
+    argv.append("--group-by=host,tags");
     argv.append("--exclude-caches");
     argv.append("--exclude-if-present=.deja-dup-ignore");
     add_include_excludes(ref argv);
@@ -317,6 +319,7 @@ internal class ResticBackupJoblet : ResticJoblet
         _("Try using a location with at least %s.").printf(format_size(total_bytes))
       );
       show_error(msg);
+      disconnect_inst();
       done(false, false);
       return true;
     }
@@ -385,8 +388,8 @@ internal class ResticBackupJoblet : ResticJoblet
     // We need to notify upper layers that we have a first backup!
     is_full(true); // this will take over main loop to ask user for passphrase
 
-    chain.prepend_to_chain(new ResticBackupJoblet());
-    chain.prepend_to_chain(new ResticInitJoblet());
+    chain.prepend_to_chain(new ResticBackupJoblet()); // 2nd
+    chain.prepend_to_chain(new ResticInitJoblet()); // 1st
 
     done(true, false);
   }
@@ -426,17 +429,30 @@ internal class ResticBackupJoblet : ResticJoblet
       }
     }
     foreach (var file in includes_priority) {
-      argv.append(file.get_path());
+      argv.append(file.get_path()); // doesn't need escaping
     }
     foreach (var file in includes) {
-      argv.append(file.get_path());
+      argv.append(file.get_path()); // doesn't need escaping
     }
   }
 }
 
-internal class ResticDeleteOldBackupsJoblet : ResticJoblet
+internal class ResticDeleteJobletBase : ResticJoblet
 {
-  public int delete_after {get; construct;}
+  protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
+  {
+    base.prepare_args(ref argv, ref envp);
+    argv.append("forget");
+    argv.append("--host=" + Environment.get_host_name());
+    argv.append("--tag=deja-dup");
+    argv.append("--group-by=host,tags");
+    argv.append("--prune");
+  }
+}
+
+internal class ResticDeleteOldBackupsJoblet : ResticDeleteJobletBase
+{
+  public int delete_after {get; construct;} // number of days
 
   public ResticDeleteOldBackupsJoblet(int delete_after) {
     Object(delete_after: delete_after);
@@ -445,20 +461,46 @@ internal class ResticDeleteOldBackupsJoblet : ResticJoblet
   protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
   {
     base.prepare_args(ref argv, ref envp);
-    argv.append("forget");
-    argv.append("--tag=deja-dup");
-    argv.append("--group-by=tags");
     argv.append("--keep-within=%dd".printf(delete_after));
-    argv.append("--prune");
+  }
+}
+
+// Only works if you've done a StatusJoblet first (for num-snapshots value)
+internal class ResticDeleteOldestBackupJoblet : ResticDeleteJobletBase
+{
+  protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
+  {
+    base.prepare_args(ref argv, ref envp);
+
+    var num_snapshots = chain_get_num_snapshots();
+    argv.append("--keep-last=%d".printf(num_snapshots - 1));
+  }
+
+  protected override void handle_done(bool success, bool cancelled)
+  {
+    if (success)
+      chain_set_num_snapshots(chain_get_num_snapshots() - 1);
+
+    base.handle_done(success, cancelled);
   }
 }
 
 internal class ResticStatusJoblet : ResticJoblet
 {
+  // Set use_hostname if you're doing a backup-side/write operation.
+  // If doing a restore-side/read operation, you want to see everything.
+  public bool use_hostname {get; construct;}
+
+  public ResticStatusJoblet(bool use_hostname) {
+    Object(use_hostname: use_hostname);
+  }
+
   protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
   {
     base.prepare_args(ref argv, ref envp);
     argv.append("snapshots");
+    if (use_hostname)
+      argv.append("--host=" + Environment.get_host_name());
     argv.append("--tag=deja-dup");
   }
 
@@ -466,6 +508,7 @@ internal class ResticStatusJoblet : ResticJoblet
   {
     var dates = new Tree<DateTime, string>((a, b) => {return a.compare(b);});
     collection_dates(dates);
+    chain_set_num_snapshots(dates.nnodes());
     ignore_errors = true;
   }
 
@@ -499,6 +542,7 @@ internal class ResticStatusJoblet : ResticJoblet
     }
 
     collection_dates(dates);
+    chain_set_num_snapshots(dates.nnodes());
     return true;
   }
 }
@@ -635,7 +679,8 @@ internal class ResticJob : DejaDup.ToolJobChain
       var delete_after = settings.get_int(DejaDup.DELETE_AFTER_KEY);
 
       append_to_chain(new ResticUnlockJoblet());
-      //append_to_chain(new ResticMakeSpaceJoblet());
+      // only need status call if we run out of space, but quick to do always
+      append_to_chain(new ResticStatusJoblet(true));
       append_to_chain(new ResticBackupJoblet());
       if (delete_after > 0)
         append_to_chain(new ResticDeleteOldBackupsJoblet(delete_after));
@@ -654,7 +699,7 @@ internal class ResticJob : DejaDup.ToolJobChain
       break;
     case Mode.STATUS:
       append_to_chain(new ResticUnlockJoblet());
-      append_to_chain(new ResticStatusJoblet());
+      append_to_chain(new ResticStatusJoblet(false));
       break;
     case Mode.LIST:
       append_to_chain(new ResticUnlockJoblet());

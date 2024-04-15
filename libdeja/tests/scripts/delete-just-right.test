@@ -19,7 +19,7 @@ OutputScript=true
 RemoveButN=1
 
 [Restic]
-Runs=unlock;backup;forget;verify;
+Runs=unlock;status;backup;forget;verify;
 
 [Restic forget]
 KeepWithin=500

@@ -15,7 +15,7 @@ Runs=status;
 Return=100
 
 [Restic]
-Runs=unlock;backup;
+Runs=unlock;status;backup;
 
 [Restic backup]
 Return=100

@@ -3,6 +3,11 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
+# 46.0
+- When restic is being used, we now delete old snapshots as needed, to make
+  space.
+- Updated translations
+
 # 46.beta
 - Use modern Adwaita dialogs
 - Show a nice warning if we can't connect to a secrets service or gvfs

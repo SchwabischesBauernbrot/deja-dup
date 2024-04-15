@@ -4,11 +4,14 @@
 [Operation]
 Type=backup
 Success=false
-Error=No space left.
 
 [Duplicity]
 Runs=status;dry;backup;
+Error=No space left.
 
 [Duplicity backup]
 #ERROR 53 get 'local' 'remote'
 Output=true
+
+# No Restic test
+# this is a duplicity specific error message (though also see disk-full* scripts)

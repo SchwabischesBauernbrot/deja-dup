@@ -20,7 +20,7 @@ Error=^
 Output=true
 
 [Restic]
-Runs=unlock;backup;
+Runs=unlock;status;backup;
 Error=Backup location is too small. Try using a location with at least 1000.0 TB.
 
 # Make sure that we check each message, since restic will slowly ramp up

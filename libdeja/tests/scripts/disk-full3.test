@@ -15,3 +15,6 @@ Error=Backup location does not have enough free space. Try using a location with
 [Duplicity dry]
 #echo "INFO 2 100"
 OutputScript=true
+
+# No Restic test
+# this is a duplicity specific error message

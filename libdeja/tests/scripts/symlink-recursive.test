@@ -22,7 +22,7 @@ IncludeArgs='--exclude=@TEST_HOME@/a/b/1' '--include=@TEST_HOME@/a'
 ExcludeArgs='--exclude=@TEST_HOME@/a'
 
 [Restic]
-Runs=unlock;backup;verify;
+Runs=unlock;status;backup;verify;
 
 [Restic backup]
 ExtraExcludes=@TEST_HOME@/a/b/1;

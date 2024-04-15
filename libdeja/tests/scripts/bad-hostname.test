@@ -16,3 +16,6 @@ ExtraArgs=--allow-source-mismatch
 
 [Duplicity backup]
 ExtraArgs=--allow-source-mismatch
+
+# No Restic test
+# this is a duplicity specific flow (restic allows multi-host repos)

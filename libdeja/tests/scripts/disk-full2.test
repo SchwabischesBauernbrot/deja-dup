@@ -32,3 +32,22 @@ RemoveButN=1
 #echo "chain-complete"
 #echo " full $(date --utc --date='1 day ago' +%Y%m%dT%H%M%SZ) 1 noenc"
 OutputScript=true
+
+[Restic]
+Runs=unlock;status;backup 1;forget;backup 2;
+Error=blarg blarg: no space left on device
+
+[Restic status]
+#[{"id": "SnapshotA", "time": "2000-01-01T00:00:00Z"}, {"id": "SnapshotB", "time": "2001-01-01T00:00:00Z"}]
+Output=^
+
+[Restic backup 1]
+#Fatal: blarg blarg: no space left on device
+Output=^
+
+[Restic forget]
+KeepLast=1
+
+[Restic backup 2]
+#Fatal: blarg blarg: no space left on device
+Output=^

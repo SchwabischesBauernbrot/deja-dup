@@ -745,12 +745,14 @@ List<string> restic_exc_list(string[] paths, out List<string> symlinks, bool che
 
 string restic_args(BackupRunner br, string mode, string[] extra_excludes,
                    string[] sym_target_excludes, string[] extra_includes,
-                   int keep_within, string? file_to_restore, string? snapshot)
+                   int keep_last, int keep_within, string? file_to_restore,
+                   string? snapshot)
 {
   var cachedir = Environment.get_variable("XDG_CACHE_HOME");
   var test_home = Environment.get_variable("DEJA_DUP_TEST_HOME");
   var backupdir = Path.build_filename(test_home, "backup", "restic");
   var tempdir = Path.build_filename(test_home, "tmp");
+  var host = Environment.get_host_name();
 
   List<string> args = null;
 
@@ -771,7 +773,9 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
   switch (mode) {
     case "backup":
       args.append("backup");
+      args.append("--host=%s".printf(host));
       args.append("--tag=deja-dup");
+      args.append("--group-by=host,tags");
       args.append("--exclude-caches");
       args.append("--exclude-if-present=.deja-dup-ignore");
 
@@ -830,11 +834,14 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
 
     case "forget":
       args.append("forget");
+      args.append("--host=%s".printf(host));
       args.append("--tag=deja-dup");
-      args.append("--group-by=tags");
+      args.append("--group-by=host,tags");
+      args.append("--prune");
+      if (keep_last >= 0)
+        args.append("--keep-last=%d".printf(keep_last));
       if (keep_within >= 0)
         args.append("--keep-within=%dd".printf(keep_within));
-      args.append("--prune");
       break;
 
     case "init":
@@ -850,6 +857,12 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
       args.append("dump");
       args.append(snapshot);
       args.append(file_to_restore == null ? "/" : parse_path(file_to_restore));
+      break;
+
+    case "status":
+      args.append("snapshots");
+      args.append("--host=%s".printf(host));
+      args.append("--tag=deja-dup");
       break;
 
     case "unlock":
@@ -882,6 +895,7 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
   string[] sym_target_excludes = null;
   string[] includes = null;
   string file_to_restore = null;
+  int keep_last = -1;
   int keep_within = -1;
   string output = null;
   int return_code = 0;
@@ -909,6 +923,8 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
       includes = get_string_list(keyfile, group, "ExtraIncludes");
     if (keyfile.has_key(group, "FileToRestore"))
       file_to_restore = get_string_field(keyfile, group, "FileToRestore");
+    if (keyfile.has_key(group, "KeepLast"))
+      keep_last = keyfile.get_integer(group, "KeepLast");
     if (keyfile.has_key(group, "KeepWithin"))
       keep_within = keyfile.get_integer(group, "KeepWithin");
     if (keyfile.has_key(group, "Output"))
@@ -928,8 +944,8 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
   var datadir = Environment.get_variable("XDG_DATA_HOME");
 
   var dupscript = "ARGS: " + restic_args(br, mode, excludes, sym_target_excludes,
-                                         includes, keep_within, file_to_restore,
-                                         snapshot);
+                                         includes, keep_last, keep_within,
+                                         file_to_restore, snapshot);
 
   if (cancel) {
     dupscript += "\n" + "DELAY: 10";

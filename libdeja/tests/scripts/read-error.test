@@ -28,7 +28,7 @@ Output=true
 IncludeArgs='--include=@TEST_HOME@/1' '--include=@TEST_HOME@/2'
 
 [Restic]
-Runs=unlock;backup;verify;
+Runs=unlock;status;backup;verify;
 
 [Restic backup]
 #{"message_type":"error","item":"@TEST_HOME@/1"}

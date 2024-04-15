@@ -15,7 +15,7 @@ Runs=status;dry;backup;status-restore;verify;
 Script=mkdir -p @TEST_HOME@/tmp/duplicity-blarg @TEST_HOME@/tmp/deja-dup-nope
 
 [Restic]
-Runs=unlock;backup;verify;
+Runs=unlock;status;backup;verify;
 
 # Make tmp files after we start, because we clean everything during initialization
 [Restic unlock]

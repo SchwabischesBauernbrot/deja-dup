@@ -22,7 +22,7 @@ internal class DejaDup.ToolJobChain : DejaDup.ToolJob
   {
     chain = null;
     if (current != null)
-      current.cancel(); // sends done()
+      current.cancel(); // sends done(false, true)
     else
       done(false, true);
   }
@@ -31,7 +31,7 @@ internal class DejaDup.ToolJobChain : DejaDup.ToolJob
   {
     chain = null;
     if (current != null)
-      current.stop(); // sends done()
+      current.stop(); // sends done(true, true)
     else
       done(true, true);
   }
