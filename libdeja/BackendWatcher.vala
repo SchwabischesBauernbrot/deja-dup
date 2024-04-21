@@ -36,7 +36,12 @@ public class DejaDup.BackendWatcher : Object
     settings.changed[DejaDup.LAST_BACKUP_KEY].connect(() => {new_backup();});
     all_settings.prepend(settings);
 
-    string[] roots = {DejaDup.GOOGLE_ROOT, DejaDup.LOCAL_ROOT, DejaDup.REMOTE_ROOT};
+    string[] roots = {
+      DejaDup.GOOGLE_ROOT,
+      DejaDup.LOCAL_ROOT,
+      DejaDup.MICROSOFT_ROOT,
+      DejaDup.REMOTE_ROOT,
+    };
     foreach (var root in roots) {
       settings = DejaDup.get_settings(root);
       settings.change_event.connect(handle_change_event);

@@ -253,6 +253,7 @@ public class DejaDupApp : Adw.Application
     {
       // Use default GNOME settings as much as possible.
       // The goal here is that we are suitable for screenshots.
+      // https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas
       var gtksettings = Gtk.Settings.get_for_display(display);
 
       gtksettings.gtk_decoration_layout = ":close";

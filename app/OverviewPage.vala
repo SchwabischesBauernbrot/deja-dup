@@ -10,9 +10,18 @@ using GLib;
 public class OverviewPage : Adw.Bin
 {
   [GtkChild]
-  unowned Adw.StatusPage status_page;
+  unowned Adw.ActionRow storage_row;
 
   construct {
-    status_page.icon_name = Config.ICON_NAME;
+    var watcher = DejaDup.BackendWatcher.get_instance();
+    watcher.changed.connect(update_storage_row);
+
+    update_storage_row();
+  }
+
+  void update_storage_row()
+  {
+    var backend = DejaDup.Backend.get_default();
+    storage_row.subtitle = backend.get_location_pretty();
   }
 }

@@ -56,12 +56,7 @@ public class BackendLocal : BackendFile
 
   public override Icon? get_icon()
   {
-    try {
-      return Icon.new_for_string("folder");
-    }
-    catch (Error e) {}
-
-    return null;
+    return new ThemedIcon("folder");
   }
 
   string? get_mount_point()

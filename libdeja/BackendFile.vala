@@ -33,6 +33,9 @@ public abstract class DejaDup.BackendFile : Backend
 
   public override string get_location_pretty()
   {
+    if (DejaDup.in_demo_mode())
+      return "hostname on Google Drive";
+
     var file = get_file_from_settings();
     if (file == null)
       return "";

@@ -441,13 +441,8 @@ public class AssistantRestore : AssistantOperation
     if (page == confirm_page) {
       // When we restore from
       var backend = get_backend();
-      string desc = backend.get_location_pretty();
-      Icon icon = backend.get_icon();
-      confirm_storage_label.label = desc == null ? "" : desc;
-      if (icon == null)
-        confirm_storage_image.set_from_icon_name("folder");
-      else
-        confirm_storage_image.set_from_gicon(icon);
+      confirm_storage_label.label = backend.get_location_pretty();
+      confirm_storage_image.gicon = backend.get_icon_safe();
 
       confirm_date.label = date_combo.get_active_text();
       confirm_date_label.show();

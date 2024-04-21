@@ -9,13 +9,9 @@ using GLib;
 [GtkTemplate (ui = "/org/gnome/DejaDup/RecentBackupRow.ui")]
 public class RecentBackupRow : Adw.ActionRow
 {
-  [GtkChild]
-  unowned Gtk.Label when;
-
-  Settings settings;
   construct {
-    settings = DejaDup.get_settings();
-    settings.changed[DejaDup.LAST_BACKUP_KEY].connect(update_label);
+    var watcher = DejaDup.BackendWatcher.get_instance();
+    watcher.new_backup.connect(update_label);
 
     update_label();
   }
@@ -58,12 +54,13 @@ public class RecentBackupRow : Adw.ActionRow
 
   void update_label()
   {
+    var settings = DejaDup.get_settings();
     var last = settings.get_string(DejaDup.LAST_BACKUP_KEY);
     var last_time = new DateTime.from_iso8601(last, new TimeZone.utc());
     if (last_time == null)
       // Translators: this is used like "Most Recent Backup: None"
-      when.label = C_("backups", "None");
+      subtitle = C_("backups", "None");
     else
-      when.label = pretty_last_name(last_time);
+      subtitle = pretty_last_name(last_time);
   }
 }

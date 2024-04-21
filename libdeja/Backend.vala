@@ -27,7 +27,12 @@ public abstract class DejaDup.Backend : Object
   public signal void needed_mount_op(); // if user interaction was required, but not provided
 
   public abstract bool is_native(); // must be callable when nothing is mounted, nothing is prepared
+
   public virtual Icon? get_icon() {return null;}
+  public Icon get_icon_safe() {
+    var icon = get_icon();
+    return icon == null ? new ThemedIcon("folder") : icon;
+  }
 
   public abstract string get_location_pretty(); // short description for user
 
