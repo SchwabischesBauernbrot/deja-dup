@@ -376,6 +376,8 @@ public abstract class Operation : Object
     var deps = backend.get_dependencies();
     foreach (string dep in DejaDup.get_tool().get_dependencies())
       deps += dep;
+    if (deps.length == 0)
+      return;
 
     var client = new Pk.Client();
 
