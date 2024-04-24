@@ -225,8 +225,11 @@ public class ConfigLocationRow : Adw.ComboRow
       self.lookup_id(null, id, out position);
     }
 
-    if (position == uint.MAX)
-      return false; // odd - maybe a drive backend, but without a saved uuid?
+    // If the id was not found and position is now -1, (which might
+    // happen if the id is a drive backend, but without a saved uuid,
+    // or a truly ancient backend value like 'file'), we leave it as-is.
+    // Returning false here results in a crash - so we instead just
+    // keep the -1 value and the combo will be blank / unselected.
 
     val.set_uint(position);
     return true;
