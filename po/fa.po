@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-03-20 22:16+0000\n"
-"PO-Revision-Date: 2024-04-05 16:28+0330\n"
+"POT-Creation-Date: 2024-04-24 00:19+0000\n"
+"PO-Revision-Date: 2024-04-24 17:37+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <fa@li.org>\n"
 "Language: fa\n"
@@ -17,34 +17,34 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: Poedit 3.2.2\n"
 
-#: app/Assistant.vala:281 app/MountOperationAssistant.vala:162
+#: app/Assistant.vala:285 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
 msgstr "_ادامه"
 
-#: app/Assistant.vala:287
+#: app/Assistant.vala:291
 msgctxt "verb"
 msgid "_Test"
 msgstr "_آزمودن"
 
-#: app/Assistant.vala:323
+#: app/Assistant.vala:327
 msgid "_Pause"
 msgstr "_مکث"
 
-#: app/Assistant.vala:326
+#: app/Assistant.vala:330
 msgid "_Back"
 msgstr "_قبلی"
 
-#: app/Assistant.vala:328
+#: app/Assistant.vala:332
 msgid "_Close"
 msgstr "_بستن"
 
-#: app/Assistant.vala:334 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:338 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_لغو"
 
-#: app/Assistant.vala:344
+#: app/Assistant.vala:348
 msgid "_Forward"
 msgstr "_پیشروی"
 
@@ -100,7 +100,7 @@ msgstr "پشتیبان‌گیری…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:859
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:860
 msgid "Backups needs your input to continue"
 msgstr "پشتیبان‌ها برای ادامه به ورودی‌تان نیاز دارد"
 
@@ -167,44 +167,44 @@ msgstr "هر دو _ماه یک‌بار آزموده شود"
 msgid "_Grant Access"
 msgstr "_اعطای دسترسی"
 
-#: app/AssistantOperation.vala:501
+#: app/AssistantOperation.vala:502
 msgid "Install Packages"
 msgstr "نصب بسته‌ها"
 
-#: app/AssistantOperation.vala:516
+#: app/AssistantOperation.vala:517
 msgid "Summary"
 msgstr "خلاصه"
 
-#: app/AssistantOperation.vala:538
+#: app/AssistantOperation.vala:539
 msgid "Restore Test"
 msgstr "آزمون بازیابی"
 
-#: app/AssistantOperation.vala:546
+#: app/AssistantOperation.vala:547
 msgid "Grant Access"
 msgstr "اعطای دسترسی"
 
-#: app/AssistantOperation.vala:776
+#: app/AssistantOperation.vala:777
 msgid "Set Encryption Password"
 msgstr "تنظیم گذرواژهٔ رمزگذاری"
 
-#: app/AssistantOperation.vala:778
+#: app/AssistantOperation.vala:779
 msgid "Require Password?"
 msgstr "نیازمند گذرواژه باشد؟"
 
-#: app/AssistantOperation.vala:780
+#: app/AssistantOperation.vala:781
 msgid "Encryption Password Needed"
 msgstr "گذرواژهٔ رمزگذاری نیاز است"
 
-#: app/AssistantOperation.vala:827
+#: app/AssistantOperation.vala:828
 msgid "Backups needs your encryption password to continue"
 msgstr "پشتیبان‌ها برای دامه به گذرواژهٔ رمزگذاری‌تان نیاز دارد"
 
-#: app/AssistantOperation.vala:901 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:902 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_نصب"
 
-#: app/AssistantOperation.vala:906 app/Browser.vala:279
+#: app/AssistantOperation.vala:907 app/Browser.vala:279
 msgid "Backups needs to install packages to continue"
 msgstr "پشتیبان‌ها برای ادامه نیاز به نصب چند بسته دارد"
 
@@ -270,40 +270,40 @@ msgstr "بازیابی:"
 msgid "No backups to restore"
 msgstr "پشتیبانی برای بازیابی نیست"
 
-#: app/AssistantRestore.vala:459
+#: app/AssistantRestore.vala:454
 msgid "Original location"
 msgstr "مکان اصلی"
 
-#: app/AssistantRestore.vala:473
+#: app/AssistantRestore.vala:468
 msgid "File to restore"
 msgid_plural "Files to restore"
 msgstr[0] "پرونده برای بازگردانی"
 msgstr[1] "پرونده برای بازیابی"
 
-#: app/AssistantRestore.vala:498
+#: app/AssistantRestore.vala:493
 msgid "Restore Failed"
 msgstr "بازیابی شکست خورد"
 
-#: app/AssistantRestore.vala:500
+#: app/AssistantRestore.vala:495
 msgid "Restore Finished"
 msgstr "بازیابی پایان یافت"
 
 #. if it *is* visible, a header will be set already
-#: app/AssistantRestore.vala:503
+#: app/AssistantRestore.vala:498
 msgid "Your files were successfully restored."
 msgstr "پرونده‌هایتان با موفقیت بازیابی شدند."
 
-#: app/AssistantRestore.vala:506
+#: app/AssistantRestore.vala:501
 msgid "Your file was successfully restored."
 msgid_plural "Your files were successfully restored."
 msgstr[0] "پرونده‌هایتان با موفقیت بازیابی شدند."
 msgstr[1] "پرونده‌تان با موفقیت بازیابی شد."
 
-#: app/AssistantRestore.vala:513 libdeja/Operation.vala:49
+#: app/AssistantRestore.vala:508 libdeja/Operation.vala:49
 msgid "Restoring…"
 msgstr "بازیابی…"
 
-#: app/AssistantRestore.vala:583
+#: app/AssistantRestore.vala:578
 msgid "Restore in progress"
 msgstr "بازیابی در جریان"
 
@@ -527,16 +527,16 @@ msgid "Please %sreport%s successes or failures when enabled."
 msgstr "لطفاً هنگام به کار انداختن، موفّقیت یا شکست را %sگزارش دهید%s."
 
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:43
+#: app/RecentBackupRow.vala:39
 msgid "Today"
 msgstr "امروز"
 
-#: app/RecentBackupRow.vala:45
+#: app/RecentBackupRow.vala:41
 msgid "Yesterday"
 msgstr "دیروز"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:54
+#: app/RecentBackupRow.vala:50
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
@@ -544,7 +544,7 @@ msgstr[0] "%Id روز پیش"
 msgstr[1] "%Id روز پیش"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:65
+#: app/RecentBackupRow.vala:62
 msgctxt "backups"
 msgid "None"
 msgstr "هیچ‌کدام"
@@ -611,7 +611,7 @@ msgstr "لطفاً پرونده‌ها را برای بازیابی فهرست �
 msgid "An operation is already in progress"
 msgstr "هم‌اکنون فرایندی در حال اجراست"
 
-#: app/main.vala:377
+#: app/main.vala:375
 msgid "translator-credits"
 msgstr ""
 "دانیال بهزادی <dani.behzi@ubuntu.com>\n"
@@ -622,7 +622,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:482 data/app.metainfo.xml.in:11
+#: app/main.vala:480 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "پشتیبان‌های دژا داپ"
 
@@ -1049,7 +1049,11 @@ msgstr "راهنما"
 msgid "Overview"
 msgstr "نمای کلّی"
 
-#: data/ui/OverviewPage.ui:34
+#: data/ui/OverviewPage.ui:32
+msgid "Storage Location"
+msgstr "مکان ذخیره"
+
+#: data/ui/OverviewPage.ui:44
 msgid "_Back Up Now"
 msgstr "_اکنون پشتیبان گرفته شود"
 
@@ -1113,7 +1117,7 @@ msgstr "_راهنما"
 msgid "_About Backups"
 msgstr "_دربارهٔ پشتیبان‌ها"
 
-#: data/ui/RecentBackupRow.ui:9
+#: data/ui/RecentBackupRow.ui:10
 msgid "Most Recent Backup"
 msgstr "جدیدترین پشتیبان"
 
@@ -1438,11 +1442,11 @@ msgstr "مکث شده (بدون شبکه)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:484 libdeja/restic/ResticJob.vala:316
+#: libdeja/duplicity/DuplicityJob.vala:484 libdeja/restic/ResticJob.vala:318
 msgid "Backup location is too small."
 msgstr "مکان پشتیبان بیش از حد کوچک است."
 
-#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:317
+#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:319
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "استفاده از مکانی با کمینهٔ %s را بیازمایید."
@@ -1635,9 +1639,6 @@ msgstr "پشتیبان گیری هنگامی که اتّصال شبکه‌ای 
 
 #~ msgid "_Choose Folder…"
 #~ msgstr "_گزینش شاخه…"
-
-#~ msgid "_Storage Location"
-#~ msgstr "_مکان ذخیره"
 
 #~ msgid "Access Granted"
 #~ msgstr "اجازه داده شد"
