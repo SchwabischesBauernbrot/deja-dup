@@ -13,8 +13,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-03-13 01:11+0000\n"
-"PO-Revision-Date: 2024-03-13 18:57+0300\n"
+"POT-Creation-Date: 2024-04-24 00:19+0000\n"
+"PO-Revision-Date: 2024-04-25 19:42+0300\n"
 "Last-Translator: Sabri Ünal <yakushabb@gmail.com>\n"
 "Language-Team: Türkçe <takim@gnome.org.tr>\n"
 "Language: tr\n"
@@ -24,32 +24,32 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.4.2\n"
 
-#: app/Assistant.vala:281 app/MountOperationAssistant.vala:162
+#: app/Assistant.vala:285 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
 msgstr "S_ürdür"
 
-#: app/Assistant.vala:287
+#: app/Assistant.vala:291
 msgctxt "verb"
 msgid "_Test"
 msgstr "_Sına"
 
-#: app/Assistant.vala:323
+#: app/Assistant.vala:327
 msgid "_Pause"
 msgstr "_Duraklat"
 
-#: app/Assistant.vala:326
+#: app/Assistant.vala:330
 msgid "_Back"
 msgstr "_Geri"
 
-#: app/Assistant.vala:328
+#: app/Assistant.vala:332
 msgid "_Close"
 msgstr "_Kapat"
 
-#: app/Assistant.vala:334 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:338 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "İ_ptal"
 
-#: app/Assistant.vala:344
+#: app/Assistant.vala:348
 msgid "_Forward"
 msgstr "_İleri"
 
@@ -107,7 +107,7 @@ msgstr "Yedekleniyor…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:859
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:860
 msgid "Backups needs your input to continue"
 msgstr "Yedekler, sürmek için girdinize gereksiniyor"
 
@@ -179,44 +179,44 @@ msgstr "Her iki _ayda bir sına"
 msgid "_Grant Access"
 msgstr "_Erişime İzin Ver"
 
-#: app/AssistantOperation.vala:501
+#: app/AssistantOperation.vala:502
 msgid "Install Packages"
 msgstr "Paketleri Kur"
 
-#: app/AssistantOperation.vala:516
+#: app/AssistantOperation.vala:517
 msgid "Summary"
 msgstr "Özet"
 
-#: app/AssistantOperation.vala:538
+#: app/AssistantOperation.vala:539
 msgid "Restore Test"
 msgstr "Geri Yükleme Sınaması"
 
-#: app/AssistantOperation.vala:546
+#: app/AssistantOperation.vala:547
 msgid "Grant Access"
 msgstr "Erişime İzin Ver"
 
-#: app/AssistantOperation.vala:776
+#: app/AssistantOperation.vala:777
 msgid "Set Encryption Password"
 msgstr "Şifreleme Parolası Belirle"
 
-#: app/AssistantOperation.vala:778
+#: app/AssistantOperation.vala:779
 msgid "Require Password?"
 msgstr "Parola istesin mi?"
 
-#: app/AssistantOperation.vala:780
+#: app/AssistantOperation.vala:781
 msgid "Encryption Password Needed"
 msgstr "Şifreleme Parolası Gerekli"
 
-#: app/AssistantOperation.vala:827
+#: app/AssistantOperation.vala:828
 msgid "Backups needs your encryption password to continue"
 msgstr "Yedekler, sürmek için şifreleme parolanıza gereksiniyor"
 
-#: app/AssistantOperation.vala:901 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:902 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Kur"
 
-#: app/AssistantOperation.vala:906 app/Browser.vala:279
+#: app/AssistantOperation.vala:907 app/Browser.vala:279
 msgid "Backups needs to install packages to continue"
 msgstr "Yedekler, sürmek için paket kurulumuna gereksiniyor"
 
@@ -282,38 +282,38 @@ msgstr "Geri yükleniyor:"
 msgid "No backups to restore"
 msgstr "Geri yüklenebilecek yedek yok"
 
-#: app/AssistantRestore.vala:459
+#: app/AssistantRestore.vala:454
 msgid "Original location"
 msgstr "Özgün konum"
 
-#: app/AssistantRestore.vala:473
+#: app/AssistantRestore.vala:468
 msgid "File to restore"
 msgid_plural "Files to restore"
 msgstr[0] "Geri yüklenecek dosya(lar)"
 
-#: app/AssistantRestore.vala:498
+#: app/AssistantRestore.vala:493
 msgid "Restore Failed"
 msgstr "Geri Yükleme Başarısız"
 
-#: app/AssistantRestore.vala:500
+#: app/AssistantRestore.vala:495
 msgid "Restore Finished"
 msgstr "Geri Yükleme Bitti"
 
 #. if it *is* visible, a header will be set already
-#: app/AssistantRestore.vala:503
+#: app/AssistantRestore.vala:498
 msgid "Your files were successfully restored."
 msgstr "Dosyalarınız başarıyla geri yüklendi."
 
-#: app/AssistantRestore.vala:506
+#: app/AssistantRestore.vala:501
 msgid "Your file was successfully restored."
 msgid_plural "Your files were successfully restored."
 msgstr[0] "Dosya(ları)nız başarıyla geri yüklendi."
 
-#: app/AssistantRestore.vala:513 libdeja/Operation.vala:49
+#: app/AssistantRestore.vala:508 libdeja/Operation.vala:49
 msgid "Restoring…"
 msgstr "Geri Yükleniyor…"
 
-#: app/AssistantRestore.vala:583
+#: app/AssistantRestore.vala:578
 msgid "Restore in progress"
 msgstr "Geri yükleme sürüyor"
 
@@ -537,23 +537,23 @@ msgid "Please %sreport%s successes or failures when enabled."
 msgstr "Lütfen etkinleştirdiğinizde başarıları veya hataları %sbildirin%s."
 
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:43
+#: app/RecentBackupRow.vala:39
 msgid "Today"
 msgstr "Bugün"
 
-#: app/RecentBackupRow.vala:45
+#: app/RecentBackupRow.vala:41
 msgid "Yesterday"
 msgstr "Yarın"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:54
+#: app/RecentBackupRow.vala:50
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
 msgstr[0] "%d gün önce"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:65
+#: app/RecentBackupRow.vala:62
 msgctxt "backups"
 msgid "None"
 msgstr "Yok"
@@ -620,7 +620,7 @@ msgstr "Lütfen geri yüklenecek dosyaları listeleyin"
 msgid "An operation is already in progress"
 msgstr "Bir işlem zaten sürüyor"
 
-#: app/main.vala:377
+#: app/main.vala:375
 msgid "translator-credits"
 msgstr "Emin Tufan Çetin <etcetin@gmail.com>"
 
@@ -629,7 +629,7 @@ msgstr "Emin Tufan Çetin <etcetin@gmail.com>"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:482 data/app.metainfo.xml.in:11
+#: app/main.vala:480 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Yedekleri"
 
@@ -974,21 +974,21 @@ msgstr ""
 "odaklanmıştır. Eğer tam sistem yedekleme veya arşivleme programına "
 "gereksiniyorsanız başka yeek uygulamalarını yeğleyebilirsiniz."
 
-#: data/app.metainfo.xml.in:84
+#: data/app.metainfo.xml.in:96
 msgid "Back up your files automatically — set it and forget it"
 msgstr "Dosyalarınızı kendiliğinden yedekleyin — ayarlayın ve unutun"
 
-#: data/app.metainfo.xml.in:88
+#: data/app.metainfo.xml.in:100
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr ""
 "Geri yüklemek çocuk oyuncağı — dosyalarınıza göz atın ve hangisinin geri "
 "yükleneceğini seçin"
 
-#: data/app.metainfo.xml.in:92
+#: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "Buluta, ağ sunucusuna veya yerel sürücüye yedekleyin"
 
-#: data/app.metainfo.xml.in:96
+#: data/app.metainfo.xml.in:108
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr ""
@@ -1104,7 +1104,11 @@ msgstr "Yardım"
 msgid "Overview"
 msgstr "Genel Görünüm"
 
-#: data/ui/OverviewPage.ui:34
+#: data/ui/OverviewPage.ui:32
+msgid "Storage Location"
+msgstr "Depolama Konumu"
+
+#: data/ui/OverviewPage.ui:44
 msgid "_Back Up Now"
 msgstr "Şimdi _Yedekle"
 
@@ -1168,7 +1172,7 @@ msgstr "_Yardım"
 msgid "_About Backups"
 msgstr "Yedekler _Hakkında"
 
-#: data/ui/RecentBackupRow.ui:9
+#: data/ui/RecentBackupRow.ui:10
 msgid "Most Recent Backup"
 msgstr "En Son Yedek"
 
@@ -1514,11 +1518,11 @@ msgstr "Duraklatıldı (ağ yok)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:484 libdeja/restic/ResticJob.vala:316
+#: libdeja/duplicity/DuplicityJob.vala:484 libdeja/restic/ResticJob.vala:318
 msgid "Backup location is too small."
 msgstr "Yedekleme konumu çok küçük."
 
-#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:317
+#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:319
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "En az %s alanlı bir konum kullanmayı deneyin."
