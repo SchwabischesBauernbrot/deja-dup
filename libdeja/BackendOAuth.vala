@@ -103,7 +103,9 @@ public abstract class DejaDup.BackendOAuth : Backend
     if (message.status_code != Soup.Status.OK)
       return null;
     var data = new uint8[5000]; // assume anything we read will be 5k or smaller
-    yield response.read_all_async(data, GLib.Priority.DEFAULT, null, null);
+    size_t bytes_read;
+    yield response.read_all_async(data, GLib.Priority.DEFAULT, null, out bytes_read);
+    data[bytes_read] = 0;
     return new Json.Reader(Json.from_string((string)data));
   }
 
