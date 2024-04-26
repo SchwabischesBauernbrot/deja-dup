@@ -85,6 +85,7 @@ public class Assistant : Adw.Dialog
     page_box = new Gtk.Stack();
     page_box.hexpand = true;
     page_box.vexpand = true;
+    page_box.add_child(new Adw.Bin()); // start with blank page
     dialog_box.append(page_box);
 
     response.connect(handle_response);
