@@ -137,6 +137,13 @@ public abstract class DejaDup.BackendOAuth : Backend
       return;
     }
 
+    // Ensure the new token has a refresh_token, so when we hand it
+    // to subprocesses, they can refresh for themselves during long runs.
+    var root = reader.root.get_object();
+    if (refresh_token != null && !root.has_member("refresh_token")) {
+      root.set_string_member("refresh_token", refresh_token);
+    }
+
     // Save the full token
     full_token = Json.to_string(reader.root, false);
 
@@ -279,8 +286,8 @@ public abstract class DejaDup.BackendOAuth : Backend
       // 1) We can snapshot the current access/refresh tokens into libsecret
       // 2) We'll have a valid access token for our own get_space calls
       // Duplicity might refresh the token on its own if it goes longer than
-      // an hour. And we won't have an up to date token, but that's OK. Ours
-      // should still work.
+      // an hour. But then maybe we won't have the freshest refresh_token.
+      // But that's OK. Ours should still work until we can get a new one.
       yield refresh_credentials();
     }
   }
