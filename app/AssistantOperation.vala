@@ -70,7 +70,7 @@ public abstract class AssistantOperation : Assistant
   protected DejaDup.Operation op;
   uint timeout_id;
   protected bool error_occurred {get; private set;}
-  bool gives_progress;
+  bool partial_progress;
 
   const int LOGS_LINES_TO_KEEP = 10000;
   bool adjustment_at_end = true;
@@ -132,7 +132,7 @@ public abstract class AssistantOperation : Assistant
 
   bool pulse()
   {
-    if (!gives_progress)
+    if (!partial_progress)
       progress_bar.pulse();
     return true;
   }
@@ -145,7 +145,7 @@ public abstract class AssistantOperation : Assistant
      * Updates progress bar with percent provided.
      */
     progress_bar.fraction = percent;
-    gives_progress = true;
+    partial_progress = percent > 0;
   }
 
   void set_progress_label(DejaDup.Operation op, string label)
