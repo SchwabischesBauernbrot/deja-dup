@@ -102,11 +102,10 @@ public abstract class DejaDup.BackendOAuth : Backend
     var response = yield session.send_async(message, Priority.DEFAULT, null);
     if (message.status_code != Soup.Status.OK)
       return null;
-    var data = new uint8[5000]; // assume anything we read will be 5k or smaller
-    size_t bytes_read;
-    yield response.read_all_async(data, GLib.Priority.DEFAULT, null, out bytes_read);
-    data[bytes_read] = 0;
-    return new Json.Reader(Json.from_string((string)data));
+    var parser = new Json.Parser();
+    if (!yield parser.load_from_stream_async(response, null))
+      return null;
+    return new Json.Reader(parser.get_root());
   }
 
   internal async Json.Reader send_message(Soup.Message message) throws Error
