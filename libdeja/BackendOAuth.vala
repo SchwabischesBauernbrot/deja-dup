@@ -144,6 +144,17 @@ public abstract class DejaDup.BackendOAuth : Backend
       root.set_string_member("refresh_token", refresh_token);
     }
 
+    // Convert expires_in to an expiry timestamp, which is used by
+    // Golang (and thus Rclone) instead of expires_in.
+    if (reader.read_member("expires_in")) {
+      var expires_in = reader.get_int_value();
+      reader.end_member();
+
+      var now = new DateTime.now_utc();
+      var expiry = now.add_seconds(expires_in - 10);
+      root.set_string_member("expiry", expiry.format_iso8601());
+    }
+
     // Save the full token
     full_token = Json.to_string(reader.root, false);
 
