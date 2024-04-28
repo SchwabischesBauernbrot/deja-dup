@@ -22,7 +22,7 @@ public class DuplicityPlugin : DejaDup.ToolPlugin
   }
 
   const int REQUIRED_MAJOR = 2;
-  const int REQUIRED_MINOR = 0;
+  const int REQUIRED_MINOR = 1;
   const int REQUIRED_MICRO = 0;
   void do_initial_setup () throws Error
   {

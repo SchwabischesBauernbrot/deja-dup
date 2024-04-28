@@ -33,7 +33,7 @@ convenience:
 
 ### Duplicity
 
-Duplicity 2.0.0 or greater is a required runtime dependency.
+Duplicity 2.1.0 or greater is a required runtime dependency.
 Duplicity itself has a wide variety of possible Python dependencies based on
 its many supported backends, but we only use and require a few of them.
 
