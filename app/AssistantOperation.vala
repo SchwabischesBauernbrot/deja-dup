@@ -200,10 +200,10 @@ public abstract class AssistantOperation : Assistant
   {
     if (text != null && text != "") {
       secondary_label.label = text;
-      secondary_label.show();
+      secondary_label.visible = true;
     }
     else
-      secondary_label.hide();
+      secondary_label.visible = false;
   }
 
   void maybe_autoscroll()
@@ -869,9 +869,9 @@ public abstract class AssistantOperation : Assistant
 #if HAS_PACKAGEKIT
   async void start_install(string[] package_ids, MainLoop loop)
   {
-    backend_install_desc.hide();
-    backend_install_packages.hide();
-    backend_install_progress.show();
+    backend_install_desc.visible = false;
+    backend_install_packages.visible = false;
+    backend_install_progress.visible = true;
 
     try {
       var client = new Pk.Client();

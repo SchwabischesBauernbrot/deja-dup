@@ -445,8 +445,8 @@ public class AssistantRestore : AssistantOperation
       confirm_storage_image.gicon = backend.get_icon_safe();
 
       confirm_date.label = date_combo.get_active_text();
-      confirm_date_label.show();
-      confirm_date.show();
+      confirm_date_label.visible = true;
+      confirm_date.visible = true;
 
       // Where we restore to
       if (restore_files == null) {

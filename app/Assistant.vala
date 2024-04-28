@@ -161,7 +161,7 @@ public class Assistant : Adw.Dialog
     if (interrupted != null) {
       next = interrupted;
       if (interrupted_from_hidden)
-        hide();
+        visible = false;
     }
     else {
       next = (current == null) ? infos : current.next;
