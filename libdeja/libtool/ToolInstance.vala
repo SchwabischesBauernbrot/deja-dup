@@ -76,6 +76,11 @@ internal abstract class ToolInstance : Object
   // true if we finished the stanza
   protected abstract bool _process_line(string stanza, string line) throws Error;
 
+  // true if environment variable is allowed.
+  // By and large we want variables by default (think things like HTTP_PROXY),
+  // but maybe a backend wants to avoid outside influence.
+  protected virtual bool _filter_env(string name) {return true;}
+
   uint watch_id;
   Pid child_pid;
   bool process_done;
@@ -110,8 +115,12 @@ internal abstract class ToolInstance : Object
     var env_len = myenv_len + envp_in.length();
     string[] real_envp = new string[env_len + 1];
     int i = 0;
-    for (; i < myenv_len; ++i)
-      real_envp[i] = "%s=%s".printf(myenv[i], Environment.get_variable(myenv[i]));
+    for (int my_i = 0; my_i < myenv_len; ++my_i) {
+      if (_filter_env(myenv[my_i])) {
+        var env = "%s=%s".printf(myenv[my_i], Environment.get_variable(myenv[my_i]));
+        real_envp[i++] = env;
+      }
+    }
     foreach (string env in envp_in)
       real_envp[i++] = env;
     real_envp[i] = null;
