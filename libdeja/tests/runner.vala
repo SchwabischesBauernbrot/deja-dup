@@ -162,7 +162,7 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
   string args = logfd + " ";
 
   if (mode == Mode.BACKUP || mode == Mode.DRY)
-    args += "backup ";
+    args += br.is_full ? "full " : "backup ";;
 
   if (mode == Mode.STATUS || mode == Mode.RESTORE_STATUS)
     args += "collection-status ";

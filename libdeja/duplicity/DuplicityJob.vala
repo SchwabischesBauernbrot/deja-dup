@@ -1334,7 +1334,7 @@ internal class DuplicityJob : DejaDup.ToolJob
       // add operation, local, and remote args
       switch (mode) {
       case DejaDup.ToolJob.Mode.BACKUP:
-        argv.prepend("backup");
+        argv.prepend(is_full_backup ? "full" : "backup");
         foreach (string s in includes_argv) argv.append(s);
         argv.append("--volsize=%d".printf(get_volsize()));
         argv.append(local_arg.get_path());
