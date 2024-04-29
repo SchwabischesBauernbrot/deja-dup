@@ -99,9 +99,9 @@ public class AssistantBackup : AssistantOperation
     return _("Backing up:");
   }
 
-  protected override void do_prepare(Assistant assist, Gtk.Widget page)
+  protected override async void do_prepare(Assistant assist, Gtk.Widget page)
   {
-    base.do_prepare(assist, page);
+    yield base.do_prepare(assist, page);
 
     if (page == summary_page) {
       if (error_occurred) {

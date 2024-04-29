@@ -31,7 +31,7 @@ public abstract class DejaDup.BackendFile : Backend
   // Get full URI to backup folder
   internal abstract File? get_file_from_settings();
 
-  public override string get_location_pretty()
+  public override async string get_location_pretty()
   {
     if (DejaDup.in_demo_mode())
       return "hostname on Google Drive";
@@ -39,7 +39,7 @@ public abstract class DejaDup.BackendFile : Backend
     var file = get_file_from_settings();
     if (file == null)
       return "";
-    return get_file_desc(file);
+    return yield get_file_desc(file);
   }
 
   public override bool is_native() {

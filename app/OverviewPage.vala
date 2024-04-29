@@ -14,14 +14,15 @@ public class OverviewPage : Adw.Bin
 
   construct {
     var watcher = DejaDup.BackendWatcher.get_instance();
-    watcher.changed.connect(update_storage_row);
+    watcher.changed.connect(() => {update_storage_row.begin();});
 
-    update_storage_row();
+    update_storage_row.begin();
   }
 
-  void update_storage_row()
+  async void update_storage_row()
   {
     var backend = DejaDup.Backend.get_default();
-    storage_row.subtitle = backend.get_location_pretty();
+    storage_row.subtitle = yield backend.get_location_pretty();
   }
 }
+

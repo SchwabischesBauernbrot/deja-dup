@@ -21,7 +21,7 @@ public class DejaDup.BackendAuto : Backend
     return false;
   }
 
-  public override string get_location_pretty() {
+  public override async string get_location_pretty() {
     return "";
   }
 

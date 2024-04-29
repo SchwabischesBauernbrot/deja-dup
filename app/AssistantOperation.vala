@@ -102,7 +102,7 @@ public abstract class AssistantOperation : Assistant
     closed.connect(do_delete);
     paused.connect(do_delete);
     close_attempt.connect(do_delete);
-    prepare.connect(do_prepare);
+    prepare.connect((a, p) => {do_prepare.begin(a, p);});
   }
 
   ~AssistantOperation() {
@@ -641,7 +641,7 @@ public abstract class AssistantOperation : Assistant
     operation.backend.show_oauth_consent_page.connect(show_oauth_consent_page);
   }
 
-  protected virtual void do_prepare(Assistant assist, Gtk.Widget page)
+  protected virtual async void do_prepare(Assistant assist, Gtk.Widget page)
   {
     /*
      * Prepare page in assistant

@@ -63,7 +63,7 @@ public class BackendDrive : BackendFile
     }
   }
 
-  public override string get_location_pretty()
+  public override async string get_location_pretty()
   {
     var name = settings.get_string(DRIVE_NAME_KEY);
     var folder = get_folder();

@@ -433,15 +433,15 @@ public class AssistantRestore : AssistantOperation
     yield op.start();
   }
 
-  protected override void do_prepare(Assistant assist, Gtk.Widget page)
+  protected override async void do_prepare(Assistant assist, Gtk.Widget page)
   {
-    base.do_prepare(assist, page);
+    yield base.do_prepare(assist, page);
     stop_timers();
 
     if (page == confirm_page) {
       // When we restore from
       var backend = get_backend();
-      confirm_storage_label.label = backend.get_location_pretty();
+      confirm_storage_label.label = yield backend.get_location_pretty();
       confirm_storage_image.gicon = backend.get_icon_safe();
 
       confirm_date.label = date_combo.get_active_text();
@@ -453,7 +453,7 @@ public class AssistantRestore : AssistantOperation
         if (restore_location == "/")
           confirm_location.label = _("Original location");
         else
-          confirm_location.label = DejaDup.get_file_desc(File.new_for_path(restore_location));
+          confirm_location.label = yield DejaDup.get_file_desc(File.new_for_path(restore_location));
 
         confirm_location_label.visible = true;
         confirm_location.visible = true;
@@ -578,3 +578,4 @@ public class AssistantRestore : AssistantOperation
                        _("Restore in progress"));
   }
 }
+

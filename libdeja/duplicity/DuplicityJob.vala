@@ -790,7 +790,7 @@ internal class DuplicityJob : DejaDup.ToolJob
     var keyword = control_line[0];
     switch (keyword) {
     case "ERROR":
-      process_error(control_line, data_lines, user_text);
+      process_error.begin(control_line, data_lines, user_text);
       break;
     case "INFO":
       process_info(control_line, data_lines, user_text);
@@ -851,8 +851,8 @@ internal class DuplicityJob : DejaDup.ToolJob
     return false;
   }
 
-  protected virtual void process_error(string[] firstline, List<string>? data,
-                                       string text_in)
+  protected virtual async void process_error(string[] firstline, List<string>? data,
+                                             string text_in)
   {
     string text = text_in;
 
@@ -868,7 +868,7 @@ internal class DuplicityJob : DejaDup.ToolJob
         break;
 
       case ERROR_EXCEPTION: // exception
-        process_exception(firstline.length > 2 ? firstline[2] : "", text);
+        yield process_exception(firstline.length > 2 ? firstline[2] : "", text);
         return;
 
       case ERROR_RESTORE_DIR_NOT_FOUND:
@@ -959,7 +959,7 @@ internal class DuplicityJob : DejaDup.ToolJob
     show_error(text);
   }
 
-  void process_exception(string exception, string text)
+  async void process_exception(string exception, string text)
   {
     switch (exception) {
     case "EOFError":
@@ -979,7 +979,7 @@ internal class DuplicityJob : DejaDup.ToolJob
       else if (text.contains("[Errno 28]")) { // No space left on device
         string where = null;
         if (mode == DejaDup.ToolJob.Mode.BACKUP)
-          where = backend.get_location_pretty();
+          where = yield backend.get_location_pretty();
         else
           where = local.get_path();
         if (where == null)
@@ -1395,3 +1395,4 @@ internal class DuplicityJob : DejaDup.ToolJob
     inst.start.begin(argv, envp);
   }
 }
+

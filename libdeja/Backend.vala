@@ -34,7 +34,7 @@ public abstract class DejaDup.Backend : Object
     return icon == null ? new ThemedIcon("folder") : icon;
   }
 
-  public abstract string get_location_pretty(); // short description for user
+  public abstract async string get_location_pretty(); // short description for user
 
   // list of what-provides hints
   public virtual string[] get_dependencies() {return {};}

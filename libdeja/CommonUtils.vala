@@ -463,16 +463,16 @@ public void i18n_setup()
   Intl.bind_textdomain_codeset(Config.GETTEXT_PACKAGE, "UTF-8");
 }
 
-public string get_file_desc(File file)
+public async string get_file_desc(File file)
 {
   if (file.is_native())
     return get_display_name(file);
 
   // First try to get the DESCRIPTION.  Else get the DISPLAY_NAME
   try {
-    var info = file.query_info(FileAttribute.STANDARD_DISPLAY_NAME + "," +
-                               FileAttribute.STANDARD_DESCRIPTION,
-                               FileQueryInfoFlags.NONE, null);
+    var info = yield file.query_info_async(FileAttribute.STANDARD_DISPLAY_NAME + "," +
+                                           FileAttribute.STANDARD_DESCRIPTION,
+                                           FileQueryInfoFlags.NONE);
     if (info.has_attribute(FileAttribute.STANDARD_DESCRIPTION))
       return info.get_attribute_string(FileAttribute.STANDARD_DESCRIPTION);
     else if (info.has_attribute(FileAttribute.STANDARD_DISPLAY_NAME))
