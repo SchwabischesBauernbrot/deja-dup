@@ -578,4 +578,3 @@ public class AssistantRestore : AssistantOperation
                        _("Restore in progress"));
   }
 }
-

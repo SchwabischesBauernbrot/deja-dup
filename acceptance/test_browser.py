@@ -102,7 +102,8 @@ class BrowserTest(BaseTest):
 
         search_entry = self.app.findChild(
             GenericPredicate(roleName="entry", name="Search"),
-            retry=False, requireResult=False,
+            retry=False,
+            requireResult=False,
         )
         if searching:
             assert search_entry and search_entry.focused
@@ -146,9 +147,9 @@ class BrowserTest(BaseTest):
         self.window.button("_Restore").click()  # to where
 
         if self.password:
-            self.window.child(
-                roleName="text", label="E_ncryption password"
-            ).text = self.password
+            self.window.child(roleName="text", label="E_ncryption password").text = (
+                self.password
+            )
             self.window.button("_Forward").click()
 
         title = "Restore Failed" if error else "Restore Finished"

@@ -25,4 +25,3 @@ public class OverviewPage : Adw.Bin
     storage_row.subtitle = yield backend.get_location_pretty();
   }
 }
-

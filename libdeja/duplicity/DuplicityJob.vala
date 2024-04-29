@@ -1395,4 +1395,3 @@ internal class DuplicityJob : DejaDup.ToolJob
     inst.start.begin(argv, envp);
   }
 }
-
