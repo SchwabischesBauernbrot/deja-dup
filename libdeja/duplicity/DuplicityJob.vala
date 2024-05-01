@@ -1336,6 +1336,11 @@ internal class DuplicityJob : DejaDup.ToolJob
       case DejaDup.ToolJob.Mode.BACKUP:
         argv.prepend(is_full_backup ? "full" : "backup");
         foreach (string s in includes_argv) argv.append(s);
+        // Disable the Filelist manifest feature, which is only used to support
+        // collection-status [--file-changed X] [--show-changes-in-set Y]
+        // but at the cost of much greater memory use with many small files.
+        // See https://gitlab.com/duplicity/duplicity/-/issues/110
+        argv.append("--no-files-changed");
         argv.append("--volsize=%d".printf(get_volsize()));
         argv.append(local_arg.get_path());
         argv.append(get_remote());

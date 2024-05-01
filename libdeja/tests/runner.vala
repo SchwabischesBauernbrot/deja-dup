@@ -153,7 +153,7 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
 
   string source_str = "";
   if (mode == Mode.DRY || mode == Mode.BACKUP)
-    source_str = "--volsize=1 / ";
+    source_str = "--no-files-changed --volsize=1 / ";
 
   string dry_str = "";
   if (mode == Mode.DRY)
