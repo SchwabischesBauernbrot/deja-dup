@@ -288,6 +288,127 @@ SPDX-FileCopyrightText: Michael Terry
         <p>Fixes 2038 date problems by using 64-bit dates internally.</p>
       </description>
     </release>
+    <release version="40.1" date="2019-04-15"/>
+    <release version="40.0" date="2019-04-15"/>
+    <release version="39.1" date="2019-04-05" type="development"/>
+    <release version="39.0" date="2019-03-28" type="development"/>
+    <release version="38.4" date="2019-02-22"/>
+    <release version="38.3" date="2019-01-16"/>
+    <release version="38.2" date="2019-01-05"/>
+    <release version="38.1" date="2018-12-07"/>
+    <release version="38.0" date="2018-04-09"/>
+    <release version="37.1" date="2018-01-02" type="development"/>
+    <release version="37.0" date="2017-11-18" type="development"/>
+    <release version="36.3" date="2017-10-20"/>
+    <release version="36.2" date="2017-10-02"/>
+    <release version="36.1" date="2017-09-14"/>
+    <release version="36.0" date="2017-09-11"/>
+    <release version="35.6" date="2017-08-31" type="development"/>
+    <release version="35.5" date="2017-08-22" type="development"/>
+    <release version="35.4" date="2017-08-17" type="development"/>
+    <release version="35.3" date="2017-08-04" type="development"/>
+    <release version="35.2" date="2017-07-30" type="development"/>
+    <release version="35.1" date="2017-07-28" type="development"/>
+    <release version="35.0" date="2017-07-28" type="development"/>
+    <release version="34.3" date="2016-11-27"/>
+    <release version="34.2" date="2016-04-07"/>
+    <release version="34.1" date="2015-11-29"/>
+    <release version="34.0" date="2015-04-10"/>
+    <release version="32.0" date="2014-09-20"/>
+    <release version="30.0" date="2014-03-28"/>
+    <release version="29.5" date="2014-01-30" type="development"/>
+    <release version="29.4" date="2014-01-10" type="development"/>
+    <release version="29.1" date="2013-11-07" type="development"/>
+    <release version="28.0" date="2013-09-23"/>
+    <release version="27.3.1" date="2013-06-17" type="development"/>
+    <release version="27.3" date="2013-06-17" type="development"/>
+    <release version="26.0" date="2013-06-12"/>
+    <release version="25.5" date="2013-02-04" type="development"/>
+    <release version="25.3" date="2012-12-18" type="development"/>
+    <release version="25.1.1" date="2012-11-05" type="development"/>
+    <release version="25.1" date="2012-10-25" type="development"/>
+    <release version="24.0" date="2012-09-24"/>
+    <release version="23.90" date="2012-08-21" type="development"/>
+    <release version="23.4" date="2012-07-27" type="development"/>
+    <release version="23.2" date="2012-06-05" type="development"/>
+    <release version="22.1" date="2012-04-16"/>
+    <release version="22.0" date="2012-03-22"/>
+    <release version="21.90" date="2012-02-23" type="development"/>
+    <release version="21.4" date="2012-01-15" type="development"/>
+    <release version="21.2" date="2011-11-21" type="development"/>
+    <release version="21.1" date="2011-10-23" type="development"/>
+    <release version="20.2" date="2011-11-16"/>
+    <release version="20.1" date="2011-10-17"/>
+    <release version="20.0" date="2011-09-26"/>
+    <release version="19.92" date="2011-09-15" type="development"/>
+    <release version="19.91" date="2011-08-31" type="development"/>
+    <release version="19.90" date="2011-08-22" type="development"/>
+    <release version="19.5" date="2011-08-15" type="development"/>
+    <release version="19.4" date="2011-07-26" type="development"/>
+    <release version="19.3" date="2011-06-24" type="development"/>
+    <release version="19.2.2" date="2011-06-14" type="development"/>
+    <release version="19.2.1" date="2011-06-13" type="development"/>
+    <release version="19.2" date="2011-06-13" type="development"/>
+    <release version="19.1" date="2011-05-07" type="development"/>
+    <release version="18.2.1" date="2011-06-10"/>
+    <release version="18.2" date="2011-06-09"/>
+    <release version="18.1.1" date="2011-04-15"/>
+    <release version="18.1" date="2011-04-12"/>
+    <release version="18.0" date="2011-04-05"/>
+    <release version="17.92" date="2011-03-24" type="development"/>
+    <release version="17.91" date="2011-03-15" type="development"/>
+    <release version="17.90" date="2011-02-22" type="development"/>
+    <release version="17.6" date="2011-02-04" type="development"/>
+    <release version="17.5" date="2011-01-11" type="development"/>
+    <release version="17.4" date="2010-12-23" type="development"/>
+    <release version="17.3" date="2010-12-04" type="development"/>
+    <release version="17.2" date="2010-11-17" type="development"/>
+    <release version="17.1" date="2010-10-20" type="development"/>
+    <release version="17.0" date="2010-10-03" type="development"/>
+    <release version="16.1.1" date="2010-11-17"/>
+    <release version="16.1" date="2010-11-17"/>
+    <release version="16.0" date="2010-09-27"/>
+    <release version="15.92" date="2010-09-11" type="development"/>
+    <release version="15.5" date="2010-07-12" type="development"/>
+    <release version="15.3" date="2010-06-05" type="development"/>
+    <release version="15.1" date="2010-05-03" type="development"/>
+    <release version="14.2" date="2010-06-05"/>
+    <release version="14.1" date="2010-05-01"/>
+    <release version="14.0.3" date="2010-04-18"/>
+    <release version="14.0.2" date="2010-04-06"/>
+    <release version="14.0.1" date="2010-04-03"/>
+    <release version="14.0" date="2010-03-28"/>
+    <release version="13.92" date="2010-03-08" type="development"/>
+    <release version="13.91" date="2010-02-22" type="development"/>
+    <release version="13.6" date="2010-01-24" type="development"/>
+    <release version="13.5" date="2010-01-09" type="development"/>
+    <release version="13.4" date="2009-12-19" type="development"/>
+    <release version="13.3" date="2009-11-29" type="development"/>
+    <release version="11.1" date="2009-11-16"/>
+    <release version="11.0" date="2009-10-29"/>
+    <release version="10.3" date="2009-11-16"/>
+    <release version="10.2" date="2009-10-09"/>
+    <release version="10.1" date="2009-06-13"/>
+    <release version="10.0" date="2009-06-05"/>
+    <release version="9.3" date="2009-05-30"/>
+    <release version="9.2" date="2009-05-10"/>
+    <release version="9.1" date="2009-04-27"/>
+    <release version="9.0" date="2009-04-26"/>
+    <release version="8.1" date="2009-04-03"/>
+    <release version="8.0" date="2009-03-29"/>
+    <release version="7.4" date="2009-02-11"/>
+    <release version="7.3" date="2009-02-03"/>
+    <release version="7.2" date="2009-02-02"/>
+    <release version="7.1" date="2009-01-29"/>
+    <release version="7.0" date="2009-01-29"/>
+    <release version="6.0" date="2009-01-19"/>
+    <release version="5.2" date="2009-01-07"/>
+    <release version="5.1" date="2009-01-07"/>
+    <release version="5.0" date="2009-01-06"/>
+    <release version="4.0" date="2008-12-30"/>
+    <release version="3.0" date="2008-12-04"/>
+    <release version="2.0" date="2008-11-22"/>
+    <release version="1.0" date="2008-10-16"/>
   </releases>
 
 </component>
