@@ -28,6 +28,8 @@ WORKINGDIR=$2
 TARGETFILE=$3
 shift 3
 
+mkdir -p "$WORKINGDIR"
+
 if [ "$KIND" = "dir" ]; then
   # The ${VAR#/} syntax strips the leading slash
   SLASHES=$(echo "${TARGETFILE#/}" | tr -cd /)

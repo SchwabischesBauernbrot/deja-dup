@@ -623,13 +623,14 @@ internal class ResticRestoreJoblet : ResticJoblet
     return Path.build_filename(Config.PKG_LIBEXEC_DIR, "restic-dump-to");
   }
 
-  void prepare_args_to_dir(ref List<string> argv, ref List<string> envp) throws Error
+  protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
   {
     // We use a wrapper script to handle the details of "restic dump" sometimes
     // giving back a tar file and sometimes a direct file to stdout. Easier to
     // handle that sort of piping in a shell script. This script wants a few
     // arguments, including the file type, which we'll look up from the file tree.
-    var include_path = restore_file == null ? "/" : restore_file.get_path();
+    var local_target = restore_file == null ? "/" : restore_file.get_path();
+    var remote_target = tree.original_path(local_target);
     var nodekind = FileType.DIRECTORY;
     if (restore_file != null) {
       var node = tree.file_to_node(restore_file);
@@ -639,33 +640,18 @@ internal class ResticRestoreJoblet : ResticJoblet
 
     argv.append(dump_to_command());
     argv.append(nodekind == FileType.DIRECTORY ? "dir" : "reg");
-    argv.append(local.get_path());
-    argv.append(include_path);
+    // Dir to place file in
+    if (local.get_parent() == null) // original location
+      argv.append(Path.get_dirname(local_target));
+    else
+      argv.append(local.get_path());
+    argv.append(remote_target);
 
     base.prepare_args(ref argv, ref envp);
 
     argv.append("dump");
     argv.append(tag);
-    argv.append(include_path);
-  }
-
-  void prepare_args_to_original(ref List<string> argv, ref List<string> envp) throws Error
-  {
-    base.prepare_args(ref argv, ref envp);
-
-    argv.append("restore");
-    argv.append("--target=/");
-    if (restore_file != null)
-      argv.append("--include=" + escape_path(restore_file.get_path()));
-    argv.append(tag);
-  }
-
-  protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
-  {
-    if (local.get_parent() == null)
-      prepare_args_to_original(ref argv, ref envp);
-    else
-      prepare_args_to_dir(ref argv, ref envp);
+    argv.append(remote_target);
   }
 }
 

@@ -7,6 +7,7 @@
 import os
 import shutil
 import stat
+from unittest import mock
 
 from dogtail.predicate import GenericPredicate
 from dogtail.rawinput import holdKey, keyCombo, pressKey, releaseKey, typeText
@@ -95,6 +96,25 @@ class BrowserTest(BaseTest):
         self.use_backup_dir("duplicity2")
         self.scan()
         self.snapshots = ["06/07/20 09:33:07", "06/07/20 09:29:40", "06/04/20"]
+
+    def scan_dir3(self):
+        """
+        Set up third backup directory.
+
+        This one emulates switching home dirs.
+
+        The most recent snapshot should contain:
+          /home/_not-a-user_/.deja-dup-test/src/docs/1.txt ("1")
+          /home/_not-a-user_/.deja-dup-test/src/docs/subdir/2.txt ("2")
+
+        We use so many subdirs so that we can safely restore to the original
+        location while also swapping out the 'src' dir with a symlink that
+        points to a different dir (to simulate Fedora Silverblue symlinked
+        home dirs)
+        """
+        self.password = "t"
+        self.use_backup_dir("duplicity3")
+        self.scan()
 
     def assert_search_mode(self, searching=True):
         search = self.app.child(roleName="toggle button", name="Search")
@@ -314,6 +334,17 @@ class BrowserTest(BaseTest):
 
         self.window.button("_Cancel").click()
 
+    def test_moved_home(self):
+        # Set up a symlink path (to simulate Fedora Silverblue symlinked home)
+        self.srcdir = self.rootdir + "/src/docs"
+        os.makedirs(self.rootdir + "/deeper/src", exist_ok=True)
+        os.symlink("deeper/src", self.rootdir + "/src", target_is_directory=True)
+
+        self.scan_dir3()
+        self.select("1.txt", "subdir")
+        self.walk_restore()
+        self.check_files(("1.txt", "1"), ("subdir/2.txt", "2"))
+
 
 class ResticBrowserTest(ResticMixin, BrowserTest):
     def scan_dir1(self):
@@ -326,3 +357,8 @@ class ResticBrowserTest(ResticMixin, BrowserTest):
         self.use_backup_dir("restic2")
         self.scan()
         self.snapshots = ["08/02/21 15:34:06", "08/02/21 15:33:43", "07/28/21"]
+
+    def scan_dir3(self):
+        self.password = "t"
+        self.use_backup_dir("restic3")
+        self.scan()
