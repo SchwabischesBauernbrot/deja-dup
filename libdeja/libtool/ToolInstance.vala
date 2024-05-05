@@ -158,7 +158,10 @@ internal abstract class ToolInstance : Object
                                    },
                                    out child_pid, null, out stdout, out stderr);
 
-    debug("Running the following tool (%i) command: %s\n", (int)child_pid, user_cmd);
+    if (verbose)
+      print("Running the following tool (%i) command: %s\n", (int)child_pid, user_cmd);
+    else
+      debug("Running the following tool (%i) command: %s\n", (int)child_pid, user_cmd);
 
     watch_id = ChildWatch.add(child_pid, spawn_finished);
 
