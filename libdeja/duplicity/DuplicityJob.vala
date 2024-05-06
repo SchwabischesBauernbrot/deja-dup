@@ -31,6 +31,7 @@ internal class DuplicityJob : DejaDup.ToolJob
   bool cleaned_up_once = false;
   bool detected_encryption = false;
   bool existing_encrypted = false;
+  string location_pretty = "";
 
   string last_bad_volume;
   uint bad_volume_count;
@@ -109,6 +110,10 @@ internal class DuplicityJob : DejaDup.ToolJob
       done(false, false);
       return;
     }
+
+    // Cache this while we are in an async function, so we can use it
+    // later in sync functions.
+    location_pretty = yield backend.get_location_pretty();
 
     if (mode == DejaDup.ToolJob.Mode.INVALID) // already stopped
       return;
@@ -288,6 +293,7 @@ internal class DuplicityJob : DejaDup.ToolJob
 
   bool restart()
   {
+    disconnect_inst();
     state = State.NORMAL;
 
     if (mode == DejaDup.ToolJob.Mode.INVALID)
@@ -778,6 +784,9 @@ internal class DuplicityJob : DejaDup.ToolJob
     }
   }
 
+  // Note that this method and similar process_* methods down the chain
+  // should ideally not be async - otherwise there's some racing between
+  // processing a message and getting an error from the instance exiting.
   void handle_message(DuplicityInstance inst, string[] control_line,
                       List<string>? data_lines, string user_text)
   {
@@ -790,7 +799,7 @@ internal class DuplicityJob : DejaDup.ToolJob
     var keyword = control_line[0];
     switch (keyword) {
     case "ERROR":
-      process_error.begin(control_line, data_lines, user_text);
+      process_error(control_line, data_lines, user_text);
       break;
     case "INFO":
       process_info(control_line, data_lines, user_text);
@@ -851,8 +860,8 @@ internal class DuplicityJob : DejaDup.ToolJob
     return false;
   }
 
-  protected virtual async void process_error(string[] firstline, List<string>? data,
-                                             string text_in)
+  protected virtual void process_error(string[] firstline, List<string>? data,
+                                       string text_in)
   {
     string text = text_in;
 
@@ -868,7 +877,7 @@ internal class DuplicityJob : DejaDup.ToolJob
         break;
 
       case ERROR_EXCEPTION: // exception
-        yield process_exception(firstline.length > 2 ? firstline[2] : "", text);
+        process_exception(firstline.length > 2 ? firstline[2] : "", text);
         return;
 
       case ERROR_RESTORE_DIR_NOT_FOUND:
@@ -959,7 +968,7 @@ internal class DuplicityJob : DejaDup.ToolJob
     show_error(text);
   }
 
-  async void process_exception(string exception, string text)
+  void process_exception(string exception, string text)
   {
     switch (exception) {
     case "EOFError":
@@ -979,7 +988,7 @@ internal class DuplicityJob : DejaDup.ToolJob
       else if (text.contains("[Errno 28]")) { // No space left on device
         string where = null;
         if (mode == DejaDup.ToolJob.Mode.BACKUP)
-          where = yield backend.get_location_pretty();
+          where = this.location_pretty;
         else
           where = local.get_path();
         if (where == null)
