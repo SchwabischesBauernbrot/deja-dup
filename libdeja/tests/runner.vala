@@ -127,29 +127,29 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
   var tempdir = Path.build_filename(test_home, "tmp");
   var archive = tmp_archive ? "%s/duplicity-?".printf(tempdir) : "%s/deja-dup".printf(cachedir);
 
-  var end_str = "%s'--verbosity=9' '--timeout=120' '--archive-dir=%s' '--tempdir=%s'"
-    .printf(enc_str, archive, tempdir);
+  var end_str = "%s'--verbosity=9' '--timeout=120' '--archive-dir=%s' '--tempdir=%s' %s"
+    .printf(enc_str, archive, tempdir, logfd);
 
   if (mode == Mode.CLEANUP)
-    return "%s cleanup '--force' 'gio+file://%s' %s".printf(logfd, backupdir, end_str);
+    return "cleanup '--force' 'gio+file://%s' %s".printf(backupdir, end_str);
   else if (mode == Mode.RESTORE) {
     string file_arg = "", dest_arg = "";
     if (file_to_restore != null) {
       file_arg = "'--path-to-restore=%s' ".printf(file_to_restore.substring(1)); // skip root /
       dest_arg = "/" + File.new_for_path(file_to_restore).get_basename();
     }
-    return "%s 'restore' %s%s'--no-restore-ownership' '--force' 'gio+file://%s' '%s%s' %s"
-      .printf(logfd, file_arg, extra, backupdir, restoredir, dest_arg, end_str);
+    return "'restore' %s%s'--no-restore-ownership' '--force' 'gio+file://%s' '%s%s' %s"
+      .printf(file_arg, extra, backupdir, restoredir, dest_arg, end_str);
   }
   else if (mode == Mode.VERIFY) {
     var constant_args = "'--no-restore-ownership' '--force'";
-    return "%s 'restore' '--path-to-restore=%s/deja-dup/metadata' %s 'gio+file://%s' '%s/deja-dup/metadata' %s"
-      .printf(logfd, datadir.substring(1), constant_args, backupdir, datadir, end_str);
+    return "'restore' '--path-to-restore=%s/deja-dup/metadata' %s 'gio+file://%s' '%s/deja-dup/metadata' %s"
+      .printf(datadir.substring(1), constant_args, backupdir, datadir, end_str);
   }
   else if (mode == Mode.LIST)
-    return "%s 'list-current-files' %s'gio+file://%s' %s".printf(logfd, extra, backupdir, end_str);
+    return "'list-current-files' %s'gio+file://%s' %s".printf(extra, backupdir, end_str);
   else if (mode == Mode.REMOVE)
-    return "%s 'remove-all-but-n-full' '%d' '--force' 'gio+file://%s' %s".printf(logfd, remove_n, backupdir, end_str);
+    return "'remove-all-but-n-full' '%d' '--force' 'gio+file://%s' %s".printf(remove_n, backupdir, end_str);
 
   string source_str = "";
   if (mode == Mode.DRY || mode == Mode.BACKUP)
@@ -159,7 +159,7 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
   if (mode == Mode.DRY)
     dry_str = "--dry-run ";
 
-  string args = logfd + " ";
+  string args = "";
 
   if (mode == Mode.BACKUP || mode == Mode.DRY)
     args += br.is_full ? "full " : "backup ";
