@@ -17,7 +17,7 @@ If you encounter a problems or just want to run an idea by us first before spend
 
 This is recommended if you are a downstream packager of stable releases.
 Though if you *are* a downstream packager, please read
-[`PACKAGING.md`](PACKAGING.md) instead, as it has more relevant tips.
+[PACKAGING.md](PACKAGING.md) instead, as it has more relevant tips.
 
 If you have downloaded this source from a tarball release (that is, a file like `.tar.bz2` or `.zip`),
 you can use standard meson commands like:
@@ -25,12 +25,12 @@ you can use standard meson commands like:
  * `meson compile -C my-build-directory`
 
 See the [meson documentation](https://mesonbuild.com/) for more guidance.
-And look at [`meson_options.txt`](meson_options.txt) for all the extra build options you can set.
+And look at [meson_options.txt](meson_options.txt) for all the extra build options you can set.
 
 # Building from a Git Clone
 
 This is recommended if you intend to contribute back a patch.
-Git checkouts include a [`Makefile`](Makefile) that make setting up a sandboxed development environment easier.
+Git checkouts include a [Makefile](Makefile) that make setting up a sandboxed development environment easier.
 
 ## Set Up the GNOME SDK
 

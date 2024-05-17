@@ -12,7 +12,7 @@ This guide is designed to answer your most pressing concerns.
 But if you have any further questions, ask away in our [chat room][chat].
 
 If you are merely building Déjà Dup for yourself or hacking on it to make a
-patch, try reading [`CONTRIBUTING.md`](CONTRIBUTING.md) instead.
+patch, try reading [CONTRIBUTING.md](CONTRIBUTING.md) instead.
 
 [chat]: https://matrix.to/#/#deja-dup:gnome.org
 
@@ -20,7 +20,7 @@ patch, try reading [`CONTRIBUTING.md`](CONTRIBUTING.md) instead.
 
 ### Build-time Libraries
 
-You can also see these listed in [`meson.build`](meson.build), but for your
+You can also see these listed in [meson.build](meson.build), but for your
 convenience:
 
 - Adwaita 1.5
@@ -133,7 +133,7 @@ All releases and tarballs can be found as [tags][tags] on our source repository
 in GitLab.
 
 If any packaging changes happen, they will always be mentioned in the release
-notes (on the GitLab tag and in [`NEWS.md`](NEWS.md)).
+notes (on the GitLab tag and in [NEWS.md](NEWS.md)).
 
 Version numbers follow [GNOME style][versions] (but not their release schedule).
 So a notable new release (like a redesigned UI or new dependencies) will get a
