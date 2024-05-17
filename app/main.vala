@@ -362,14 +362,26 @@ public class DejaDupApp : Adw.Application
     dialog.issue_url = "https://gitlab.gnome.org/World/deja-dup/-/issues/new";
     dialog.license_type = Gtk.License.GPL_3_0;
     dialog.release_notes = """
-      <p>46.beta</p>
+      <p>46.0</p>
       <ul>
         <li>Use modern Adwaita dialogs</li>
+        <li>Show storage location on the main overview page</li>
         <li>Show a nice warning if we can't connect to a secrets service or gvfs</li>
         <li>Stop showing an error when your cache dir has a CACHEDIR.TAG file</li>
         <li>Handle a wider variety of odd gvfs mount options during backups</li>
         <li>Rename "Resume Later" to "Pause" during backups to reduce confusion</li>
-        <li>Use rclone to connect to Microsoft OneDrive and Google Drive, for better reliability</li>
+        <li>Fix rare crash if an unknown gsetting value is encountered.</li>
+        <li>Fix OAuth token parsing on some newer versions of libsoup/glib.</li>
+        <li>Duplicity: Use rclone to connect to Microsoft OneDrive and Google Drive and
+            FUSE to connect to remote locations, for better reliability</li>
+        <li>Duplicity: Fix an error about "old signatures and incremental specified".</li>
+        <li>Duplicity: Save memory by not keeping a record of every file changed.</li>
+        <li>Duplicity: Work around a bug in 2.2.0+ that sometimes chops off a command
+            line argument when resuming a backup.</li>
+        <li>Restic: Fix OAuth token refreshing.</li>
+        <li>Restic: Delete old snapshots as needed, to make space.</li>
+        <li>Restic: Ignore restic environment variables we didn't set.</li>
+        <li>Restic: Handle a changed HOME dir during restores.</li>
       </ul>
     """;
     dialog.translator_credits = _("translator-credits");

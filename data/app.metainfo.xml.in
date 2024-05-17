@@ -110,7 +110,13 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
-    <release version="46~beta" date="2024-03-24">
+    <release version="46.0" date="2050-01-01">
+      <description>
+        <p>Use modern Adwaita dialogs and fix lots of bugs</p>
+      </description>
+      <url>https://gitlab.gnome.org/World/deja-dup/-/releases/46.0</url>
+    </release>
+    <release version="46~beta" date="2024-03-24" type="development">
       <description>
         <p>Use modern Adwaita dialogs and various small UI improvements</p>
       </description>

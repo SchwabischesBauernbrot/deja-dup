@@ -4,11 +4,58 @@ SPDX-FileCopyrightText: Michael Terry
 -->
 
 # 46.0
-- When restic is being used, we now delete old snapshots as needed, to make
-  space.
+This is a stable release, following 46.beta.
+
+##### Changes Since 45.x
+- Use modern Adwaita dialogs
+- Show storage location on the main overview page
+- Show a nice warning if we can't connect to a secrets service or gvfs
+- Stop showing an error when your cache dir has a CACHEDIR.TAG file
+- Handle a wider variety of odd gvfs mount options during backups
+- Rename "Resume Later" to "Pause" during backups to reduce confusion
+- Fix rare crash if an unknown gsetting value is encountered.
+- Fix OAuth token parsing on some newer versions of libsoup/glib.
+- Duplicity: Use rclone to connect to Microsoft OneDrive and Google Drive and
+  FUSE to connect to remote locations, for better reliability
+- Duplicity: Fix an error about "old signatures and incremental specified".
+- Duplicity: Save memory by not keeping a record of every file changed.
+- Duplicity: Work around a bug in 2.2.0+ that sometimes chops off a command
+  line argument when resuming a backup.
+- Restic: Fix OAuth token refreshing.
+- Restic: Delete old snapshots as needed, to make space.
+- Restic: Ignore restic environment variables we didn't set.
+- Restic: Handle a changed HOME dir during restores.
 - Updated translations
 
+##### Packaging Changes Since 45.x
+- Require libadwaita 1.5+
+- Require duplicity 2.1.0+
+- Duplicity cloud/remote support now matches the approach we use for Restic.
+  - Meson options `pydrive_pkgs` and `requests_oauthlib_pkgs` are both
+    deprecated and ignored
+  - You can remove any runtime dependencies on the pydrive, oauthlib, and
+    gobject-introspection python modules
+  - You should add a runtime dependency on `rclone` and `gvfs-fuse`
+
+##### Changes Since 46.beta
+- Simplify the main overview page and show storage location details there.
+- Fix rare crash if an unknown gsetting value is encountered.
+- Fix OAuth token parsing on some newer versions of libsoup/glib.
+- Duplicity: Fix an error about "old signatures and incremental specified".
+- Duplicity: Save memory by not keeping a record of every file changed.
+- Duplicity: Work around a bug in 2.2.0+ that sometimes chops off a command
+  line argument when resuming a backup.
+- Duplicity: Use the GVFS FUSE layer instead of the Duplicity gio backend,
+  to reduce complexity and avoid an extra Python dependency.
+- Restic: Fix OAuth token refreshing.
+- Restic: Delete old snapshots as needed, to make space.
+- Restic: Ignore restic environment variables we didn't set.
+- Restic: Handle a changed HOME dir during restores.
+- Updated translations.
+
 # 46.beta
+This is a beta release for an upcoming 46.0 release.
+
 - Use modern Adwaita dialogs
 - Show a nice warning if we can't connect to a secrets service or gvfs
 - Stop showing an error when your cache dir has a CACHEDIR.TAG file
