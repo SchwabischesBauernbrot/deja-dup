@@ -17,15 +17,15 @@ X-GNOME-SingleWindow=true
 
 Type=Application
 
-# keep in sync with metainfo file
-Categories=Utility;Archiving;GNOME;GTK;X-GNOME-Utilities;
+# The MetaInfo file reads them from desktop file
+Categories=Utility;Archiving;X-GNOME-Utilities;
 
 # Used for oauth flows (server redirects to this custom scheme and we catch it)
 MimeType=x-scheme-handler/@scheme_google@;x-scheme-handler/@scheme_microsoft@;
 
-# Translators: Add whatever keywords you want in your language, separated by semicolons
 # These keywords are used when searching for applications in dashes, etc.
-Keywords=déjà;deja;dup;
+# Keep the English keywords and add your own keywords in your language, separated by semicolons.
+Keywords=déjà;deja;dup;archive;archiving;backup;backups;back up;
 
 X-GNOME-UsesNotifications=true
 X-Purism-FormFactor=Workstation;Mobile;
