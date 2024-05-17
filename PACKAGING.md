@@ -40,10 +40,8 @@ its many supported backends, but we only use and require a few of them.
 You'll want to depend on the following runtime dependencies for your distro:
 
 - Duplicity itself
-- GVFS and its backends (it'd be nice to ensure the `afp`, `dav`, `ftp`, `nfs`,
-  `sftp`, and `smb` backends at least are installed)
-- The Python module `gi` along with the typelibs for `Gio` and `GLib`
-  (all of which are usually provided by the `pygobject` project)
+- GVFS, its FUSE layer, and its backends (it'd be nice to ensure the `afp`,
+  `dav`, `ftp`, `nfs`, `sftp`, and `smb` backends at least are installed)
 - Rclone
 
 ## Optional Dependencies
@@ -93,8 +91,7 @@ But if you need this, it's easy to enable:
 - Set any or all of the following option flags. If you need multiple packages
   for a single option, separate their names with commas.
     - `duplicity_pkgs`: defaults to `duplicity`
-    - `gvfs_pkgs`: specify packages for GVFS as well as the `gi` Python module,
-      **no default**
+    - `gvfs_pkgs`: specify packages for GVFS **(no default)**
     - `rclone_pkgs`: defaults to `rclone`
     - `restic_pkgs`: defaults to `restic`
 
@@ -102,7 +99,7 @@ An example for a Debian-style distro:
 
 ```
 -Dpackagekit=enabled
--Dgvfs_pkgs=gvfs-backends,python3-gi
+-Dgvfs_pkgs=gvfs-backends,gvfs-fuse
 ```
 
 ## Dependencies Outside of PATH

@@ -160,8 +160,8 @@ internal class DuplicityJob : DejaDup.ToolJob
     var file_backend = backend as DejaDup.BackendFile;
     if (file_backend != null) {
       var file = file_backend.get_file_from_settings();
-      if (file != null) {
-        return "gio+" + file.get_uri();
+      if (file != null && file.get_path() != null) {
+        return "file://" + file.get_path();
       }
     }
 

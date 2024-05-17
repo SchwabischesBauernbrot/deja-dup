@@ -131,25 +131,25 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
     .printf(enc_str, archive, tempdir, logfd);
 
   if (mode == Mode.CLEANUP)
-    return "cleanup '--force' 'gio+file://%s' %s".printf(backupdir, end_str);
+    return "cleanup '--force' 'file://%s' %s".printf(backupdir, end_str);
   else if (mode == Mode.RESTORE) {
     string file_arg = "", dest_arg = "";
     if (file_to_restore != null) {
       file_arg = "'--path-to-restore=%s' ".printf(file_to_restore.substring(1)); // skip root /
       dest_arg = "/" + File.new_for_path(file_to_restore).get_basename();
     }
-    return "'restore' %s%s'--no-restore-ownership' '--force' 'gio+file://%s' '%s%s' %s"
+    return "'restore' %s%s'--no-restore-ownership' '--force' 'file://%s' '%s%s' %s"
       .printf(file_arg, extra, backupdir, restoredir, dest_arg, end_str);
   }
   else if (mode == Mode.VERIFY) {
     var constant_args = "'--no-restore-ownership' '--force'";
-    return "'restore' '--path-to-restore=%s/deja-dup/metadata' %s 'gio+file://%s' '%s/deja-dup/metadata' %s"
+    return "'restore' '--path-to-restore=%s/deja-dup/metadata' %s 'file://%s' '%s/deja-dup/metadata' %s"
       .printf(datadir.substring(1), constant_args, backupdir, datadir, end_str);
   }
   else if (mode == Mode.LIST)
-    return "'list-current-files' %s'gio+file://%s' %s".printf(extra, backupdir, end_str);
+    return "'list-current-files' %s'file://%s' %s".printf(extra, backupdir, end_str);
   else if (mode == Mode.REMOVE)
-    return "'remove-all-but-n-full' '%d' '--force' 'gio+file://%s' %s".printf(remove_n, backupdir, end_str);
+    return "'remove-all-but-n-full' '%d' '--force' 'file://%s' %s".printf(remove_n, backupdir, end_str);
 
   string source_str = "";
   if (mode == Mode.DRY || mode == Mode.BACKUP)
@@ -229,7 +229,7 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
     includes += "'--exclude-if-present=.deja-dup-ignore' ";
   }
 
-  args += "%s %s%s%s'gio+file://%s' %s".printf(extra, dry_str, includes, source_str, backupdir, end_str);
+  args += "%s %s%s%s'file://%s' %s".printf(extra, dry_str, includes, source_str, backupdir, end_str);
 
   return args;
 }
