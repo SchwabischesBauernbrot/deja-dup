@@ -55,6 +55,10 @@ class PreferencesTest(BaseTest):
         self.wait_for(lambda: self.refresh(periodic).checked)
         self.wait_for(lambda: self.refresh(periodic_main).checked)
 
+        # Scroll to bottom
+        scrollbar = prefs.child(roleName="scroll bar")
+        scrollbar.node.value = 100
+
         # Period to settings
         period = prefs.child(roleName="combo box", name="Automatic Backup _Frequency")
         period.click()

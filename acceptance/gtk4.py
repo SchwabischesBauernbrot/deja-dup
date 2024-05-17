@@ -123,7 +123,7 @@ class Gtk4Node:
         self._ensure_coords()
         position = self._get_position()
         clickX = self.coords[0] + position[0] + self.node.size[0] / 2
-        clickY = self.coords[1] + position[1] + self.node.size[1] / 2
+        clickY = self.coords[1] + position[1] + self.node.size[1] / 2 + 5
 
         rawinput.click(clickX, clickY, button)
 
