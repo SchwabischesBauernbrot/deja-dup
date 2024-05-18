@@ -31,6 +31,9 @@ public class Notifications : Object
         body = _("But not all files were successfully backed up.");
         priority = NotificationPriority.NORMAL;
       }
+      else if (SnapBanner.should_warn()) {
+        body = _("This snap release is deprecated and might not receive updates.");
+      }
 
       send_status(title, body, priority);
     }

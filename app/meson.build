@@ -50,6 +50,7 @@ deja_dup = executable(
   'RestoreToolbarView.vala',
   'SavePasswordRow.vala',
   'ServerAddressHelp.vala',
+  'SnapBanner.vala',
   'SwitchRow.vala',
   'TimeCombo.vala',
   'TooltipBox.vala',

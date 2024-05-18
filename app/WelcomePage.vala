@@ -7,7 +7,7 @@
 using GLib;
 
 [GtkTemplate (ui = "/org/gnome/DejaDup/WelcomePage.ui")]
-public class WelcomePage : Adw.Bin
+public class WelcomePage : Gtk.Box
 {
   [GtkChild]
   unowned Adw.StatusPage status_page;

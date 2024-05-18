@@ -5,13 +5,17 @@ SPDX-FileCopyrightText: Michael Terry
 -->
 
 <interface>
-  <template class="WelcomePage" parent="AdwBin">
+  <template class="WelcomePage" parent="GtkBox">
+    <property name="orientation">vertical</property>
+    <child>
+      <object class="SnapBanner"/>
+    </child>
     <child>
       <object class="AdwStatusPage" id="status_page">
+        <property name="hexpand">true</property>
         <property name="icon-name">org.gnome.DejaDup</property>
         <property name="title" translatable="yes">Welcome to Backups</property>
-        <property name="hexpand">1</property>
-        <property name="vexpand">1</property>
+        <property name="vexpand">true</property>
         <style>
           <class name="icon-dropshadow"/>
         </style>

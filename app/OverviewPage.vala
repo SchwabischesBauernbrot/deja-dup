@@ -7,7 +7,7 @@
 using GLib;
 
 [GtkTemplate (ui = "/org/gnome/DejaDup/OverviewPage.ui")]
-public class OverviewPage : Adw.Bin
+public class OverviewPage : Gtk.Box
 {
   [GtkChild]
   unowned Adw.ActionRow storage_row;

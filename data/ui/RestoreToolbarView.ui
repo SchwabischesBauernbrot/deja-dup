@@ -26,7 +26,15 @@ SPDX-FileCopyrightText: Michael Terry
           </object>
         </child>
         <property name="content">
-          <object class="Browser" id="browser"/>
+          <object class="GtkBox">
+            <property name="orientation">vertical</property>
+            <child>
+              <object class="SnapBanner"/>
+            </child>
+            <child>
+              <object class="Browser" id="browser"/>
+            </child>
+         </object>
         </property>
         <child type="bottom">
           <object class="GtkActionBar">

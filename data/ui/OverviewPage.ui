@@ -5,9 +5,14 @@ SPDX-FileCopyrightText: Michael Terry
 -->
 
 <interface>
-  <template class="OverviewPage" parent="AdwBin">
+  <template class="OverviewPage" parent="GtkBox">
+    <property name="orientation">vertical</property>
+    <child>
+      <object class="SnapBanner"/>
+    </child>
     <child>
       <object class="GtkScrolledWindow">
+        <property name="vexpand">true</property>
         <child>
           <object class="AdwClamp">
             <property name="margin-bottom">24</property>

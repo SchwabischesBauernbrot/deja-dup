@@ -517,6 +517,7 @@ int main(string[] args)
   typeof(RestoreToolbarView).ensure();
   typeof(SavePasswordRow).ensure();
   typeof(ServerAddressHelp).ensure();
+  typeof(SnapBanner).ensure();
   typeof(TimeCombo).ensure();
   typeof(TimeCombo.Item).ensure();
   typeof(TooltipBox).ensure();

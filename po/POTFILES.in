@@ -38,6 +38,7 @@ app/RestoreHeaderBar.vala
 app/RestoreToolbarView.vala
 app/SavePasswordRow.vala
 app/ServerAddressHelp.vala
+app/SnapBanner.vala
 app/SwitchRow.vala
 app/TimeCombo.vala
 app/TooltipBox.vala
@@ -67,6 +68,7 @@ data/ui/PrimaryMenuButton.ui
 data/ui/RecentBackupRow.ui
 data/ui/RestoreToolbarView.ui
 data/ui/ServerAddressHelp.ui
+data/ui/SnapBanner.ui
 data/ui/SwitchRow.ui
 data/ui/TimeCombo.ui
 data/ui/WelcomePage.ui
