@@ -6,9 +6,6 @@
 
 using GLib;
 
-[CCode (cname = "g_unix_mount_points_get")]
-extern List<UnixMountPoint> mount_points_get(out uint64 time_read = null);
-
 namespace DejaDup {
 
 public const string LOCAL_ROOT = "Local";
@@ -62,7 +59,7 @@ public class BackendLocal : BackendFile
   string? get_mount_point()
   {
     var file = get_file_from_settings();
-    var points = mount_points_get();
+    var points = UnixMountPoint.@get();
     foreach (unowned UnixMountPoint point in points) {
       if (point.get_mount_path() != "/" &&
           file.has_prefix(File.new_for_path(point.get_mount_path())))
@@ -80,6 +77,12 @@ public class BackendLocal : BackendFile
     var mount_path = get_mount_point();
     if (mount_path == null)
       return false;
+
+    var unix_mount = new UnixMountEntry(mount_path);
+    if (unix_mount != null) {
+      // Already mounted - don't double-mount
+      return false;
+    }
 
     // Unfortunately, gio does not make this easy for us. It can totally handle
     // unix volumes internally (does it for partitions and the like). But I
