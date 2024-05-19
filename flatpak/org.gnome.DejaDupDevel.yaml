@@ -8,18 +8,25 @@ runtime: org.gnome.Platform
 sdk: org.gnome.Sdk
 command: deja-dup
 
+# https://docs.flatpak.org/en/latest/sandbox-permissions.html
 finish-args:
-  - --device=dri # gtk4 wants gl access
+  # Filesystem access
   - --filesystem=host
+  - --filesystem=~/.var/app/ # flatpak hides these even with 'host' above
+  # GTK
+  - --device=dri
+  - --socket=wayland
+  # GVfs
   - --filesystem=xdg-run/gvfs # for gvfsd-fuse paths
   - --filesystem=xdg-run/gvfsd # for gvfsd itself to work
-  - --filesystem=~/.var/app/ # flatpak hides these even with 'host' above
-  - --share=ipc
-  - --share=network
-  - --socket=fallback-x11
-  - --socket=wayland
   - --talk-name=org.gtk.MountOperationHandler # allows certain gvfs mount prompts on shell-side
   - --talk-name=org.gtk.vfs.*
+  # Network access
+  - --share=network
+  - --socket=ssh-auth
+  # X11
+  - --share=ipc
+  - --socket=fallback-x11
 
 modules:
   - name: librsync
