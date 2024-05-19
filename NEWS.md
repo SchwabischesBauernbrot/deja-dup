@@ -15,6 +15,7 @@ This is a stable release, following 46.beta.
 - Rename "Resume Later" to "Pause" during backups to reduce confusion
 - Fix rare crash if an unknown gsetting value is encountered.
 - Fix OAuth token parsing on some newer versions of libsoup/glib.
+- Stop double-mounting fstab entries
 - Duplicity: Use rclone to connect to Microsoft OneDrive and Google Drive and
   FUSE to connect to remote locations, for better reliability
 - Duplicity: Fix an error about "old signatures and incremental specified".
@@ -41,6 +42,7 @@ This is a stable release, following 46.beta.
 - Simplify the main overview page and show storage location details there.
 - Fix rare crash if an unknown gsetting value is encountered.
 - Fix OAuth token parsing on some newer versions of libsoup/glib.
+- Stop double-mounting fstab entries
 - Duplicity: Fix an error about "old signatures and incremental specified".
 - Duplicity: Save memory by not keeping a record of every file changed.
 - Duplicity: Work around a bug in 2.2.0+ that sometimes chops off a command

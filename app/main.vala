@@ -372,6 +372,7 @@ public class DejaDupApp : Adw.Application
         <li>Rename "Resume Later" to "Pause" during backups to reduce confusion</li>
         <li>Fix rare crash if an unknown gsetting value is encountered.</li>
         <li>Fix OAuth token parsing on some newer versions of libsoup/glib.</li>
+        <li>Stop double-mounting fstab entries</li>
         <li>Duplicity: Use rclone to connect to Microsoft OneDrive and Google Drive and
             FUSE to connect to remote locations, for better reliability</li>
         <li>Duplicity: Fix an error about "old signatures and incremental specified".</li>
