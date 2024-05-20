@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-05-17 17:19+0000\n"
-"PO-Revision-Date: 2024-05-17 19:54+0200\n"
+"POT-Creation-Date: 2024-05-18 16:49+0000\n"
+"PO-Revision-Date: 2024-05-20 15:50+0200\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <sl@li.org>\n"
 "Language: sl\n"
@@ -224,7 +224,7 @@ msgstr "Pred nadaljevanjem je treba namestiti dodatne pakete"
 msgid "Restore"
 msgstr "Obnovi"
 
-#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:35
+#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:43
 msgid "_Restore"
 msgstr "_Obnovi"
 
@@ -499,19 +499,23 @@ msgstr "Ustvarjanje varnostne kopije je končano"
 msgid "But not all files were successfully backed up."
 msgstr "Vse datoteke niso bile uspešno varnostno kopirane."
 
-#: app/Notifications.vala:38
+#: app/Notifications.vala:35 data/ui/SnapBanner.ui:12
+msgid "This snap release is deprecated and might not receive updates."
+msgstr "Ta izdaja snap je zastarela in morda ne bo prejemala posodobitev."
+
+#: app/Notifications.vala:41
 msgid "Backup failed"
 msgstr "Ustvarjanje varnostne kopije je spodletelo"
 
-#: app/Notifications.vala:50
+#: app/Notifications.vala:53
 msgid "Restore failed"
 msgstr "Obnovitev je spodletela"
 
-#: app/Notifications.vala:76
+#: app/Notifications.vala:79
 msgid "Keep your files safe by backing up regularly"
 msgstr "Ohranite datoteke varne z rednim ustvarjanjem varnostnih kopij"
 
-#: app/Notifications.vala:77
+#: app/Notifications.vala:80
 msgid ""
 "Important documents, data, and settings can be protected by storing them in "
 "a backup. In the case of a disaster, you would be able to recover them from "
@@ -521,11 +525,11 @@ msgstr ""
 "varnostno kopijo. V primeru izgube teh podatkov jih lahko iz varnostne "
 "kopije naknadno obnovite."
 
-#: app/Notifications.vala:82
+#: app/Notifications.vala:85
 msgid "Don’t Show Again"
 msgstr "Ne prikaži več"
 
-#: app/Notifications.vala:83
+#: app/Notifications.vala:86
 msgid "Open Backups"
 msgstr "Odpri varnostne kopije"
 
@@ -645,7 +649,7 @@ msgstr "Navesti je treba datoteke za obnovitev"
 msgid "An operation is already in progress"
 msgstr "Opravilo je že v teku."
 
-#: app/main.vala:375
+#: app/main.vala:387
 msgid "translator-credits"
 msgstr ""
 "Matej Urbančič <mateju@src.gnome.org>\n"
@@ -670,7 +674,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:480 data/app.metainfo.xml.in:11
+#: app/main.vala:492 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Varnostne kopije Déjà Dup"
 
@@ -1148,11 +1152,11 @@ msgstr "Pomoč"
 msgid "Overview"
 msgstr "Pregled"
 
-#: data/ui/OverviewPage.ui:32
+#: data/ui/OverviewPage.ui:37
 msgid "Storage Location"
 msgstr "Mesto shranjevanja"
 
-#: data/ui/OverviewPage.ui:44
+#: data/ui/OverviewPage.ui:49
 msgid "_Back Up Now"
 msgstr "Ustvari _varnostno kopijo"
 
@@ -1285,19 +1289,23 @@ msgstr "sftp:// ali ssh://"
 msgid "dav:// or davs://"
 msgstr "dav:// ali davs://"
 
+#: data/ui/SnapBanner.ui:11
+msgid "_Learn More"
+msgstr "_Več o tem"
+
 #: data/ui/TimeCombo.ui:15
 msgid "_Date"
 msgstr "_Datum"
 
-#: data/ui/WelcomePage.ui:12
+#: data/ui/WelcomePage.ui:17
 msgid "Welcome to Backups"
 msgstr "Dobrodošli v program Varnostne kopije"
 
-#: data/ui/WelcomePage.ui:36
+#: data/ui/WelcomePage.ui:40
 msgid "Create Your First _Backup"
 msgstr "Ustvari prvo _varnostno kopijo"
 
-#: data/ui/WelcomePage.ui:57
+#: data/ui/WelcomePage.ui:61
 msgid "_Restore From a Previous Backup"
 msgstr "_Obnovi iz predhodne varnostne kopije"
 
