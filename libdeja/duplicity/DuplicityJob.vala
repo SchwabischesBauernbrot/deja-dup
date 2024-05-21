@@ -1263,7 +1263,20 @@ internal class DuplicityJob : DejaDup.ToolJob
   {
     if (error_issued == false) {
       error_issued = true;
-      raise_error(errorstr, detail);
+
+      // Because we use the gvfs fuse path instead of the URI,
+      // error messages might be extra confusing - replace the
+      // strings to hide our nitty gritty details.
+      var file_backend = backend as DejaDup.BackendFile;
+      if (file_backend != null) {
+        raise_error(
+          file_backend.replace_path_with_uri(errorstr),
+          file_backend.replace_path_with_uri(detail)
+        );
+      }
+      else {
+        raise_error(errorstr, detail);
+      }
     }
   }
 

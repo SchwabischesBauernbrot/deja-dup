@@ -104,6 +104,30 @@ public abstract class DejaDup.BackendFile : Backend
     }
   }
 
+  // Converts any mentions of the local path to the URI
+  public string? replace_path_with_uri(string? message)
+  {
+    if (message == null)
+      return null;
+
+    var file = get_file_from_settings();
+    if (file == null)
+      return message;
+
+    string path = file.get_path();
+    string uri = file.get_uri();
+    if (path == null || uri == null)
+      return message;
+
+    // Strip trailing slashes (one might, one might not have it)
+    if (path.data[path.length - 1] == '/')
+      path.data[path.length - 1] = 0;
+    if (uri.data[uri.length - 1] == '/')
+      uri.data[uri.length - 1] = 0;
+
+    return message.replace(path, uri);
+  }
+
   public override async uint64 get_space(bool free = true)
   {
     var attr = free ? FileAttribute.FILESYSTEM_FREE : FileAttribute.FILESYSTEM_SIZE;

@@ -99,8 +99,19 @@ internal class ResticJoblet : DejaDup.ToolJoblet
 
   protected virtual void handle_fatal_error(string msg)
   {
-    if (!ignore_errors)
+    if (ignore_errors)
+      return;
+
+    // Because we use the gvfs fuse path instead of the URI,
+    // error messages might be extra confusing - replace the
+    // strings to hide our nitty gritty details.
+    var file_backend = backend as DejaDup.BackendFile;
+    if (file_backend != null) {
+      show_error(file_backend.replace_path_with_uri(msg));
+    }
+    else {
       show_error(msg);
+    }
   }
 
   // Private helpers
