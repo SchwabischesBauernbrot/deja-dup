@@ -67,6 +67,7 @@ public class Assistant : Adw.Dialog
   construct
   {
     content_width = 450;
+    content_height = 305;
     can_close = false;
     infos = new List<PageInfo>();
 
