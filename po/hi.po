@@ -8,44 +8,44 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-03-13 01:11+0000\n"
-"PO-Revision-Date: 2024-03-30 22:53+0530\n"
+"POT-Creation-Date: 2024-05-05 18:56+0000\n"
+"PO-Revision-Date: 2024-05-08 19:55+0530\n"
 "Last-Translator: Scrambled777 <weblate.scrambled777@simplelogin.com>\n"
-"Language-Team: Hindi\n"
+"Language-Team: Hindi <indlinux-hindi@lists.sourceforge.net>\n"
 "Language: hi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Gtranslator 46.0\n"
+"X-Generator: Gtranslator 46.1\n"
 
-#: app/Assistant.vala:281 app/MountOperationAssistant.vala:162
+#: app/Assistant.vala:286 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
 msgstr "जारी रखें (_n)"
 
-#: app/Assistant.vala:287
+#: app/Assistant.vala:292
 msgctxt "verb"
 msgid "_Test"
 msgstr "परीक्षण (_T)"
 
-#: app/Assistant.vala:323
+#: app/Assistant.vala:328
 msgid "_Pause"
 msgstr "विराम (_P)"
 
-#: app/Assistant.vala:326
+#: app/Assistant.vala:331
 msgid "_Back"
 msgstr "पीछे (_B)"
 
-#: app/Assistant.vala:328
+#: app/Assistant.vala:333
 msgid "_Close"
 msgstr "बंद (_C)"
 
-#: app/Assistant.vala:334 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:339 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
-msgstr "रद्द (_C)"
+msgstr "रद्द करें (_C)"
 
-#: app/Assistant.vala:344
+#: app/Assistant.vala:349
 msgid "_Forward"
 msgstr "आगे (_F)"
 
@@ -104,9 +104,9 @@ msgstr "बैकअप लिया जा रहा है…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:859
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:860
 msgid "Backups needs your input to continue"
-msgstr "जारी रखने के लिए Backups को आपके इनपुट की आवश्यकता है"
+msgstr "जारी रखने के लिए Backups को आपके आगत की आवश्यकता है"
 
 #: app/AssistantBackup.vala:149
 msgid "Backup in progress"
@@ -134,7 +134,7 @@ msgstr "विवरण (_D)"
 
 #: app/AssistantOperation.vala:318 app/Browser.vala:277
 msgid "In order to continue, the following packages need to be installed:"
-msgstr "जारी रखने के लिए, निम्नलिखित पैकेजों को इंस्टॉल करना होगा:"
+msgstr "जारी रखने के लिए, निम्नलिखित पैकेजों को स्थापित करना होगा:"
 
 #. always default to encrypted
 #: app/AssistantOperation.vala:352
@@ -152,7 +152,7 @@ msgstr "बैकअप को पासवर्ड-सुरक्षित �
 #: app/AssistantOperation.vala:360 app/AssistantOperation.vala:403
 #: data/ui/PassphraseDialog.ui:18
 msgid "E_ncryption password"
-msgstr "एन्क्रिप्शन पासवर्ड (_n)"
+msgstr "कूटलेखन पासवर्ड (_n)"
 
 #: app/AssistantOperation.vala:369
 msgid "Confir_m password"
@@ -165,7 +165,7 @@ msgid ""
 "brief restore test."
 msgstr ""
 "यह जांचने के लिए कि आप आपातकालीन स्थिति में अपनी फाइलें पुनः प्राप्त कर पाएंगे, कृपया एक "
-"संक्षिप्त पुनर्स्थापना परीक्षण करने के लिए अपना एन्क्रिप्शन पासवर्ड फिर से दर्ज करें।"
+"संक्षिप्त पुनर्स्थापना परीक्षण करने के लिए अपना कूटलेखन पासवर्ड फिर से दर्ज करें।"
 
 #: app/AssistantOperation.vala:410
 msgid "Test every two _months"
@@ -175,46 +175,46 @@ msgstr "हर दो महीने में परीक्षण (_m)"
 msgid "_Grant Access"
 msgstr "अनुमति प्रदान करें (_G)"
 
-#: app/AssistantOperation.vala:501
+#: app/AssistantOperation.vala:502
 msgid "Install Packages"
-msgstr "पैकेज इंस्टॉल करें"
+msgstr "पैकेज स्थापित करें"
 
-#: app/AssistantOperation.vala:516
+#: app/AssistantOperation.vala:517
 msgid "Summary"
 msgstr "सारांश"
 
-#: app/AssistantOperation.vala:538
+#: app/AssistantOperation.vala:539
 msgid "Restore Test"
 msgstr "पुनर्स्थापित परीक्षण"
 
-#: app/AssistantOperation.vala:546
+#: app/AssistantOperation.vala:547
 msgid "Grant Access"
 msgstr "अनुमति प्रदान करें"
 
-#: app/AssistantOperation.vala:776
+#: app/AssistantOperation.vala:777
 msgid "Set Encryption Password"
-msgstr "एन्क्रिप्शन पासवर्ड निर्धारित करें"
+msgstr "कूटलेखन पासवर्ड निर्धारित करें"
 
-#: app/AssistantOperation.vala:778
+#: app/AssistantOperation.vala:779
 msgid "Require Password?"
 msgstr "पासवर्ड की आवश्यकता है?"
 
-#: app/AssistantOperation.vala:780
+#: app/AssistantOperation.vala:781
 msgid "Encryption Password Needed"
-msgstr "एन्क्रिप्शन पासवर्ड की आवश्यकता है"
+msgstr "कूटलेखन पासवर्ड की आवश्यकता है"
 
-#: app/AssistantOperation.vala:827
+#: app/AssistantOperation.vala:828
 msgid "Backups needs your encryption password to continue"
-msgstr "जारी रखने के लिए Backups को आपके एन्क्रिप्शन पासवर्ड की आवश्यकता है"
+msgstr "जारी रखने के लिए Backups को आपके कूटलेखन पासवर्ड की आवश्यकता है"
 
-#: app/AssistantOperation.vala:901 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:902 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
-msgstr "इंस्टॉल (_I)"
+msgstr "स्थापित करें (_I)"
 
-#: app/AssistantOperation.vala:906 app/Browser.vala:279
+#: app/AssistantOperation.vala:907 app/Browser.vala:279
 msgid "Backups needs to install packages to continue"
-msgstr "जारी रखने के लिए Backups को पैकेज इंस्टॉल करने की आवश्यकता है"
+msgstr "जारी रखने के लिए Backups को पैकेज स्थापित करने की आवश्यकता है"
 
 #: app/AssistantRestore.vala:59 data/ui/MainWindow.ui:38
 msgid "Restore"
@@ -258,7 +258,7 @@ msgstr "फोल्डर पुनर्स्थापित करें"
 
 #: app/AssistantRestore.vala:312
 msgid "Checking for Backups…"
-msgstr "बैकअप के लिए जाँच हो रही है…"
+msgstr "बैकअप के लिए जांच हो रही है…"
 
 #: app/AssistantRestore.vala:320
 msgid "Restore From When?"
@@ -278,40 +278,40 @@ msgstr "पुनर्स्थापित किया जा रहा ह�
 msgid "No backups to restore"
 msgstr "पुनर्स्थापित करने के लिए कोई बैकअप नहीं"
 
-#: app/AssistantRestore.vala:459
+#: app/AssistantRestore.vala:454
 msgid "Original location"
 msgstr "मूल स्थान"
 
-#: app/AssistantRestore.vala:473
+#: app/AssistantRestore.vala:468
 msgid "File to restore"
 msgid_plural "Files to restore"
 msgstr[0] "पुनर्स्थापना हेतु फाइल"
 msgstr[1] "पुनर्स्थापना हेतु फाइलें"
 
-#: app/AssistantRestore.vala:498
+#: app/AssistantRestore.vala:493
 msgid "Restore Failed"
 msgstr "पुनर्स्थापना विफल"
 
-#: app/AssistantRestore.vala:500
+#: app/AssistantRestore.vala:495
 msgid "Restore Finished"
 msgstr "पुनर्स्थापना समाप्त"
 
 #. if it *is* visible, a header will be set already
-#: app/AssistantRestore.vala:503
+#: app/AssistantRestore.vala:498
 msgid "Your files were successfully restored."
 msgstr "आपकी फाइलें सफलतापूर्वक पुनर्स्थापित कर दी गईं।"
 
-#: app/AssistantRestore.vala:506
+#: app/AssistantRestore.vala:501
 msgid "Your file was successfully restored."
 msgid_plural "Your files were successfully restored."
 msgstr[0] "आपकी फाइल सफलतापूर्वक पुनर्स्थापित कर दी गई।"
 msgstr[1] "आपकी फाइलें सफलतापूर्वक पुनर्स्थापित कर दी गईं।"
 
-#: app/AssistantRestore.vala:513 libdeja/Operation.vala:49
+#: app/AssistantRestore.vala:508 libdeja/Operation.vala:49
 msgid "Restoring…"
 msgstr "पुनर्स्थापित किया जा रहा है…"
 
-#: app/AssistantRestore.vala:583
+#: app/AssistantRestore.vala:578
 msgid "Restore in progress"
 msgstr "पुनर्स्थापना प्रगति पर है"
 
@@ -465,7 +465,7 @@ msgstr "स्थान उपलब्ध नहीं है"
 
 #: app/Notifications.vala:13
 msgid "Starting scheduled backup"
-msgstr "निर्धारित बैकअप प्रारंभ हो रहा है"
+msgstr "अनुसूचित बैकअप प्रारंभ हो रहा है"
 
 #: app/Notifications.vala:18
 msgid "Scheduled backup delayed"
@@ -541,16 +541,16 @@ msgid "Please %sreport%s successes or failures when enabled."
 msgstr "सक्षम होने पर कृपया सफलताओं या विफलताओं की %sreport%s करें।"
 
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:43
+#: app/RecentBackupRow.vala:39
 msgid "Today"
 msgstr "आज"
 
-#: app/RecentBackupRow.vala:45
+#: app/RecentBackupRow.vala:41
 msgid "Yesterday"
 msgstr "बिता कल"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:54
+#: app/RecentBackupRow.vala:50
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
@@ -558,7 +558,7 @@ msgstr[0] "%d दिन पहले"
 msgstr[1] "%d दिनों पहले"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:65
+#: app/RecentBackupRow.vala:62
 msgctxt "backups"
 msgid "None"
 msgstr "कोई नहीं"
@@ -602,12 +602,12 @@ msgid ""
 "(Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials.)"
 msgstr ""
-"(ध्यान दें कि आपको हर बार पहुंच प्रदान करनी होगी क्योंकि आपका डेस्कटॉप सत्र क्रेडेंशियल "
+"(ध्यान दें कि आपको हर बार पहुंच प्रदान करनी होगी क्योंकि आपका डेस्कटॉप सत्र प्रत्यय-पत्र "
 "सहेजने का समर्थन नहीं करता है।)"
 
 #: app/main.vala:22 monitor/monitor.vala:19
 msgid "Show version"
-msgstr "संस्करण दिखाएँ"
+msgstr "संस्करण दिखाएं"
 
 #: app/main.vala:23
 msgid "Restore given files"
@@ -623,9 +623,9 @@ msgstr "कृपया पुनर्स्थापित करने के
 
 #: app/main.vala:96 app/main.vala:109
 msgid "An operation is already in progress"
-msgstr "एक ऑपरेशन पहले से ही प्रगति पर है"
+msgstr "एक अभियान पहले से ही प्रगति पर है"
 
-#: app/main.vala:377
+#: app/main.vala:375
 msgid "translator-credits"
 msgstr "Scrambled777 <weblate.scrambled777@simplelogin.com>"
 
@@ -634,7 +634,7 @@ msgstr "Scrambled777 <weblate.scrambled777@simplelogin.com>"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:482 data/app.metainfo.xml.in:11
+#: app/main.vala:480 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Backups"
 
@@ -671,10 +671,10 @@ msgid ""
 msgstr ""
 "निर्देशिकाओं की इस सूची का बैकअप लिया जाएगा। आरक्षित मान $HOME, $DESKTOP, "
 "$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, "
-"और $VIDEOS को उपयोगकर्ता की विशेष निर्देशिकाओं के रूप में पहचाना जाता है और लंबे पथ की "
-"शुरुआत में हो सकते हैं ( $HOME/subdir)। आरक्षित मूल्य $USER को उपयोगकर्ता के उपयोगकर्ता "
-"नाम से बदल दिया जाता है और यह पथ में कहीं भी हो सकता है। सापेक्ष प्रविष्टियाँ उपयोगकर्ता "
-"की होम निर्देशिका से संबंधित होती हैं।"
+"और $VIDEOS को उपयोक्ता की विशेष निर्देशिकाओं के रूप में पहचाना जाता है और लंबे पथ की "
+"शुरुआत में हो सकते हैं ( $HOME/subdir)। आरक्षित मूल्य $USER को उपयोक्ता के उपयोक्ता नाम से "
+"बदल दिया जाता है और यह पथ में कहीं भी हो सकता है। सापेक्ष प्रविष्टियां उपयोक्ता की होम "
+"निर्देशिका से संबंधित होती हैं।"
 
 #: data/app.gschema.xml.in:30
 msgid "Folders to ignore"
@@ -691,10 +691,10 @@ msgid ""
 msgstr ""
 "निर्देशिकाओं की इस सूची का बैकअप नहीं लिया जाएगा। आरक्षित मान $HOME, $DESKTOP, "
 "$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, "
-"और $VIDEOS को उपयोगकर्ता की विशेष निर्देशिकाओं के रूप में पहचाना जाता है और लंबे पथ की "
-"शुरुआत में हो सकते हैं ( $HOME/subdir)। आरक्षित मूल्य $USER को उपयोगकर्ता के उपयोगकर्ता "
-"नाम से बदल दिया जाता है और यह पथ में कहीं भी हो सकता है। सापेक्ष प्रविष्टियाँ उपयोगकर्ता "
-"की होम निर्देशिका से संबंधित होती हैं।"
+"और $VIDEOS को उपयोक्ता की विशेष निर्देशिकाओं के रूप में पहचाना जाता है और लंबे पथ की "
+"शुरुआत में हो सकते हैं ( $HOME/subdir)। आरक्षित मूल्य $USER को उपयोक्ता के उपयोक्ता नाम से "
+"बदल दिया जाता है और यह पथ में कहीं भी हो सकता है। सापेक्ष प्रविष्टियां उपयोक्ता की होम "
+"निर्देशिका से संबंधित होती हैं।"
 
 #: data/app.gschema.xml.in:35
 msgid "The last time Déjà Dup was run"
@@ -705,32 +705,32 @@ msgid ""
 "The last time Déjà Dup was successfully run. This time should be in ISO 8601 "
 "format."
 msgstr ""
-"पिछली बार Déjà Dup सफलतापूर्वक चलाया गया था। यह समय ISO 8601 प्रारूप में होना "
+"पिछली बार Déjà Dup सफलतापूर्वक कब चलाया गया था। यह समय ISO 8601 प्रारूप में होना "
 "चाहिए।"
 
 #: data/app.gschema.xml.in:40
 msgid "The last time Déjà Dup backed up"
-msgstr "पिछली बार Déjà Dup ने बैकअप लिया था"
+msgstr "पिछली बार Déjà Dup ने कब बैकअप लिया था"
 
 #: data/app.gschema.xml.in:41
 msgid ""
 "The last time Déjà Dup successfully completed a backup. This time should be "
 "in ISO 8601 format."
 msgstr ""
-"पिछली बार Déjà Dup ने सफलतापूर्वक बैकअप पूरा किया था। यह समय ISO 8601 प्रारूप में "
+"पिछली बार Déjà Dup ने सफलतापूर्वक कब बैकअप पूरा किया था। यह समय ISO 8601 प्रारूप में "
 "होना चाहिए।"
 
 #: data/app.gschema.xml.in:45
 msgid "The last time Déjà Dup restored"
-msgstr "पिछली बार Déjà Dup ने पुनर्स्थापन पूरा किया था"
+msgstr "पिछली बार Déjà Dup ने पुनर्स्थापन कब पूरा किया था"
 
 #: data/app.gschema.xml.in:46
 msgid ""
 "The last time Déjà Dup successfully completed a restore. This time should be "
 "in ISO 8601 format."
 msgstr ""
-"पिछली बार Déjà Dup ने सफलतापूर्वक पुनर्स्थापन पूरा किया था। यह समय ISO 8601 प्रारूप में "
-"होना चाहिए।"
+"पिछली बार Déjà Dup ने सफलतापूर्वक पुनर्स्थापन कब पूरा किया था। यह समय ISO 8601 "
+"प्रारूप में होना चाहिए।"
 
 #: data/app.gschema.xml.in:50
 msgid "Whether to periodically back up"
@@ -738,7 +738,7 @@ msgstr "क्या समय-समय पर बैकअप लेना ह
 
 #: data/app.gschema.xml.in:51
 msgid "Whether to automatically back up on a regular schedule."
-msgstr "नियमित शेड्यूल पर स्वचालित रूप से बैकअप लेना है या नहीं।"
+msgstr "क्या नियमित अनुसूची पर स्वचालित रूप से बैकअप लेना है।"
 
 #: data/app.gschema.xml.in:55
 msgid "How often to periodically back up"
@@ -751,7 +751,8 @@ msgstr "बैकअप के बीच दिनों की संख्य�
 #: data/app.gschema.xml.in:60
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about backing up"
-msgstr "पिछली बार Déjà Dup ने जांच की थी कि क्या उसे बैकअप लेने के बारे में संकेत देना चाहिए"
+msgstr ""
+"पिछली बार Déjà Dup ने कब जांच की थी कि क्या उसे बैकअप लेने के बारे में संकेत देना चाहिए"
 
 #: data/app.gschema.xml.in:61
 msgid ""
@@ -760,16 +761,17 @@ msgid ""
 "don’t know about backups. This time should be either ‘disabled’ to turn off "
 "this check or in ISO 8601 format."
 msgstr ""
-"जब कोई उपयोगकर्ता लॉग इन करता है, तो Déjà Dup मॉनिटर जांचता है कि उसे बैकअप लेने के "
-"बारे में संकेत देना चाहिए या नहीं। इसका उपयोग उन उपयोगकर्ताओं के लिए खोज योग्यता बढ़ाने के "
-"लिए किया जाता है जो बैकअप के बारे में नहीं जानते हैं। इस जांच को बंद करने के लिए इस समय को "
-"या तो 'अक्षम' किया जाना चाहिए या ISO 8601 प्रारूप में होना चाहिए।"
+"जब कोई उपयोक्ता लॉगिन करता है, तो Déjà Dup मॉनिटर जांचता है कि उसे बैकअप लेने के बारे "
+"में संकेत देना चाहिए या नहीं। इसका उपयोग उन उपयोक्ताओं के लिए खोज योग्यता बढ़ाने के लिए "
+"किया जाता है जो बैकअप के बारे में नहीं जानते हैं। इस जांच को बंद करने के लिए इस समय को या "
+"तो ‘अक्षम’ किया जाना चाहिए या ISO 8601 प्रारूप में होना चाहिए।"
 
 #: data/app.gschema.xml.in:65
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
 msgstr ""
-"पिछली बार Déjà Dup ने जाँच की थी कि उसे आपके पासवर्ड के बारे में संकेत देना चाहिए या नहीं"
+"पिछली बार Déjà Dup ने कब जांच की थी कि उसे आपके पासवर्ड के बारे में संकेत देना चाहिए या "
+"नहीं"
 
 #: data/app.gschema.xml.in:66
 msgid ""
@@ -778,7 +780,7 @@ msgid ""
 "‘disabled’ to turn off this check or in ISO 8601 format."
 msgstr ""
 "आपको अपना पासवर्ड भूलने से बचाने के लिए, Déjà Dup कभी-कभी आपको पासवर्ड की पुष्टि करने "
-"के लिए सूचित करेगा। इस जांच को बंद करने के लिए यह समय या तो 'अक्षम' होना चाहिए या "
+"के लिए सूचित करेगा। इस जांच को बंद करने के लिए यह समय या तो ‘अक्षम’ होना चाहिए या "
 "ISO 8601 प्रारूप में होना चाहिए।"
 
 #: data/app.gschema.xml.in:70
@@ -815,7 +817,7 @@ msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups over metered network "
 "connections (like 4G)."
 msgstr ""
-"यदि गलत है, तो Déjà Dup मीटरयुक्त नेटवर्क कनेक्शन (जैसे 4G) पर निर्धारित बैकअप चलाने से "
+"यदि गलत है, तो Déjà Dup मीटरयुक्त नेटवर्क कनेक्शन (जैसे 4G) पर अनुसूचित बैकअप चलाने से "
 "इंकार कर देगा।"
 
 #: data/app.gschema.xml.in:85
@@ -865,8 +867,8 @@ msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
 msgstr ""
-"बैकअप स्थान का प्रकार। यदि 'स्वचालित' है, तो जो उपलब्ध है उसके आधार पर एक डिफ़ॉल्ट चुना "
-"जाएगा।"
+"बैकअप स्थान का प्रकार। यदि ‘स्वचालित’ है, तो जो उपलब्ध है उसके आधार पर एक तयशुदा स्थान "
+"चुना जाएगा।"
 
 #: data/app.gschema.xml.in:137 data/app.gschema.xml.in:160
 #: data/app.gschema.xml.in:173 data/app.gschema.xml.in:181
@@ -937,8 +939,8 @@ msgid ""
 "Right Way (encrypted, off-site, and regular) and uses duplicity as the "
 "backend."
 msgstr ""
-"Déjà Dup एक सरल बैकअप टूल है। यह सही तरीके (एन्क्रिप्टेड, ऑफ-साइट और नियमित) का बैकअप "
-"लेने की जटिलता को छुपाता है और बैकेंड के रूप में डुप्लिकेट का उपयोग करता है।"
+"Déjà Dup एक सरल बैकअप टूल है। यह सही तरीके (कूटलेखित, ऑफ-साइट और नियमित) का बैकअप "
+"लेने की जटिलता को छुपाता है और बैकेंड के रूप में duplicity का उपयोग करता है।"
 
 #: data/app.metainfo.xml.in:16
 msgid ""
@@ -947,7 +949,7 @@ msgstr "Google Drive जैसे स्थानीय, रिमोट या 
 
 #: data/app.metainfo.xml.in:17
 msgid "Securely encrypts and compresses your data"
-msgstr "आपके डेटा को सुरक्षित रूप से एन्क्रिप्ट और संपीड़ित करता है"
+msgstr "आपके डेटा को सुरक्षित रूप से कूटलेखित और संपीड़ित करता है"
 
 #: data/app.metainfo.xml.in:18
 msgid "Incrementally backs up, letting you restore from any particular backup"
@@ -955,7 +957,7 @@ msgstr "क्रमिक रूप से बैकअप लेता है,
 
 #: data/app.metainfo.xml.in:19
 msgid "Schedules regular backups"
-msgstr "नियमित बैकअप अनुसूची करता है"
+msgstr "नियमित बैकअप अनुसूचित करता है"
 
 #: data/app.metainfo.xml.in:20
 msgid "Integrates well into your GNOME desktop"
@@ -971,20 +973,20 @@ msgstr ""
 "आपको पूर्ण सिस्टम बैकअप या अभिलेखीय प्रोग्राम की आवश्यकता है, तो आप अन्य बैकअप ऐप्स को "
 "प्राथमिकता दे सकते हैं।"
 
-#: data/app.metainfo.xml.in:84
+#: data/app.metainfo.xml.in:96
 msgid "Back up your files automatically — set it and forget it"
 msgstr "अपनी फाइलों का स्वचालित रूप से बैकअप लें - इसे निर्धारित करें और भूल जाएं"
 
-#: data/app.metainfo.xml.in:88
+#: data/app.metainfo.xml.in:100
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr ""
 "पुनर्स्थापित करना बहुत आसान है - अपनी फाइलें ब्राउज़ करें और चुनें कि किसे पुनर्स्थापित करना है"
 
-#: data/app.metainfo.xml.in:92
+#: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "क्लाउड, नेटवर्क सर्वर या स्थानीय ड्राइव पर बैकअप लें"
 
-#: data/app.metainfo.xml.in:96
+#: data/app.metainfo.xml.in:108
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr "कौन से फोल्डर्स को शामिल करना है यह चुनकर अपने बैकअप पर नियंत्रण रखें"
@@ -998,7 +1000,7 @@ msgstr "बैकअप मॉनिटर"
 
 #: data/monitor.desktop.in:7
 msgid "Schedules backups at regular intervals"
-msgstr "नियमित अंतराल पर बैकअप अनुसूची करता है"
+msgstr "नियमित अंतराल पर बैकअप अनुसूचित करता है"
 
 #: data/ui/Browser.ui:27 data/ui/Browser.ui:306
 msgid "Files"
@@ -1023,7 +1025,7 @@ msgstr "भिन्न खोज का प्रयास करें"
 
 #: data/ui/Browser.ui:128
 msgid "_Retry"
-msgstr "पुन: प्रयास (_R)"
+msgstr "पुन: प्रयास करें (_R)"
 
 #: data/ui/Browser.ui:165
 msgid "_Connect"
@@ -1031,7 +1033,7 @@ msgstr "जुड़ें (_C)"
 
 #: data/ui/Browser.ui:190
 msgid "Encryption password needed"
-msgstr "एन्क्रिप्शन पासवर्ड की आवश्यकता है"
+msgstr "कूटलेखन पासवर्ड की आवश्यकता है"
 
 #: data/ui/Browser.ui:204
 msgid "_Enter Password"
@@ -1039,7 +1041,7 @@ msgstr "पासवर्ड दर्ज करें (_E)"
 
 #: data/ui/Browser.ui:277
 msgid "Installing packages…"
-msgstr "पैकेज इंस्टॉल हो रहे हैं…"
+msgstr "पैकेज स्थापित हो रहे हैं…"
 
 #: data/ui/Browser.ui:392
 msgid "Location"
@@ -1072,7 +1074,7 @@ msgstr "इस फोल्डर का बैकअप नहीं लिय�
 
 #: data/ui/ConfigFolderRow.ui:30
 msgid "Remove"
-msgstr "हटाएँ"
+msgstr "हटाएं"
 
 #: data/ui/ConfigLocationGroup.ui:9
 msgid "Storage"
@@ -1098,7 +1100,11 @@ msgstr "सहायता"
 msgid "Overview"
 msgstr "अवलोकन"
 
-#: data/ui/OverviewPage.ui:34
+#: data/ui/OverviewPage.ui:32
+msgid "Storage Location"
+msgstr "स्टोरेज स्थान"
+
+#: data/ui/OverviewPage.ui:44
 msgid "_Back Up Now"
 msgstr "अभी बैकअप लें (_B)"
 
@@ -1108,7 +1114,7 @@ msgstr "जारी रखें (_t)"
 
 #: data/ui/PreferencesDialog.ui:13
 msgid "General"
-msgstr "जनरल"
+msgstr "सामान्य"
 
 #: data/ui/PreferencesDialog.ui:19
 msgid "Schedule"
@@ -1148,7 +1154,7 @@ msgstr "सभी चुनें (_S)"
 
 #: data/ui/PrimaryMenuButton.ui:29
 msgid "_Preferences"
-msgstr "प्राथमिकताएँ (_P)"
+msgstr "प्राथमिकताएं (_P)"
 
 #: data/ui/PrimaryMenuButton.ui:33
 msgid "_Keyboard Shortcuts"
@@ -1162,7 +1168,7 @@ msgstr "सहायता (_H)"
 msgid "_About Backups"
 msgstr "Backups के बारे में (_A)"
 
-#: data/ui/RecentBackupRow.ui:9
+#: data/ui/RecentBackupRow.ui:10
 msgid "Most Recent Backup"
 msgstr "सबसे हालिया बैकअप"
 
@@ -1189,7 +1195,7 @@ msgstr "AppleTalk"
 
 #: data/ui/ServerAddressHelp.ui:76
 msgid "File Transfer Protocol"
-msgstr "फाइल ट्रांसफर प्रोटोकॉल"
+msgstr "फाइल स्थानांतरण प्रोटोकॉल"
 
 #: data/ui/ServerAddressHelp.ui:86
 msgid "Network File System"
@@ -1240,7 +1246,7 @@ msgstr "Backups में आपका स्वागत है"
 
 #: data/ui/WelcomePage.ui:36
 msgid "Create Your First _Backup"
-msgstr "अपना पहला बैकअप बनाएँ (_B)"
+msgstr "अपना पहला बैकअप बनाएं (_B)"
 
 #: data/ui/WelcomePage.ui:57
 msgid "_Restore From a Previous Backup"
@@ -1249,12 +1255,12 @@ msgstr "पिछले बैकअप से पुनर्स्थापि
 #: data/ui/help-overlay.ui:16
 msgctxt "shortcut window"
 msgid "General"
-msgstr "जनरल"
+msgstr "सामान्य"
 
 #: data/ui/help-overlay.ui:20
 msgctxt "shortcut window"
 msgid "Show help"
-msgstr "सहायता दिखाएँ"
+msgstr "सहायता दिखाएं"
 
 #: data/ui/help-overlay.ui:26
 msgctxt "shortcut window"
@@ -1269,7 +1275,7 @@ msgstr "छोड़ें"
 #: data/ui/help-overlay.ui:38
 msgctxt "shortcut window"
 msgid "Preferences"
-msgstr "प्राथमिकताएँ"
+msgstr "प्राथमिकताएं"
 
 #: data/ui/help-overlay.ui:44
 msgctxt "shortcut window"
@@ -1289,7 +1295,7 @@ msgstr "खोजें"
 #: data/ui/help-overlay.ui:61
 msgctxt "shortcut window"
 msgid "Go back"
-msgstr "पीछे जाएँ"
+msgstr "पीछे जाएं"
 
 #: data/ui/help-overlay.ui:67
 msgctxt "shortcut window"
@@ -1306,7 +1312,7 @@ msgstr "%1$s %2$s पर"
 #: libdeja/BackendDrive.vala:83
 #, c-format
 msgid "Backup will begin when %s is connected."
-msgstr "%s कनेक्ट होने पर बैकअप प्रारंभ हो जाएगा।"
+msgstr "%s जुड़ने पर बैकअप प्रारंभ हो जाएगा।"
 
 #: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:153
 msgid "Storage location not available"
@@ -1315,7 +1321,7 @@ msgstr "स्टोरेज स्थान उपलब्ध नहीं �
 #: libdeja/BackendDrive.vala:250
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
-msgstr "'%s' के कनेक्ट होने की प्रतीक्षा की जा रही है…"
+msgstr "‘%s’ के जुड़ने की प्रतीक्षा की जा रही है…"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
 #: monitor/ReadyWatcher.vala:160
@@ -1343,19 +1349,19 @@ msgstr "आपको एक Microsoft OneDrive फोल्डर प्रद�
 #: libdeja/BackendOAuth.vala:93
 #, c-format
 msgid "Could not log into %s servers."
-msgstr "%s सर्वर में लॉग इन नहीं हो सका।"
+msgstr "%s सर्वर में लॉगिन नहीं हो सका।"
 
 #. Translators: %s is a brand name like Google or Microsoft
-#: libdeja/BackendOAuth.vala:169
+#: libdeja/BackendOAuth.vala:188
 #, c-format
 msgid "%s credentials for Déjà Dup"
-msgstr "Déjà Dup के लिए %s प्रत्यय पत्र"
+msgstr "Déjà Dup के लिए %s प्रत्यय-पत्र"
 
 #. We need a random string between 43 and 128 chars. UUIDs are an easy way
 #. to get random strings, but they are only 37 chars long. So just add two.
 #. And show the oauth consent page finally
 #. Translators: %s is a brand name like Google or Microsoft
-#: libdeja/BackendOAuth.vala:228
+#: libdeja/BackendOAuth.vala:247
 #, c-format
 msgid "You first need to allow Backups to access your %s account."
 msgstr "आपको सबसे पहले बैकअप को अपने %s खाते तक पहुंचने की अनुमति देनी होगी।"
@@ -1382,12 +1388,12 @@ msgstr "सर्वर के नेटवर्क स्थान को स�
 #, c-format
 msgid ""
 "The server’s network location ‘%s’ does not look like a network location."
-msgstr "सर्वर का नेटवर्क स्थान '%s' नेटवर्क स्थान जैसा नहीं दिखता है।"
+msgstr "सर्वर का नेटवर्क स्थान ‘%s’ नेटवर्क स्थान जैसा नहीं दिखता है।"
 
 #: libdeja/BackendRemote.vala:186
 #, c-format
 msgid "‘%s’ does not appear to be a network location."
-msgstr "'%s' एक नेटवर्क स्थान प्रतीत नहीं होता है।"
+msgstr "‘%s’ एक नेटवर्क स्थान प्रतीत नहीं होता है।"
 
 #. This means that we either couldn't talk to the gvfs daemon or the
 #. specific backend we need isn't installed - for whatever reason, the
@@ -1398,7 +1404,7 @@ msgstr "'%s' एक नेटवर्क स्थान प्रतीत न
 msgid ""
 "You must first install a gvfs backend that can connect to ‘%s’ network "
 "locations."
-msgstr "आपको पहले एक gvfs बैकएंड स्थापित करना होगा जो '%s' नेटवर्क स्थानों से जुड़ सके।"
+msgstr "आपको पहले एक gvfs बैकएंड स्थापित करना होगा जो ‘%s’ नेटवर्क स्थानों से जुड़ सके।"
 
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
@@ -1421,11 +1427,11 @@ msgstr "होम"
 #. Translators: this is the trash folder
 #: libdeja/CommonUtils.vala:550
 msgid "Trash"
-msgstr "कूड़ेदान"
+msgstr "रद्दी"
 
 #: libdeja/CommonUtils.vala:612
 msgid "Backup encryption password"
-msgstr "बैकअप एन्क्रिप्शन पासवर्ड"
+msgstr "बैकअप कूटलेखन पासवर्ड"
 
 #: libdeja/InstallEnvFlatpak.vala:111
 msgid ""
@@ -1448,7 +1454,7 @@ msgstr "बैकअप लिया जा रहा है…"
 
 #: libdeja/Operation.vala:51
 msgid "Checking for backups…"
-msgstr "बैकअप के लिए जाँच हो रही है…"
+msgstr "बैकअप के लिए जांच हो रही है…"
 
 #: libdeja/Operation.vala:53
 msgid "Listing files…"
@@ -1463,7 +1469,7 @@ msgstr "तैयार कर रहे हैं…"
 
 #: libdeja/Operation.vala:96
 msgid "Custom tool setup failed."
-msgstr "कस्टम टूल सेटअप विफल रहा।"
+msgstr "तदनुकूल औजार की स्थापना विफल रही।"
 
 #: libdeja/OperationBackup.vala:29
 msgid ""
@@ -1505,11 +1511,11 @@ msgstr "विरामित (कोई नेटवर्क नहीं)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:484 libdeja/restic/ResticJob.vala:316
+#: libdeja/duplicity/DuplicityJob.vala:484 libdeja/restic/ResticJob.vala:318
 msgid "Backup location is too small."
 msgstr "बैकअप स्थान बहुत छोटा है।"
 
-#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:317
+#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:319
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "कम से कम %s वाले स्थान का उपयोग करने का प्रयास करें।"
@@ -1554,7 +1560,7 @@ msgstr "किसी अज्ञात त्रुटि के कारण �
 #. notify upper layers, if they want to do anything
 #: libdeja/duplicity/DuplicityJob.vala:830
 msgid "Bad encryption password."
-msgstr "ख़राब एन्क्रिप्शन पासवर्ड।"
+msgstr "ख़राब कूटलेखन पासवर्ड।"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
@@ -1562,7 +1568,7 @@ msgstr "ख़राब एन्क्रिप्शन पासवर्ड�
 #: libdeja/duplicity/DuplicityJob.vala:879
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
-msgstr "'%s' को पुनर्स्थापित नहीं किया जा सका: फाइल बैकअप में नहीं मिली"
+msgstr "‘%s’ को पुनर्स्थापित नहीं किया जा सका: फाइल बैकअप में नहीं मिली"
 
 #: libdeja/duplicity/DuplicityJob.vala:890
 #, c-format
@@ -1581,24 +1587,24 @@ msgstr "कम्प्यूटर का नाम बदल गया"
 #: libdeja/duplicity/DuplicityJob.vala:928
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
-msgstr "'%s' बनाने का प्रयास करते समय अनुमति अस्वीकृत हो गई।"
+msgstr "‘%s’ बनाने का प्रयास करते समय अनुमति अस्वीकृत हो गई।"
 
 #. assume error is on backend side
 #: libdeja/duplicity/DuplicityJob.vala:932
 #: libdeja/duplicity/DuplicityJob.vala:936
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
-msgstr "'%s' पढ़ने का प्रयास करने पर अनुमति अस्वीकार कर दी गई।"
+msgstr "‘%s’ पढ़ने का प्रयास करने पर अनुमति अस्वीकार कर दी गई।"
 
 #: libdeja/duplicity/DuplicityJob.vala:940
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
-msgstr "'%s' को हटाने का प्रयास करते समय अनुमति अस्वीकृत हो गई।"
+msgstr "‘%s’ को हटाने का प्रयास करते समय अनुमति अस्वीकृत हो गई।"
 
 #: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
-msgstr "बैकअप स्थान '%s' मौजूद नहीं है।"
+msgstr "बैकअप स्थान ‘%s’ मौजूद नहीं है।"
 
 #: libdeja/duplicity/DuplicityJob.vala:953
 #: libdeja/duplicity/DuplicityJob.vala:986
@@ -1608,17 +1614,17 @@ msgstr "कोई जगह नहीं बची।"
 #: libdeja/duplicity/DuplicityJob.vala:975
 #, c-format
 msgid "Error reading file ‘%s’."
-msgstr "फाइल '%s' पढ़ने में त्रुटि।"
+msgstr "फाइल ‘%s’ पढ़ने में त्रुटि।"
 
 #: libdeja/duplicity/DuplicityJob.vala:977
 #, c-format
 msgid "Error writing file ‘%s’."
-msgstr "फाइल '%s' लिखने में त्रुटि।"
+msgstr "फाइल ‘%s’ लिखने में त्रुटि।"
 
 #: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "No space left in ‘%s’."
-msgstr "'%s' में कोई स्थान नहीं बचा।"
+msgstr "‘%s’ में कोई स्थान नहीं बचा।"
 
 #: libdeja/duplicity/DuplicityJob.vala:1046
 msgid "Uploading…"
@@ -1627,7 +1633,7 @@ msgstr "अपलोड हो रहा है…"
 #: libdeja/duplicity/DuplicityPlugin.vala:36
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
-msgstr "Duplicity संस्करण '%s' को समझ नहीं सका।"
+msgstr "Duplicity संस्करण ‘%s’ को समझ नहीं सका।"
 
 #: libdeja/duplicity/DuplicityPlugin.vala:39
 #, c-format
@@ -1635,8 +1641,8 @@ msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
 "version %d.%d.%.2d"
 msgstr ""
-"बैकअप के लिए कम से कम संस्करण %d.%d.%2d डुप्लीसिटी की आवश्यकता है, लेकिन केवल संस्करण %d."
-"%d.%2d ही मिला"
+"बैकअप के लिए duplicity का कम से कम संस्करण %d.%d.%2d की आवश्यकता है, लेकिन केवल संस्करण "
+"%d.%d.%2d ही मिला"
 
 #: libdeja/duplicity/DuplicityPlugin.vala:71
 msgid "Could not understand duplicity version."
@@ -1657,7 +1663,7 @@ msgstr "Restic संस्करण समझ समझ नहीं सका�
 #: libdeja/restic/ResticPlugin.vala:49
 #, c-format
 msgid "Could not understand restic version ‘%s’."
-msgstr "Restic संस्करण '%s' को समझ नहीं सका।"
+msgstr "Restic संस्करण ‘%s’ को समझ नहीं सका।"
 
 #: libdeja/restic/ResticPlugin.vala:52
 #, c-format
