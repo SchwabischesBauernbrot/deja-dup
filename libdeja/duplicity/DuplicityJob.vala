@@ -138,13 +138,11 @@ internal class DuplicityJob : DejaDup.ToolJob
   }
 
   // This will treat a < b iff a is 'lower' in the file tree than b
-  int cmp_prefix(File? a, File? b)
+  static int cmp_prefix(File a, File b)
   {
-    if (a == null && b == null)
-      return 0;
-    else if (b == null || a.has_prefix(b))
+    if (a.has_prefix(b))
       return -1;
-    else if (a == null || b.has_prefix(a))
+    else if (b.has_prefix(a))
       return 1;
     else
       return 0;
@@ -207,8 +205,8 @@ internal class DuplicityJob : DejaDup.ToolJob
     // We need to make sure that the most specific includes/excludes will
     // be first in the list (duplicity uses only first matched dir).  Includes
     // will be preferred if the same dir is present in both lists.
-    includes.sort((CompareFunc)cmp_prefix);
-    excludes.sort((CompareFunc)cmp_prefix);
+    includes.sort(cmp_prefix);
+    excludes.sort(cmp_prefix);
 
     // The includes_priority list is used for things like our canary metadata
     // file. Paths that must be included no matter what. And in practice, paths

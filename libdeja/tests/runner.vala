@@ -722,25 +722,66 @@ string? restic_exc(string path, bool must_exist=true)
   return parsed;
 }
 
-List<string> restic_exc_list(string[] paths, out List<string> symlinks, bool check_symlinks = true)
+string restic_escape(string path)
+{
+  var escaped = path.replace("\\", "\\\\");
+  escaped = escaped.replace("*", "\\*");
+  escaped = escaped.replace("?", "\\?");
+  escaped = escaped.replace("[", "\\[");
+  escaped = escaped.replace("$", "$$");
+  return escaped;
+}
+
+
+List<string> restic_exc_list(string[] paths, bool add_wildcard = true, bool negate = false, bool escape = true)
 {
   List<string> args = null;
-  symlinks = null;
 
   foreach (var path in paths) {
     if (path == null)
       continue;
 
-    if (check_symlinks) {
-      var target = read_link(path);
-      if (target != null)
-        symlinks.append("'--exclude=%s'".printf(target));
+    var parsed = parse_path(path);
+
+    var target = read_link(parsed);
+    if (target != null) {
+      args.append("'--exclude=%s%s'".printf(negate ? "!" : "", target));
+      if (add_wildcard)
+        args.append("'--exclude=%s/*'".printf(target));
     }
 
-    args.append("'--exclude=%s'".printf(path));
+    var escaped = escape ? restic_escape(parsed) : parsed;
+
+    args.append("'--exclude=%s%s'".printf(negate ? "!" : "", escaped));
+    if (add_wildcard)
+      args.append("'--exclude=%s/*'".printf(escaped));
   }
 
   return args;
+}
+
+// Copy of cmp_prefix() in ResticJob
+int restic_path_cmp(string a, string b)
+{
+  string a_copy = null;
+  string b_copy = null;
+  unowned string a_cmp = a.offset(11); // skip '--exclude=
+  unowned string b_cmp = b.offset(11);
+  if (a_cmp[0] == '!')
+    a_cmp = a_cmp.offset(1);
+  if (b_cmp[0] == '!')
+    b_cmp = b_cmp.offset(1);
+
+  if (a_cmp.has_suffix("/*'")) {
+    a_copy = a_cmp.substring(0, a_cmp.length - 2);
+    a_cmp = a_copy;
+  }
+  if (b_cmp.has_suffix("/*'")) {
+    b_copy = b_cmp.substring(0, b_cmp.length - 2);
+    b_cmp = b_copy;
+  }
+
+  return strcmp(a_cmp, b_cmp);
 }
 
 string restic_args(BackupRunner br, string mode, string[] extra_excludes,
@@ -779,6 +820,20 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
       args.append("--exclude-caches");
       args.append("--exclude-if-present=.deja-dup-ignore");
 
+      // includes
+      string[] includes = {
+        "$DATADIR/deja-dup/metadata",
+        "$HOME"
+      };
+      foreach (var path in includes) {
+        args.append(parse_path(path));
+      }
+      if (extra_includes != null) {
+        foreach (var inc in extra_includes) {
+          args.append("'%s'".printf(parse_path(inc)));
+        }
+      }
+
       string[] regex_excludes = {
         restic_exc("$HOME/snap/*/*/.cache", false),
         restic_exc("$HOME/.var/app/*/cache", false)
@@ -802,33 +857,23 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
         restic_exc("$HOME/.cache"),
         restic_exc("$CACHEDIR", false)
       };
+      string[] excludes_from_includes = {};
+      foreach (var inc in includes)
+        excludes_from_includes += restic_exc(inc, false);
+      foreach (var inc in extra_includes)
+        excludes_from_includes += restic_exc(inc, false);
 
-      List<string> default_symlinks = null;
-      List<string> builtin_symlinks = null;
+      List<string> exclude_args = null;
 
-      args.concat(restic_exc_list(regex_excludes, null));
-      args.concat(restic_exc_list(extra_excludes, null));
-      args.concat(restic_exc_list(default_excludes, out default_symlinks));
-      args.concat(restic_exc_list(builtin_excludes, out builtin_symlinks));
+      exclude_args.concat(restic_exc_list(excludes_from_includes, false, true));
+      exclude_args.concat(restic_exc_list(extra_excludes));
+      exclude_args.concat(restic_exc_list(default_excludes));
+      exclude_args.concat(restic_exc_list(builtin_excludes));
+      exclude_args.concat(restic_exc_list(sym_target_excludes));
+      exclude_args.sort(restic_path_cmp);
 
-      // Now delayed symlink targets
-      args.concat(default_symlinks.copy_deep((CopyFunc) strdup));
-      args.concat(restic_exc_list(sym_target_excludes, null));
-      args.concat(builtin_symlinks.copy_deep((CopyFunc) strdup));
-
-      // includes
-      string[] includes = {
-        "$DATADIR/deja-dup/metadata",
-        "$HOME"
-      };
-      foreach (var path in includes) {
-        args.append(parse_path(path));
-      }
-      if (extra_includes != null) {
-        foreach (var inc in extra_includes) {
-          args.append("'%s'".printf(inc));
-        }
-      }
+      args.concat(restic_exc_list(regex_excludes, false, false, false));
+      args.concat(exclude_args.copy_deep(strdup));
 
       break;
 

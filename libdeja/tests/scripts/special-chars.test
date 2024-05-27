@@ -3,24 +3,24 @@
 
 [Operation]
 Type=backup
-Settings=include-list=['@TEST_HOME@/ \\\\[*?]', '$HOME'];exclude-list=['$TRASH', '$DOWNLOAD', '@TEST_HOME@/ \\\\[*?]/ \\\\[*?]'];
-Script=mkdir -p '@TEST_HOME@/ \\[*?]/ \\[*?]'
+Settings=include-list=['@TEST_HOME@/ \\\\[*?]', '@TEST_HOME@/ \\\\[*?]/ \\\\[*?]/%', '$HOME'];exclude-list=['$TRASH', '$DOWNLOAD', '@TEST_HOME@/ \\\\[*?]/ \\\\[*?]'];
+Script=mkdir -p '@TEST_HOME@/ \\[*?]/ \\[*?]/%'
 
 [Duplicity]
 Runs=status;dry;backup;status-restore;verify;
 
 [Duplicity status]
-IncludeArgs='--exclude=@TEST_HOME@/ \\[[][*][?]]/ \\[[][*][?]]' '--include=@TEST_HOME@/ \\[[][*][?]]'
+IncludeArgs='--include=@TEST_HOME@/ \\[[][*][?]]/ \\[[][*][?]]/%' '--exclude=@TEST_HOME@/ \\[[][*][?]]/ \\[[][*][?]]' '--include=@TEST_HOME@/ \\[[][*][?]]'
 
 [Duplicity dry]
-IncludeArgs='--exclude=@TEST_HOME@/ \\[[][*][?]]/ \\[[][*][?]]' '--include=@TEST_HOME@/ \\[[][*][?]]'
+IncludeArgs='--include=@TEST_HOME@/ \\[[][*][?]]/ \\[[][*][?]]/%' '--exclude=@TEST_HOME@/ \\[[][*][?]]/ \\[[][*][?]]' '--include=@TEST_HOME@/ \\[[][*][?]]'
 
 [Duplicity backup]
-IncludeArgs='--exclude=@TEST_HOME@/ \\[[][*][?]]/ \\[[][*][?]]' '--include=@TEST_HOME@/ \\[[][*][?]]'
+IncludeArgs='--include=@TEST_HOME@/ \\[[][*][?]]/ \\[[][*][?]]/%' '--exclude=@TEST_HOME@/ \\[[][*][?]]/ \\[[][*][?]]' '--include=@TEST_HOME@/ \\[[][*][?]]'
 
 [Restic]
 Runs=unlock;status;backup;verify;
 
 [Restic backup]
-ExtraExcludes=@TEST_HOME@/ \\\\\\[\\*\\?]/ \\\\\\[\\*\\?];
-ExtraIncludes=@TEST_HOME@/ \\[*?];
+ExtraExcludes=@TEST_HOME@/ \\[*?]/ \\[*?];
+ExtraIncludes=@TEST_HOME@/ \\[*?]/ \\[*?]/%;@TEST_HOME@/ \\[*?];

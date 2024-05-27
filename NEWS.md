@@ -26,6 +26,7 @@ This is a stable release, following 46.beta.
 - Restic: Delete old snapshots as needed, to make space.
 - Restic: Ignore restic environment variables we didn't set.
 - Restic: Handle a changed HOME dir during restores.
+- Restic: Handle nested includes/excludes correctly.
 - Updated translations
 
 ##### Packaging Changes Since 45.x
@@ -53,6 +54,7 @@ This is a stable release, following 46.beta.
 - Restic: Delete old snapshots as needed, to make space.
 - Restic: Ignore restic environment variables we didn't set.
 - Restic: Handle a changed HOME dir during restores.
+- Restic: Handle nested includes/excludes correctly.
 - Updated translations.
 
 # 46.beta

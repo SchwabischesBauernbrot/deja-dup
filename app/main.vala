@@ -383,6 +383,7 @@ public class DejaDupApp : Adw.Application
         <li>Restic: Delete old snapshots as needed, to make space.</li>
         <li>Restic: Ignore restic environment variables we didn't set.</li>
         <li>Restic: Handle a changed HOME dir during restores.</li>
+        <li>Restic: Handle nested includes/excludes correctly.</li>
       </ul>
     """;
     dialog.translator_credits = _("translator-credits");

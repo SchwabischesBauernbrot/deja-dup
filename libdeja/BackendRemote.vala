@@ -221,7 +221,10 @@ public class BackendRemote : BackendFile
         mount_op.@set("retry_mode", false);
     }
 
-    return true;
+    // FIXME: I've found issues with mounting and unmounting often - it seems
+    // to confuse FUSE. Which, fair. So just litter the user's session with
+    // our mount and return false here.
+    return false;
   }
 }
 

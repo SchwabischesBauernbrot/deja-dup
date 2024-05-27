@@ -8,8 +8,9 @@ using GLib;
 
 /**
  * FIXME:
- * - enable verify operation (blocked by nested includes/excludes)
+ * - enable verify operation (blocked by nested includes/excludes, search for RESTIC-VERIFY)
  * - removing old versions of duplicity as we make restic ones (wait until out of beta?)
+ * - add README.txt to storage location
  */
 
 internal class ResticJoblet : DejaDup.ToolJoblet
@@ -32,14 +33,6 @@ internal class ResticJoblet : DejaDup.ToolJoblet
   {
     yield base.prepare();
     tmpdir = yield DejaDup.get_tempdir(); // save and use in prepare_args
-
-    var remote_backend = backend as DejaDup.BackendRemote;
-    if (remote_backend != null) {
-      // FIXME: I've found issues with mounting and unmounting often - it seems
-      // to confuse FUSE. Which, fair. So just litter the user's session with
-      // our mount.
-      remote_backend.unmount_when_done = false;
-    }
   }
 
   protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
@@ -86,6 +79,36 @@ internal class ResticJoblet : DejaDup.ToolJoblet
     escaped = escaped.replace("?", "\\?");
     escaped = escaped.replace("[", "\\[");
     return escape_pattern(escaped);
+  }
+
+  // This will treat a < b if a is 'higher' in the file tree than b
+  // (ignoring any leading negation '!' symbol, and sorting '*' before all)
+  protected static int cmp_prefix(string a, string b)
+  {
+    string a_copy = null;
+    string b_copy = null;
+    unowned string a_cmp = a;
+    unowned string b_cmp = b;
+    if (a_cmp[0] == '!')
+      a_cmp = a_cmp.offset(1);
+    if (b_cmp[0] == '!')
+      b_cmp = b_cmp.offset(1);
+
+    // Sort wildcard endings earlier than actual content (otherwise paths
+    // that start with low chars like '%' would appear before the wildcard
+    // and not actually un-exclude themselves as needed).
+    if (a_cmp.has_suffix("/*")) {
+      a_copy = a_cmp.substring(0, a_cmp.length - 1);
+      a_cmp = a_copy;
+    }
+    if (b_cmp.has_suffix("/*")) {
+      b_copy = b_cmp.substring(0, b_cmp.length - 1);
+      b_cmp = b_copy;
+    }
+
+    // Rough and ready version of testing for sharing a prefix is to just
+    // do a string comparison - null sorts lower than non-null.
+    return strcmp(a_cmp, b_cmp);
   }
 
   protected virtual void handle_no_repository() {}
@@ -416,9 +439,6 @@ internal class ResticBackupJoblet : ResticJoblet
 
   void add_include_excludes(ref List<string> argv)
   {
-    // FIXME: nested folders don't work:
-    // https://github.com/restic/restic/issues/3408
-
     // Expand symlinks and ignore missing targets.
     // Restic will back up a symlink if specified directly. But if we left
     // symlinks in parent paths, it will treat them as normal directories.
@@ -428,22 +448,43 @@ internal class ResticBackupJoblet : ResticJoblet
     DejaDup.expand_links_in_list(ref includes_priority, true);
     DejaDup.expand_links_in_list(ref excludes, false);
 
-    foreach (var regexp in exclude_regexps) {
-      argv.append("--exclude=" + escape_pattern(regexp));
-    }
+    var all_exclude_paths = new List<string>();
+
+    // To handle nested includes & excludes, we do some extra work to exclude
+    // subdirs and un-exclude nested includes.
+    // See https://github.com/restic/restic/issues/3408 for more context.
+
     foreach (var file in excludes) {
       // Avoid duplicating an exclude and an include - restic will choose exclude
       if (!list_contains_file(includes_priority, file) &&
           !list_contains_file(includes, file))
       {
-        argv.append("--exclude=" + escape_path(file.get_path()));
+        // Exclude both the dir and the dir contents - which lets us add back
+        // in child contents later, in a nested include/exclude situation.
+        all_exclude_paths.append(escape_path(file.get_path()));
+        all_exclude_paths.append(escape_path(file.get_path()) + "/*");
       }
     }
     foreach (var file in includes_priority) {
+      // Un-exclude it first
+      all_exclude_paths.append("!" + escape_path(file.get_path()));
       argv.append(file.get_path()); // doesn't need escaping
     }
     foreach (var file in includes) {
+      // Un-exclude it first
+      all_exclude_paths.append("!" + escape_path(file.get_path()));
       argv.append(file.get_path()); // doesn't need escaping
+    }
+
+    // Start with regexes
+    foreach (var regexp in exclude_regexps) {
+      argv.append("--exclude=" + escape_pattern(regexp));
+    }
+
+    // Now sort all the excludes and add them in
+    all_exclude_paths.sort(cmp_prefix);
+    foreach (var exclude_path in all_exclude_paths) {
+      argv.append("--exclude=" + exclude_path);
     }
   }
 }

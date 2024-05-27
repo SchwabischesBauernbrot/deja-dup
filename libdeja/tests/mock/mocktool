@@ -112,7 +112,7 @@ if tmp_archive:
             sys.argv[i] = sys.argv[i][:-6] + "?"
 
 if expected_args != sys.argv[1:]:
-    testfail("expected\n%s\nvs\n%s" % (expected_args, sys.argv[1:]))
+    testfail("expected:\n%s \nbut got:\n%s" % (expected_args, sys.argv[1:]))
 
 env_passphrase = os.environ.get("PASSPHRASE")
 if env_passphrase is None:
