@@ -16,11 +16,17 @@ SPDX-FileCopyrightText: Michael Terry
           <object class="GtkButton">
             <property name="can-focus">false</property>
             <property name="has-frame">false</property>
-            <property name="icon-name">list-add-symbolic</property>
 
-            <accessibility>
-              <property name="label" translatable="yes">Add</property>
-            </accessibility>
+            <child>
+              <object class="AdwButtonContent">
+                <property name="icon-name">list-add-symbolic</property>
+                <property name="label"
+                  bind-source="ConfigFolderGroup"
+                  bind-property="add-label"
+                />
+                <property name="use-underline">true</property>
+              </object>
+            </child>
 
             <signal name="clicked" handler="on_add_clicked"/>
           </object>

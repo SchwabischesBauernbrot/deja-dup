@@ -10,13 +10,17 @@ SPDX-FileCopyrightText: Michael Terry
     <property name="title" translatable="yes">Folders</property>
     <child>
       <object class="ConfigFolderGroup">
-        <property name="title" translatable="yes">Folders to Back Up</property>
+        <property name="add-label" translatable="yes">Add Backed _Up Folder…</property>
+        <property name="check-access">true</property>
         <property name="key">include-list</property>
-        <property name="check_access">1</property>
+        <property name="title" translatable="yes">Folders to Back Up</property>
       </object>
     </child>
     <child>
       <object class="ConfigFolderGroup">
+        <property name="add-label" translatable="yes">Add I_gnored Folder…</property>
+        <property name="key">exclude-list</property>
+        <property name="title" translatable="yes">Folders to Ignore</property>
         <property name="header-suffix">
           <object class="HelpButton">
             <child>
@@ -53,8 +57,6 @@ SPDX-FileCopyrightText: Michael Terry
             </child>
           </object>
         </property>
-        <property name="title" translatable="yes">Folders to Ignore</property>
-        <property name="key">exclude-list</property>
       </object>
     </child>
   </template>

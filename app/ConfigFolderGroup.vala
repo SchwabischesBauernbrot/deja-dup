@@ -11,6 +11,7 @@ public class ConfigFolderGroup : Adw.PreferencesGroup
 {
   public string key {get; construct;}
   public bool check_access {get; construct;}
+  public string add_label {get; construct;}
 
   [GtkChild]
   unowned Gtk.Widget add_row;

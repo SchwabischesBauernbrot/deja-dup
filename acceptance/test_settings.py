@@ -91,7 +91,7 @@ class PreferencesTest(BaseTest):
         table = self.refresh(table)
 
         def iter(x):
-            return x.roleName == "label" and x.name
+            return x.roleName == "label" and not x.name.startswith("Add")
 
         objs = table.findChildren(iter, showingOnly=False)
         return [x.name for x in objs]
@@ -99,7 +99,7 @@ class PreferencesTest(BaseTest):
     def wait_for_table_names(self, table, names):
         self.wait_for(lambda: self.table_names(table) == names)
 
-    def assert_inclusion_table(self, widget, key):
+    def assert_inclusion_table(self, widget, add_label, key):
         prefs = self.get_preferences_window()
         prefs.child(roleName="page tab", name="Folders").click()
 
@@ -154,7 +154,7 @@ class PreferencesTest(BaseTest):
         self.assertEqual(self.get_strv(key), ["$PICTURES"])
 
         # Add one
-        add = table.child(name="Add")
+        add = table.child(name=add_label)
         add.click()
         dlg = self.get_file_chooser("Select Folders")
         typeText(home + "/Documents\n")
@@ -162,7 +162,15 @@ class PreferencesTest(BaseTest):
         self.assertEqual(self.get_strv(key), ["$PICTURES", home + "/Documents"])
 
     def test_includes(self):
-        self.assert_inclusion_table("Folders to Back Up", "include-list")
+        self.assert_inclusion_table(
+            "Folders to Back Up",
+            "Add Backed _Up Folder…",
+            "include-list",
+        )
 
     def test_excludes(self):
-        self.assert_inclusion_table("Folders to Ignore", "exclude-list")
+        self.assert_inclusion_table(
+            "Folders to Ignore",
+            "Add I_gnored Folder…",
+            "exclude-list",
+        )
