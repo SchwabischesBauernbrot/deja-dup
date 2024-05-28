@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-05-18 16:49+0000\n"
-"PO-Revision-Date: 2024-05-20 15:50+0200\n"
+"POT-Creation-Date: 2024-05-28 02:14+0000\n"
+"PO-Revision-Date: 2024-05-28 21:36+0200\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <sl@li.org>\n"
 "Language: sl\n"
@@ -22,32 +22,32 @@ msgstr ""
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
 "X-Generator: Poedit 2.2.1\n"
 
-#: app/Assistant.vala:286 app/MountOperationAssistant.vala:162
+#: app/Assistant.vala:287 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
 msgstr "Na_daljuj"
 
-#: app/Assistant.vala:292
+#: app/Assistant.vala:293
 msgctxt "verb"
 msgid "_Test"
 msgstr "_Preizkusi"
 
-#: app/Assistant.vala:328
+#: app/Assistant.vala:329
 msgid "_Pause"
 msgstr "Pre_mor"
 
-#: app/Assistant.vala:331
+#: app/Assistant.vala:332
 msgid "_Back"
 msgstr "_Nazaj"
 
-#: app/Assistant.vala:333
+#: app/Assistant.vala:334
 msgid "_Close"
 msgstr "_Zapri"
 
-#: app/Assistant.vala:339 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:340 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Prekliči"
 
-#: app/Assistant.vala:349
+#: app/Assistant.vala:350
 msgid "_Forward"
 msgstr "_Naprej"
 
@@ -331,7 +331,7 @@ msgstr "Samodejno ustvarjanje varnostne kopije ni mogoče"
 msgid "Authentication needed"
 msgstr "Zahtevana je overitev"
 
-#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1005
+#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1003
 msgid "No backup files found"
 msgstr "Datotek varnostnih kopij ni mogoče najti"
 
@@ -649,7 +649,7 @@ msgstr "Navesti je treba datoteke za obnovitev"
 msgid "An operation is already in progress"
 msgstr "Opravilo je že v teku."
 
-#: app/main.vala:387
+#: app/main.vala:389
 msgid "translator-credits"
 msgstr ""
 "Matej Urbančič <mateju@src.gnome.org>\n"
@@ -674,7 +674,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:492 data/app.metainfo.xml.in:11
+#: app/main.vala:494 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Varnostne kopije Déjà Dup"
 
@@ -1098,25 +1098,29 @@ msgstr "Nameščanje paketov ..."
 msgid "Location"
 msgstr "Mesto"
 
-#: data/ui/ConfigFolderGroup.ui:22
-msgid "Add"
-msgstr "Dodaj"
-
 #: data/ui/ConfigFolderPage.ui:10
 msgid "Folders"
 msgstr "Mape"
 
 #: data/ui/ConfigFolderPage.ui:13
+msgid "Add Backed _Up Folder…"
+msgstr "Dodaj mapo za _varnostno kopiranje …"
+
+#: data/ui/ConfigFolderPage.ui:16
 msgid "Folders to Back Up"
 msgstr "Mape za varnostne kopije"
 
-#: data/ui/ConfigFolderPage.ui:24
-msgid "These folders are always ignored:"
-msgstr "Te mape so vedno prezrte:"
+#: data/ui/ConfigFolderPage.ui:21
+msgid "Add I_gnored Folder…"
+msgstr "Dodaj prez_rto mapo ..."
 
-#: data/ui/ConfigFolderPage.ui:56
+#: data/ui/ConfigFolderPage.ui:23
 msgid "Folders to Ignore"
 msgstr "Prezrte mape"
+
+#: data/ui/ConfigFolderPage.ui:28
+msgid "These folders are always ignored:"
+msgstr "Te mape so vedno prezrte:"
 
 #: data/ui/ConfigFolderRow.ui:15
 msgid ""
@@ -1522,9 +1526,9 @@ msgid "Listing files…"
 msgstr "Izpisovanje seznama datotek …"
 
 #: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:315
-#: libdeja/duplicity/DuplicityJob.vala:326
-#: libdeja/duplicity/DuplicityJob.vala:362
+#: libdeja/duplicity/DuplicityJob.vala:313
+#: libdeja/duplicity/DuplicityJob.vala:324
+#: libdeja/duplicity/DuplicityJob.vala:360
 msgid "Preparing…"
 msgstr "Poteka priprava …"
 
@@ -1573,27 +1577,27 @@ msgstr "Premor (ni omrežne povezave)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:318
+#: libdeja/duplicity/DuplicityJob.vala:488 libdeja/restic/ResticJob.vala:352
 msgid "Backup location is too small."
 msgstr "Mesto varnostnega kopiranja je premajhno."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:353
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Poskusite uporabiti mesto z vsaj %s prostora."
 
-#: libdeja/duplicity/DuplicityJob.vala:492
+#: libdeja/duplicity/DuplicityJob.vala:490
 msgid "(Space for two full backups is required.)"
 msgstr "(Potreben je prostor za dve popolni varnostni kopiji.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:513
+#: libdeja/duplicity/DuplicityJob.vala:511
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr "Na mestu za varnostno kopiranje ni dovolj prostora. Sprostite vsaj %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:515
+#: libdeja/duplicity/DuplicityJob.vala:513
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1602,8 +1606,8 @@ msgstr ""
 "Na mestu za shranjevanje ni dovolj prostora. Nastaviti je treba mesto s "
 "prostimi vsaj %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:535
-#: libdeja/duplicity/DuplicityJob.vala:549
+#: libdeja/duplicity/DuplicityJob.vala:533
+#: libdeja/duplicity/DuplicityJob.vala:547
 msgid "Cleaning up…"
 msgstr "Poteka čiščenje datotek …"
 
@@ -1614,27 +1618,27 @@ msgstr "Poteka čiščenje datotek …"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:633
-#: libdeja/duplicity/DuplicityJob.vala:1024 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:631
+#: libdeja/duplicity/DuplicityJob.vala:1022 libdeja/libtool/ToolJoblet.vala:115
 msgid "Failed with an unknown error."
 msgstr "Opravilo je spodletelo z neznano napako."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:839
+#: libdeja/duplicity/DuplicityJob.vala:837
 msgid "Bad encryption password."
 msgstr "Neustrezno šifrirno geslo."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:888
+#: libdeja/duplicity/DuplicityJob.vala:886
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr ""
 "Datoteke »%s« ni mogoče obnoviti: datoteke v varnostni kopiji ni mogoče "
 "najti."
 
-#: libdeja/duplicity/DuplicityJob.vala:899
+#: libdeja/duplicity/DuplicityJob.vala:897
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1645,53 +1649,53 @@ msgstr ""
 "je %s. Če to ni pričakovano, je priporočljivo narediti varnostno kopijo na "
 "drugo mesto."
 
-#: libdeja/duplicity/DuplicityJob.vala:902
+#: libdeja/duplicity/DuplicityJob.vala:900
 msgid "Computer name changed"
 msgstr "Ime računalnika je spremenjeno"
 
-#: libdeja/duplicity/DuplicityJob.vala:937
+#: libdeja/duplicity/DuplicityJob.vala:935
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Ni ustreznih dovoljenj za ustvarjanje »%s«."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:941
-#: libdeja/duplicity/DuplicityJob.vala:945
+#: libdeja/duplicity/DuplicityJob.vala:939
+#: libdeja/duplicity/DuplicityJob.vala:943
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Ni ustreznih dovoljenj za branje »%s«."
 
-#: libdeja/duplicity/DuplicityJob.vala:949
+#: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Ni ustreznih dovoljenj za brisanje »%s«."
 
-#: libdeja/duplicity/DuplicityJob.vala:956
+#: libdeja/duplicity/DuplicityJob.vala:954
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "Mesto varnostne kopije »%s« ne obstaja."
 
-#: libdeja/duplicity/DuplicityJob.vala:962
-#: libdeja/duplicity/DuplicityJob.vala:995
+#: libdeja/duplicity/DuplicityJob.vala:960
+#: libdeja/duplicity/DuplicityJob.vala:993
 msgid "No space left."
 msgstr "Ni več razpoložljivega prostora."
 
-#: libdeja/duplicity/DuplicityJob.vala:984
+#: libdeja/duplicity/DuplicityJob.vala:982
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Napaka branja datoteke »%s«."
 
-#: libdeja/duplicity/DuplicityJob.vala:986
+#: libdeja/duplicity/DuplicityJob.vala:984
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Napaka pisanja datoteke »%s«."
 
-#: libdeja/duplicity/DuplicityJob.vala:997
+#: libdeja/duplicity/DuplicityJob.vala:995
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Na »%s« ni dovolj razpoložljivega prostora."
 
-#: libdeja/duplicity/DuplicityJob.vala:1055
+#: libdeja/duplicity/DuplicityJob.vala:1053
 msgid "Uploading…"
 msgstr "Poteka pošiljanje …"
 
