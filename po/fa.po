@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-04-24 00:19+0000\n"
-"PO-Revision-Date: 2024-04-24 17:37+0330\n"
+"POT-Creation-Date: 2024-05-28 02:14+0000\n"
+"PO-Revision-Date: 2024-05-28 14:31+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <fa@li.org>\n"
 "Language: fa\n"
@@ -19,32 +19,32 @@ msgstr ""
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
 "X-Generator: Poedit 3.2.2\n"
 
-#: app/Assistant.vala:285 app/MountOperationAssistant.vala:162
+#: app/Assistant.vala:287 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
 msgstr "_ادامه"
 
-#: app/Assistant.vala:291
+#: app/Assistant.vala:293
 msgctxt "verb"
 msgid "_Test"
 msgstr "_آزمودن"
 
-#: app/Assistant.vala:327
+#: app/Assistant.vala:329
 msgid "_Pause"
 msgstr "_مکث"
 
-#: app/Assistant.vala:330
-msgid "_Back"
-msgstr "_قبلی"
-
 #: app/Assistant.vala:332
+msgid "_Back"
+msgstr "_بازگشت"
+
+#: app/Assistant.vala:334
 msgid "_Close"
 msgstr "_بستن"
 
-#: app/Assistant.vala:338 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:340 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_لغو"
 
-#: app/Assistant.vala:348
+#: app/Assistant.vala:350
 msgid "_Forward"
 msgstr "_پیشروی"
 
@@ -212,7 +212,7 @@ msgstr "پشتیبان‌ها برای ادامه نیاز به نصب چند ب
 msgid "Restore"
 msgstr "بازیابی"
 
-#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:35
+#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:43
 msgid "_Restore"
 msgstr "_بازیابی"
 
@@ -315,7 +315,7 @@ msgstr "نمی‌توان خودکار پشتیبان‌گیری کرد"
 msgid "Authentication needed"
 msgstr "نیاز به تأیید هویت"
 
-#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:996
+#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1003
 msgid "No backup files found"
 msgstr "هیچ پروندهٔ پشتیبانی پیدا نشد"
 
@@ -475,19 +475,23 @@ msgstr "پشتیبان‌گیری پایان یافت"
 msgid "But not all files were successfully backed up."
 msgstr "ولی تمامی پرونده‌ها با موفّقیت پشتیبان گرفته نشدند."
 
-#: app/Notifications.vala:38
+#: app/Notifications.vala:35 data/ui/SnapBanner.ui:12
+msgid "This snap release is deprecated and might not receive updates."
+msgstr "این ارائه اسنپ منسوخ شده و به‌روز نمی‌شود."
+
+#: app/Notifications.vala:41
 msgid "Backup failed"
 msgstr "پشتیبان‌گیری شکست خورد"
 
-#: app/Notifications.vala:50
+#: app/Notifications.vala:53
 msgid "Restore failed"
 msgstr "بازیابی شکست خورد"
 
-#: app/Notifications.vala:76
+#: app/Notifications.vala:79
 msgid "Keep your files safe by backing up regularly"
 msgstr "پرونده‌هایتان را با پشتیبان‌گیری‌ منظّم، حفظ کنید"
 
-#: app/Notifications.vala:77
+#: app/Notifications.vala:80
 msgid ""
 "Important documents, data, and settings can be protected by storing them in a backup. In "
 "the case of a disaster, you would be able to recover them from that backup."
@@ -495,11 +499,11 @@ msgstr ""
 "سندها، داده‌ها و تنظیمات مهم می‌توانند به پشتیبان‌گیری در امان باشند. در صورت وقوع حادثه، "
 "می‌توانید آن‌ها را از آن پشتیبان، بازیابی کنید."
 
-#: app/Notifications.vala:82
+#: app/Notifications.vala:85
 msgid "Don’t Show Again"
 msgstr "دوباره نشان داده نشود"
 
-#: app/Notifications.vala:83
+#: app/Notifications.vala:86
 msgid "Open Backups"
 msgstr "گشودن پشتیبان‌ها"
 
@@ -611,7 +615,7 @@ msgstr "لطفاً پرونده‌ها را برای بازیابی فهرست �
 msgid "An operation is already in progress"
 msgstr "هم‌اکنون فرایندی در حال اجراست"
 
-#: app/main.vala:375
+#: app/main.vala:389
 msgid "translator-credits"
 msgstr ""
 "دانیال بهزادی <dani.behzi@ubuntu.com>\n"
@@ -622,7 +626,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:480 data/app.metainfo.xml.in:11
+#: app/main.vala:494 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "پشتیبان‌های دژا داپ"
 
@@ -634,11 +638,12 @@ msgstr "پشتیبان‌ها"
 msgid "Protect yourself from data loss"
 msgstr "خود را از خطر از دست دادن پرونده‌هایتان ایمن کنید"
 
-#. Translators: Add whatever keywords you want in your language, separated by semicolons
 #. These keywords are used when searching for applications in dashes, etc.
+#. Keep the English keywords and add your own keywords in your language, separated by semicolons.
 #: data/app.desktop.in:29
-msgid "déjà;deja;dup;"
-msgstr "backup;déjà;deja;dup;دژا;داپ;پشتیبان;"
+msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
+msgstr ""
+"déjà;deja;dup;archive;archiving;backup;backups;back up;دژا;داپ;بایگانی;پشتیبان;بکاپ;بک‌آپ;"
 
 #: data/app.desktop.in:37
 msgid "Back Up"
@@ -997,25 +1002,29 @@ msgstr "نصب کردن بسته‌ها…"
 msgid "Location"
 msgstr "مکان"
 
-#: data/ui/ConfigFolderGroup.ui:22
-msgid "Add"
-msgstr "افزودن"
-
 #: data/ui/ConfigFolderPage.ui:10
 msgid "Folders"
 msgstr "شاخه‌‌ها"
 
 #: data/ui/ConfigFolderPage.ui:13
+msgid "Add Backed _Up Folder…"
+msgstr "افزودن شاخهٔ پشتیبان _گرفته…"
+
+#: data/ui/ConfigFolderPage.ui:16
 msgid "Folders to Back Up"
 msgstr "شاخه‌ها برای پشتیبان‌گیری"
 
-#: data/ui/ConfigFolderPage.ui:24
-msgid "These folders are always ignored:"
-msgstr "این شاخه‌ها همیشه چشم‌پوشی می‌شوند:"
+#: data/ui/ConfigFolderPage.ui:21
+msgid "Add I_gnored Folder…"
+msgstr "افزودن شاخهٔ چشم _پوشیده…"
 
-#: data/ui/ConfigFolderPage.ui:56
+#: data/ui/ConfigFolderPage.ui:23
 msgid "Folders to Ignore"
 msgstr "شاخه‌ها برای چشم‌پوشی"
+
+#: data/ui/ConfigFolderPage.ui:28
+msgid "These folders are always ignored:"
+msgstr "این شاخه‌ها همیشه چشم‌پوشی می‌شوند:"
 
 #: data/ui/ConfigFolderRow.ui:15
 msgid "This folder cannot be backed up because Backups does not have access to it."
@@ -1049,11 +1058,11 @@ msgstr "راهنما"
 msgid "Overview"
 msgstr "نمای کلّی"
 
-#: data/ui/OverviewPage.ui:32
+#: data/ui/OverviewPage.ui:37
 msgid "Storage Location"
 msgstr "مکان ذخیره"
 
-#: data/ui/OverviewPage.ui:44
+#: data/ui/OverviewPage.ui:49
 msgid "_Back Up Now"
 msgstr "_اکنون پشتیبان گرفته شود"
 
@@ -1185,19 +1194,23 @@ msgstr "sftp:// یا ssh://"
 msgid "dav:// or davs://"
 msgstr "dav:// یا davs://"
 
+#: data/ui/SnapBanner.ui:11
+msgid "_Learn More"
+msgstr "_دانستن بیش‌تر"
+
 #: data/ui/TimeCombo.ui:15
 msgid "_Date"
 msgstr "_تاریخ"
 
-#: data/ui/WelcomePage.ui:12
+#: data/ui/WelcomePage.ui:17
 msgid "Welcome to Backups"
 msgstr "به پشتیبان‌ها خوش‌آمدید"
 
-#: data/ui/WelcomePage.ui:36
+#: data/ui/WelcomePage.ui:40
 msgid "Create Your First _Backup"
 msgstr "ن_خستین پشتیبان‌تان را ایجاد کنید"
 
-#: data/ui/WelcomePage.ui:57
+#: data/ui/WelcomePage.ui:61
 msgid "_Restore From a Previous Backup"
 msgstr "با_زیابی از پشتیبانی قدیمی"
 
@@ -1301,7 +1314,7 @@ msgid "Could not log into %s servers."
 msgstr "نتوانست وارد کارسازهای %s شود."
 
 #. Translators: %s is a brand name like Google or Microsoft
-#: libdeja/BackendOAuth.vala:169
+#: libdeja/BackendOAuth.vala:188
 #, c-format
 msgid "%s credentials for Déjà Dup"
 msgstr "اعتبارهای %s برای دژا داپ"
@@ -1310,7 +1323,7 @@ msgstr "اعتبارهای %s برای دژا داپ"
 #. to get random strings, but they are only 37 chars long. So just add two.
 #. And show the oauth consent page finally
 #. Translators: %s is a brand name like Google or Microsoft
-#: libdeja/BackendOAuth.vala:228
+#: libdeja/BackendOAuth.vala:247
 #, c-format
 msgid "You first need to allow Backups to access your %s account."
 msgstr "نخست باید بگذارید پشتیبان‌ها به حساب %sتان دسترسی یابد."
@@ -1404,8 +1417,8 @@ msgid "Listing files…"
 msgstr "سیاهه کردن پرونده‌ها…"
 
 #: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:309 libdeja/duplicity/DuplicityJob.vala:320
-#: libdeja/duplicity/DuplicityJob.vala:356
+#: libdeja/duplicity/DuplicityJob.vala:313 libdeja/duplicity/DuplicityJob.vala:324
+#: libdeja/duplicity/DuplicityJob.vala:360
 msgid "Preparing…"
 msgstr "آماده‌سازی…"
 
@@ -1434,7 +1447,7 @@ msgstr "نمی‌توان پرونده‌های زیر را بازگرداند. 
 msgid "Your backup appears to be corrupted.  You should delete the backup and try again."
 msgstr "پشتیبانتان خراب به نظر می‌رسد.  باید پشتیبان را حرف کرده و دوباره تلاش کنید."
 
-#: libdeja/duplicity/DuplicityJob.vala:69 libdeja/duplicity/DuplicityJob.vala:130
+#: libdeja/duplicity/DuplicityJob.vala:70 libdeja/duplicity/DuplicityJob.vala:135
 msgid "Paused (no network)"
 msgstr "مکث شده (بدون شبکه)"
 
@@ -1442,33 +1455,33 @@ msgstr "مکث شده (بدون شبکه)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:484 libdeja/restic/ResticJob.vala:318
+#: libdeja/duplicity/DuplicityJob.vala:488 libdeja/restic/ResticJob.vala:352
 msgid "Backup location is too small."
 msgstr "مکان پشتیبان بیش از حد کوچک است."
 
-#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:353
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "استفاده از مکانی با کمینهٔ %s را بیازمایید."
 
-#: libdeja/duplicity/DuplicityJob.vala:486
+#: libdeja/duplicity/DuplicityJob.vala:490
 msgid "(Space for two full backups is required.)"
 msgstr "(برای برای دو پشتیبان کامل لازم است.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:507
+#: libdeja/duplicity/DuplicityJob.vala:511
 #, c-format
 msgid "Backup location does not have enough free space. Please free up at least %s."
 msgstr "مکان پشتیبان فضای آزاد کافی ندارد. لطفاُ کمینه %s آزاد کنید."
 
-#: libdeja/duplicity/DuplicityJob.vala:509
+#: libdeja/duplicity/DuplicityJob.vala:513
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with at least %s "
 "free."
 msgstr "مکان پشتیبان فضای آزاد کافی ندارد. لطفاُ از مکانی با کمینه %s آزاد استفاده کنید."
 
-#: libdeja/duplicity/DuplicityJob.vala:529 libdeja/duplicity/DuplicityJob.vala:543
+#: libdeja/duplicity/DuplicityJob.vala:533 libdeja/duplicity/DuplicityJob.vala:547
 msgid "Cleaning up…"
 msgstr "پاک‌سازی…"
 
@@ -1479,25 +1492,25 @@ msgstr "پاک‌سازی…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:627 libdeja/duplicity/DuplicityJob.vala:1015
+#: libdeja/duplicity/DuplicityJob.vala:631 libdeja/duplicity/DuplicityJob.vala:1022
 #: libdeja/libtool/ToolJoblet.vala:115
 msgid "Failed with an unknown error."
 msgstr "شکست با خطایی نامعلوم."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:830
+#: libdeja/duplicity/DuplicityJob.vala:837
 msgid "Bad encryption password."
 msgstr "گذرواژهٔ رمزنگاری نادرست."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:879
+#: libdeja/duplicity/DuplicityJob.vala:886
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "نتوانست «%s» را بازگرداند: پرونده در پشتیبان پیدا نشد"
 
-#: libdeja/duplicity/DuplicityJob.vala:890
+#: libdeja/duplicity/DuplicityJob.vala:897
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s name is %s.  If "
@@ -1506,51 +1519,51 @@ msgstr ""
 "پشتیبان موجود از رایانه‌ای با نام %s بوده ولی نام این رایانه %s است. در صورت نامنتظره بودن "
 "باید در مکانی دیگر پشتیبان بگیرید."
 
-#: libdeja/duplicity/DuplicityJob.vala:893
+#: libdeja/duplicity/DuplicityJob.vala:900
 msgid "Computer name changed"
 msgstr "نام رایانه عوض شده"
 
-#: libdeja/duplicity/DuplicityJob.vala:928
+#: libdeja/duplicity/DuplicityJob.vala:935
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "هنگام تلاش برای ایجاد «%s» اجازه رد شد."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:932 libdeja/duplicity/DuplicityJob.vala:936
+#: libdeja/duplicity/DuplicityJob.vala:939 libdeja/duplicity/DuplicityJob.vala:943
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "هنگام تلاش برای خواندن «%s» اجازه رد شد."
 
-#: libdeja/duplicity/DuplicityJob.vala:940
+#: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "هنگام تلاش برای حذف «%s» اجازه رد شد."
 
-#: libdeja/duplicity/DuplicityJob.vala:947
+#: libdeja/duplicity/DuplicityJob.vala:954
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "مکان پشتیبان «%s» وجود ندارد."
 
-#: libdeja/duplicity/DuplicityJob.vala:953 libdeja/duplicity/DuplicityJob.vala:986
+#: libdeja/duplicity/DuplicityJob.vala:960 libdeja/duplicity/DuplicityJob.vala:993
 msgid "No space left."
 msgstr "هیچ فضایی نمانده."
 
-#: libdeja/duplicity/DuplicityJob.vala:975
+#: libdeja/duplicity/DuplicityJob.vala:982
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "خطا در خواندن پروندهٔ «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:977
+#: libdeja/duplicity/DuplicityJob.vala:984
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "خطا در نوشتن پروندهٔ «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:988
+#: libdeja/duplicity/DuplicityJob.vala:995
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "فضایی در «%s» باقی نمانده."
 
-#: libdeja/duplicity/DuplicityJob.vala:1046
+#: libdeja/duplicity/DuplicityJob.vala:1053
 msgid "Uploading…"
 msgstr "بارگذاری…"
 
@@ -1607,6 +1620,12 @@ msgstr "پشتیبان‌گیری هنگامی که دیگر حالت ذخیره
 msgid "Backup will begin when an unmetered network connection becomes available."
 msgstr "پشتیبان گیری هنگامی که اتّصال شبکه‌ای اندازه‌گیری نشده‌ای موجود باشد آغاز خواهد شد."
 
+#~ msgid "déjà;deja;dup;"
+#~ msgstr "backup;déjà;deja;dup;دژا;داپ;پشتیبان;"
+
+#~ msgid "Add"
+#~ msgstr "افزودن"
+
 #~ msgid "_Resume Later"
 #~ msgstr "بعداً ا_ز سر گرفته شود"
 
@@ -1636,9 +1655,6 @@ msgstr "پشتیبان گیری هنگامی که اتّصال شبکه‌ای 
 
 #~ msgid "_Backup location"
 #~ msgstr "_مکان پشتیبان"
-
-#~ msgid "_Choose Folder…"
-#~ msgstr "_گزینش شاخه…"
 
 #~ msgid "Access Granted"
 #~ msgstr "اجازه داده شد"
