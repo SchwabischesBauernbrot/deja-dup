@@ -104,7 +104,7 @@ SPDX-FileCopyrightText: Michael Terry
       <caption>Back up to the cloud, a network server, or a local drive</caption>
     </screenshot>
     <screenshot environment="gnome">
-      <image type="source" width="772" height="582">https://gitlab.gnome.org/World/deja-dup/raw/e40dc5f9388f1bf1507b476c1e63bcf81c39de8e/data/screenshots/4-folders.png</image>
+      <image type="source" width="772" height="582">https://gitlab.gnome.org/World/deja-dup/raw/61c1774c07729ef1f3d74c31aa65864492e14dc2/data/screenshots/4-folders.png</image>
       <caption>Take control of your backup by choosing exactly which folders to include</caption>
     </screenshot>
   </screenshots>
