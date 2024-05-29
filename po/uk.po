@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-05-28 02:14+0000\n"
-"PO-Revision-Date: 2024-05-28 09:06+0300\n"
+"POT-Creation-Date: 2024-05-29 12:30+0000\n"
+"PO-Revision-Date: 2024-05-29 19:30+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian\n"
 "Language: uk\n"
@@ -41,7 +41,8 @@ msgstr "_Назад"
 msgid "_Close"
 msgstr "_Закрити"
 
-#: app/Assistant.vala:340 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:340 app/ConfigFolderPage.vala:24
+#: data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Скасувати"
 
@@ -395,6 +396,19 @@ msgid_plural "At least %d days"
 msgstr[0] "Раз на %d день"
 msgstr[1] "Раз на %d дні"
 msgstr[2] "Раз на %d днів"
+
+#: app/ConfigFolderPage.vala:21
+#| msgid "Choose Folders"
+msgid "Reset All Folders?"
+msgstr "Скинути усі теки?"
+
+#: app/ConfigFolderPage.vala:22
+msgid "All changes to backed up and ignored folders will be lost."
+msgstr "Усі зміни для резервного копіювання та ігноровані теки буде втрачено."
+
+#: app/ConfigFolderPage.vala:25
+msgid "Rese_t"
+msgstr "С_кинути"
 
 #. *** Basic entries ***
 #: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
@@ -808,8 +822,7 @@ msgstr ""
 #: data/app.gschema.xml.in:65
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
-msgstr ""
-"Коли Déjà Dup останній раз перевіряв необхідність запиту вашого паролю"
+msgstr "Коли Déjà Dup останній раз перевіряв необхідність запиту вашого паролю"
 
 #: data/app.gschema.xml.in:66
 msgid ""
@@ -1115,7 +1128,6 @@ msgid "Folders to Back Up"
 msgstr "Теки резервного копіювання"
 
 #: data/ui/ConfigFolderPage.ui:21
-#| msgid "_Choose Folder…"
 msgid "Add I_gnored Folder…"
 msgstr "Додати і_гноровану теку…"
 
@@ -1126,6 +1138,10 @@ msgstr "Теки, які буде проігноровано"
 #: data/ui/ConfigFolderPage.ui:28
 msgid "These folders are always ignored:"
 msgstr "Ці теки завжди буде проігноровано:"
+
+#: data/ui/ConfigFolderPage.ui:64
+msgid "Re_set All Folders…"
+msgstr "С_кинути усі теки…"
 
 #: data/ui/ConfigFolderRow.ui:15
 msgid ""
@@ -1803,9 +1819,6 @@ msgstr ""
 #~| msgid "Location"
 #~ msgid "Actions"
 #~ msgstr "Дії"
-
-#~ msgid "Choose Folders"
-#~ msgstr "Виберіть теки"
 
 #~ msgid "Restore to _specific folder:"
 #~ msgstr "Відновити в спе_ціальну теку:"
