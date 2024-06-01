@@ -33,7 +33,7 @@ public class ConfigFolderRow : Adw.ActionRow
 
       if (!file.is_native()) {
         warning_icon.visible = true;
-        warning_icon.tooltip_text = _("This folder cannot be backed up because it is remote.");
+        warning_icon.tooltip_text = _("This folder cannot be backed up because it is a network folder.");
       } else if (!install_env.is_file_available(file)) {
         warning_icon.visible = true;
         warning_icon.tooltip_text = _("This folder cannot be backed up because Backups does not have access to it.");
