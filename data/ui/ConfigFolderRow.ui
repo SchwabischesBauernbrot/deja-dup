@@ -6,13 +6,12 @@ SPDX-FileCopyrightText: Michael Terry
 
 <interface>
   <template class="ConfigFolderRow" parent="AdwActionRow">
-    <property name="activatable">0</property>
+    <property name="activatable">false</property>
 
     <child>
-      <object class="GtkImage" id="access_icon">
-        <property name="visible">0</property>
-        <property name="icon_name">dialog-warning</property>
-        <property name="tooltip_text" translatable="yes">This folder cannot be backed up because Backups does not have access to it.</property>
+      <object class="GtkImage" id="warning_icon">
+        <property name="icon-name">dialog-warning-symbolic</property>
+        <property name="visible">false</property>
       </object>
     </child>
 

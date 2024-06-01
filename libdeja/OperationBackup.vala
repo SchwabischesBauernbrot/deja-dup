@@ -75,10 +75,14 @@ public class DejaDup.OperationBackup : Operation
     // Exclude directories no one wants to backup
     add_always_excluded_dirs(ref job.excludes, ref job.exclude_regexps);
 
-    foreach (File s in exclude_list)
-      job.excludes.prepend(s);
-    foreach (File s in include_list)
-      job.includes.prepend(s);
+    foreach (File s in exclude_list) {
+      if (s.is_native())
+        job.excludes.prepend(s);
+    }
+    foreach (File s in include_list) {
+      if (s.is_native())
+        job.includes.prepend(s);
+    }
 
     // Insert deja-dup meta info directory
     try {
