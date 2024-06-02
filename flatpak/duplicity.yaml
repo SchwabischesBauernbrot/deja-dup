@@ -6,8 +6,8 @@ name: python3-duplicity
 buildsystem: simple
 build-commands:
   - pip3 install --verbose --exists-action=i --no-index --find-links="file://${PWD}"
-    --prefix=${FLATPAK_DEST} "duplicity" --no-build-isolation
+    --prefix=${FLATPAK_DEST} "duplicity" --no-build-isolation --no-deps
 sources:
   - type: file
-    url: https://files.pythonhosted.org/packages/a6/49/6647fc22bd816946fb195d0192cee3a3f679a272f6b83488166fc5d1ca7b/duplicity-2.2.3.tar.gz
-    sha256: 4ad43f93601b1a41fb5f642bdda1706a1fb75f8ef1d6d482dd7f23107eaee87d
+    url: https://files.pythonhosted.org/packages/a3/02/91ff8befa6c438cc673391aa91e942673d08aacead4a17d294f6ae02e722/duplicity-3.0.0.tar.gz
+    sha256: e405c204ba2b4ac9694708d33514556e9ee65faa5c8cf4f461a5553a15fe7a05
