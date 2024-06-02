@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-05-29 12:30+0000\n"
-"PO-Revision-Date: 2024-05-30 09:38+0200\n"
+"POT-Creation-Date: 2024-06-01 22:41+0000\n"
+"PO-Revision-Date: 2024-06-02 07:36+0200\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <sl@li.org>\n"
 "Language: sl\n"
@@ -416,6 +416,16 @@ msgstr "Vse spremembe varnostno kopiranih in prezrtih map bodo izgubljene."
 #: app/ConfigFolderPage.vala:25
 msgid "Rese_t"
 msgstr "Ponas_tavi"
+
+#: app/ConfigFolderRow.vala:36
+msgid "This folder cannot be backed up because it is a network folder."
+msgstr "Mape ni mogoče varnostno kopirati, ker je omrežna mapa."
+
+#: app/ConfigFolderRow.vala:39
+msgid ""
+"This folder cannot be backed up because Backups does not have access to it."
+msgstr ""
+"Mape ni mogoče varnostno kopirati, ker s programom dostop do nje ni dovoljen."
 
 #. *** Basic entries ***
 #: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
@@ -1139,13 +1149,7 @@ msgstr "Te mape so vedno prezrte:"
 msgid "Re_set All Folders…"
 msgstr "Pona_stavi vse mape …"
 
-#: data/ui/ConfigFolderRow.ui:15
-msgid ""
-"This folder cannot be backed up because Backups does not have access to it."
-msgstr ""
-"Mape ni mogoče varnostno kopirati, ker s programom dostop do nje ni dovoljen."
-
-#: data/ui/ConfigFolderRow.ui:30
+#: data/ui/ConfigFolderRow.ui:29
 msgid "Remove"
 msgstr "Odstrani"
 
