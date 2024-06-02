@@ -32,6 +32,7 @@ internal class DuplicityJob : DejaDup.ToolJob
   bool detected_encryption = false;
   bool existing_encrypted = false;
   string location_pretty = "";
+  uint restore_files_total = 0;
 
   string last_bad_volume;
   uint bad_volume_count;
@@ -373,6 +374,9 @@ internal class DuplicityJob : DejaDup.ToolJob
         if (restore_files != null) {
           // Just do first one.  Others will come when we're done
 
+          if (restore_files_total == 0)
+            restore_files_total = restore_files.length();
+
           // make path to specific restore file, since duplicity will just
           // drop the file exactly where you ask it
           var local_file = make_local_rel_path(restore_files.data);
@@ -397,8 +401,6 @@ internal class DuplicityJob : DejaDup.ToolJob
           var rel_file_path = slash.get_relative_path(target_file);
           extra_argv.append("--path-to-restore=%s".printf(rel_file_path));
         }
-
-        progress(0f);
       }
       break;
 
@@ -604,6 +606,8 @@ internal class DuplicityJob : DejaDup.ToolJob
       case State.NORMAL:
         if (mode == DejaDup.ToolJob.Mode.RESTORE && restore_files != null) {
           _restore_files.delete_link(_restore_files);
+          double finished = restore_files_total - restore_files.length();
+          progress(finished / restore_files_total);
           if (restore_files != null) {
             if (restart())
               return;
@@ -1094,6 +1098,11 @@ internal class DuplicityJob : DejaDup.ToolJob
   void process_progress(string[] firstline)
   {
     double total;
+
+    // If restoring, we report status on a per-file (i.e. per-instance) basis.
+    // So we ignore the info reports during a restore job.
+    if (restore_files_total > 0)
+      return;
 
     if (firstline.length > 2)
       this.progress_count = uint64.parse(firstline[2]);

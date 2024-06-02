@@ -646,9 +646,10 @@ internal class ResticListJoblet : ResticJoblet
 internal class ResticRestoreJoblet : ResticJoblet
 {
   public File restore_file {get; construct;}
-  public ResticRestoreJoblet(File? restore_file)
+  public double percentage {get; construct;}
+  public ResticRestoreJoblet(File? restore_file, double percentage)
   {
-    Object(restore_file: restore_file);
+    Object(restore_file: restore_file, percentage: percentage);
   }
 
   construct {
@@ -660,6 +661,14 @@ internal class ResticRestoreJoblet : ResticJoblet
     // ```
     // We need a more nuanced approach here.
     ignore_errors = true;
+  }
+
+  protected override void handle_done(bool success, bool cancelled)
+  {
+    if (success)
+      progress(percentage);
+
+    base.handle_done(success, cancelled);
   }
 
   string dump_to_command()
@@ -711,6 +720,8 @@ internal class ResticJob : DejaDup.ToolJobChain
 {
   public override async void start()
   {
+    action_desc_changed(DejaDup.Operation.mode_to_string(mode));
+
     switch (mode) {
     case Mode.BACKUP:
       var settings = DejaDup.get_settings();
@@ -727,11 +738,12 @@ internal class ResticJob : DejaDup.ToolJobChain
     case Mode.RESTORE:
       append_to_chain(new ResticUnlockJoblet());
       if (restore_files == null) {
-        append_to_chain(new ResticRestoreJoblet(null));
+        append_to_chain(new ResticRestoreJoblet(null, 0));
       }
       else {
+        double i = 0;
         foreach (var file in restore_files) {
-          append_to_chain(new ResticRestoreJoblet(file));
+          append_to_chain(new ResticRestoreJoblet(file, i++ / restore_files.length()));
         }
       }
       break;
