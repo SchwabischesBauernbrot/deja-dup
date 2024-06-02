@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-05-29 12:30+0000\n"
-"PO-Revision-Date: 2024-05-29 19:30+0300\n"
+"POT-Creation-Date: 2024-06-01 22:41+0000\n"
+"PO-Revision-Date: 2024-06-02 08:31+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian\n"
 "Language: uk\n"
@@ -398,7 +398,6 @@ msgstr[1] "Раз на %d дні"
 msgstr[2] "Раз на %d днів"
 
 #: app/ConfigFolderPage.vala:21
-#| msgid "Choose Folders"
 msgid "Reset All Folders?"
 msgstr "Скинути усі теки?"
 
@@ -409,6 +408,22 @@ msgstr "Усі зміни для резервного копіювання та 
 #: app/ConfigFolderPage.vala:25
 msgid "Rese_t"
 msgstr "С_кинути"
+
+#: app/ConfigFolderRow.vala:36
+#| msgid ""
+#| "This folder cannot be backed up because Backups does not have access to "
+#| "it."
+msgid "This folder cannot be backed up because it is a network folder."
+msgstr ""
+"Не вдалося створити резервну копію даних у цій теці, оскільки це мережева"
+" тека."
+
+#: app/ConfigFolderRow.vala:39
+msgid ""
+"This folder cannot be backed up because Backups does not have access to it."
+msgstr ""
+"Не вдалося створити резервну копію даних у цій теці, оскільки «Резервним "
+"копіям» не вдалося отримати до неї доступ."
 
 #. *** Basic entries ***
 #: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
@@ -822,7 +837,8 @@ msgstr ""
 #: data/app.gschema.xml.in:65
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
-msgstr "Коли Déjà Dup останній раз перевіряв необхідність запиту вашого паролю"
+msgstr ""
+"Коли Déjà Dup останній раз перевіряв необхідність запиту вашого паролю"
 
 #: data/app.gschema.xml.in:66
 msgid ""
@@ -1143,14 +1159,7 @@ msgstr "Ці теки завжди буде проігноровано:"
 msgid "Re_set All Folders…"
 msgstr "С_кинути усі теки…"
 
-#: data/ui/ConfigFolderRow.ui:15
-msgid ""
-"This folder cannot be backed up because Backups does not have access to it."
-msgstr ""
-"Не вдалося створити резервну копію даних у цій теці, оскільки «Резервним "
-"копіям» не вдалося отримати до неї доступ."
-
-#: data/ui/ConfigFolderRow.ui:30
+#: data/ui/ConfigFolderRow.ui:29
 msgid "Remove"
 msgstr "Вилучити"
 
