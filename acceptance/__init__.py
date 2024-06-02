@@ -153,8 +153,8 @@ class BaseTest(unittest.TestCase):
 
     def walk_initial_backup(self, app, password=None, wait=True, remember=False):
         window = self.get_dialog(app)
-        window.button("_Forward").click()  # folders
-        window.button("_Forward").click()  # storage location
+        window.button("Forward").click()  # folders
+        window.button("Forward").click()  # storage location
 
         # window might have closed if auto-launched, so regrab it
         if self.restic:
@@ -163,16 +163,16 @@ class BaseTest(unittest.TestCase):
         else:
             window = self.get_dialog(app)
         if password:
-            window.child(roleName="text", label="E_ncryption password").text = password
-            window.child(roleName="text", label="Confir_m password").text = password
+            window.child(roleName="text", label="Encryption password").text = password
+            window.child(roleName="text", label="Confirm password").text = password
             if remember:
-                window.child(roleName="check box", name="_Remember password").click()
+                window.child(roleName="check box", name="Remember password").click()
         else:
             window.child(
-                roleName="check box", name="_Password-protect your backup"
+                roleName="check box", name="Password-protect your backup"
             ).click()
 
-        window.button("_Forward").click()
+        window.button("Forward").click()
 
         if wait:
             self.wait_for(lambda: window.dead, timeout=60)
@@ -185,10 +185,10 @@ class BaseTest(unittest.TestCase):
             password = password or "resticpassword"
         if password:
             window = self.get_dialog(app)
-            window.child(roleName="text", label="E_ncryption password").typeText(
+            window.child(roleName="text", label="Encryption password").typeText(
                 password
             )
-            window.button("_Forward").click()
+            window.button("Forward").click()
         else:
             window = self.get_dialog(app)
 
@@ -202,18 +202,18 @@ class BaseTest(unittest.TestCase):
         # I'm having trouble with Enter Password appearing visible to dogtail,
         # but not really being rendered. So let's click it and see if a dialog appears.
         def click_and_see():
-            app.button("_Enter Password").click()
+            app.button("Enter Password").click()
             return app.findChild(
-                GenericPredicate(roleName="text entry", label="E_ncryption password"),
+                GenericPredicate(roleName="text entry", label="Encryption password"),
                 retry=False,
                 requireResult=False,
             )
 
         self.wait_for(click_and_see)
-        app.child(roleName="text entry", label="E_ncryption password").typeText(
+        app.child(roleName="text entry", label="Encryption password").typeText(
             password
         )
-        app.button("Con_tinue").click()
+        app.button("Continue").click()
 
     def get_file_chooser(self, name):
         dlg = Gtk4Node(tree.root).child(roleName="dialog", name=name)
@@ -228,7 +228,7 @@ class BaseTest(unittest.TestCase):
 
     def click_restore_button(self, parent):
         buttons = parent.findChildren(
-            GenericPredicate(roleName="push button", name="_Restore")
+            GenericPredicate(roleName="push button", name="Restore")
         )
         self.assertEqual(len(buttons), 2)  # first is top tab, second is bottom button
         buttons[1].click()

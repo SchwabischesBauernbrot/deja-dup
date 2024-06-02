@@ -20,7 +20,7 @@ class PreferencesTest(BaseTest):
         keyCombo("<Control>comma")
 
     def get_auto_check(self, root):
-        box = root.child(roleName="list item", name="Back Up _Automatically")
+        box = root.child(roleName="list item", name="Back Up Automatically")
         return box.child(roleName="check box")
 
     def get_preferences_window(self):
@@ -28,7 +28,7 @@ class PreferencesTest(BaseTest):
 
     def test_general(self):
         # Test that there's a special first time welcome screen
-        self.app.childNamed("Create Your First _Backup")
+        self.app.childNamed("Create Your First Backup")
 
         # Grab switch from main window, set last-run time so the switch shows up
         now = GLib.DateTime.new_now_utc().format_iso8601()
@@ -60,7 +60,7 @@ class PreferencesTest(BaseTest):
         scrollbar.node.value = 100
 
         # Period to settings
-        period = prefs.child(roleName="combo box", name="Automatic Backup _Frequency")
+        period = prefs.child(roleName="combo box", name="Automatic Backup Frequency")
         period.click()
         prefs.child(name="Daily").click()
         self.assertEqual(self.get_int("periodic-period"), 1)
@@ -74,7 +74,7 @@ class PreferencesTest(BaseTest):
         self.refresh(period).child(name="Every 10 days")  # just test existence
 
         # Delete After to settings
-        delete = prefs.child(roleName="combo box", name="_Keep Backups")
+        delete = prefs.child(roleName="combo box", name="Keep Backups")
         delete.click()
         prefs.child(name="At least a year").click()
         self.assertEqual(self.get_int("delete-after"), 365)
@@ -164,13 +164,13 @@ class PreferencesTest(BaseTest):
     def test_includes(self):
         self.assert_inclusion_table(
             "Folders to Back Up",
-            "Add Backed _Up Folder…",
+            "Add Backed Up Folder…",
             "include-list",
         )
 
     def test_excludes(self):
         self.assert_inclusion_table(
             "Folders to Ignore",
-            "Add I_gnored Folder…",
+            "Add Ignored Folder…",
             "exclude-list",
         )

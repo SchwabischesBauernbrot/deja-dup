@@ -29,38 +29,38 @@ class RestoreTest(BaseTest):
 
     def walk_backup(self, app):
         window = self.get_dialog(app)
-        window.button("_Forward").click()  # folders
-        window.button("_Forward").click()  # storage location
+        window.button("Forward").click()  # folders
+        window.button("Forward").click()  # storage location
 
         self.wait_for(
             lambda: window.findChild(
-                GenericPredicate(roleName="text", label="E_ncryption password"),
+                GenericPredicate(roleName="text", label="Encryption password"),
                 retry=False,
                 requireResult=False,
             ),
             timeout=300,
         )
-        window.child(roleName="text", label="E_ncryption password").text = (
+        window.child(roleName="text", label="Encryption password").text = (
             "test-restore"
         )
 
         # Confirm password if we are doing an initial backup
         confirm = window.findChild(
-            GenericPredicate(roleName="text", label="Confir_m password"),
+            GenericPredicate(roleName="text", label="Confirm password"),
             retry=False,
             requireResult=False,
         )
         if confirm:
             confirm.text = "test-restore"
 
-        window.button("_Forward").click()
+        window.button("Forward").click()
         self.wait_for(lambda: window.dead, timeout=300)
 
     def walk_restore(self, app):
         shutil.rmtree(self.srcdir)
 
         window = self.get_dialog(app)
-        window.button("_Search").click()  # from where
+        window.button("Search").click()  # from where
         search = app.child(roleName="toggle button", name="Search")
 
         # Switched to restore pane. Enter password if using restic, which
@@ -75,12 +75,12 @@ class RestoreTest(BaseTest):
         # And start restore
         self.click_restore_button(app)
         window = self.get_dialog(app)
-        window.button("_Restore").click()  # to where
+        window.button("Restore").click()  # to where
 
-        window.child(roleName="text", label="E_ncryption password").text = (
+        window.child(roleName="text", label="Encryption password").text = (
             "test-restore"
         )
-        window.button("_Forward").click()
+        window.button("Forward").click()
 
         title = "Restore Finished"
         self.wait_for(
@@ -89,7 +89,7 @@ class RestoreTest(BaseTest):
             ),
             timeout=60,
         )
-        window.button("_Close").click()
+        window.button("Close").click()
 
         test_file = open(self.filename, "r")
         assert test_file.read(None) == self.contents
@@ -97,11 +97,11 @@ class RestoreTest(BaseTest):
     def test_simple_cycle(self):
         app = self.cmd()
 
-        app.childNamed("Create Your First _Backup").click()
+        app.childNamed("Create Your First Backup").click()
         self.walk_backup(app)
 
         self.set_string("last-run", "")  # to go back to welcome screen
-        app.childNamed("_Restore From a Previous Backup").click()
+        app.childNamed("Restore From a Previous Backup").click()
         self.walk_restore(app)
 
 

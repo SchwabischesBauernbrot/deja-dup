@@ -149,7 +149,7 @@ class BrowserTest(BaseTest):
     def select_location(self, where):
         self.addCleanup(shutil.rmtree, where, ignore_errors=True)
         self.window.child(
-            roleName="list item", name="Restore to _specific folder"
+            roleName="list item", name="Restore to specific folder"
         ).click()
         self.window.child(roleName="push button", name="Choose Folder").click()
         os.makedirs(where, exist_ok=True)
@@ -164,13 +164,13 @@ class BrowserTest(BaseTest):
         if where:
             self.select_location(where)
 
-        self.window.button("_Restore").click()  # to where
+        self.window.button("Restore").click()  # to where
 
         if self.password:
-            self.window.child(roleName="text", label="E_ncryption password").text = (
+            self.window.child(roleName="text", label="Encryption password").text = (
                 self.password
             )
-            self.window.button("_Forward").click()
+            self.window.button("Forward").click()
 
         title = "Restore Failed" if error else "Restore Finished"
         self.wait_for(
@@ -179,7 +179,7 @@ class BrowserTest(BaseTest):
             ),
             timeout=60,
         )
-        self.window.button("_Close").click()
+        self.window.button("Close").click()
 
     def check_files(self, *file_args, where=None):
         if not where:
@@ -275,7 +275,7 @@ class BrowserTest(BaseTest):
         assert len(view.children) == 3
 
         # test time combo
-        dates_combo = self.app.child(roleName="combo box", label="_Date")
+        dates_combo = self.app.child(roleName="combo box", label="Date")
         dates_combo.click()
         popover = dates_combo.child(roleName="scroll pane")
         dates = [
@@ -315,7 +315,7 @@ class BrowserTest(BaseTest):
         self.scan_dir1()
         self.select("four.txt", "dir1")
         self.start_restore()
-        button = self.window.button("_Restore")
+        button = self.window.button("Restore")
 
         # Test can't backup
         self.app.findChild(findPermissionLabel)
@@ -332,7 +332,7 @@ class BrowserTest(BaseTest):
         assert label is None
         assert button.sensitive
 
-        self.window.button("_Cancel").click()
+        self.window.button("Cancel").click()
 
     def test_moved_home(self):
         # Set up a symlink path (to simulate Fedora Silverblue symlinked home)
