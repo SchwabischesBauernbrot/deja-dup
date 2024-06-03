@@ -10,6 +10,7 @@ using GLib;
  * FIXME:
  * - enable verify operation (blocked by nested includes/excludes, search for RESTIC-VERIFY)
  * - removing old versions of duplicity as we make restic ones (wait until out of beta?)
+ * - debug log in About menu
  * - add README.txt to storage location
  */
 

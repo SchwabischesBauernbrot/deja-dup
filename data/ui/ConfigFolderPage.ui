@@ -64,6 +64,7 @@ SPDX-FileCopyrightText: Michael Terry
             <property name="label" translatable="yes">Re_set All Folders…</property>
             <property name="margin-top">24</property>
             <property name="use-underline">true</property>
+            <property name="visible" bind-source="ConfigFolderPage" bind-property="show-reset" bind-flags="sync-create"/>
             <signal name="clicked" handler="on_reset_clicked"/>
             <style>
               <class name="destructive-action"/>

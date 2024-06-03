@@ -50,7 +50,9 @@ SPDX-FileCopyrightText: Michael Terry
       </object>
     </child>
     <child>
-      <object class="ConfigFolderPage"/>
+      <object class="ConfigFolderPage">
+        <property name="show-reset">true</property>
+      </object>
     </child>
     <child>
       <object class="AdwPreferencesPage" id="labs_page">
