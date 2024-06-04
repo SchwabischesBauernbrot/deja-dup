@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-05-18 16:49+0000\n"
-"PO-Revision-Date: 2024-05-23 13:59+0200\n"
+"POT-Creation-Date: 2024-06-02 05:36+0000\n"
+"PO-Revision-Date: 2024-06-03 00:06+0200\n"
 "Last-Translator: Julián Villodre <jvillodrede@gmail.com>\n"
 "Language-Team: Spanish - Spain <gnome-es-list@gnome.org>\n"
 "Language: es\n"
@@ -22,32 +22,33 @@ msgstr ""
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
 "X-Generator: Gtranslator 46.1\n"
 
-#: app/Assistant.vala:286 app/MountOperationAssistant.vala:162
+#: app/Assistant.vala:287 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
 msgstr "Co_ntinuar"
 
-#: app/Assistant.vala:292
+#: app/Assistant.vala:293
 msgctxt "verb"
 msgid "_Test"
 msgstr "_Probar"
 
-#: app/Assistant.vala:328
+#: app/Assistant.vala:329
 msgid "_Pause"
 msgstr "_Pausar"
 
-#: app/Assistant.vala:331
+#: app/Assistant.vala:332
 msgid "_Back"
 msgstr "_Atrás"
 
-#: app/Assistant.vala:333
+#: app/Assistant.vala:334
 msgid "_Close"
 msgstr "_Cerrar"
 
-#: app/Assistant.vala:339 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:340 app/ConfigFolderPage.vala:24
+#: data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Cancelar"
 
-#: app/Assistant.vala:349
+#: app/Assistant.vala:350
 msgid "_Forward"
 msgstr "_Adelante"
 
@@ -327,7 +328,7 @@ msgstr "No se puede respaldar automáticamente"
 msgid "Authentication needed"
 msgstr "Se necesita autenticación"
 
-#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1005
+#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1007
 msgid "No backup files found"
 msgstr "No se han encontrado archivos de respaldo"
 
@@ -397,6 +398,30 @@ msgid "At least %d day"
 msgid_plural "At least %d days"
 msgstr[0] "Al menos %d día"
 msgstr[1] "Al menos %d días"
+
+#: app/ConfigFolderPage.vala:21
+msgid "Reset All Folders?"
+msgstr "¿Restablecer todas las carpetas?"
+
+#: app/ConfigFolderPage.vala:22
+msgid "All changes to backed up and ignored folders will be lost."
+msgstr ""
+"Se perderán todos los cambios realizados en las carpetas respaldadas e "
+"ignoradas."
+
+#: app/ConfigFolderPage.vala:25
+msgid "Rese_t"
+msgstr "Res_tablecer"
+
+#: app/ConfigFolderRow.vala:36
+msgid "This folder cannot be backed up because it is a network folder."
+msgstr "No se puede respaldar esta carpeta porque es una carpeta de red."
+
+#: app/ConfigFolderRow.vala:39
+msgid ""
+"This folder cannot be backed up because Backups does not have access to it."
+msgstr ""
+"No se puede respaldar esta carpeta porque Respaldos no tiene acceso a ella."
 
 #. *** Basic entries ***
 #: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
@@ -644,7 +669,7 @@ msgstr "Liste los archivos que restaurar"
 msgid "An operation is already in progress"
 msgstr "Ya hay una operación en curso"
 
-#: app/main.vala:387
+#: app/main.vala:389
 msgid "translator-credits"
 msgstr ""
 "Julián Villodre <jvillodrede@gmail.com>, 2024\n"
@@ -700,7 +725,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:492 data/app.metainfo.xml.in:11
+#: app/main.vala:494 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Copias de seguridad Déjà Dup"
 
@@ -1128,33 +1153,35 @@ msgstr "Instalando paquetes..."
 msgid "Location"
 msgstr "Ubicación"
 
-#: data/ui/ConfigFolderGroup.ui:22
-msgid "Add"
-msgstr "Añadir"
-
 #: data/ui/ConfigFolderPage.ui:10
 msgid "Folders"
 msgstr "Carpetas"
 
 #: data/ui/ConfigFolderPage.ui:13
+msgid "Add Backed _Up Folder…"
+msgstr "_Añadir carpeta de respaldo…"
+
+#: data/ui/ConfigFolderPage.ui:16
 msgid "Folders to Back Up"
 msgstr "Carpetas que respaldar"
 
-#: data/ui/ConfigFolderPage.ui:24
-msgid "These folders are always ignored:"
-msgstr "Estas carpetas se ignoran siempre:"
+#: data/ui/ConfigFolderPage.ui:21
+msgid "Add I_gnored Folder…"
+msgstr "Añadir carpeta a i_gnorar…"
 
-#: data/ui/ConfigFolderPage.ui:56
+#: data/ui/ConfigFolderPage.ui:23
 msgid "Folders to Ignore"
 msgstr "Carpetas que ignorar"
 
-#: data/ui/ConfigFolderRow.ui:15
-msgid ""
-"This folder cannot be backed up because Backups does not have access to it."
-msgstr ""
-"No se puede respaldar esta carpeta porque Respaldos no tiene acceso a ella."
+#: data/ui/ConfigFolderPage.ui:28
+msgid "These folders are always ignored:"
+msgstr "Estas carpetas se ignoran siempre:"
 
-#: data/ui/ConfigFolderRow.ui:30
+#: data/ui/ConfigFolderPage.ui:64
+msgid "Re_set All Folders…"
+msgstr "Re_stablecer todas las carpetas…"
+
+#: data/ui/ConfigFolderRow.ui:29
 msgid "Remove"
 msgstr "Eliminar"
 
@@ -1556,9 +1583,9 @@ msgid "Listing files…"
 msgstr "Listando archivos…"
 
 #: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:315
-#: libdeja/duplicity/DuplicityJob.vala:326
-#: libdeja/duplicity/DuplicityJob.vala:362
+#: libdeja/duplicity/DuplicityJob.vala:314
+#: libdeja/duplicity/DuplicityJob.vala:325
+#: libdeja/duplicity/DuplicityJob.vala:361
 msgid "Preparing…"
 msgstr "Preparando…"
 
@@ -1598,8 +1625,8 @@ msgstr ""
 "Su copia de seguridad parece estar dañada. Debería eliminar dicha copia y "
 "empezar de nuevo."
 
-#: libdeja/duplicity/DuplicityJob.vala:70
-#: libdeja/duplicity/DuplicityJob.vala:135
+#: libdeja/duplicity/DuplicityJob.vala:71
+#: libdeja/duplicity/DuplicityJob.vala:136
 msgid "Paused (no network)"
 msgstr "Pausado (sin red)"
 
@@ -1607,11 +1634,11 @@ msgstr "Pausado (sin red)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:318
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:352
 msgid "Backup location is too small."
 msgstr "La ubicación del respaldo es demasiado pequeña."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:353
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Intente usar una con al menos %s libres."
@@ -1650,27 +1677,27 @@ msgstr "Limpiando…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:633
-#: libdeja/duplicity/DuplicityJob.vala:1024 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:635
+#: libdeja/duplicity/DuplicityJob.vala:1026 libdeja/libtool/ToolJoblet.vala:115
 msgid "Failed with an unknown error."
 msgstr "Falló con un error desconocido."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:839
+#: libdeja/duplicity/DuplicityJob.vala:841
 msgid "Bad encryption password."
 msgstr "Contraseña de cifrado errónea."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:888
+#: libdeja/duplicity/DuplicityJob.vala:890
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr ""
 "No se puede restaurar «%s»: El archivo no se encuentra en la copia de "
 "seguridad"
 
-#: libdeja/duplicity/DuplicityJob.vala:899
+#: libdeja/duplicity/DuplicityJob.vala:901
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1681,53 +1708,53 @@ msgstr ""
 "del equipo actual es %s. Si esto es inesperado, debería realizar la copia en "
 "una ubicación distinta."
 
-#: libdeja/duplicity/DuplicityJob.vala:902
+#: libdeja/duplicity/DuplicityJob.vala:904
 msgid "Computer name changed"
 msgstr "El nombre del equipo ha cambiado"
 
-#: libdeja/duplicity/DuplicityJob.vala:937
+#: libdeja/duplicity/DuplicityJob.vala:939
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Permiso denegado cuando se intenta crear «%s»."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:941
-#: libdeja/duplicity/DuplicityJob.vala:945
+#: libdeja/duplicity/DuplicityJob.vala:943
+#: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Permiso denegado cuando se intenta leer «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:949
+#: libdeja/duplicity/DuplicityJob.vala:951
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Permiso denegado cuando se intenta eliminar «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:956
+#: libdeja/duplicity/DuplicityJob.vala:958
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "La localización del respaldo «%s» no existe."
 
-#: libdeja/duplicity/DuplicityJob.vala:962
-#: libdeja/duplicity/DuplicityJob.vala:995
+#: libdeja/duplicity/DuplicityJob.vala:964
+#: libdeja/duplicity/DuplicityJob.vala:997
 msgid "No space left."
 msgstr "No queda espacio."
 
-#: libdeja/duplicity/DuplicityJob.vala:984
+#: libdeja/duplicity/DuplicityJob.vala:986
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Error al leer el archivo «%s»"
 
-#: libdeja/duplicity/DuplicityJob.vala:986
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Error al escribir el archivo «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:997
+#: libdeja/duplicity/DuplicityJob.vala:999
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "No queda espacio en «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:1055
+#: libdeja/duplicity/DuplicityJob.vala:1057
 msgid "Uploading…"
 msgstr "Subiendo…"
 
@@ -1790,6 +1817,9 @@ msgid ""
 msgstr ""
 "El respaldo comenzará cuando una conexión de red no limitada esté disponible."
 
+#~ msgid "Add"
+#~ msgstr "Añadir"
+
 #~ msgid "déjà;deja;dup;"
 #~ msgstr "déjà;deja;dup;"
 
@@ -1814,9 +1844,6 @@ msgstr ""
 #~ msgid "_Domain"
 #~ msgstr "_Dominio"
 
-#~ msgid "Choose Folders"
-#~ msgstr "Elegir carpetas"
-
 #~ msgid "_Backup location"
 #~ msgstr "_Ubicación de copia de seguridad"
 
@@ -1825,9 +1852,6 @@ msgstr ""
 
 #~ msgid "Restore to _specific folder:"
 #~ msgstr "Restaurar a una carpeta e_specífica:"
-
-#~ msgid "_Choose Folder…"
-#~ msgstr "_Escoger carpeta…"
 
 #~ msgid "@icon@"
 #~ msgstr "@icon@"
@@ -2190,9 +2214,6 @@ msgstr ""
 #~ msgstr ""
 #~ "Puede restaurar toda la copia de seguridad con el botón %s o utilizar %s "
 #~ "para revertir archivos individuales o restaurar los que falten."
-
-#~ msgid "Back Up Now…"
-#~ msgstr "Respaldar ahora..."
 
 #~ msgid "A backup automatically starts every week."
 #~ msgstr "Cada semana se inicia un respaldo automáticamente."
