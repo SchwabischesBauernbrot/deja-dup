@@ -9,13 +9,6 @@ SPDX-FileCopyrightText: Michael Terry
     <property name="activatable">false</property>
 
     <child>
-      <object class="GtkImage" id="warning_icon">
-        <property name="icon-name">dialog-warning-symbolic</property>
-        <property name="visible">false</property>
-      </object>
-    </child>
-
-    <child>
       <object class="GtkButton">
         <property name="icon-name">edit-delete-symbolic</property>
         <property name="valign">center</property>

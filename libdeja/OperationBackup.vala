@@ -72,15 +72,19 @@ public class DejaDup.OperationBackup : Operation
     var include_list = settings.get_file_list(INCLUDE_LIST_KEY);
     var exclude_list = settings.get_file_list(EXCLUDE_LIST_KEY);
 
+    var install_env = InstallEnv.instance();
+
     // Exclude directories no one wants to backup
     add_always_excluded_dirs(ref job.excludes, ref job.exclude_regexps);
 
+    // Keep this filtering of includes/excludes in sync
+    // with OperationBackup's user-visible warnings.
     foreach (File s in exclude_list) {
       if (s.is_native())
         job.excludes.prepend(s);
     }
     foreach (File s in include_list) {
-      if (s.is_native())
+      if (s.is_native() && install_env.is_file_available(s))
         job.includes.prepend(s);
     }
 
@@ -94,7 +98,7 @@ public class DejaDup.OperationBackup : Operation
       warning("%s\n", e.message);
     }
 
-    job.local = File.new_for_path(InstallEnv.instance().get_read_root());
+    job.local = File.new_for_path(install_env.get_read_root());
 
     return null;
   }

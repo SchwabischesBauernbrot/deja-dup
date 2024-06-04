@@ -14,9 +14,6 @@ public class ConfigFolderRow : Adw.ActionRow
 
   public signal void remove_clicked();
 
-  [GtkChild]
-  unowned Gtk.Image warning_icon;
-
   construct {
     notify["file"].connect(() => {update_row.begin();});
     notify["check-access"].connect(() => {update_row.begin();});
@@ -26,17 +23,22 @@ public class ConfigFolderRow : Adw.ActionRow
   async void update_row()
   {
     title = file == null ? "" : yield DejaDup.get_nickname(file);
-    warning_icon.visible = false;
+    subtitle = "";
+    remove_css_class("error");
 
     if (check_access && file != null) {
       var install_env = DejaDup.InstallEnv.instance();
 
+      // Keep this list of rules in sync with OperationBackup's
+      // filter on include/excludes.
       if (!file.is_native()) {
-        warning_icon.visible = true;
-        warning_icon.tooltip_text = _("This folder cannot be backed up because it is a network folder.");
+        subtitle = _("This folder cannot be backed up because it is a network folder.");
       } else if (!install_env.is_file_available(file)) {
-        warning_icon.visible = true;
-        warning_icon.tooltip_text = _("This folder cannot be backed up because Backups does not have access to it.");
+        subtitle = _("This folder cannot be backed up because Backups does not have access to it.");
+      }
+
+      if (subtitle != "") {
+        add_css_class("error");
       }
     }
   }
