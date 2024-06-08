@@ -35,6 +35,20 @@ SPDX-FileCopyrightText: Michael Terry
                       <object class="AdwActionRow" id="storage_row">
                         <property name="activatable">false</property>
                         <property name="title" translatable="yes">Storage Location</property>
+                        <child type="suffix">
+                          <object class="HelpButton" id="storage_warning_button">
+                            <property name="icon-name">dialog-warning-symbolic</property>
+                            <property name="valign">center</property>
+                            <property name="visible">false</property>
+                            <child>
+                              <object class="GtkLabel" id="storage_warning_label">
+                                <property name="max-width-chars">35</property>
+                                <property name="wrap">true</property>
+                                <property name="xalign">0</property>
+                              </object>
+                            </child>
+                          </object>
+                        </child>
                         <style>
                           <class name="property"/>
                         </style>

@@ -56,6 +56,23 @@ public class BackendLocal : BackendFile
     return new ThemedIcon("folder");
   }
 
+  public override bool is_acceptable(out string reason)
+  {
+    reason = null;
+
+    var file = get_file_from_settings();
+    if (file == null)
+      return true;
+
+    var install_env = DejaDup.InstallEnv.instance();
+    if (!install_env.is_file_available(file)) {
+      reason = _("This folder cannot be used as a storage location because Backups does not have access to it.");
+      return false;
+    }
+
+    return base.is_acceptable(out reason);
+  }
+
   string? get_mount_point()
   {
     var file = get_file_from_settings();

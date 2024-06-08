@@ -9,7 +9,7 @@ SPDX-FileCopyrightText: Michael Terry
     <child>
       <object class="GtkMenuButton">
         <property name="has-frame">false</property>
-        <property name="icon-name">dialog-question-symbolic</property>
+        <property name="icon-name" bind-source="HelpButton" bind-flags="sync-create"/>
         <property name="popover">
           <object class="GtkPopover">
             <child>

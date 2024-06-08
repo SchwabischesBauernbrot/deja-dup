@@ -46,6 +46,16 @@ public abstract class DejaDup.Backend : Object
     return true;
   }
 
+  // If return is false, reason will hold a user-visible message.
+  // This method is useful for cases like "local folder is not accessible"
+  // inside a container.
+  // Not async, because this is often used for quick UI feedback.
+  public virtual bool is_acceptable(out string reason)
+  {
+    reason = null;
+    return true;
+  }
+
   // Lets the backend mount itself or whatever else it needs
   public virtual async void prepare() throws Error {}
 
@@ -55,7 +65,7 @@ public abstract class DejaDup.Backend : Object
   public const uint64 INFINITE_SPACE = uint64.MAX;
   public virtual async uint64 get_space(bool free = true) {return INFINITE_SPACE;}
 
-  public virtual void add_excludes(ref List<File> exludes) {}
+  public virtual void add_excludes(ref List<File> excludes) {}
 
   public static Backend get_for_key(string key, Settings? settings = null)
   {

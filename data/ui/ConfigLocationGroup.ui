@@ -99,6 +99,20 @@ SPDX-FileCopyrightText: Michael Terry
         <property name="title" translatable="yes">_Folder</property>
         <property name="use-underline">true</property>
         <child type="suffix">
+          <object class="HelpButton" id="local_warning_button">
+            <property name="icon-name">dialog-warning-symbolic</property>
+            <property name="valign">center</property>
+            <property name="visible">false</property>
+            <child>
+              <object class="GtkLabel" id="local_warning_label">
+                <property name="max-width-chars">35</property>
+                <property name="wrap">true</property>
+                <property name="xalign">0</property>
+              </object>
+            </child>
+          </object>
+        </child>
+        <child type="suffix">
           <object class="FolderChooserButton" id="local_browse">
             <property name="valign">center</property>
             <signal name="file_selected" handler="on_local_file_selected"/>

@@ -58,6 +58,10 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
   [GtkChild]
   unowned Adw.EntryRow local_folder;
   [GtkChild]
+  unowned HelpButton local_warning_button;
+  [GtkChild]
+  unowned Gtk.Label local_warning_label;
+  [GtkChild]
   unowned FolderChooserButton local_browse;
 
   [GtkChild]
@@ -95,6 +99,8 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
     // Local
     local_settings = new DejaDup.FilteredSettings(DejaDup.LOCAL_ROOT, read_only);
     bind_folder(local_settings, DejaDup.LOCAL_FOLDER_KEY, local_folder, true);
+    local_folder.changed.connect(local_folder_changed);
+    local_folder_changed();
 
     combo.setup(settings, drive_settings);
     combo.notify["selected-item"].connect(update_stack);
@@ -148,6 +154,21 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
       settings.set_string(DejaDup.BACKEND_KEY, "drive");
     } else {
       local_folder.text = local_browse.path;
+    }
+  }
+
+  void local_folder_changed()
+  {
+    var backend = new DejaDup.BackendLocal(local_settings);
+    string reason;
+    if (backend.is_acceptable(out reason)) {
+      local_warning_button.visible = false;
+      local_folder.remove_css_class("error");
+    }
+    else {
+      local_warning_label.label = reason;
+      local_warning_button.visible = true;
+      local_folder.add_css_class("error");
     }
   }
 
