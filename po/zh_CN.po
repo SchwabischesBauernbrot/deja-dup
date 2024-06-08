@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-05-18 16:49+0000\n"
-"PO-Revision-Date: 2024-05-19 20:11+0800\n"
+"POT-Creation-Date: 2024-06-05 21:37+0000\n"
+"PO-Revision-Date: 2024-06-04 18:50+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -21,32 +21,33 @@ msgstr ""
 "X-Launchpad-Export-Date: 2020-06-23 06:15+0000\n"
 "X-Generator: Gtranslator 46.1\n"
 
-#: app/Assistant.vala:286 app/MountOperationAssistant.vala:162
+#: app/Assistant.vala:287 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
 msgstr "继续(_N)"
 
-#: app/Assistant.vala:292
+#: app/Assistant.vala:293
 msgctxt "verb"
 msgid "_Test"
 msgstr "测试(_T)"
 
-#: app/Assistant.vala:328
+#: app/Assistant.vala:329
 msgid "_Pause"
 msgstr "暂停(_P)"
 
-#: app/Assistant.vala:331
+#: app/Assistant.vala:332
 msgid "_Back"
 msgstr "后退(_B)"
 
-#: app/Assistant.vala:333
+#: app/Assistant.vala:334
 msgid "_Close"
 msgstr "关闭(_C)"
 
-#: app/Assistant.vala:339 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
+#: data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "取消(_C)"
 
-#: app/Assistant.vala:349
+#: app/Assistant.vala:350
 msgid "_Forward"
 msgstr "前进(_F)"
 
@@ -317,7 +318,7 @@ msgstr "无法自动备份"
 msgid "Authentication needed"
 msgstr "需要认证"
 
-#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1005
+#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1007
 msgid "No backup files found"
 msgstr "未找到备份文件"
 
@@ -380,6 +381,29 @@ msgstr "永久"
 msgid "At least %d day"
 msgid_plural "At least %d days"
 msgstr[0] "至少 %d 天"
+
+#: app/ConfigFolderPage.vala:23
+msgid "Reset All Folders?"
+msgstr "重置所有文件夹吗？"
+
+#: app/ConfigFolderPage.vala:24
+msgid "All changes to backed up and ignored folders will be lost."
+msgstr "对备份和忽略文件夹的所有更改都将丢失。"
+
+#: app/ConfigFolderPage.vala:27
+msgid "Rese_t"
+msgstr "重置(_T)"
+
+#. Keep this list of rules in sync with OperationBackup's
+#. filter on include/excludes.
+#: app/ConfigFolderRow.vala:35
+msgid "This folder cannot be backed up because it is a network folder."
+msgstr "因为该文件夹是网络文件夹所以无法对其备份。"
+
+#: app/ConfigFolderRow.vala:37
+msgid ""
+"This folder cannot be backed up because Backups does not have access to it."
+msgstr "无法备份该文件夹，因为应用程序没有访问它的权限。"
 
 #. *** Basic entries ***
 #: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
@@ -613,7 +637,7 @@ msgstr "请列出要恢复的文件"
 msgid "An operation is already in progress"
 msgstr "已经有一个操作在进行"
 
-#: app/main.vala:387
+#: app/main.vala:389
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -644,7 +668,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:492 data/app.metainfo.xml.in:11
+#: app/main.vala:494 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup 备份"
 
@@ -1026,32 +1050,35 @@ msgstr "正在安装软件包…"
 msgid "Location"
 msgstr "位置"
 
-#: data/ui/ConfigFolderGroup.ui:22
-msgid "Add"
-msgstr "添加"
-
 #: data/ui/ConfigFolderPage.ui:10
 msgid "Folders"
 msgstr "文件夹"
 
 #: data/ui/ConfigFolderPage.ui:13
+msgid "Add Backed _Up Folder…"
+msgstr "添加备份文件夹(_U)…"
+
+#: data/ui/ConfigFolderPage.ui:16
 msgid "Folders to Back Up"
 msgstr "要备份的文件夹"
 
-#: data/ui/ConfigFolderPage.ui:24
-msgid "These folders are always ignored:"
-msgstr "这些文件夹总是被忽略："
+#: data/ui/ConfigFolderPage.ui:21
+msgid "Add I_gnored Folder…"
+msgstr "添加忽略文件夹(_G)…"
 
-#: data/ui/ConfigFolderPage.ui:56
+#: data/ui/ConfigFolderPage.ui:23
 msgid "Folders to Ignore"
 msgstr "要忽略的文件夹"
 
-#: data/ui/ConfigFolderRow.ui:15
-msgid ""
-"This folder cannot be backed up because Backups does not have access to it."
-msgstr "无法备份该文件夹，因为应用程序没有访问它的权限。"
+#: data/ui/ConfigFolderPage.ui:28
+msgid "These folders are always ignored:"
+msgstr "这些文件夹总是被忽略："
 
-#: data/ui/ConfigFolderRow.ui:30
+#: data/ui/ConfigFolderPage.ui:64
+msgid "Re_set All Folders…"
+msgstr "重置所有文件夹(_S)…"
+
+#: data/ui/ConfigFolderRow.ui:22
 msgid "Remove"
 msgstr "删除"
 
@@ -1115,11 +1142,11 @@ msgstr ""
 "如果存储位置的空间不足，仍会提前删除最旧的备份。可以选择保留三个月以上的时间"
 "来避免删除相关备份。"
 
-#: data/ui/PreferencesDialog.ui:59
+#: data/ui/PreferencesDialog.ui:61
 msgid "Labs"
 msgstr "实验室"
 
-#: data/ui/PreferencesDialog.ui:63
+#: data/ui/PreferencesDialog.ui:65
 msgid "Restic"
 msgstr "Restic"
 
@@ -1439,9 +1466,9 @@ msgid "Listing files…"
 msgstr "正在列出文件…"
 
 #: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:315
-#: libdeja/duplicity/DuplicityJob.vala:326
-#: libdeja/duplicity/DuplicityJob.vala:362
+#: libdeja/duplicity/DuplicityJob.vala:314
+#: libdeja/duplicity/DuplicityJob.vala:325
+#: libdeja/duplicity/DuplicityJob.vala:361
 msgid "Preparing…"
 msgstr "正在准备…"
 
@@ -1475,8 +1502,8 @@ msgid ""
 "again."
 msgstr "您的备份似乎已损坏。您应该删除该备份并重试。"
 
-#: libdeja/duplicity/DuplicityJob.vala:70
-#: libdeja/duplicity/DuplicityJob.vala:135
+#: libdeja/duplicity/DuplicityJob.vala:71
+#: libdeja/duplicity/DuplicityJob.vala:136
 msgid "Paused (no network)"
 msgstr "已暂停（无网络）"
 
@@ -1484,11 +1511,11 @@ msgstr "已暂停（无网络）"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:318
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:353
 msgid "Backup location is too small."
 msgstr "备份位置过小。"
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:354
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "尝试使用一个至少有 %s 的备份位置。"
@@ -1523,25 +1550,25 @@ msgstr "正在清理…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:633
-#: libdeja/duplicity/DuplicityJob.vala:1024 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:635
+#: libdeja/duplicity/DuplicityJob.vala:1026 libdeja/libtool/ToolJoblet.vala:115
 msgid "Failed with an unknown error."
 msgstr "因出现未知错误而失败。"
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:839
+#: libdeja/duplicity/DuplicityJob.vala:841
 msgid "Bad encryption password."
 msgstr "无效的加密密码。"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:888
+#: libdeja/duplicity/DuplicityJob.vala:890
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "无法恢复“%s”：在备份中未找到该文件"
 
-#: libdeja/duplicity/DuplicityJob.vala:899
+#: libdeja/duplicity/DuplicityJob.vala:901
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1551,53 +1578,53 @@ msgstr ""
 "现有备份属于名为 %s 的计算机，但当前计算机的名称却是 %s。如果这在意料之外，则"
 "您应该备份到其他位置。"
 
-#: libdeja/duplicity/DuplicityJob.vala:902
+#: libdeja/duplicity/DuplicityJob.vala:904
 msgid "Computer name changed"
 msgstr "计算机名已更改"
 
-#: libdeja/duplicity/DuplicityJob.vala:937
+#: libdeja/duplicity/DuplicityJob.vala:939
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "尝试创建“%s”时权限不足。"
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:941
-#: libdeja/duplicity/DuplicityJob.vala:945
+#: libdeja/duplicity/DuplicityJob.vala:943
+#: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "尝试读取“%s”时权限不足。"
 
-#: libdeja/duplicity/DuplicityJob.vala:949
+#: libdeja/duplicity/DuplicityJob.vala:951
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "尝试删除“%s”时权限不足。"
 
-#: libdeja/duplicity/DuplicityJob.vala:956
+#: libdeja/duplicity/DuplicityJob.vala:958
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "备份位置“%s”不存在。"
 
-#: libdeja/duplicity/DuplicityJob.vala:962
-#: libdeja/duplicity/DuplicityJob.vala:995
+#: libdeja/duplicity/DuplicityJob.vala:964
+#: libdeja/duplicity/DuplicityJob.vala:997
 msgid "No space left."
 msgstr "无剩余空间。"
 
-#: libdeja/duplicity/DuplicityJob.vala:984
+#: libdeja/duplicity/DuplicityJob.vala:986
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "读取文件“%s”时出错。"
 
-#: libdeja/duplicity/DuplicityJob.vala:986
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "写入文件“%s”时出错。"
 
-#: libdeja/duplicity/DuplicityJob.vala:997
+#: libdeja/duplicity/DuplicityJob.vala:999
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "“%s”中没有剩余空间。"
 
-#: libdeja/duplicity/DuplicityJob.vala:1055
+#: libdeja/duplicity/DuplicityJob.vala:1057
 msgid "Uploading…"
 msgstr "正在上传…"
 
@@ -1653,6 +1680,9 @@ msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "备份将在不按流量计费的网络连接可用时开始。"
 
+#~ msgid "Add"
+#~ msgstr "添加"
+
 #~ msgid "_Resume Later"
 #~ msgstr "稍后继续(_R)"
 
@@ -1682,12 +1712,6 @@ msgstr "备份将在不按流量计费的网络连接可用时开始。"
 
 #~ msgid "Restore to _specific folder:"
 #~ msgstr "恢复到指定文件夹(_S)："
-
-#~ msgid "Choose Folders"
-#~ msgstr "选择文件夹"
-
-#~ msgid "_Choose Folder…"
-#~ msgstr "选择文件夹(_C)…"
 
 #~ msgid "_Backup location"
 #~ msgstr "备份位置(_B)"
@@ -2005,9 +2029,6 @@ msgstr "备份将在不按流量计费的网络连接可用时开始。"
 
 #~ msgid "You may use the %s button to browse for existing backups."
 #~ msgstr "您可以通过 %s 按钮浏览已有的备份。"
-
-#~ msgid "Back Up Now…"
-#~ msgstr "立即备份..."
 
 #~ msgid ""
 #~ "You should <a href=''>enable</a> automatic backups or use the %s button "
