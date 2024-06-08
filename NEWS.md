@@ -13,6 +13,9 @@ This is a stable release, following 46.beta.
 - Stop showing an error when your cache dir has a CACHEDIR.TAG file
 - Handle a wider variety of odd gvfs mount options during backups
 - Rename "Resume Later" to "Pause" during backups to reduce confusion
+- Show a "Reset All Folders" button in the include/exclude preferences
+- Give feedback when include/exclude/storage folders are invalid in some
+  way (either remote URLs for includes or folders inside the flatpak)
 - Fix rare crash if an unknown gsetting value is encountered.
 - Fix OAuth token parsing on some newer versions of libsoup/glib.
 - Stop double-mounting fstab entries
@@ -41,6 +44,9 @@ This is a stable release, following 46.beta.
 
 ##### Changes Since 46.beta
 - Simplify the main overview page and show storage location details there.
+- Show a "Reset All Folders" button in the include/exclude preferences
+- Give feedback when include/exclude/storage folders are invalid in some
+  way (either remote URLs for includes or folders inside the flatpak)
 - Fix rare crash if an unknown gsetting value is encountered.
 - Fix OAuth token parsing on some newer versions of libsoup/glib.
 - Stop double-mounting fstab entries

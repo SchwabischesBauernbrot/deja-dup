@@ -370,6 +370,9 @@ public class DejaDupApp : Adw.Application
         <li>Stop showing an error when your cache dir has a CACHEDIR.TAG file</li>
         <li>Handle a wider variety of odd gvfs mount options during backups</li>
         <li>Rename "Resume Later" to "Pause" during backups to reduce confusion</li>
+        <li>Show a "Reset All Folders" button in the include/exclude preferences</li>
+        <li>Give feedback when include/exclude/storage folders are invalid in some
+             way (either remote URLs for includes or folders inside the flatpak)</li>
         <li>Fix rare crash if an unknown gsetting value is encountered.</li>
         <li>Fix OAuth token parsing on some newer versions of libsoup/glib.</li>
         <li>Stop double-mounting fstab entries</li>
