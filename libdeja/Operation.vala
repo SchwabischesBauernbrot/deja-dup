@@ -110,6 +110,13 @@ public abstract class Operation : Object
       job = null;
     }
 
+    string reason;
+    if (!backend.is_acceptable(out reason)) {
+      raise_error(reason, null);
+      send_done(false, false);
+      return;
+    }
+
     string support_explanation;
     if (!DejaDup.get_tool().supports_backend(backend.kind, out support_explanation)) {
       raise_error(support_explanation, null);
