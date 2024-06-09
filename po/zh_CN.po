@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-06-05 21:37+0000\n"
-"PO-Revision-Date: 2024-06-04 18:50+0800\n"
+"POT-Creation-Date: 2024-06-08 15:17+0000\n"
+"PO-Revision-Date: 2024-06-09 20:57+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -396,11 +396,11 @@ msgstr "重置(_T)"
 
 #. Keep this list of rules in sync with OperationBackup's
 #. filter on include/excludes.
-#: app/ConfigFolderRow.vala:35
+#: app/ConfigFolderRow.vala:39
 msgid "This folder cannot be backed up because it is a network folder."
 msgstr "因为该文件夹是网络文件夹所以无法对其备份。"
 
-#: app/ConfigFolderRow.vala:37
+#: app/ConfigFolderRow.vala:42
 msgid ""
 "This folder cannot be backed up because Backups does not have access to it."
 msgstr "无法备份该文件夹，因为应用程序没有访问它的权限。"
@@ -1078,7 +1078,7 @@ msgstr "这些文件夹总是被忽略："
 msgid "Re_set All Folders…"
 msgstr "重置所有文件夹(_S)…"
 
-#: data/ui/ConfigFolderRow.ui:22
+#: data/ui/ConfigFolderRow.ui:37
 msgid "Remove"
 msgstr "删除"
 
@@ -1110,7 +1110,7 @@ msgstr "概览"
 msgid "Storage Location"
 msgstr "存储位置"
 
-#: data/ui/OverviewPage.ui:49
+#: data/ui/OverviewPage.ui:63
 msgid "_Back Up Now"
 msgstr "立即备份(_B)"
 
@@ -1341,6 +1341,12 @@ msgstr "备份将在网络连接可用时开始。"
 #, c-format
 msgid "%s on Google Drive"
 msgstr "Google 云端硬盘上的 %s"
+
+#: libdeja/BackendLocal.vala:69
+msgid ""
+"This folder cannot be used as a storage location because Backups does not "
+"have access to it."
+msgstr "该文件夹无法用作存储位置，因为备份没有对它的访问权限。"
 
 #. Translators: %s is a folder.
 #: libdeja/BackendMicrosoft.vala:73
