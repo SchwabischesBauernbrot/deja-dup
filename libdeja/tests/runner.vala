@@ -173,15 +173,26 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
     includes += "'--exclude=%s/snap/*/*/.cache' ".printf(Environment.get_home_dir());
     includes += "'--exclude=%s/.var/app/*/cache' ".printf(Environment.get_home_dir());
 
-    string[] excludes1 = {"~/Downloads", "$TRASH", "~/.xsession-errors",
+    includes += include_args;
+
+    string[] excludes1 = {"~/Downloads", "$TRASH", "~/.xsession-errors", tempdir,
                           "~/.steam/root", "~/.Private", "~/.gvfs", "~/.ccache",
-                           "~/.cache"};
+                          "%s/deja-dup".printf(cachedir), "~/.cache"};
     foreach (string ex in excludes1) {
       ex = ex.replace("~", Environment.get_home_dir());
       ex = ex.replace("$TRASH", DejaDup.InstallEnv.instance().get_trash_dir());
       if (FileUtils.test (ex, FileTest.IS_SYMLINK | FileTest.EXISTS))
         includes += "'--exclude=%s' ".printf(ex);
     }
+
+    includes += "'--exclude=%s' ".printf(cachedir);
+    includes += "'--exclude=%s' ".printf(backupdir);
+
+    // Really, this list could be interweaved, depending on
+    // what the paths are and the order in gsettings.  But tests are careful
+    // to avoid having us duplicate the sorting logic in DuplicityJob by
+    // putting /tmp paths at the end of exclude lists.
+    includes += exclude_args;
 
     var sys_sym_excludes = "";
     foreach (string sym in excludes1) {
@@ -205,23 +216,13 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
     if (FileUtils.test (Environment.get_home_dir(), FileTest.EXISTS)) {
       includes += "'--include=%s' ".printf(Environment.get_home_dir());
     }
-    includes += include_args;
 
-    string[] excludes2 = {"/sys", "/run", "/proc", "/dev", tempdir};
+    string[] excludes2 = {"/sys", "/run", "/proc", "/dev"};
     foreach (string ex in excludes2) {
       if (FileUtils.test (ex, FileTest.EXISTS))
         includes += "'--exclude=%s' ".printf(ex);
     }
 
-    includes += "'--exclude=%s/deja-dup' '--exclude=%s' ".printf(cachedir, cachedir);
-    includes += "'--exclude=%s' ".printf(backupdir);
-
-    // Really, these following two lists can be interweaved, depending on
-    // what the paths are and the order in gsettings.  But tests are careful
-    // to avoid having us duplicate the sorting logic in DuplicityJob by
-    // putting /tmp paths at the end of exclude lists.  This lets us get away
-    // with the simple logic of just appending the two lists.
-    includes += exclude_args;
     includes += sys_sym_excludes;
 
     includes += "'--exclude=**' ";
@@ -1092,6 +1093,13 @@ int main(string[] args)
     printerr("%s\n\n%s", e.message, context.get_help(true, null));
     return 1;
   }
+
+  // Write all files inside a fake temporary dir in $HOME,
+  // so that we don't trigger any container errors about /tmp
+  // not being accessible.
+  var root = Path.build_filename(Environment.get_variable("HOME"), ".tmp");
+  Environment.set_variable("TMPDIR", root, true);
+  DirUtils.create_with_parents(root, 0700);
 
   try {
     var dir = DirUtils.make_tmp("deja-dup-test-XXXXXX");
