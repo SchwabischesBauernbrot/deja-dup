@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-06-08 15:17+0000\n"
-"PO-Revision-Date: 2024-06-09 17:44+0300\n"
+"POT-Creation-Date: 2024-06-10 12:39+0000\n"
+"PO-Revision-Date: 2024-06-10 21:42+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian\n"
 "Language: uk\n"
@@ -634,7 +634,7 @@ msgstr ""
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
 #. sense in that context.
-#: app/TimeCombo.vala:82
+#: app/TimeCombo.vala:94
 #, c-format
 msgid "%x %X"
 msgstr "%x %X"
@@ -671,7 +671,7 @@ msgstr "Будь ласка, вкажіть список файлів для в�
 msgid "An operation is already in progress"
 msgstr "Операція вже виконується"
 
-#: app/main.vala:389
+#: app/main.vala:393
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -696,7 +696,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:494 data/app.metainfo.xml.in:11
+#: app/main.vala:498 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "«Резервні копії» Déjà Dup"
 
@@ -1426,9 +1426,6 @@ msgid "%s on Google Drive"
 msgstr "%s на Google Drive"
 
 #: libdeja/BackendLocal.vala:69
-#| msgid ""
-#| "This folder cannot be backed up because Backups does not have access to "
-#| "it."
 msgid ""
 "This folder cannot be used as a storage location because Backups does not "
 "have access to it."
@@ -1625,11 +1622,11 @@ msgstr "Призупинено (мережа відсутня)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:353
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:350
 msgid "Backup location is too small."
 msgstr "Місця для резервних копій замало."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:354
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:351
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Спробуйте скористатися місцем, де вільно принаймні %s."
@@ -1773,6 +1770,12 @@ msgstr ""
 "Підтримки цього місця зберігання даних більше не передбачено. Ви можете "
 "скористатися duplicity безпосередньо, щоб створити або відновити резервну "
 "копію."
+
+#. Translators: "external" here means a backup that Deja Dup didn't make
+#: libdeja/restic/ResticJob.vala:611
+msgctxt "non-Deja-Dup backup"
+msgid "external"
+msgstr "зовнішня"
 
 #: libdeja/restic/ResticPlugin.vala:42
 msgid "Could not understand restic version."
