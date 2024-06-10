@@ -99,7 +99,7 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
     // Local
     local_settings = new DejaDup.FilteredSettings(DejaDup.LOCAL_ROOT, read_only);
     bind_folder(local_settings, DejaDup.LOCAL_FOLDER_KEY, local_folder, true);
-    local_folder.changed.connect(local_folder_changed);
+    local_settings.changed[DejaDup.LOCAL_FOLDER_KEY].connect(local_folder_changed);
     local_folder_changed();
 
     combo.setup(settings, drive_settings);
