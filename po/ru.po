@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-05-18 16:49+0000\n"
-"PO-Revision-Date: 2024-05-25 22:10+0300\n"
+"POT-Creation-Date: 2024-06-08 18:20+0000\n"
+"PO-Revision-Date: 2024-06-09 13:20+0300\n"
 "Last-Translator: Artur So <arturios2005@mail.ru>\n"
 "Language-Team: Russian <ru@li.org>\n"
 "Language: ru\n"
@@ -20,32 +20,33 @@ msgstr ""
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
 "X-Generator: Poedit 3.4.4\n"
 
-#: app/Assistant.vala:286 app/MountOperationAssistant.vala:162
+#: app/Assistant.vala:287 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
-msgstr "_Продолжить"
+msgstr "П_родолжить"
 
-#: app/Assistant.vala:292
+#: app/Assistant.vala:293
 msgctxt "verb"
 msgid "_Test"
 msgstr "_Проверить"
 
-#: app/Assistant.vala:328
+#: app/Assistant.vala:329
 msgid "_Pause"
 msgstr "Пр_иостановить"
 
-#: app/Assistant.vala:331
+#: app/Assistant.vala:332
 msgid "_Back"
 msgstr "_Назад"
 
-#: app/Assistant.vala:333
+#: app/Assistant.vala:334
 msgid "_Close"
 msgstr "_Закрыть"
 
-#: app/Assistant.vala:339 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
+#: data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Отменить"
 
-#: app/Assistant.vala:349
+#: app/Assistant.vala:350
 msgid "_Forward"
 msgstr "_Далее"
 
@@ -328,7 +329,7 @@ msgstr "Невозможно автоматическое резервное к�
 msgid "Authentication needed"
 msgstr "Необходима аутентификация"
 
-#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1005
+#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1007
 msgid "No backup files found"
 msgstr "Резервных копий не обнаружено"
 
@@ -397,6 +398,32 @@ msgid_plural "At least %d days"
 msgstr[0] "Минимум %d день"
 msgstr[1] "Минимум %d дня"
 msgstr[2] "Минимум %d дней"
+
+#: app/ConfigFolderPage.vala:23
+msgid "Reset All Folders?"
+msgstr "Сбросить все папки?"
+
+#: app/ConfigFolderPage.vala:24
+msgid "All changes to backed up and ignored folders will be lost."
+msgstr "Все изменения в резервируемых и игнорируемых папках будут потеряны."
+
+#: app/ConfigFolderPage.vala:27
+msgid "Rese_t"
+msgstr "Сброси_ть"
+
+#. Keep this list of rules in sync with OperationBackup's
+#. filter on include/excludes.
+#: app/ConfigFolderRow.vala:39
+msgid "This folder cannot be backed up because it is a network folder."
+msgstr ""
+"Резервное копирование этой папки невозможно, поскольку она является сетевой."
+
+#: app/ConfigFolderRow.vala:42
+msgid ""
+"This folder cannot be backed up because Backups does not have access to it."
+msgstr ""
+"Эта папка не подлежит резервному копированию, поскольку у программы нет к "
+"ней доступа."
 
 #. *** Basic entries ***
 #: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
@@ -642,7 +669,7 @@ msgstr "Пожалуйста, перечислите файлы для восс�
 msgid "An operation is already in progress"
 msgstr "Операция уже выполняется"
 
-#: app/main.vala:387
+#: app/main.vala:392
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -677,7 +704,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:492 data/app.metainfo.xml.in:11
+#: app/main.vala:497 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Резервные копии Déjà Dup"
 
@@ -1107,34 +1134,35 @@ msgstr "Установка пакетов…"
 msgid "Location"
 msgstr "Расположение"
 
-#: data/ui/ConfigFolderGroup.ui:22
-msgid "Add"
-msgstr "Добавить"
-
 #: data/ui/ConfigFolderPage.ui:10
 msgid "Folders"
 msgstr "Папки"
 
 #: data/ui/ConfigFolderPage.ui:13
+msgid "Add Backed _Up Folder…"
+msgstr "Добавить р_езервируемую папку…"
+
+#: data/ui/ConfigFolderPage.ui:16
 msgid "Folders to Back Up"
 msgstr "Папки для резервного копирования"
 
-#: data/ui/ConfigFolderPage.ui:24
-msgid "These folders are always ignored:"
-msgstr "Эти папки всегда игнорируются:"
+#: data/ui/ConfigFolderPage.ui:21
+msgid "Add I_gnored Folder…"
+msgstr "Добавить и_гнорируемую папку…"
 
-#: data/ui/ConfigFolderPage.ui:56
+#: data/ui/ConfigFolderPage.ui:23
 msgid "Folders to Ignore"
 msgstr "Папки, которые следует игнорировать"
 
-#: data/ui/ConfigFolderRow.ui:15
-msgid ""
-"This folder cannot be backed up because Backups does not have access to it."
-msgstr ""
-"Эта папка не подлежит резервному копированию, поскольку у программы нет к "
-"ней доступа."
+#: data/ui/ConfigFolderPage.ui:28
+msgid "These folders are always ignored:"
+msgstr "Эти папки всегда игнорируются:"
 
-#: data/ui/ConfigFolderRow.ui:30
+#: data/ui/ConfigFolderPage.ui:64
+msgid "Re_set All Folders…"
+msgstr "Сбро_сить все папки…"
+
+#: data/ui/ConfigFolderRow.ui:37
 msgid "Remove"
 msgstr "Удалить"
 
@@ -1144,7 +1172,7 @@ msgstr "Хранилище"
 
 #: data/ui/ConfigLocationGroup.ui:29 data/ui/ConfigLocationGroup.ui:52
 msgid "_Reset Account Access"
-msgstr "Восстановить доступ к учетной записи"
+msgstr "С_бросить доступ к учетной записи"
 
 #: data/ui/ConfigLocationGroup.ui:66
 msgid "Ser_ver Address"
@@ -1166,7 +1194,7 @@ msgstr "Обзор"
 msgid "Storage Location"
 msgstr "Место хранения"
 
-#: data/ui/OverviewPage.ui:49
+#: data/ui/OverviewPage.ui:63
 msgid "_Back Up Now"
 msgstr "_Сделать резервную копию сейчас"
 
@@ -1188,7 +1216,7 @@ msgstr "_Частота атоматического резервного коп
 
 #: data/ui/PreferencesDialog.ui:31
 msgid "_Keep Backups"
-msgstr "_Сохраняйте резервные копии"
+msgstr "_Сохранить резервные копии"
 
 #: data/ui/PreferencesDialog.ui:38
 msgid ""
@@ -1199,11 +1227,11 @@ msgstr ""
 "места, или храниться до трех месяцев дольше, чтобы избежать удаления "
 "связанных резервных копий."
 
-#: data/ui/PreferencesDialog.ui:59
+#: data/ui/PreferencesDialog.ui:61
 msgid "Labs"
 msgstr "Лаборатории"
 
-#: data/ui/PreferencesDialog.ui:63
+#: data/ui/PreferencesDialog.ui:65
 msgid "Restic"
 msgstr "Restic"
 
@@ -1401,6 +1429,14 @@ msgstr "Резервное копирование будет начато при
 msgid "%s on Google Drive"
 msgstr "%s на Google Drive"
 
+#: libdeja/BackendLocal.vala:69
+msgid ""
+"This folder cannot be used as a storage location because Backups does not "
+"have access to it."
+msgstr ""
+"Эту папку нельзя использовать в качестве места хранения, поскольку у "
+"приложения нет к ней доступа."
+
 #. Translators: %s is a folder.
 #: libdeja/BackendMicrosoft.vala:73
 #, c-format
@@ -1534,9 +1570,9 @@ msgid "Listing files…"
 msgstr "Список файлов…"
 
 #: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:315
-#: libdeja/duplicity/DuplicityJob.vala:326
-#: libdeja/duplicity/DuplicityJob.vala:362
+#: libdeja/duplicity/DuplicityJob.vala:314
+#: libdeja/duplicity/DuplicityJob.vala:325
+#: libdeja/duplicity/DuplicityJob.vala:361
 msgid "Preparing…"
 msgstr "Выполняется подготовка…"
 
@@ -1576,8 +1612,8 @@ msgstr ""
 "Вероятно, ваша резервная копия повреждена. Удалите резервную копию и "
 "попробуйте снова."
 
-#: libdeja/duplicity/DuplicityJob.vala:70
-#: libdeja/duplicity/DuplicityJob.vala:135
+#: libdeja/duplicity/DuplicityJob.vala:71
+#: libdeja/duplicity/DuplicityJob.vala:136
 msgid "Paused (no network)"
 msgstr "Приостановлено (нет сети)"
 
@@ -1585,11 +1621,11 @@ msgstr "Приостановлено (нет сети)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:318
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:353
 msgid "Backup location is too small."
 msgstr "Расположение резервного копирования слишком маленькое."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:354
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Попробуйте использовать расположение, содержащее не менее %s."
@@ -1628,25 +1664,25 @@ msgstr "Очистка…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:633
-#: libdeja/duplicity/DuplicityJob.vala:1024 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:635
+#: libdeja/duplicity/DuplicityJob.vala:1026 libdeja/libtool/ToolJoblet.vala:115
 msgid "Failed with an unknown error."
 msgstr "Не удалось (неизвестная ошибка)"
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:839
+#: libdeja/duplicity/DuplicityJob.vala:841
 msgid "Bad encryption password."
 msgstr "Неверный пароль шифрования."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:888
+#: libdeja/duplicity/DuplicityJob.vala:890
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Не удалось восстановить  ‘%s’: файл не найден в резервной копии"
 
-#: libdeja/duplicity/DuplicityJob.vala:899
+#: libdeja/duplicity/DuplicityJob.vala:901
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1657,53 +1693,53 @@ msgstr ""
 "избежание непредсказуемых последствий, рекомендуется создать резервную копию "
 "на другом носителе."
 
-#: libdeja/duplicity/DuplicityJob.vala:902
+#: libdeja/duplicity/DuplicityJob.vala:904
 msgid "Computer name changed"
 msgstr "Изменилось название компьютера"
 
-#: libdeja/duplicity/DuplicityJob.vala:937
+#: libdeja/duplicity/DuplicityJob.vala:939
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Доступ запрещён при попытке создать ‘%s’."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:941
-#: libdeja/duplicity/DuplicityJob.vala:945
+#: libdeja/duplicity/DuplicityJob.vala:943
+#: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Доступ запрещён при попытке прочитать ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:949
+#: libdeja/duplicity/DuplicityJob.vala:951
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Доступ запрещён при попытке удаления ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:956
+#: libdeja/duplicity/DuplicityJob.vala:958
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "Носитель ‘%s’ не существует."
 
-#: libdeja/duplicity/DuplicityJob.vala:962
-#: libdeja/duplicity/DuplicityJob.vala:995
+#: libdeja/duplicity/DuplicityJob.vala:964
+#: libdeja/duplicity/DuplicityJob.vala:997
 msgid "No space left."
 msgstr "Не осталось свободного места."
 
-#: libdeja/duplicity/DuplicityJob.vala:984
+#: libdeja/duplicity/DuplicityJob.vala:986
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Ошибка чтения файла ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:986
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Ошибка записи файла ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:997
+#: libdeja/duplicity/DuplicityJob.vala:999
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Не осталось свободного места на ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1055
+#: libdeja/duplicity/DuplicityJob.vala:1057
 msgid "Uploading…"
 msgstr "Передача…"
 
@@ -1769,6 +1805,9 @@ msgstr ""
 "Резервное копирование начнется, когда будет доступно безлимитное сетевое "
 "соединение."
 
+#~ msgid "Add"
+#~ msgstr "Добавить"
+
 #~ msgid "déjà;deja;dup;"
 #~ msgstr "déjà;deja;dup;дежа;дап;дуп;"
 
@@ -1796,14 +1835,8 @@ msgstr ""
 #~ msgid "Actions"
 #~ msgstr "Действия"
 
-#~ msgid "Choose Folders"
-#~ msgstr "Выберите папки"
-
 #~ msgid "Restore to _specific folder:"
 #~ msgstr "Восстановить в _конкретную папку:"
-
-#~ msgid "_Choose Folder…"
-#~ msgstr "_Выберите папку…"
 
 #~ msgid "_Backup location"
 #~ msgstr "_Местоположение резервной копии"
