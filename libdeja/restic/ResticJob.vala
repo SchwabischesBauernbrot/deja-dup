@@ -537,21 +537,20 @@ internal class ResticDeleteOldestBackupJoblet : ResticDeleteJobletBase
 
 internal class ResticStatusJoblet : ResticJoblet
 {
-  // Set use_hostname if you're doing a backup-side/write operation.
-  // If doing a restore-side/read operation, you want to see everything.
-  public bool use_hostname {get; construct;}
-
-  public ResticStatusJoblet(bool use_hostname) {
-    Object(use_hostname: use_hostname);
-  }
-
   protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
   {
     base.prepare_args(ref argv, ref envp);
     argv.append("snapshots");
-    if (use_hostname)
+    // When backing up, we only want to look for our own snapshots, because
+    // we are checking how many snapshots we could delete if needed.
+    // But when restoring, we want to allow any hostname (for new-machine
+    // purposes and to allow using the same storage folder on multiple
+    // machines). We also don't require a deja-dup tag, to allow restoring
+    // a non-Deja-Dup backup.
+    if (mode == Mode.BACKUP) {
       argv.append("--host=" + Environment.get_host_name());
-    argv.append("--tag=deja-dup");
+      argv.append("--tag=deja-dup");
+    }
   }
 
   protected override void handle_no_repository()
@@ -589,10 +588,31 @@ internal class ResticStatusJoblet : ResticJoblet
       var hostname = reader.get_string_value();
       reader.end_member();
 
+      // Check if we have a "deja-dup" tag
+      var is_external = true;
+      if (reader.read_member("tags")) {
+        for (int j = 0; j < reader.count_elements(); j++) {
+          reader.read_element(j);
+          var label = reader.get_string_value();
+          reader.end_element();
+          if (label == "deja-dup") {
+            is_external = false;
+            break;
+          }
+        }
+      }
+      reader.end_member();
+
+      string[] keywords = {};
+      if (hostname != this_host)
+        keywords += hostname;
+      if (is_external)
+        // Translators: "external" here means a backup that Deja Dup didn't make
+        keywords += C_("non-Deja-Dup backup", "external");
+
       var time = new DateTime.from_iso8601(strtime, new TimeZone.utc());
       var info = new DejaDup.SnapshotInfo(time, tag);
-      if (this_host != hostname)
-        info.description = hostname;
+      info.external_description = string.joinv(", ", keywords);
       dates.prepend(info);
 
       reader.end_element();
@@ -734,7 +754,7 @@ internal class ResticJob : DejaDup.ToolJobChain
 
       append_to_chain(new ResticUnlockJoblet());
       // only need status call if we run out of space, but quick to do always
-      append_to_chain(new ResticStatusJoblet(true));
+      append_to_chain(new ResticStatusJoblet());
       append_to_chain(new ResticBackupJoblet());
       if (delete_after > 0)
         append_to_chain(new ResticDeleteOldBackupsJoblet(delete_after));
@@ -754,7 +774,7 @@ internal class ResticJob : DejaDup.ToolJobChain
       break;
     case Mode.STATUS:
       append_to_chain(new ResticUnlockJoblet());
-      append_to_chain(new ResticStatusJoblet(false));
+      append_to_chain(new ResticStatusJoblet());
       break;
     case Mode.LIST:
       append_to_chain(new ResticUnlockJoblet());

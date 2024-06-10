@@ -17,10 +17,12 @@ public class DejaDup.SnapshotInfo : Object
   // A tag is a machine-readable identifier for a specific snapshot
   public string tag;
 
-  // A description is a human-readable help text to help differentiate
-  // this snapshot (could contain extra info like what hostname was used).
+  // An "external" snapshot is one that isn't from Deja Dup on this machine.
+  // An external description is a human-readable label to help differentiate
+  // this snapshot (could contain extra info like what hostname was used)
+  // from the user's normal snapshots.
   // Should be short (likely shown in a date dropdown).
-  public string description;
+  public string external_description;
 
   public SnapshotInfo(DateTime time, string tag)
   {

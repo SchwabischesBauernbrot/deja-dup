@@ -63,10 +63,11 @@ public class TimeCombo : Adw.Bin
            one.get_day_of_year() == two.get_day_of_year();
   }
 
-  string label_for_info(string time, DejaDup.SnapshotInfo info)
+  string label_for_info(DejaDup.SnapshotInfo info, string format)
   {
-    if (info.description != null && info.description != "") {
-      return time + " (" + info.description + ")";
+    string time = info.time.format(format);
+    if (info.external_description != null && info.external_description != "") {
+      return time + " (" + info.external_description + ")";
     }
     return time;
   }
@@ -79,12 +80,13 @@ public class TimeCombo : Adw.Bin
 
     dates.sort((a, b) => {return a.time.compare(b.time);});
 
-    DateTime prev_datetime = null;
+    int first_internal_snapshot = -1;
+    DejaDup.SnapshotInfo prev_info = null;
     dates.foreach((info) => {
-      var datetime = info.time.to_local();
+      info.time = info.time.to_local();
 
       var format = "%x";
-      if (prev_datetime != null && is_same_day(prev_datetime, datetime)) {
+      if (prev_info != null && is_same_day(prev_info.time, info.time)) {
         // Translators: %x is the current date, %X is the current time.
         // This will be in a list with other strings that just have %x (the
         // current date).  So make sure if you change this, it still makes
@@ -92,15 +94,21 @@ public class TimeCombo : Adw.Bin
         format = _("%x %X");
 
         // Replace previous item's label too (in case it was the first on this day)
-        ((Item)store.get_item(0)).label = label_for_info(prev_datetime.format(format), info);
+        ((Item)store.get_item(0)).label = label_for_info(prev_info, format);
       }
 
-      prev_datetime = datetime;
-      var user_str = label_for_info(datetime.format(format), info);
+      prev_info = info;
+      var user_str = label_for_info(info, format);
       store.insert(0, new Item(user_str, info.tag));
+
+      // Keep track of the most recent snapshot that is internal
+      if (info.external_description == null || info.external_description == "")
+        first_internal_snapshot = 0;
+      else if (first_internal_snapshot >= 0)
+        first_internal_snapshot += 1;
     });
 
-    combo.selected = 0;
+    combo.selected = int.max(0, first_internal_snapshot);
     box.visible = true;
   }
 }

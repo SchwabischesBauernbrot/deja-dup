@@ -297,7 +297,7 @@ class BrowserTest(BaseTest):
         assert len(view.children) == 4
 
     def test_scan_error(self):
-        self.set_string("folder", "$HOME/deja-dup.missing", child="local")
+        self.set_string("folder", GLib.get_home_dir() + "/.deja-dup-test/missing", child="local")
         self.scan(error="No backup files found")
 
     def test_bad_restore_permissions(self):
