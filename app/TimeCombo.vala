@@ -63,15 +63,25 @@ public class TimeCombo : Adw.Bin
            one.get_day_of_year() == two.get_day_of_year();
   }
 
-  void fill_combo_with_dates(DejaDup.OperationStatus op, Tree<DateTime, string> dates)
+  string label_for_info(string time, DejaDup.SnapshotInfo info)
+  {
+    if (info.description != null && info.description != "") {
+      return time + " (" + info.description + ")";
+    }
+    return time;
+  }
+
+  void fill_combo_with_dates(DejaDup.OperationStatus op, List<DejaDup.SnapshotInfo> dates)
   {
     clear();
-    if (dates.nnodes() == 0)
+    if (dates.length() == 0)
       return;
 
+    dates.sort((a, b) => {return a.time.compare(b.time);});
+
     DateTime prev_datetime = null;
-    dates.foreach((datetime_utc, tag) => {
-      var datetime = datetime_utc.to_local();
+    dates.foreach((info) => {
+      var datetime = info.time.to_local();
 
       var format = "%x";
       if (prev_datetime != null && is_same_day(prev_datetime, datetime)) {
@@ -82,13 +92,12 @@ public class TimeCombo : Adw.Bin
         format = _("%x %X");
 
         // Replace previous item's label too (in case it was the first on this day)
-        ((Item)store.get_item(0)).label = prev_datetime.format(format);
+        ((Item)store.get_item(0)).label = label_for_info(prev_datetime.format(format), info);
       }
 
       prev_datetime = datetime;
-      var user_str = datetime.format(format);
-      store.insert(0, new Item(user_str, tag));
-      return false;
+      var user_str = label_for_info(datetime.format(format), info);
+      store.insert(0, new Item(user_str, info.tag));
     });
 
     combo.selected = 0;

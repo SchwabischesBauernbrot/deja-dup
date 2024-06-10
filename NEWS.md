@@ -30,6 +30,8 @@ This is a stable release, following 46.beta.
 - Restic: Ignore restic environment variables we didn't set.
 - Restic: Handle a changed HOME dir during restores.
 - Restic: Handle nested includes/excludes correctly.
+- Restic: Show hostname when listing restore snapshots,
+  if different than current host.
 - Updated translations
 
 ##### Packaging Changes Since 45.x
@@ -61,6 +63,8 @@ This is a stable release, following 46.beta.
 - Restic: Ignore restic environment variables we didn't set.
 - Restic: Handle a changed HOME dir during restores.
 - Restic: Handle nested includes/excludes correctly.
+- Restic: Show hostname when listing restore snapshots,
+  if different than current host.
 - Updated translations.
 
 # 46.beta

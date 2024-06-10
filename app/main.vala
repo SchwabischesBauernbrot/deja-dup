@@ -387,6 +387,8 @@ public class DejaDupApp : Adw.Application
         <li>Restic: Ignore restic environment variables we didn't set.</li>
         <li>Restic: Handle a changed HOME dir during restores.</li>
         <li>Restic: Handle nested includes/excludes correctly.</li>
+        <li>Restic: Show hostname when listing restore snapshots,
+            if different than current host.</li>
       </ul>
     """;
     dialog.translator_credits = _("translator-credits");

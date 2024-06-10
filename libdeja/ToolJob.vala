@@ -6,6 +6,29 @@
 
 using GLib;
 
+// A "snapshot" is a collection of files and data at a point in time.
+// Duplicity calls them "backup sets", Borg calls them "archives",
+// Restic calls them "snapshots".
+public class DejaDup.SnapshotInfo : Object
+{
+  // Time associated with the snapshot by the tool (start or end :shrug:)
+  public DateTime time;
+
+  // A tag is a machine-readable identifier for a specific snapshot
+  public string tag;
+
+  // A description is a human-readable help text to help differentiate
+  // this snapshot (could contain extra info like what hostname was used).
+  // Should be short (likely shown in a date dropdown).
+  public string description;
+
+  public SnapshotInfo(DateTime time, string tag)
+  {
+    this.time = time;
+    this.tag = tag;
+  }
+}
+
 // Any changes here should be also reflected in ToolJobChain.sync_job
 public abstract class DejaDup.ToolJob : Object
 {
@@ -25,7 +48,7 @@ public abstract class DejaDup.ToolJob : Object
   public signal void question(string title, string msg);
 
   // type-specific signals
-  public signal void collection_dates(Tree<DateTime, string> dates); // STATUS (date, tag), oldest first
+  public signal void collection_dates(List<SnapshotInfo> infos); // STATUS
   public signal void listed_current_files(string file, FileType type); // LIST, as full file path (/home/me/file.txt)
 
   // life cycle control

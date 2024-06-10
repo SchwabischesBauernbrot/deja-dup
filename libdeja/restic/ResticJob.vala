@@ -197,15 +197,12 @@ internal class ResticJoblet : DejaDup.ToolJoblet
   }
 
   // We keep this property on the chain, across joblets.
-  // -1 means "unset"
-  protected int chain_get_num_snapshots()
+  protected uint chain_get_num_snapshots()
   {
-    // Subtract one to distinguish null from a set value
-    return int.from_pointer(chain.get_data("num-snapshots")) - 1;
+    return uint.from_pointer(chain.get_data("num-snapshots"));
   }
-  protected void chain_set_num_snapshots(int num)
+  protected void chain_set_num_snapshots(uint num)
   {
-    num += 1; // secretly store 1 higher (to distinguish unset null value)
     chain.set_data("num-snapshots", num.to_pointer());
   }
 }
@@ -526,7 +523,7 @@ internal class ResticDeleteOldestBackupJoblet : ResticDeleteJobletBase
     base.prepare_args(ref argv, ref envp);
 
     var num_snapshots = chain_get_num_snapshots();
-    argv.append("--keep-last=%d".printf(num_snapshots - 1));
+    argv.append("--keep-last=%u".printf(num_snapshots - 1));
   }
 
   protected override void handle_done(bool success, bool cancelled)
@@ -559,9 +556,8 @@ internal class ResticStatusJoblet : ResticJoblet
 
   protected override void handle_no_repository()
   {
-    var dates = new Tree<DateTime, string>((a, b) => {return a.compare(b);});
-    collection_dates(dates);
-    chain_set_num_snapshots(dates.nnodes());
+    collection_dates(new List<DejaDup.SnapshotInfo>());
+    chain_set_num_snapshots(0);
     ignore_errors = true;
   }
 
@@ -575,7 +571,8 @@ internal class ResticStatusJoblet : ResticJoblet
 
   bool process_snapshots(Json.Reader reader)
   {
-    var dates = new Tree<DateTime, string>((a, b) => {return a.compare(b);});
+    var dates = new List<DejaDup.SnapshotInfo>();
+    var this_host = Environment.get_host_name();
 
     for (int i = 0; i < reader.count_elements(); i++) {
       reader.read_element(i);
@@ -588,14 +585,21 @@ internal class ResticStatusJoblet : ResticJoblet
       var strtime = reader.get_string_value();
       reader.end_member();
 
+      reader.read_member("hostname");
+      var hostname = reader.get_string_value();
+      reader.end_member();
+
       var time = new DateTime.from_iso8601(strtime, new TimeZone.utc());
-      dates.insert(time, tag);
+      var info = new DejaDup.SnapshotInfo(time, tag);
+      if (this_host != hostname)
+        info.description = hostname;
+      dates.prepend(info);
 
       reader.end_element();
     }
 
     collection_dates(dates);
-    chain_set_num_snapshots(dates.nnodes());
+    chain_set_num_snapshots(dates.length());
     return true;
   }
 }

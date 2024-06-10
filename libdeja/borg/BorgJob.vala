@@ -277,7 +277,7 @@ internal class BorgStatusJoblet : BorgJoblet
 
   bool process_status(Json.Reader reader)
   {
-    var dates = new Tree<DateTime, string>((a, b) => {return a.compare(b);});
+    var dates = new List<DejaDup.SnapshotInfo>();
 
     reader.read_member("archives");
     for (int i = 0; i < reader.count_elements(); i++) {
@@ -292,7 +292,7 @@ internal class BorgStatusJoblet : BorgJoblet
       reader.end_member();
 
       var time = new DateTime.from_iso8601(strtime, new TimeZone.utc());
-      dates.insert(time, tag);
+      dates.prepend(new DejaDup.SnapshotInfo(time, tag));
 
       reader.end_element();
     }

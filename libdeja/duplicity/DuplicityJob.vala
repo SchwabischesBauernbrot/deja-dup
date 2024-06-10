@@ -1150,7 +1150,7 @@ internal class DuplicityJob : DejaDup.ToolJob
     if (mode != DejaDup.ToolJob.Mode.STATUS || got_collection_info)
       return;
 
-    var dates = new Tree<DateTime, string>((a, b) => {return a.compare(b);});
+    var dates = new List<DejaDup.SnapshotInfo>();
     var infos = new List<DateInfo?>();
     bool in_chain = false;
     foreach (string line in lines) {
@@ -1169,7 +1169,7 @@ internal class DuplicityJob : DejaDup.ToolJob
         if (datetime == null)
           continue;
 
-        dates.insert(datetime, tokens[2]);
+        dates.prepend(new DejaDup.SnapshotInfo(datetime, tokens[2]));
 
         var info = DateInfo();
         info.time = datetime;
