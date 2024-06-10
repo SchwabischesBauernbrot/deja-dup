@@ -40,9 +40,7 @@ class RestoreTest(BaseTest):
             ),
             timeout=300,
         )
-        window.child(roleName="text", label="Encryption password").text = (
-            "test-restore"
-        )
+        window.child(roleName="text", label="Encryption password").text = "test-restore"
 
         # Confirm password if we are doing an initial backup
         confirm = window.findChild(
@@ -77,9 +75,7 @@ class RestoreTest(BaseTest):
         window = self.get_dialog(app)
         window.button("Restore").click()  # to where
 
-        window.child(roleName="text", label="Encryption password").text = (
-            "test-restore"
-        )
+        window.child(roleName="text", label="Encryption password").text = "test-restore"
         window.button("Forward").click()
 
         title = "Restore Finished"

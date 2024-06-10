@@ -210,9 +210,7 @@ class BaseTest(unittest.TestCase):
             )
 
         self.wait_for(click_and_see)
-        app.child(roleName="text entry", label="Encryption password").typeText(
-            password
-        )
+        app.child(roleName="text entry", label="Encryption password").typeText(password)
         app.button("Continue").click()
 
     def get_file_chooser(self, name):
@@ -227,11 +225,7 @@ class BaseTest(unittest.TestCase):
         return app.child(roleName="dialog")
 
     def click_restore_button(self, parent):
-        buttons = parent.findChildren(
-            GenericPredicate(roleName="push button", name="Restore")
-        )
-        self.assertEqual(len(buttons), 2)  # first is top tab, second is bottom button
-        buttons[1].click()
+        parent.child(roleName="push button", name="Restore").click()
 
     def get_config(self, section, option, fallback=None, required=True):
         if not self.config:

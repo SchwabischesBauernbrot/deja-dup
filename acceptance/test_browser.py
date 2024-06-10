@@ -6,6 +6,7 @@
 
 import os
 import shutil
+import socket
 import stat
 from unittest import mock
 
@@ -35,7 +36,8 @@ class BrowserTest(BaseTest):
         basedir = os.path.realpath(os.path.join(os.path.dirname(__file__)))
         srcfiles = basedir + "/" + path
 
-        backupdir = "/tmp/deja-dup.backup"
+        backupdir = GLib.get_home_dir() + "/.deja-dup-test/dest"
+        os.makedirs(backupdir, exist_ok=True)
         shutil.rmtree(backupdir, ignore_errors=True)
         shutil.copytree(srcfiles, backupdir, ignore=shutil.ignore_patterns("*.license"))
         self.set_string("folder", backupdir, child="local")
@@ -284,7 +286,7 @@ class BrowserTest(BaseTest):
                 lambda x: x.roleName == "label", showingOnly=False
             )
         ]
-        assert self.snapshots == dates
+        assert self.snapshots == dates, dates
 
         # choose oldest date, it should have an extra item in it
         pressKey("Down")
@@ -295,7 +297,7 @@ class BrowserTest(BaseTest):
         assert len(view.children) == 4
 
     def test_scan_error(self):
-        self.set_string("folder", "/tmp/deja-dup.missing", child="local")
+        self.set_string("folder", "$HOME/deja-dup.missing", child="local")
         self.scan(error="No backup files found")
 
     def test_bad_restore_permissions(self):
@@ -356,7 +358,15 @@ class ResticBrowserTest(ResticMixin, BrowserTest):
         self.password = "test2"
         self.use_backup_dir("restic2")
         self.scan()
-        self.snapshots = ["08/02/21 15:34:06", "08/02/21 15:33:43", "07/28/21"]
+        hostname = socket.gethostname()
+        if hostname != "tama":
+            self.snapshots = [
+                "08/02/21 15:34:06 (tama)",
+                "08/02/21 15:33:43 (tama)",
+                "07/28/21 (tama)",
+            ]
+        else:
+            self.snapshots = ["08/02/21 15:34:06", "08/02/21 15:33:43", "07/28/21"]
 
     def scan_dir3(self):
         self.password = "t"
