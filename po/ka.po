@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-06-01 22:41+0000\n"
-"PO-Revision-Date: 2024-06-02 06:06+0200\n"
+"POT-Creation-Date: 2024-06-10 12:39+0000\n"
+"PO-Revision-Date: 2024-06-11 06:16+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <ka@li.org>\n"
 "Language: ka\n"
@@ -39,7 +39,7 @@ msgstr "_უკან"
 msgid "_Close"
 msgstr "და_კეტვა"
 
-#: app/Assistant.vala:340 app/ConfigFolderPage.vala:24
+#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
 #: data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "გაუქმება"
@@ -320,7 +320,7 @@ msgstr "ავტომატური მარქაფის შეცდო�
 msgid "Authentication needed"
 msgstr "ავთენტიკაცია საჭიროა"
 
-#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1003
+#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1007
 msgid "No backup files found"
 msgstr "მარქაფის ფაილი ვერ ვიპოვა"
 
@@ -384,23 +384,25 @@ msgid "At least %d day"
 msgid_plural "At least %d days"
 msgstr[0] "%d დღეში"
 
-#: app/ConfigFolderPage.vala:21
+#: app/ConfigFolderPage.vala:23
 msgid "Reset All Folders?"
 msgstr "ჩამოვყარო ყველა საქაღალდე?"
 
-#: app/ConfigFolderPage.vala:22
+#: app/ConfigFolderPage.vala:24
 msgid "All changes to backed up and ignored folders will be lost."
 msgstr "დამარქაფებული და გამოტოვებული საქაღალდის ცვლილებები დაიკარგება."
 
-#: app/ConfigFolderPage.vala:25
+#: app/ConfigFolderPage.vala:27
 msgid "Rese_t"
 msgstr "ჩამო_ყრა"
 
-#: app/ConfigFolderRow.vala:36
+#. Keep this list of rules in sync with OperationBackup's
+#. filter on include/excludes.
+#: app/ConfigFolderRow.vala:39
 msgid "This folder cannot be backed up because it is a network folder."
 msgstr "ამ საქაღალდის მარქაფი შეუძლებელია, რადგან ეს ქსელური საქაღალდეა."
 
-#: app/ConfigFolderRow.vala:39
+#: app/ConfigFolderRow.vala:42
 msgid ""
 "This folder cannot be backed up because Backups does not have access to it."
 msgstr ""
@@ -607,7 +609,7 @@ msgstr "თქვენი სამუშაო მაგიდის სეს
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
 #. sense in that context.
-#: app/TimeCombo.vala:82
+#: app/TimeCombo.vala:94
 #, c-format
 msgid "%x %X"
 msgstr "%x %X"
@@ -645,7 +647,7 @@ msgstr "მიუთითეთ აღსადგენი ფაილებ�
 msgid "An operation is already in progress"
 msgstr "ოპერაცია უკვე მიმდინარეობს"
 
-#: app/main.vala:389
+#: app/main.vala:393
 msgid "translator-credits"
 msgstr "მთარგმნელის შესახებ"
 
@@ -654,7 +656,7 @@ msgstr "მთარგმნელის შესახებ"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:494 data/app.metainfo.xml.in:11
+#: app/main.vala:498 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup მარქაფები"
 
@@ -1108,7 +1110,7 @@ msgstr "ეს საქაღალდეები ყოველთვის 
 msgid "Re_set All Folders…"
 msgstr "ყველა _საქაღალდის ჩამოყრა…"
 
-#: data/ui/ConfigFolderRow.ui:29
+#: data/ui/ConfigFolderRow.ui:37
 msgid "Remove"
 msgstr "წაშლა"
 
@@ -1140,7 +1142,7 @@ msgstr "მიმოხილვა"
 msgid "Storage Location"
 msgstr "საცავის მდებარეობა"
 
-#: data/ui/OverviewPage.ui:49
+#: data/ui/OverviewPage.ui:63
 msgid "_Back Up Now"
 msgstr "ახლა _დამარქაფება"
 
@@ -1172,11 +1174,11 @@ msgstr ""
 "უძველესი მარქაფები წაიშლება, როცა მდებარეობაზე ადგილი ცოტა დარჩება, ან "
 "მარქაფები 3 თვეზე ძველია."
 
-#: data/ui/PreferencesDialog.ui:59
+#: data/ui/PreferencesDialog.ui:61
 msgid "Labs"
 msgstr "ლაბი"
 
-#: data/ui/PreferencesDialog.ui:63
+#: data/ui/PreferencesDialog.ui:65
 msgid "Restic"
 msgstr "Restic"
 
@@ -1374,6 +1376,14 @@ msgstr "მარქაფი მაშინ დაიწყება, რო�
 msgid "%s on Google Drive"
 msgstr "%s Google Drive-ზე"
 
+#: libdeja/BackendLocal.vala:69
+msgid ""
+"This folder cannot be used as a storage location because Backups does not "
+"have access to it."
+msgstr ""
+"ამ საქაღალდის საცავად გამოყენება შეუძლებელია, რადგან Backups-ს მათზე წვდომა "
+"არ გააჩნია."
+
 #. Translators: %s is a folder.
 #: libdeja/BackendMicrosoft.vala:73
 #, c-format
@@ -1508,9 +1518,9 @@ msgid "Listing files…"
 msgstr "ფაილების სია…"
 
 #: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:313
-#: libdeja/duplicity/DuplicityJob.vala:324
-#: libdeja/duplicity/DuplicityJob.vala:360
+#: libdeja/duplicity/DuplicityJob.vala:314
+#: libdeja/duplicity/DuplicityJob.vala:325
+#: libdeja/duplicity/DuplicityJob.vala:361
 msgid "Preparing…"
 msgstr "მომზადება…"
 
@@ -1550,8 +1560,8 @@ msgstr ""
 "როგორც ჩანს, თქვენი მარქაფი დაზიანებულია.  სცადეთ, წაშალოთ თქვენი მარქაფი და "
 "თავიდან სცადოთ."
 
-#: libdeja/duplicity/DuplicityJob.vala:70
-#: libdeja/duplicity/DuplicityJob.vala:135
+#: libdeja/duplicity/DuplicityJob.vala:71
+#: libdeja/duplicity/DuplicityJob.vala:136
 msgid "Paused (no network)"
 msgstr "შეჩერებულია (ქსელი გათიშულია)"
 
@@ -1559,27 +1569,27 @@ msgstr "შეჩერებულია (ქსელი გათიშულ
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:488 libdeja/restic/ResticJob.vala:352
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:350
 msgid "Backup location is too small."
 msgstr "მარქაფის მდებარეობა ძალიან პატარაა."
 
-#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:353
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:351
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "სცადეთ, მდებარეობა, სულ ცოტა %s-ით გამოიყენოთ."
 
-#: libdeja/duplicity/DuplicityJob.vala:490
+#: libdeja/duplicity/DuplicityJob.vala:492
 msgid "(Space for two full backups is required.)"
 msgstr "(საჭიროა ადგილი ორი მარქაფისთვის.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:511
+#: libdeja/duplicity/DuplicityJob.vala:513
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr "მარქაფის მდებარეობაზე ადგილი საკმარისი არაა. საჭიროა კიდევ %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:513
+#: libdeja/duplicity/DuplicityJob.vala:515
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1588,8 +1598,8 @@ msgstr ""
 "მარქაფის მდებარეობაზე ადგილი საკმარისი არაა. გამოიყენეთ ადგილი, სადაც სულ "
 "ცოტა %s არის თავისუფალი."
 
-#: libdeja/duplicity/DuplicityJob.vala:533
-#: libdeja/duplicity/DuplicityJob.vala:547
+#: libdeja/duplicity/DuplicityJob.vala:535
+#: libdeja/duplicity/DuplicityJob.vala:549
 msgid "Cleaning up…"
 msgstr "მოსუფთავება…"
 
@@ -1600,25 +1610,25 @@ msgstr "მოსუფთავება…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:631
-#: libdeja/duplicity/DuplicityJob.vala:1022 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:635
+#: libdeja/duplicity/DuplicityJob.vala:1026 libdeja/libtool/ToolJoblet.vala:115
 msgid "Failed with an unknown error."
 msgstr "ავარიული დასასრული უცნობი მიზეზით."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:837
+#: libdeja/duplicity/DuplicityJob.vala:841
 msgid "Bad encryption password."
 msgstr "არასწორი დაშიფვრის პაროლი."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:886
+#: libdeja/duplicity/DuplicityJob.vala:890
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "'%s'-ის აღდგენა შეუძლებელია: ეს ფაილი არქივში არ არსებობს"
 
-#: libdeja/duplicity/DuplicityJob.vala:897
+#: libdeja/duplicity/DuplicityJob.vala:901
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1629,53 +1639,53 @@ msgstr ""
 "კომპიუტერის სახელია %s.   თუ ეს მოულოდნელია, მარქაფი სხვა ადგილას უნდა "
 "შეინახოთ."
 
-#: libdeja/duplicity/DuplicityJob.vala:900
+#: libdeja/duplicity/DuplicityJob.vala:904
 msgid "Computer name changed"
 msgstr "კომპიუტერის სახელი შეიცვალა"
 
-#: libdeja/duplicity/DuplicityJob.vala:935
+#: libdeja/duplicity/DuplicityJob.vala:939
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "'%s'-ის შექმნის წვდომა აკრძალულია."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:939
 #: libdeja/duplicity/DuplicityJob.vala:943
+#: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "'%s'-ის წაკითხვის წვდომა აკრძალულია."
 
-#: libdeja/duplicity/DuplicityJob.vala:947
+#: libdeja/duplicity/DuplicityJob.vala:951
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "'%s'-ის წაშლის წვდომა აკრძალულია."
 
-#: libdeja/duplicity/DuplicityJob.vala:954
+#: libdeja/duplicity/DuplicityJob.vala:958
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "მარქაფის მდებარეობა '%s' არ არსებობს."
 
-#: libdeja/duplicity/DuplicityJob.vala:960
-#: libdeja/duplicity/DuplicityJob.vala:993
+#: libdeja/duplicity/DuplicityJob.vala:964
+#: libdeja/duplicity/DuplicityJob.vala:997
 msgid "No space left."
 msgstr "ადგილი არ დარჩა."
 
-#: libdeja/duplicity/DuplicityJob.vala:982
+#: libdeja/duplicity/DuplicityJob.vala:986
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "ფაილის \"%s\" წაკითხვის შეცდომა."
 
-#: libdeja/duplicity/DuplicityJob.vala:984
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "შეცდომა '%s' ფაილის ჩაწერისას."
 
-#: libdeja/duplicity/DuplicityJob.vala:995
+#: libdeja/duplicity/DuplicityJob.vala:999
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "'%s'-ში ადგილი აღარ დარჩა."
 
-#: libdeja/duplicity/DuplicityJob.vala:1053
+#: libdeja/duplicity/DuplicityJob.vala:1057
 msgid "Uploading…"
 msgstr "ატვირთვა…"
 
@@ -1704,6 +1714,12 @@ msgid ""
 msgstr ""
 "ეს საცავის მდებარეობა მხარდაჭერილი აღარაა. ფაილების მარქაფისა და "
 "აღდგენისთვის duplicity პირდაპირ შეგიძლიათ, გამოიყენოთ."
+
+#. Translators: "external" here means a backup that Deja Dup didn't make
+#: libdeja/restic/ResticJob.vala:611
+msgctxt "non-Deja-Dup backup"
+msgid "external"
+msgstr "გარე"
 
 #: libdeja/restic/ResticPlugin.vala:42
 msgid "Could not understand restic version."
