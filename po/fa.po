@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-05-28 02:14+0000\n"
-"PO-Revision-Date: 2024-05-28 14:31+0330\n"
+"POT-Creation-Date: 2024-06-10 12:39+0000\n"
+"PO-Revision-Date: 2024-06-12 14:38+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <fa@li.org>\n"
 "Language: fa\n"
@@ -40,7 +40,7 @@ msgstr "_بازگشت"
 msgid "_Close"
 msgstr "_بستن"
 
-#: app/Assistant.vala:340 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26 data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_لغو"
 
@@ -315,7 +315,7 @@ msgstr "نمی‌توان خودکار پشتیبان‌گیری کرد"
 msgid "Authentication needed"
 msgstr "نیاز به تأیید هویت"
 
-#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1003
+#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1007
 msgid "No backup files found"
 msgstr "هیچ پروندهٔ پشتیبانی پیدا نشد"
 
@@ -381,6 +381,28 @@ msgid "At least %d day"
 msgid_plural "At least %d days"
 msgstr[0] "دست کم %Id روز"
 msgstr[1] "دست کم %Id روز"
+
+#: app/ConfigFolderPage.vala:23
+msgid "Reset All Folders?"
+msgstr "بازنشانی همهٔ شاخه‌ها؟"
+
+#: app/ConfigFolderPage.vala:24
+msgid "All changes to backed up and ignored folders will be lost."
+msgstr "همهٔ تغییرات در شاخه‌های پشتیبان گرفته و چشم‌پوشیده از دست خواهند رفت."
+
+#: app/ConfigFolderPage.vala:27
+msgid "Rese_t"
+msgstr "_بازنشانی"
+
+#. Keep this list of rules in sync with OperationBackup's
+#. filter on include/excludes.
+#: app/ConfigFolderRow.vala:39
+msgid "This folder cannot be backed up because it is a network folder."
+msgstr "نمی‌توان از این شاخه پشتیبان گرفت؛ چرا که روی شبکه است."
+
+#: app/ConfigFolderRow.vala:42
+msgid "This folder cannot be backed up because Backups does not have access to it."
+msgstr "نمی‌توان از این شاخه پشتیبان گرفت؛ چرا که پشتیبان‌ها به آن دسترسی ندارد."
 
 #. *** Basic entries ***
 #: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
@@ -578,7 +600,7 @@ msgstr "نشست میزکارتان از ذخیرهٔ گذرواژه‌ها پش
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
 #. sense in that context.
-#: app/TimeCombo.vala:82
+#: app/TimeCombo.vala:94
 #, c-format
 msgid "%x %X"
 msgstr "%x %X"
@@ -615,7 +637,7 @@ msgstr "لطفاً پرونده‌ها را برای بازیابی فهرست �
 msgid "An operation is already in progress"
 msgstr "هم‌اکنون فرایندی در حال اجراست"
 
-#: app/main.vala:389
+#: app/main.vala:393
 msgid "translator-credits"
 msgstr ""
 "دانیال بهزادی <dani.behzi@ubuntu.com>\n"
@@ -626,7 +648,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:494 data/app.metainfo.xml.in:11
+#: app/main.vala:498 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "پشتیبان‌های دژا داپ"
 
@@ -1026,11 +1048,11 @@ msgstr "شاخه‌ها برای چشم‌پوشی"
 msgid "These folders are always ignored:"
 msgstr "این شاخه‌ها همیشه چشم‌پوشی می‌شوند:"
 
-#: data/ui/ConfigFolderRow.ui:15
-msgid "This folder cannot be backed up because Backups does not have access to it."
-msgstr "نمی‌توان از این شاخه پشتیبان گرفت؛ چرا که پشتیبان‌ها به آن دسترسی ندارد."
+#: data/ui/ConfigFolderPage.ui:64
+msgid "Re_set All Folders…"
+msgstr "باز_نشانی همهٔ شاخه‌ها…"
 
-#: data/ui/ConfigFolderRow.ui:30
+#: data/ui/ConfigFolderRow.ui:37
 msgid "Remove"
 msgstr "برداشتن"
 
@@ -1062,7 +1084,7 @@ msgstr "نمای کلّی"
 msgid "Storage Location"
 msgstr "مکان ذخیره"
 
-#: data/ui/OverviewPage.ui:49
+#: data/ui/OverviewPage.ui:63
 msgid "_Back Up Now"
 msgstr "_اکنون پشتیبان گرفته شود"
 
@@ -1094,11 +1116,11 @@ msgstr ""
 "قدیمی‌ترین پشتیبان‌ها همچنان در صورت کم شدن فضای مکان زودتر حذف شده یا برای پیشگیری از حذف "
 "پشتیبان‌های مرتبط تا سه ماه بیش‌تر نگه‌داری می‌شوند."
 
-#: data/ui/PreferencesDialog.ui:59
+#: data/ui/PreferencesDialog.ui:61
 msgid "Labs"
 msgstr "آزمایشگاه‌ها"
 
-#: data/ui/PreferencesDialog.ui:63
+#: data/ui/PreferencesDialog.ui:65
 msgid "Restic"
 msgstr "رستیک"
 
@@ -1296,6 +1318,13 @@ msgstr "پشتیبان‌گیری هنگامی که اّتصال شبکه‌ای
 msgid "%s on Google Drive"
 msgstr "%s روی درایو گوگل"
 
+#: libdeja/BackendLocal.vala:69
+msgid ""
+"This folder cannot be used as a storage location because Backups does not have access to "
+"it."
+msgstr ""
+"نمی‌توان از این شاخه به عنوان ذخیره استفاده کرد؛ چرا که پشتیبان‌ها به آن دسترسی ندارد."
+
 #. Translators: %s is a folder.
 #: libdeja/BackendMicrosoft.vala:73
 #, c-format
@@ -1417,8 +1446,8 @@ msgid "Listing files…"
 msgstr "سیاهه کردن پرونده‌ها…"
 
 #: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:313 libdeja/duplicity/DuplicityJob.vala:324
-#: libdeja/duplicity/DuplicityJob.vala:360
+#: libdeja/duplicity/DuplicityJob.vala:314 libdeja/duplicity/DuplicityJob.vala:325
+#: libdeja/duplicity/DuplicityJob.vala:361
 msgid "Preparing…"
 msgstr "آماده‌سازی…"
 
@@ -1447,7 +1476,7 @@ msgstr "نمی‌توان پرونده‌های زیر را بازگرداند. 
 msgid "Your backup appears to be corrupted.  You should delete the backup and try again."
 msgstr "پشتیبانتان خراب به نظر می‌رسد.  باید پشتیبان را حرف کرده و دوباره تلاش کنید."
 
-#: libdeja/duplicity/DuplicityJob.vala:70 libdeja/duplicity/DuplicityJob.vala:135
+#: libdeja/duplicity/DuplicityJob.vala:71 libdeja/duplicity/DuplicityJob.vala:136
 msgid "Paused (no network)"
 msgstr "مکث شده (بدون شبکه)"
 
@@ -1455,33 +1484,33 @@ msgstr "مکث شده (بدون شبکه)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:488 libdeja/restic/ResticJob.vala:352
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:350
 msgid "Backup location is too small."
 msgstr "مکان پشتیبان بیش از حد کوچک است."
 
-#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:353
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:351
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "استفاده از مکانی با کمینهٔ %s را بیازمایید."
 
-#: libdeja/duplicity/DuplicityJob.vala:490
+#: libdeja/duplicity/DuplicityJob.vala:492
 msgid "(Space for two full backups is required.)"
 msgstr "(برای برای دو پشتیبان کامل لازم است.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:511
+#: libdeja/duplicity/DuplicityJob.vala:513
 #, c-format
 msgid "Backup location does not have enough free space. Please free up at least %s."
 msgstr "مکان پشتیبان فضای آزاد کافی ندارد. لطفاُ کمینه %s آزاد کنید."
 
-#: libdeja/duplicity/DuplicityJob.vala:513
+#: libdeja/duplicity/DuplicityJob.vala:515
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with at least %s "
 "free."
 msgstr "مکان پشتیبان فضای آزاد کافی ندارد. لطفاُ از مکانی با کمینه %s آزاد استفاده کنید."
 
-#: libdeja/duplicity/DuplicityJob.vala:533 libdeja/duplicity/DuplicityJob.vala:547
+#: libdeja/duplicity/DuplicityJob.vala:535 libdeja/duplicity/DuplicityJob.vala:549
 msgid "Cleaning up…"
 msgstr "پاک‌سازی…"
 
@@ -1492,25 +1521,25 @@ msgstr "پاک‌سازی…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:631 libdeja/duplicity/DuplicityJob.vala:1022
+#: libdeja/duplicity/DuplicityJob.vala:635 libdeja/duplicity/DuplicityJob.vala:1026
 #: libdeja/libtool/ToolJoblet.vala:115
 msgid "Failed with an unknown error."
 msgstr "شکست با خطایی نامعلوم."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:837
+#: libdeja/duplicity/DuplicityJob.vala:841
 msgid "Bad encryption password."
 msgstr "گذرواژهٔ رمزنگاری نادرست."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:886
+#: libdeja/duplicity/DuplicityJob.vala:890
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "نتوانست «%s» را بازگرداند: پرونده در پشتیبان پیدا نشد"
 
-#: libdeja/duplicity/DuplicityJob.vala:897
+#: libdeja/duplicity/DuplicityJob.vala:901
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s name is %s.  If "
@@ -1519,51 +1548,51 @@ msgstr ""
 "پشتیبان موجود از رایانه‌ای با نام %s بوده ولی نام این رایانه %s است. در صورت نامنتظره بودن "
 "باید در مکانی دیگر پشتیبان بگیرید."
 
-#: libdeja/duplicity/DuplicityJob.vala:900
+#: libdeja/duplicity/DuplicityJob.vala:904
 msgid "Computer name changed"
 msgstr "نام رایانه عوض شده"
 
-#: libdeja/duplicity/DuplicityJob.vala:935
+#: libdeja/duplicity/DuplicityJob.vala:939
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "هنگام تلاش برای ایجاد «%s» اجازه رد شد."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:939 libdeja/duplicity/DuplicityJob.vala:943
+#: libdeja/duplicity/DuplicityJob.vala:943 libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "هنگام تلاش برای خواندن «%s» اجازه رد شد."
 
-#: libdeja/duplicity/DuplicityJob.vala:947
+#: libdeja/duplicity/DuplicityJob.vala:951
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "هنگام تلاش برای حذف «%s» اجازه رد شد."
 
-#: libdeja/duplicity/DuplicityJob.vala:954
+#: libdeja/duplicity/DuplicityJob.vala:958
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "مکان پشتیبان «%s» وجود ندارد."
 
-#: libdeja/duplicity/DuplicityJob.vala:960 libdeja/duplicity/DuplicityJob.vala:993
+#: libdeja/duplicity/DuplicityJob.vala:964 libdeja/duplicity/DuplicityJob.vala:997
 msgid "No space left."
 msgstr "هیچ فضایی نمانده."
 
-#: libdeja/duplicity/DuplicityJob.vala:982
+#: libdeja/duplicity/DuplicityJob.vala:986
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "خطا در خواندن پروندهٔ «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:984
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "خطا در نوشتن پروندهٔ «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:995
+#: libdeja/duplicity/DuplicityJob.vala:999
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "فضایی در «%s» باقی نمانده."
 
-#: libdeja/duplicity/DuplicityJob.vala:1053
+#: libdeja/duplicity/DuplicityJob.vala:1057
 msgid "Uploading…"
 msgstr "بارگذاری…"
 
@@ -1592,6 +1621,12 @@ msgid ""
 msgstr ""
 "مکان ذخیره دیگر پشتیبانی نمی‌شود. هنوز می‌توانید برای پشتیبان گیری یا بازگردانی "
 "پرونده‌هایتان مستقیماً از داپلیسیتی استفاده کنید."
+
+#. Translators: "external" here means a backup that Deja Dup didn't make
+#: libdeja/restic/ResticJob.vala:611
+msgctxt "non-Deja-Dup backup"
+msgid "external"
+msgstr "خارجی"
 
 #: libdeja/restic/ResticPlugin.vala:42
 msgid "Could not understand restic version."
@@ -1649,9 +1684,6 @@ msgstr "پشتیبان گیری هنگامی که اتّصال شبکه‌ای 
 
 #~ msgid "Actions"
 #~ msgstr "کنش‌ها"
-
-#~ msgid "Choose Folders"
-#~ msgstr "گزینش شاخه‌ها"
 
 #~ msgid "_Backup location"
 #~ msgstr "_مکان پشتیبان"
