@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-06-08 15:17+0000\n"
-"PO-Revision-Date: 2024-06-09 20:57+0800\n"
+"POT-Creation-Date: 2024-06-10 12:39+0000\n"
+"PO-Revision-Date: 2024-06-12 20:11+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -602,7 +602,7 @@ msgstr "您的桌面会话不支持保存密码。"
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
 #. sense in that context.
-#: app/TimeCombo.vala:82
+#: app/TimeCombo.vala:94
 #, c-format
 msgid "%x %X"
 msgstr "%x %X"
@@ -637,7 +637,7 @@ msgstr "请列出要恢复的文件"
 msgid "An operation is already in progress"
 msgstr "已经有一个操作在进行"
 
-#: app/main.vala:389
+#: app/main.vala:393
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -668,7 +668,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:494 data/app.metainfo.xml.in:11
+#: app/main.vala:498 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup 备份"
 
@@ -1517,11 +1517,11 @@ msgstr "已暂停（无网络）"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:353
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:350
 msgid "Backup location is too small."
 msgstr "备份位置过小。"
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:354
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:351
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "尝试使用一个至少有 %s 的备份位置。"
@@ -1656,6 +1656,12 @@ msgid ""
 "directly to back up or restore your files."
 msgstr ""
 "该存储位置不再受支持。您仍可以直接使用 duplicity 来备份或恢复您的文件。"
+
+#. Translators: "external" here means a backup that Deja Dup didn't make
+#: libdeja/restic/ResticJob.vala:611
+msgctxt "non-Deja-Dup backup"
+msgid "external"
+msgstr "外部备份"
 
 #: libdeja/restic/ResticPlugin.vala:42
 msgid "Could not understand restic version."
