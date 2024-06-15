@@ -8,44 +8,45 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-05-05 18:56+0000\n"
-"PO-Revision-Date: 2024-05-08 19:55+0530\n"
+"POT-Creation-Date: 2024-06-12 12:12+0000\n"
+"PO-Revision-Date: 2024-06-13 11:55+0530\n"
 "Last-Translator: Scrambled777 <weblate.scrambled777@simplelogin.com>\n"
 "Language-Team: Hindi <indlinux-hindi@lists.sourceforge.net>\n"
 "Language: hi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
 "X-Generator: Gtranslator 46.1\n"
 
-#: app/Assistant.vala:286 app/MountOperationAssistant.vala:162
+#: app/Assistant.vala:287 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
 msgstr "जारी रखें (_n)"
 
-#: app/Assistant.vala:292
+#: app/Assistant.vala:293
 msgctxt "verb"
 msgid "_Test"
-msgstr "परीक्षण (_T)"
+msgstr "जांचे (_T)"
 
-#: app/Assistant.vala:328
+#: app/Assistant.vala:329
 msgid "_Pause"
 msgstr "विराम (_P)"
 
-#: app/Assistant.vala:331
+#: app/Assistant.vala:332
 msgid "_Back"
 msgstr "पीछे (_B)"
 
-#: app/Assistant.vala:333
+#: app/Assistant.vala:334
 msgid "_Close"
 msgstr "बंद (_C)"
 
-#: app/Assistant.vala:339 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
+#: data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "रद्द करें (_C)"
 
-#: app/Assistant.vala:349
+#: app/Assistant.vala:350
 msgid "_Forward"
 msgstr "आगे (_F)"
 
@@ -220,7 +221,7 @@ msgstr "जारी रखने के लिए Backups को पैके�
 msgid "Restore"
 msgstr "पुनर्स्थापना"
 
-#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:35
+#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:43
 msgid "_Restore"
 msgstr "पुनर्स्थापना (_R)"
 
@@ -323,7 +324,7 @@ msgstr "स्वतः बैकअप नहीं लिया जा सक�
 msgid "Authentication needed"
 msgstr "प्रमाणीकरण आवश्यक"
 
-#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:996
+#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1007
 msgid "No backup files found"
 msgstr "कोई बैकअप फाइलें नहीं मिलीं"
 
@@ -389,6 +390,29 @@ msgid "At least %d day"
 msgid_plural "At least %d days"
 msgstr[0] "कम से कम %d दिन"
 msgstr[1] "कम से कम %d दिन"
+
+#: app/ConfigFolderPage.vala:23
+msgid "Reset All Folders?"
+msgstr "सभी फोल्डर रीसेट करें?"
+
+#: app/ConfigFolderPage.vala:24
+msgid "All changes to backed up and ignored folders will be lost."
+msgstr "बैकअप और उपेक्षित फोल्डरों में किए गए सभी परिवर्तन खो जाएंगे।"
+
+#: app/ConfigFolderPage.vala:27
+msgid "Rese_t"
+msgstr "रीसेट (_t)"
+
+#. Keep this list of rules in sync with OperationBackup's
+#. filter on include/excludes.
+#: app/ConfigFolderRow.vala:39
+msgid "This folder cannot be backed up because it is a network folder."
+msgstr "इस फोल्डर का बैकअप नहीं लिया जा सकता क्योंकि यह एक नेटवर्क फोल्डर है।"
+
+#: app/ConfigFolderRow.vala:42
+msgid ""
+"This folder cannot be backed up because Backups does not have access to it."
+msgstr "इस फोल्डर का बैकअप नहीं लिया जा सकता क्योंकि Backups के पास इस तक पहुंच नहीं है।"
 
 #. *** Basic entries ***
 #: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
@@ -483,19 +507,23 @@ msgstr "बैकअप समाप्त"
 msgid "But not all files were successfully backed up."
 msgstr "लेकिन सभी फाइलों का सफलतापूर्वक बैकअप नहीं लिया गया।"
 
-#: app/Notifications.vala:38
+#: app/Notifications.vala:35 data/ui/SnapBanner.ui:12
+msgid "This snap release is deprecated and might not receive updates."
+msgstr "यह स्नैप रिलीज़ अप्रचलित है और हो सकता है कि इसे अद्यतन न मिले।"
+
+#: app/Notifications.vala:41
 msgid "Backup failed"
 msgstr "बैकअप विफल"
 
-#: app/Notifications.vala:50
+#: app/Notifications.vala:53
 msgid "Restore failed"
 msgstr "पुनर्स्थापना विफल"
 
-#: app/Notifications.vala:76
+#: app/Notifications.vala:79
 msgid "Keep your files safe by backing up regularly"
 msgstr "नियमित रूप से बैकअप लेकर अपनी फाइलों को सुरक्षित रखें"
 
-#: app/Notifications.vala:77
+#: app/Notifications.vala:80
 msgid ""
 "Important documents, data, and settings can be protected by storing them in "
 "a backup. In the case of a disaster, you would be able to recover them from "
@@ -504,11 +532,11 @@ msgstr ""
 "महत्वपूर्ण दस्तावेज़ों, डेटा और सेटिंग्स को बैकअप में संग्रहीत करके सुरक्षित किया जा सकता है। "
 "किसी आपदा की स्थिति में, आप उन्हें उस बैकअप से पुनर्प्राप्त करने में सक्षम होंगे।"
 
-#: app/Notifications.vala:82
+#: app/Notifications.vala:85
 msgid "Don’t Show Again"
 msgstr "दोबारा न दिखाएं"
 
-#: app/Notifications.vala:83
+#: app/Notifications.vala:86
 msgid "Open Backups"
 msgstr "Backups खोलें"
 
@@ -588,7 +616,7 @@ msgstr "आपका डेस्कटॉप सत्र पासवर्ड
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
 #. sense in that context.
-#: app/TimeCombo.vala:82
+#: app/TimeCombo.vala:94
 #, c-format
 msgid "%x %X"
 msgstr "%x %X"
@@ -625,7 +653,7 @@ msgstr "कृपया पुनर्स्थापित करने के
 msgid "An operation is already in progress"
 msgstr "एक अभियान पहले से ही प्रगति पर है"
 
-#: app/main.vala:375
+#: app/main.vala:393
 msgid "translator-credits"
 msgstr "Scrambled777 <weblate.scrambled777@simplelogin.com>"
 
@@ -634,7 +662,7 @@ msgstr "Scrambled777 <weblate.scrambled777@simplelogin.com>"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:480 data/app.metainfo.xml.in:11
+#: app/main.vala:498 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Backups"
 
@@ -646,11 +674,11 @@ msgstr "Backups"
 msgid "Protect yourself from data loss"
 msgstr "डेटा हानि से स्वयं को सुरक्षित रखें"
 
-#. Translators: Add whatever keywords you want in your language, separated by semicolons
 #. These keywords are used when searching for applications in dashes, etc.
+#. Keep the English keywords and add your own keywords in your language, separated by semicolons.
 #: data/app.desktop.in:29
-msgid "déjà;deja;dup;"
-msgstr "déjà;deja;dup;"
+msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
+msgstr "déjà;deja;dup;पुरालेख;संग्रह;बैकअप;बैकअप;बैक अप;"
 
 #: data/app.desktop.in:37
 msgid "Back Up"
@@ -673,12 +701,12 @@ msgstr ""
 "$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, "
 "और $VIDEOS को उपयोक्ता की विशेष निर्देशिकाओं के रूप में पहचाना जाता है और लंबे पथ की "
 "शुरुआत में हो सकते हैं ( $HOME/subdir)। आरक्षित मूल्य $USER को उपयोक्ता के उपयोक्ता नाम से "
-"बदल दिया जाता है और यह पथ में कहीं भी हो सकता है। सापेक्ष प्रविष्टियां उपयोक्ता की होम "
+"बदल दिया जाता है और यह पथ में कहीं भी हो सकता है। सापेक्ष प्रविष्टियां उपयोक्ता की गृह "
 "निर्देशिका से संबंधित होती हैं।"
 
 #: data/app.gschema.xml.in:30
 msgid "Folders to ignore"
-msgstr "नज़रअंदाज करने योग्य फोल्डर"
+msgstr "उपेक्षित-योग्य फोल्डर"
 
 #: data/app.gschema.xml.in:31
 msgid ""
@@ -693,7 +721,7 @@ msgstr ""
 "$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, "
 "और $VIDEOS को उपयोक्ता की विशेष निर्देशिकाओं के रूप में पहचाना जाता है और लंबे पथ की "
 "शुरुआत में हो सकते हैं ( $HOME/subdir)। आरक्षित मूल्य $USER को उपयोक्ता के उपयोक्ता नाम से "
-"बदल दिया जाता है और यह पथ में कहीं भी हो सकता है। सापेक्ष प्रविष्टियां उपयोक्ता की होम "
+"बदल दिया जाता है और यह पथ में कहीं भी हो सकता है। सापेक्ष प्रविष्टियां उपयोक्ता की गृह "
 "निर्देशिका से संबंधित होती हैं।"
 
 #: data/app.gschema.xml.in:35
@@ -881,7 +909,7 @@ msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
 msgstr ""
-"फोल्डर पदानुक्रम जहां बैकअप संग्रहीत किए जाते हैं। पथ आपकी होम निर्देशिका से निरपेक्ष या "
+"फोल्डर पदानुक्रम जहां बैकअप संग्रहीत किए जाते हैं। पथ आपकी गृह निर्देशिका से निरपेक्ष या "
 "सापेक्ष हो सकते हैं।"
 
 #: data/app.gschema.xml.in:145
@@ -1047,32 +1075,35 @@ msgstr "पैकेज स्थापित हो रहे हैं…"
 msgid "Location"
 msgstr "स्थान"
 
-#: data/ui/ConfigFolderGroup.ui:22
-msgid "Add"
-msgstr "जोड़ें"
-
 #: data/ui/ConfigFolderPage.ui:10
 msgid "Folders"
 msgstr "फोल्डर"
 
 #: data/ui/ConfigFolderPage.ui:13
+msgid "Add Backed _Up Folder…"
+msgstr "बैकअप किया गया फोल्डर जोड़ें (_U)…"
+
+#: data/ui/ConfigFolderPage.ui:16
 msgid "Folders to Back Up"
 msgstr "बैकअप के लिए फोल्डर"
 
-#: data/ui/ConfigFolderPage.ui:24
-msgid "These folders are always ignored:"
-msgstr "इन फोल्डरों को हमेशा नज़रअंदाज कर दिया जाएगा:"
+#: data/ui/ConfigFolderPage.ui:21
+msgid "Add I_gnored Folder…"
+msgstr "उपेक्षित फोल्डर जोड़ें (_g)…"
 
-#: data/ui/ConfigFolderPage.ui:56
+#: data/ui/ConfigFolderPage.ui:23
 msgid "Folders to Ignore"
-msgstr "नज़रअंदाज़ योग्य फोल्डर"
+msgstr "उपेक्षित योग्य फोल्डर"
 
-#: data/ui/ConfigFolderRow.ui:15
-msgid ""
-"This folder cannot be backed up because Backups does not have access to it."
-msgstr "इस फोल्डर का बैकअप नहीं लिया जा सकता क्योंकि Backups के पास इस तक पहुंच नहीं है।"
+#: data/ui/ConfigFolderPage.ui:28
+msgid "These folders are always ignored:"
+msgstr "इन फोल्डरों को हमेशा उपेक्षित किया जाएगा:"
 
-#: data/ui/ConfigFolderRow.ui:30
+#: data/ui/ConfigFolderPage.ui:64
+msgid "Re_set All Folders…"
+msgstr "सभी फोल्डर रीसेट करें (_s)…"
+
+#: data/ui/ConfigFolderRow.ui:37
 msgid "Remove"
 msgstr "हटाएं"
 
@@ -1100,11 +1131,11 @@ msgstr "सहायता"
 msgid "Overview"
 msgstr "अवलोकन"
 
-#: data/ui/OverviewPage.ui:32
+#: data/ui/OverviewPage.ui:37
 msgid "Storage Location"
 msgstr "स्टोरेज स्थान"
 
-#: data/ui/OverviewPage.ui:44
+#: data/ui/OverviewPage.ui:63
 msgid "_Back Up Now"
 msgstr "अभी बैकअप लें (_B)"
 
@@ -1136,11 +1167,11 @@ msgstr ""
 "यदि स्थान पर जगह कम है या संबंधित बैकअप को हटाने से बचने के लिए तीन महीने तक रखा जाता "
 "है, तो सबसे पुराने बैकअप अभी भी पहले हटा दिए जाएंगे।"
 
-#: data/ui/PreferencesDialog.ui:59
+#: data/ui/PreferencesDialog.ui:61
 msgid "Labs"
 msgstr "प्रयोगशाला"
 
-#: data/ui/PreferencesDialog.ui:63
+#: data/ui/PreferencesDialog.ui:65
 msgid "Restic"
 msgstr "Restic"
 
@@ -1236,19 +1267,23 @@ msgstr "sftp:// या ssh://"
 msgid "dav:// or davs://"
 msgstr "dav:// या davs://"
 
+#: data/ui/SnapBanner.ui:11
+msgid "_Learn More"
+msgstr "अधिक जानें (_L)"
+
 #: data/ui/TimeCombo.ui:15
 msgid "_Date"
 msgstr "तारीख (_D)"
 
-#: data/ui/WelcomePage.ui:12
+#: data/ui/WelcomePage.ui:17
 msgid "Welcome to Backups"
 msgstr "Backups में आपका स्वागत है"
 
-#: data/ui/WelcomePage.ui:36
+#: data/ui/WelcomePage.ui:40
 msgid "Create Your First _Backup"
 msgstr "अपना पहला बैकअप बनाएं (_B)"
 
-#: data/ui/WelcomePage.ui:57
+#: data/ui/WelcomePage.ui:61
 msgid "_Restore From a Previous Backup"
 msgstr "पिछले बैकअप से पुनर्स्थापित करें (_R)"
 
@@ -1334,6 +1369,14 @@ msgstr "नेटवर्क कनेक्शन उपलब्ध होन
 msgid "%s on Google Drive"
 msgstr "Google Drive पर %s"
 
+#: libdeja/BackendLocal.vala:69
+msgid ""
+"This folder cannot be used as a storage location because Backups does not "
+"have access to it."
+msgstr ""
+"इस फोल्डर को स्टोरेज स्थान के रूप में उपयोग नहीं किया जा सकता क्योंकि Backups के पास इस "
+"तक पहुंच नहीं है।"
+
 #. Translators: %s is a folder.
 #: libdeja/BackendMicrosoft.vala:73
 #, c-format
@@ -1417,12 +1460,12 @@ msgstr "सांबा नेटवर्क स्थानों में �
 #: libdeja/CommonUtils.vala:540
 #, c-format
 msgid "Home (%s)"
-msgstr "होम (%s)"
+msgstr "गृह (%s)"
 
 #. Translators: this is the home folder
 #: libdeja/CommonUtils.vala:545
 msgid "Home"
-msgstr "होम"
+msgstr "गृह"
 
 #. Translators: this is the trash folder
 #: libdeja/CommonUtils.vala:550
@@ -1461,9 +1504,9 @@ msgid "Listing files…"
 msgstr "फाइलें सूचीबद्ध की जा रही है…"
 
 #: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:309
-#: libdeja/duplicity/DuplicityJob.vala:320
-#: libdeja/duplicity/DuplicityJob.vala:356
+#: libdeja/duplicity/DuplicityJob.vala:314
+#: libdeja/duplicity/DuplicityJob.vala:325
+#: libdeja/duplicity/DuplicityJob.vala:361
 msgid "Preparing…"
 msgstr "तैयार कर रहे हैं…"
 
@@ -1502,8 +1545,8 @@ msgid ""
 msgstr ""
 "आपका बैकअप दूषित प्रतीत होता है। आपको बैकअप हटा देना चाहिए और पुनः प्रयास करना चाहिए।"
 
-#: libdeja/duplicity/DuplicityJob.vala:69
-#: libdeja/duplicity/DuplicityJob.vala:130
+#: libdeja/duplicity/DuplicityJob.vala:71
+#: libdeja/duplicity/DuplicityJob.vala:136
 msgid "Paused (no network)"
 msgstr "विरामित (कोई नेटवर्क नहीं)"
 
@@ -1511,27 +1554,27 @@ msgstr "विरामित (कोई नेटवर्क नहीं)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:484 libdeja/restic/ResticJob.vala:318
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:350
 msgid "Backup location is too small."
 msgstr "बैकअप स्थान बहुत छोटा है।"
 
-#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:351
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "कम से कम %s वाले स्थान का उपयोग करने का प्रयास करें।"
 
-#: libdeja/duplicity/DuplicityJob.vala:486
+#: libdeja/duplicity/DuplicityJob.vala:492
 msgid "(Space for two full backups is required.)"
 msgstr "(दो पूर्ण बैकअप के लिए स्थान आवश्यक है।)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:507
+#: libdeja/duplicity/DuplicityJob.vala:513
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr "बैकअप स्थान में पर्याप्त खाली स्थान नहीं है। कृपया कम से कम %s खाली करें।"
 
-#: libdeja/duplicity/DuplicityJob.vala:509
+#: libdeja/duplicity/DuplicityJob.vala:515
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1540,8 +1583,8 @@ msgstr ""
 "बैकअप स्थान में पर्याप्त खाली स्थान नहीं है। कम से कम %s खाली स्थान का उपयोग करने का "
 "प्रयास करें।"
 
-#: libdeja/duplicity/DuplicityJob.vala:529
-#: libdeja/duplicity/DuplicityJob.vala:543
+#: libdeja/duplicity/DuplicityJob.vala:535
+#: libdeja/duplicity/DuplicityJob.vala:549
 msgid "Cleaning up…"
 msgstr "सफाई…"
 
@@ -1552,25 +1595,25 @@ msgstr "सफाई…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:627
-#: libdeja/duplicity/DuplicityJob.vala:1015 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:635
+#: libdeja/duplicity/DuplicityJob.vala:1026 libdeja/libtool/ToolJoblet.vala:115
 msgid "Failed with an unknown error."
 msgstr "किसी अज्ञात त्रुटि के कारण विफल।"
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:830
+#: libdeja/duplicity/DuplicityJob.vala:841
 msgid "Bad encryption password."
 msgstr "ख़राब कूटलेखन पासवर्ड।"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:879
+#: libdeja/duplicity/DuplicityJob.vala:890
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "‘%s’ को पुनर्स्थापित नहीं किया जा सका: फाइल बैकअप में नहीं मिली"
 
-#: libdeja/duplicity/DuplicityJob.vala:890
+#: libdeja/duplicity/DuplicityJob.vala:901
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1580,53 +1623,53 @@ msgstr ""
 "मौजूदा बैकअप %s नामक कंप्यूटर का है, लेकिन वर्तमान कंप्यूटर का नाम %s है। यदि यह "
 "अप्रत्याशित है, तो आपको किसी भिन्न स्थान पर बैकअप लेना चाहिए।"
 
-#: libdeja/duplicity/DuplicityJob.vala:893
+#: libdeja/duplicity/DuplicityJob.vala:904
 msgid "Computer name changed"
 msgstr "कम्प्यूटर का नाम बदल गया"
 
-#: libdeja/duplicity/DuplicityJob.vala:928
+#: libdeja/duplicity/DuplicityJob.vala:939
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "‘%s’ बनाने का प्रयास करते समय अनुमति अस्वीकृत हो गई।"
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:932
-#: libdeja/duplicity/DuplicityJob.vala:936
+#: libdeja/duplicity/DuplicityJob.vala:943
+#: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "‘%s’ पढ़ने का प्रयास करने पर अनुमति अस्वीकार कर दी गई।"
 
-#: libdeja/duplicity/DuplicityJob.vala:940
+#: libdeja/duplicity/DuplicityJob.vala:951
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "‘%s’ को हटाने का प्रयास करते समय अनुमति अस्वीकृत हो गई।"
 
-#: libdeja/duplicity/DuplicityJob.vala:947
+#: libdeja/duplicity/DuplicityJob.vala:958
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "बैकअप स्थान ‘%s’ मौजूद नहीं है।"
 
-#: libdeja/duplicity/DuplicityJob.vala:953
-#: libdeja/duplicity/DuplicityJob.vala:986
+#: libdeja/duplicity/DuplicityJob.vala:964
+#: libdeja/duplicity/DuplicityJob.vala:997
 msgid "No space left."
 msgstr "कोई जगह नहीं बची।"
 
-#: libdeja/duplicity/DuplicityJob.vala:975
+#: libdeja/duplicity/DuplicityJob.vala:986
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "फाइल ‘%s’ पढ़ने में त्रुटि।"
 
-#: libdeja/duplicity/DuplicityJob.vala:977
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "फाइल ‘%s’ लिखने में त्रुटि।"
 
-#: libdeja/duplicity/DuplicityJob.vala:988
+#: libdeja/duplicity/DuplicityJob.vala:999
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "‘%s’ में कोई स्थान नहीं बचा।"
 
-#: libdeja/duplicity/DuplicityJob.vala:1046
+#: libdeja/duplicity/DuplicityJob.vala:1057
 msgid "Uploading…"
 msgstr "अपलोड हो रहा है…"
 
@@ -1641,8 +1684,8 @@ msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
 "version %d.%d.%.2d"
 msgstr ""
-"बैकअप के लिए duplicity का कम से कम संस्करण %d.%d.%2d की आवश्यकता है, लेकिन केवल संस्करण "
-"%d.%d.%2d ही मिला"
+"बैकअप के लिए duplicity का कम से कम संस्करण %d.%d.%.2d की आवश्यकता है, लेकिन केवल "
+"संस्करण %d.%d.%.2d ही मिला"
 
 #: libdeja/duplicity/DuplicityPlugin.vala:71
 msgid "Could not understand duplicity version."
@@ -1655,6 +1698,12 @@ msgid ""
 msgstr ""
 "यह स्टोरेज स्थान अब समर्थित नहीं है। आप अभी भी अपनी फाइलों का बैकअप लेने या पुनर्स्थापित "
 "करने के लिए सीधे Duplicity का उपयोग कर सकते हैं।"
+
+#. Translators: "external" here means a backup that Deja Dup didn't make
+#: libdeja/restic/ResticJob.vala:611
+msgctxt "non-Deja-Dup backup"
+msgid "external"
+msgstr "बाहरी"
 
 #: libdeja/restic/ResticPlugin.vala:42
 msgid "Could not understand restic version."
