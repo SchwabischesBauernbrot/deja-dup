@@ -21,6 +21,9 @@ class Gtk4Node:
         self.node = node
         self.coords = coords
 
+    def __str__(self):
+        return str(self.node)
+
     def _wrapShowingMethod(self, func, *args, showingOnly=None, **kwargs):
         """Handle a lack of STATE_SHOWING in gtk4"""
         try:

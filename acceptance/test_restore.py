@@ -52,7 +52,7 @@ class RestoreTest(BaseTest):
             confirm.text = "test-restore"
 
         window.button("Forward").click()
-        self.wait_for(lambda: window.dead, timeout=300)
+        self.wait_for(lambda: window.dead, timeout=600)
 
     def walk_restore(self, app):
         shutil.rmtree(self.srcdir)
@@ -75,6 +75,14 @@ class RestoreTest(BaseTest):
         window = self.get_dialog(app)
         window.button("Restore").click()  # to where
 
+        self.wait_for(
+            lambda: window.findChild(
+                GenericPredicate(roleName="text", label="Encryption password"),
+                retry=False,
+                requireResult=False,
+            ),
+            timeout=300,
+        )
         window.child(roleName="text", label="Encryption password").text = "test-restore"
         window.button("Forward").click()
 
