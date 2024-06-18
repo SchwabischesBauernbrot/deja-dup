@@ -19,6 +19,7 @@ This is a stable release, following 46.beta.
 - Fix rare crash if an unknown gsetting value is encountered.
 - Fix OAuth token parsing on some newer versions of libsoup/glib.
 - Stop double-mounting fstab entries
+- Exclude Electron cache dirs by default
 - Duplicity: Use rclone to connect to Microsoft OneDrive and Google Drive and
   FUSE to connect to remote locations, for better reliability
 - Duplicity: Fix an error about "old signatures and incremental specified".
@@ -36,12 +37,13 @@ This is a stable release, following 46.beta.
 ##### Packaging Changes Since 45.x
 - Require libadwaita 1.5+
 - Require duplicity 2.1.0+
-- Duplicity cloud/remote support now matches the approach we use for Restic.
-  - Meson options `pydrive_pkgs` and `requests_oauthlib_pkgs` are both
-    deprecated and ignored
-  - You can remove any runtime dependencies on the pydrive, oauthlib, and
-    gobject-introspection python modules
-  - You should add a runtime dependency on `rclone` and `gvfs-fuse`
+- New runtime dependency requirements for `rclone` and `gvfs-fuse`
+(these used to only be needed if you enabled Restic support,
+but now we use them for both Restic and Duplicity)
+- You can remove any runtime dependencies on the pydrive, oauthlib, and
+gobject-introspection python modules
+- Meson options `pydrive_pkgs` and `requests_oauthlib_pkgs` are both
+deprecated and ignored
 
 ##### Changes Since 46.beta
 - Simplify the main overview page and show storage location details there.
@@ -51,6 +53,7 @@ This is a stable release, following 46.beta.
 - Fix rare crash if an unknown gsetting value is encountered.
 - Fix OAuth token parsing on some newer versions of libsoup/glib.
 - Stop double-mounting fstab entries
+- Exclude Electron cache dirs by default
 - Duplicity: Fix an error about "old signatures and incremental specified".
 - Duplicity: Save memory by not keeping a record of every file changed.
 - Duplicity: Work around a bug in 2.2.0+ that sometimes chops off a command
