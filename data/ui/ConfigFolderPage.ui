@@ -38,11 +38,17 @@ SPDX-FileCopyrightText: Michael Terry
               <object class="GtkLabel">
                 <property name="label">~/.cache
 ~/.ccache
+~/.config/*/Cache
+~/.config/*/Code Cache
 ~/.gvfs
 ~/.Private
 ~/.steam/root
 ~/.var/app/*/cache
+~/.var/app/*/config/Cache
+~/.var/app/*/config/Code Cache
 ~/snap/*/*/.cache
+~/snap/*/*/.config/Cache
+~/snap/*/*/.config/Code Cache
 /dev
 /proc
 /run

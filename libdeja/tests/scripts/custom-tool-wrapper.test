@@ -10,7 +10,7 @@ Settings=custom-tool-wrapper='@TEST_HOME@/wrapper';
 #cat << EOF > @TEST_HOME@/wrapper
 ##!/bin/sh
 #touch @TEST_HOME@/ran
-#exec \$*
+#exec "\$@"
 #EOF
 #chmod a+x @TEST_HOME@/wrapper
 Script=^

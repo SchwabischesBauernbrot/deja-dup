@@ -37,6 +37,7 @@ void backup_setup()
 
   Environment.set_variable("DEJA_DUP_TEST_MOCKSCRIPT", Path.build_filename(dir, "mockscript"), true);
   Environment.set_variable("XDG_CACHE_HOME", Path.build_filename(dir, "cache"), true);
+  Environment.set_variable("XDG_CONFIG_HOME", Path.build_filename(dir, "config"), true);
   Environment.set_variable("XDG_DATA_HOME", Path.build_filename(dir, "data"), true);
   Environment.set_variable("PATH",
                            get_srcdir() + "/mock:" +
@@ -50,6 +51,8 @@ void backup_setup()
   // Add a couple cache folders to confirm that we always exclude them.
   DejaDup.ensure_directory_exists(Path.build_filename(dir, "cache"));
   DejaDup.ensure_directory_exists(Path.build_filename(dir, "cache", Config.PACKAGE));
+
+  run_script("xdg-user-dirs-update");
 
   var settings = DejaDup.get_settings();
   settings.set_string(DejaDup.BACKEND_KEY, "local");
@@ -92,6 +95,7 @@ void backup_teardown()
 
   Environment.unset_variable("DEJA_DUP_TEST_MOCKSCRIPT");
   Environment.unset_variable("XDG_CACHE_HOME");
+  Environment.unset_variable("XDG_CONFIG_HOME");
   Environment.unset_variable("XDG_DATA_HOME");
 }
 
@@ -113,6 +117,7 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
                       bool tmp_archive = false, int remove_n = -1, string? file_to_restore = null)
 {
   var cachedir = Environment.get_variable("XDG_CACHE_HOME");
+  var configdir = Environment.get_variable("XDG_CONFIG_HOME");
   var datadir = Environment.get_variable("XDG_DATA_HOME");
   var test_home = Environment.get_variable("DEJA_DUP_TEST_HOME");
   var backupdir = Path.build_filename(test_home, "backup");
@@ -172,6 +177,14 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
     includes += "'--include=%s/deja-dup/metadata' ".printf(datadir);
     includes += "'--exclude=%s/snap/*/*/.cache' ".printf(Environment.get_home_dir());
     includes += "'--exclude=%s/.var/app/*/cache' ".printf(Environment.get_home_dir());
+    includes += "'--exclude=%s/snap/*/*/.config/Code Cache' ".printf(Environment.get_home_dir());
+    includes += "'--exclude=%s/snap/*/*/.config/Cache' ".printf(Environment.get_home_dir());
+    includes += "'--exclude=%s/.var/app/*/config/Code Cache' ".printf(Environment.get_home_dir());
+    includes += "'--exclude=%s/.var/app/*/config/Cache' ".printf(Environment.get_home_dir());
+    includes += "'--exclude=%s/.config/*/Code Cache' ".printf(Environment.get_home_dir());
+    includes += "'--exclude=%s/.config/*/Cache' ".printf(Environment.get_home_dir());
+    includes += "'--exclude=%s/*/Code Cache' ".printf(configdir);
+    includes += "'--exclude=%s/*/Cache' ".printf(configdir);
 
     includes += include_args;
 
@@ -791,6 +804,7 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
                    string? snapshot)
 {
   var cachedir = Environment.get_variable("XDG_CACHE_HOME");
+  var configdir = Environment.get_variable("XDG_CONFIG_HOME");
   var test_home = Environment.get_variable("DEJA_DUP_TEST_HOME");
   var backupdir = Path.build_filename(test_home, "backup", "restic");
   var tempdir = Path.build_filename(test_home, "tmp");
@@ -837,7 +851,15 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
 
       string[] regex_excludes = {
         restic_exc("$HOME/snap/*/*/.cache", false),
-        restic_exc("$HOME/.var/app/*/cache", false)
+        restic_exc("$HOME/.var/app/*/cache", false),
+        restic_exc("$HOME/snap/*/*/.config/Code Cache", false),
+        restic_exc("$HOME/snap/*/*/.config/Cache", false),
+        restic_exc("$HOME/.var/app/*/config/Code Cache", false),
+        restic_exc("$HOME/.var/app/*/config/Cache", false),
+        restic_exc("$HOME/.config/*/Code Cache", false),
+        restic_exc("$HOME/.config/*/Cache", false),
+        restic_exc(configdir + "/*/Code Cache", false),
+        restic_exc(configdir + "/*/Cache", false),
       };
       string[] default_excludes = {
         restic_exc("$HOME/Downloads"),

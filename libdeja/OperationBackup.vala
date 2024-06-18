@@ -106,6 +106,7 @@ public class DejaDup.OperationBackup : Operation
   void add_always_excluded_dirs(ref List<File> files, ref List<string> regexps)
   {
     var cache_dir = Environment.get_user_cache_dir();
+    var config_dir = Environment.get_user_config_dir();
     var home_dir = Environment.get_home_dir();
 
     // User doesn't care about cache
@@ -128,6 +129,29 @@ public class DejaDup.OperationBackup : Operation
       // We also add our special cache dir because if the user still especially
       // includes the cache dir, we still won't backup our own metadata.
       files.prepend(cache.get_child(Config.PACKAGE));
+    }
+
+    // Electron apps keep (large) cache dirs inside the config dir.
+    // See https://github.com/electron/electron/issues/8124 for details.
+    // Since Electron is being slow to fix this, we'll exclude them for now.
+    // But once that is fixed, it would be nice to remove this, on the
+    // offchance we'd hit an innocent app's actual config files (stored
+    // in a folder called "Cache" for some reason).
+    if (config_dir != null) {
+      regexps.prepend(Path.build_filename(config_dir, "*/Cache"));
+      regexps.prepend(Path.build_filename(config_dir, "*/Code Cache"));
+    }
+    if (home_dir != null) {
+      // And hard code a bunch of other places this will show up (uncontained,
+      // flatpak, and snap)
+      if (config_dir != Path.build_filename(home_dir, ".config")) {
+        regexps.prepend(Path.build_filename(home_dir, ".config/*/Cache"));
+        regexps.prepend(Path.build_filename(home_dir, ".config/*/Code Cache"));
+      }
+      regexps.prepend(Path.build_filename(home_dir, ".var/app/*/config/Cache"));
+      regexps.prepend(Path.build_filename(home_dir, ".var/app/*/config/Code Cache"));
+      regexps.prepend(Path.build_filename(home_dir, "snap/*/*/.config/Cache"));
+      regexps.prepend(Path.build_filename(home_dir, "snap/*/*/.config/Code Cache"));
     }
 
     // Likewise, user doesn't care about cache-like directories in $HOME.
