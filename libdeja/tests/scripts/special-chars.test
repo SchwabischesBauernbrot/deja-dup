@@ -3,8 +3,10 @@
 
 [Operation]
 Type=backup
-Settings=include-list=['@TEST_HOME@/ \\\\[*?]', '@TEST_HOME@/ \\\\[*?]/ \\\\[*?]/%', '$HOME'];exclude-list=['$TRASH', '$DOWNLOAD', '@TEST_HOME@/ \\\\[*?]/ \\\\[*?]'];
+Settings=Local.folder='@TEST_HOME@/< >[]{}|\\\\^%30!$@?+.&#,:\;=~';include-list=['@TEST_HOME@/ \\\\[*?]', '@TEST_HOME@/ \\\\[*?]/ \\\\[*?]/%', '$HOME'];exclude-list=['$TRASH', '$DOWNLOAD', '@TEST_HOME@/ \\\\[*?]/ \\\\[*?]'];
 Script=mkdir -p '@TEST_HOME@/ \\[*?]/ \\[*?]/%'
+# ls '@TEST_HOME@/< >[]{}|\^%30!$@?+.&#,:;=~'
+FinalScript=^
 
 [Duplicity]
 Runs=status;dry;backup;status-restore;verify;

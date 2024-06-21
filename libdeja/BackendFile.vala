@@ -104,6 +104,24 @@ public abstract class DejaDup.BackendFile : Backend
     }
   }
 
+  public static string escape_uri_chars(string path)
+  {
+    return path
+      .replace("%", "%25")
+      .replace("?", "%3F")
+      .replace("#", "%23");
+  }
+
+  public string? get_path_as_url()
+  {
+    var file = get_file_from_settings();
+    if (file == null || file.get_path() == null)
+      return null;
+
+    var escaped = escape_uri_chars(file.get_path());
+    return "file://" + escaped;
+  }
+
   // Converts any mentions of the local path to the URI
   public string? replace_path_with_uri(string? message)
   {

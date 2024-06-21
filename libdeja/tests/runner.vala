@@ -112,6 +112,14 @@ public enum Mode {
   LIST,
 }
 
+string duplicity_escape(string path)
+{
+  var escaped = path.replace("[", "[[]");
+  escaped = escaped.replace("?", "[?]");
+  escaped = escaped.replace("*", "[*]");
+  return escaped;
+}
+
 string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = false,
                       string extra = "", string include_args = "", string exclude_args = "",
                       bool tmp_archive = false, int remove_n = -1, string? file_to_restore = null)
@@ -120,8 +128,11 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
   var configdir = Environment.get_variable("XDG_CONFIG_HOME");
   var datadir = Environment.get_variable("XDG_DATA_HOME");
   var test_home = Environment.get_variable("DEJA_DUP_TEST_HOME");
-  var backupdir = Path.build_filename(test_home, "backup");
   var restoredir = Path.build_filename(test_home, "restore");
+
+  var local_settings = DejaDup.get_settings(DejaDup.LOCAL_ROOT);
+  var backupdir_path = local_settings.get_string(DejaDup.LOCAL_FOLDER_KEY);
+  var backupdir = DejaDup.BackendFile.escape_uri_chars(backupdir_path);
 
   var logfd = "'--log-fd=?'";
 
@@ -199,7 +210,7 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
     }
 
     includes += "'--exclude=%s' ".printf(cachedir);
-    includes += "'--exclude=%s' ".printf(backupdir);
+    includes += "'--exclude=%s' ".printf(duplicity_escape(backupdir_path));
 
     // Really, this list could be interweaved, depending on
     // what the paths are and the order in gsettings.  But tests are careful
@@ -416,9 +427,11 @@ string run_script(string in)
   int status;
   try {
     Process.spawn_sync(null, {"/bin/sh", "-c", in}, null, 0, null, out output, out errstr, out status);
-    Process.check_wait_status(status);
+    if (output != null && output != "")
+      print("Output from script: '%s'\n", output);
     if (errstr != null && errstr != "")
       warning("Error running script: %s", errstr);
+    Process.check_wait_status(status);
   }
   catch (Error e) {
     warning(e.message);
@@ -471,7 +484,7 @@ void process_operation_block(KeyFile keyfile, string group, BackupRunner br) thr
     var settings_list = keyfile.get_string_list(group, "Settings");
     foreach (var setting in settings_list) {
       try {
-        var tokens = replace_keywords(setting).split("=");
+        var tokens = replace_keywords(setting).split("=", 2);
         var key_tokens = tokens[0].split(".");
         var settings = DejaDup.get_settings(key_tokens.length > 1 ? key_tokens[0] : null);
         var key = key_tokens[key_tokens.length - 1];
@@ -806,9 +819,12 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
   var cachedir = Environment.get_variable("XDG_CACHE_HOME");
   var configdir = Environment.get_variable("XDG_CONFIG_HOME");
   var test_home = Environment.get_variable("DEJA_DUP_TEST_HOME");
-  var backupdir = Path.build_filename(test_home, "backup", "restic");
   var tempdir = Path.build_filename(test_home, "tmp");
   var host = Environment.get_host_name();
+
+  var local_settings = DejaDup.get_settings(DejaDup.LOCAL_ROOT);
+  var backupdir = local_settings.get_string(DejaDup.LOCAL_FOLDER_KEY);
+  backupdir = Path.build_filename(backupdir, "restic");
 
   List<string> args = null;
 
@@ -824,7 +840,7 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
   args.append("--json");
   args.append("--cleanup-cache");
   args.append("--cache-dir=%s/deja-dup/restic".printf(cachedir));
-  args.append("--repo=" + backupdir);
+  args.append("'--repo=" + backupdir + "'");
 
   switch (mode) {
     case "backup":

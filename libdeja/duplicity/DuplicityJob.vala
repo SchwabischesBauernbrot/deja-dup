@@ -158,10 +158,9 @@ internal class DuplicityJob : DejaDup.ToolJob
   {
     var file_backend = backend as DejaDup.BackendFile;
     if (file_backend != null) {
-      var file = file_backend.get_file_from_settings();
-      if (file != null && file.get_path() != null) {
-        return "file://" + file.get_path();
-      }
+      var url = file_backend.get_path_as_url();
+      if (url != null)
+        return url;
     }
 
     if (rclone_remote != null)

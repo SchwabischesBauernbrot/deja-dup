@@ -35,6 +35,7 @@ SPDX-FileCopyrightText: Michael Terry
                       <object class="AdwActionRow" id="storage_row">
                         <property name="activatable">false</property>
                         <property name="title" translatable="yes">Storage Location</property>
+                        <property name="use-markup">false</property>
                         <child type="suffix">
                           <object class="HelpButton" id="storage_warning_button">
                             <property name="icon-name">dialog-warning-symbolic</property>
