@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-06-10 12:39+0000\n"
-"PO-Revision-Date: 2024-06-11 06:16+0200\n"
+"POT-Creation-Date: 2024-06-19 19:23+0000\n"
+"PO-Revision-Date: 2024-06-22 06:14+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <ka@li.org>\n"
 "Language: ka\n"
@@ -647,7 +647,7 @@ msgstr "მიუთითეთ აღსადგენი ფაილებ�
 msgid "An operation is already in progress"
 msgstr "ოპერაცია უკვე მიმდინარეობს"
 
-#: app/main.vala:393
+#: app/main.vala:394
 msgid "translator-credits"
 msgstr "მთარგმნელის შესახებ"
 
@@ -656,7 +656,7 @@ msgstr "მთარგმნელის შესახებ"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:498 data/app.metainfo.xml.in:11
+#: app/main.vala:499 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup მარქაფები"
 
@@ -1106,7 +1106,7 @@ msgstr "გამოსატოვებელი საქაღალდე�
 msgid "These folders are always ignored:"
 msgstr "ეს საქაღალდეები ყოველთვის გამოტოვებული იქნება:"
 
-#: data/ui/ConfigFolderPage.ui:64
+#: data/ui/ConfigFolderPage.ui:70
 msgid "Re_set All Folders…"
 msgstr "ყველა _საქაღალდის ჩამოყრა…"
 
@@ -1356,7 +1356,7 @@ msgstr "%1$s - %2$s"
 msgid "Backup will begin when %s is connected."
 msgstr "მარქაფი მაშინ დაიწყება, როცა %s-სთან მიერთება აღდგება."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:153
+#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
 msgstr "მარქაფის მდებარეობა ხელმიუწვდომელია"
 
@@ -1421,14 +1421,22 @@ msgid "The network server is not available"
 msgstr "ქსელური სერვერი ხელმისაწვდომი არაა"
 
 #: libdeja/BackendRemote.vala:154
+msgid ""
+"You must first install FUSE support for GVfs, likely provided by the gvfs-"
+"fuse package. Then log out, log back in, and try again."
+msgstr ""
+"ჯერ უნდა დააყენოთ FUSE-ის მხარდაჭერა GVfs-სთვის, რომელსაც, როგორც წესი, gvfs-"
+"fuse ჰქვია. შემდეგ გადით ამ სესიიდან, ისევ შემოდით და თავიდან სცადეთ."
+
+#: libdeja/BackendRemote.vala:165
 msgid "Waiting for a network connection…"
 msgstr "ქსელური მიერთების მოლოდინი…"
 
-#: libdeja/BackendRemote.vala:166
+#: libdeja/BackendRemote.vala:177
 msgid "Could not mount storage location."
 msgstr "საცავის მდებარეობის მიმაგრების შეცდომა."
 
-#: libdeja/BackendRemote.vala:170
+#: libdeja/BackendRemote.vala:181
 msgid ""
 "The server’s network location needs to be specified in the storage location "
 "preferences."
@@ -1436,13 +1444,13 @@ msgstr ""
 "სერვერის ქსელური მდებარეობა, საჭიროა, საცავის მდებარეობის პარამეტრებში "
 "მიუთითოთ."
 
-#: libdeja/BackendRemote.vala:175
+#: libdeja/BackendRemote.vala:186
 #, c-format
 msgid ""
 "The server’s network location ‘%s’ does not look like a network location."
 msgstr "სერვერის ქსელური მდებარეობა '%s' ქსელურ მდებარეობას არ წააგავს."
 
-#: libdeja/BackendRemote.vala:186
+#: libdeja/BackendRemote.vala:197
 #, c-format
 msgid "‘%s’ does not appear to be a network location."
 msgstr "'%s' ქსელურ მდებარეობას არ წააგავს."
@@ -1451,7 +1459,7 @@ msgstr "'%s' ქსელურ მდებარეობას არ წა�
 #. specific backend we need isn't installed - for whatever reason, the
 #. real scheme isn't being used and a path like the following is being
 #. used instead: file:///home/xxx/ftp:/example.com/
-#: libdeja/BackendRemote.vala:195
+#: libdeja/BackendRemote.vala:206
 #, c-format
 msgid ""
 "You must first install a gvfs backend that can connect to ‘%s’ network "
@@ -1463,7 +1471,7 @@ msgstr ""
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:203
+#: libdeja/BackendRemote.vala:214
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr ""
 "Samba-ის ქსელური მდებარეობები ორივეს, ჰოსტის სახელს და გაზიარების სახელს "
