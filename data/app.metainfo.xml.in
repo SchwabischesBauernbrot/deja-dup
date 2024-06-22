@@ -110,6 +110,12 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
+    <release version="46.1" date="2024-06-22">
+      <description>
+        <p>Fix connecting to WebDAV servers</p>
+      </description>
+      <url>https://gitlab.gnome.org/World/deja-dup/-/releases/46.1</url>
+    </release>
     <release version="46.0" date="2024-06-18">
       <description>
         <p>Use modern Adwaita dialogs and fix lots of bugs</p>

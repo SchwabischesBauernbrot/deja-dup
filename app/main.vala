@@ -362,6 +362,14 @@ public class DejaDupApp : Adw.Application
     dialog.issue_url = "https://gitlab.gnome.org/World/deja-dup/-/issues/new";
     dialog.license_type = Gtk.License.GPL_3_0;
     dialog.release_notes = """
+      <p>46.1</p>
+      <ul>
+        <li>Fix backing up to and restoring from WebDAV servers</li>
+        <li>Fix a "I/O socket timeout" error when connecting to Google Drive
+            and Microsoft OneDrive servers (or at least, reduce its frequency)</li>
+        <li>Add a warning dialog if GVfs FUSE is not installed</li>
+      </ul>
+
       <p>46.0</p>
       <ul>
         <li>Use modern Adwaita dialogs</li>

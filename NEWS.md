@@ -3,6 +3,13 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
+# 46.1
+- Fix backing up to and restoring from WebDAV servers
+- Fix a "I/O socket timeout" error when connecting to Google Drive
+  and Microsoft OneDrive servers (or at least, reduce its frequency)
+- Add a warning dialog if GVfs FUSE is not installed
+- Updated translations
+
 # 46.0
 This is a stable release, following 46.beta.
 
