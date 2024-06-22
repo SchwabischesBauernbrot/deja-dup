@@ -99,11 +99,24 @@ public abstract class DejaDup.BackendOAuth : Backend
 
   async Json.Reader? send_message_raw(Soup.Message message) throws Error
   {
-    var response = yield session.send_async(message, Priority.DEFAULT, null);
+    // You might think we'd use session.send_async(), get an InputStream,
+    // and then pass to that to parser.load_from_stream_async().
+    // We used to do that, but would hit frequent I/O timeouts during parse.
+    // But when sending and reading all inside Soup, and then parsing the
+    // bytes afterward in JSON-GLib, it seems to be more reliable.
+    // TODO: investigate that more and file a bug as/if appropriate
+    var response = yield session.send_and_read_async(message, Priority.DEFAULT, null);
     if (message.status_code != Soup.Status.OK)
       return null;
+
+    var data = response.get_data();
+    if (data == null)
+      return null;
+
+    // Assume utf-8, which is a safe enough per the spec:
+    // https://datatracker.ietf.org/doc/html/rfc8259#section-8.1
     var parser = new Json.Parser();
-    if (!yield parser.load_from_stream_async(response, null))
+    if (!parser.load_from_data((string)data, data.length))
       return null;
     return new Json.Reader(parser.get_root());
   }
