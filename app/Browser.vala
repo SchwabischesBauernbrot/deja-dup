@@ -108,6 +108,7 @@ class Browser : Gtk.Grid
     app_window = win;
     app_window.notify["is-active"].connect(maybe_start_operation);
     app_window.notify["visible"].connect(maybe_start_operation);
+    app_window.notify["visible-dialog"].connect(maybe_start_operation);
 
     timecombo = combo;
     timecombo.notify["when"].connect(() => {
