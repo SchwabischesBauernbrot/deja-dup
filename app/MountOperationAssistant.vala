@@ -65,7 +65,6 @@ public class MountOperationAssistant : MountOperation
 
   public override void aborted()
   {
-    warning("MIKE: got aborted signal");
     assist.show_error(_("Location not available"), null);
   }
 
