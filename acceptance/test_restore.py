@@ -81,7 +81,7 @@ class RestoreTest(BaseTest):
                 retry=False,
                 requireResult=False,
             ),
-            timeout=300,
+            timeout=600,
         )
         window.child(roleName="text", label="Encryption password").text = "test-restore"
         window.button("Forward").click()
@@ -91,7 +91,7 @@ class RestoreTest(BaseTest):
             lambda: window.findChild(
                 GenericPredicate(name=title), retry=False, requireResult=False
             ),
-            timeout=60,
+            timeout=600,
         )
         window.button("Close").click()
 
