@@ -110,7 +110,7 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
-    <release version="46.1" date="2024-06-22">
+    <release version="46.1" date="2024-06-23">
       <description>
         <p>Fix connecting to WebDAV servers</p>
       </description>
