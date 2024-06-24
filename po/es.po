@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-06-02 05:36+0000\n"
-"PO-Revision-Date: 2024-06-03 00:06+0200\n"
+"POT-Creation-Date: 2024-06-19 19:23+0000\n"
+"PO-Revision-Date: 2024-06-22 18:03+0200\n"
 "Last-Translator: Julián Villodre <jvillodrede@gmail.com>\n"
 "Language-Team: Spanish - Spain <gnome-es-list@gnome.org>\n"
 "Language: es\n"
@@ -43,7 +43,7 @@ msgstr "_Atrás"
 msgid "_Close"
 msgstr "_Cerrar"
 
-#: app/Assistant.vala:340 app/ConfigFolderPage.vala:24
+#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
 #: data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Cancelar"
@@ -399,25 +399,27 @@ msgid_plural "At least %d days"
 msgstr[0] "Al menos %d día"
 msgstr[1] "Al menos %d días"
 
-#: app/ConfigFolderPage.vala:21
+#: app/ConfigFolderPage.vala:23
 msgid "Reset All Folders?"
 msgstr "¿Restablecer todas las carpetas?"
 
-#: app/ConfigFolderPage.vala:22
+#: app/ConfigFolderPage.vala:24
 msgid "All changes to backed up and ignored folders will be lost."
 msgstr ""
 "Se perderán todos los cambios realizados en las carpetas respaldadas e "
 "ignoradas."
 
-#: app/ConfigFolderPage.vala:25
+#: app/ConfigFolderPage.vala:27
 msgid "Rese_t"
 msgstr "Res_tablecer"
 
-#: app/ConfigFolderRow.vala:36
+#. Keep this list of rules in sync with OperationBackup's
+#. filter on include/excludes.
+#: app/ConfigFolderRow.vala:39
 msgid "This folder cannot be backed up because it is a network folder."
 msgstr "No se puede respaldar esta carpeta porque es una carpeta de red."
 
-#: app/ConfigFolderRow.vala:39
+#: app/ConfigFolderRow.vala:42
 msgid ""
 "This folder cannot be backed up because Backups does not have access to it."
 msgstr ""
@@ -632,7 +634,7 @@ msgstr "Su sesión de escritorio no permite guardar contraseñas."
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
 #. sense in that context.
-#: app/TimeCombo.vala:82
+#: app/TimeCombo.vala:94
 #, c-format
 msgid "%x %X"
 msgstr "%x %X"
@@ -669,7 +671,7 @@ msgstr "Liste los archivos que restaurar"
 msgid "An operation is already in progress"
 msgstr "Ya hay una operación en curso"
 
-#: app/main.vala:389
+#: app/main.vala:394
 msgid "translator-credits"
 msgstr ""
 "Julián Villodre <jvillodrede@gmail.com>, 2024\n"
@@ -725,7 +727,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:494 data/app.metainfo.xml.in:11
+#: app/main.vala:499 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Copias de seguridad Déjà Dup"
 
@@ -1177,11 +1179,11 @@ msgstr "Carpetas que ignorar"
 msgid "These folders are always ignored:"
 msgstr "Estas carpetas se ignoran siempre:"
 
-#: data/ui/ConfigFolderPage.ui:64
+#: data/ui/ConfigFolderPage.ui:70
 msgid "Re_set All Folders…"
 msgstr "Re_stablecer todas las carpetas…"
 
-#: data/ui/ConfigFolderRow.ui:29
+#: data/ui/ConfigFolderRow.ui:37
 msgid "Remove"
 msgstr "Eliminar"
 
@@ -1213,7 +1215,7 @@ msgstr "Vista general"
 msgid "Storage Location"
 msgstr "Ubicación del almacenamiento"
 
-#: data/ui/OverviewPage.ui:49
+#: data/ui/OverviewPage.ui:63
 msgid "_Back Up Now"
 msgstr "Res_paldar ahora"
 
@@ -1246,11 +1248,11 @@ msgstr ""
 "ubicación tiene poco espacio o se mantendrán hasta tres meses para evitar "
 "eliminar respaldos relacionados."
 
-#: data/ui/PreferencesDialog.ui:59
+#: data/ui/PreferencesDialog.ui:61
 msgid "Labs"
 msgstr "Experimental"
 
-#: data/ui/PreferencesDialog.ui:63
+#: data/ui/PreferencesDialog.ui:65
 msgid "Restic"
 msgstr "Restic"
 
@@ -1428,7 +1430,7 @@ msgstr "%1$s en %2$s"
 msgid "Backup will begin when %s is connected."
 msgstr "El respaldo comenzará cuando %s esté conectado."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:153
+#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
 msgstr "Ubicación de almacenamiento no disponible"
 
@@ -1447,6 +1449,14 @@ msgstr "Respaldos comenzará cuando haya una conexión de red disponible."
 #, c-format
 msgid "%s on Google Drive"
 msgstr "%s en Google Drive"
+
+#: libdeja/BackendLocal.vala:69
+msgid ""
+"This folder cannot be used as a storage location because Backups does not "
+"have access to it."
+msgstr ""
+"Esta carpeta no se puede usar como ubicación de almacenamiento porque "
+"Respaldos no tiene acceso a ella."
 
 #. Translators: %s is a folder.
 #: libdeja/BackendMicrosoft.vala:73
@@ -1485,14 +1495,23 @@ msgid "The network server is not available"
 msgstr "El servidor de red no está disponible"
 
 #: libdeja/BackendRemote.vala:154
+msgid ""
+"You must first install FUSE support for GVfs, likely provided by the gvfs-"
+"fuse package. Then log out, log back in, and try again."
+msgstr ""
+"Primero debe instalar el soporte FUSE para GVfs. Es probable que el paquete "
+"gvfs-fuse lo proporcione. Luego cierre la sesión, vuelva a iniciarla y "
+"vuelva a intentarlo."
+
+#: libdeja/BackendRemote.vala:165
 msgid "Waiting for a network connection…"
 msgstr "Esperando una conexión de red…"
 
-#: libdeja/BackendRemote.vala:166
+#: libdeja/BackendRemote.vala:177
 msgid "Could not mount storage location."
 msgstr "No se pudo montar la ubicación de almacenamiento."
 
-#: libdeja/BackendRemote.vala:170
+#: libdeja/BackendRemote.vala:181
 msgid ""
 "The server’s network location needs to be specified in the storage location "
 "preferences."
@@ -1500,14 +1519,14 @@ msgstr ""
 "Se debe especificar la ubicación del servidor de red en las preferencias de "
 "ubicación del almacenamiento."
 
-#: libdeja/BackendRemote.vala:175
+#: libdeja/BackendRemote.vala:186
 #, c-format
 msgid ""
 "The server’s network location ‘%s’ does not look like a network location."
 msgstr ""
 "La ubicación «%s» del servidor de red no parece ser una ubicación correcta."
 
-#: libdeja/BackendRemote.vala:186
+#: libdeja/BackendRemote.vala:197
 #, c-format
 msgid "‘%s’ does not appear to be a network location."
 msgstr "«%s» no parece ser una ubicación de red."
@@ -1516,7 +1535,7 @@ msgstr "«%s» no parece ser una ubicación de red."
 #. specific backend we need isn't installed - for whatever reason, the
 #. real scheme isn't being used and a path like the following is being
 #. used instead: file:///home/xxx/ftp:/example.com/
-#: libdeja/BackendRemote.vala:195
+#: libdeja/BackendRemote.vala:206
 #, c-format
 msgid ""
 "You must first install a gvfs backend that can connect to ‘%s’ network "
@@ -1528,7 +1547,7 @@ msgstr ""
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:203
+#: libdeja/BackendRemote.vala:214
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr ""
 "Las ubicaciones de red de Samba deben incluir un nombre de anfitrión y un "
@@ -1634,11 +1653,11 @@ msgstr "Pausado (sin red)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:352
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:350
 msgid "Backup location is too small."
 msgstr "La ubicación del respaldo es demasiado pequeña."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:353
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:351
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Intente usar una con al menos %s libres."
@@ -1783,6 +1802,12 @@ msgid ""
 msgstr ""
 "Esta ubicación de almacenamiento ya no es compatible. Aún puede utilizar "
 "duplicity directamente para respaldar o restaurar sus archivos."
+
+#. Translators: "external" here means a backup that Deja Dup didn't make
+#: libdeja/restic/ResticJob.vala:611
+msgctxt "non-Deja-Dup backup"
+msgid "external"
+msgstr "Externa"
 
 #: libdeja/restic/ResticPlugin.vala:42
 msgid "Could not understand restic version."
