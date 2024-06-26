@@ -48,8 +48,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-06-10 12:39+0000\n"
-"PO-Revision-Date: 2024-06-09 17:13-0300\n"
+"POT-Creation-Date: 2024-06-19 19:23+0000\n"
+"PO-Revision-Date: 2024-06-24 19:38-0300\n"
 "Last-Translator: Leônidas Araújo <leorusvellt@hotmail.com>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao>\n"
 "Language: pt_BR\n"
@@ -707,7 +707,7 @@ msgstr "Liste os arquivos para restaurar"
 msgid "An operation is already in progress"
 msgstr "Uma operação já está em andamento"
 
-#: app/main.vala:393
+#: app/main.vala:394
 msgid "translator-credits"
 msgstr ""
 "Contribuições do GNOME:\n"
@@ -756,7 +756,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:498 data/app.metainfo.xml.in:11
+#: app/main.vala:499 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Backups"
 
@@ -1205,7 +1205,7 @@ msgstr "Pastas para ignorar"
 msgid "These folders are always ignored:"
 msgstr "Estas pastas são sempre ignoradas:"
 
-#: data/ui/ConfigFolderPage.ui:64
+#: data/ui/ConfigFolderPage.ui:70
 msgid "Re_set All Folders…"
 msgstr "Re_definir todas as pastas…"
 
@@ -1456,7 +1456,7 @@ msgstr "%1$s em %2$s"
 msgid "Backup will begin when %s is connected."
 msgstr "O backup começará quando %s estiver conectado."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:153
+#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
 msgstr "Local de armazenamento não disponível"
 
@@ -1522,14 +1522,23 @@ msgid "The network server is not available"
 msgstr "O servidor de rede não está disponível"
 
 #: libdeja/BackendRemote.vala:154
+msgid ""
+"You must first install FUSE support for GVfs, likely provided by the gvfs-"
+"fuse package. Then log out, log back in, and try again."
+msgstr ""
+"Você deve primeiro instalar o suporte FUSE para GVfs, provavelmente "
+"fornecido pelo pacote gvfs-fuse. Em seguida, encerre a seção, faça login e "
+"tente novamente."
+
+#: libdeja/BackendRemote.vala:165
 msgid "Waiting for a network connection…"
 msgstr "Aguardando uma conexão de rede…"
 
-#: libdeja/BackendRemote.vala:166
+#: libdeja/BackendRemote.vala:177
 msgid "Could not mount storage location."
 msgstr "Não foi possível montar o local de armazenamento."
 
-#: libdeja/BackendRemote.vala:170
+#: libdeja/BackendRemote.vala:181
 msgid ""
 "The server’s network location needs to be specified in the storage location "
 "preferences."
@@ -1537,13 +1546,13 @@ msgstr ""
 "O local de rede do servidor precisa ser especificado nas preferências de "
 "local de armazenamento."
 
-#: libdeja/BackendRemote.vala:175
+#: libdeja/BackendRemote.vala:186
 #, c-format
 msgid ""
 "The server’s network location ‘%s’ does not look like a network location."
 msgstr "O local de rede do servidor \"%s\" não se parece com um local de rede."
 
-#: libdeja/BackendRemote.vala:186
+#: libdeja/BackendRemote.vala:197
 #, c-format
 msgid "‘%s’ does not appear to be a network location."
 msgstr "‘%s’ não se parece com um local de rede."
@@ -1552,7 +1561,7 @@ msgstr "‘%s’ não se parece com um local de rede."
 #. specific backend we need isn't installed - for whatever reason, the
 #. real scheme isn't being used and a path like the following is being
 #. used instead: file:///home/xxx/ftp:/example.com/
-#: libdeja/BackendRemote.vala:195
+#: libdeja/BackendRemote.vala:206
 #, c-format
 msgid ""
 "You must first install a gvfs backend that can connect to ‘%s’ network "
@@ -1564,7 +1573,7 @@ msgstr ""
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:203
+#: libdeja/BackendRemote.vala:214
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr ""
 "Os locais de rede do Samba devem incluir um nome de host e um nome de "
@@ -1823,7 +1832,7 @@ msgstr ""
 #: libdeja/restic/ResticJob.vala:611
 msgctxt "non-Deja-Dup backup"
 msgid "external"
-msgstr ""
+msgstr "externo"
 
 # duplicity
 #: libdeja/restic/ResticPlugin.vala:42
