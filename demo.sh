@@ -10,7 +10,9 @@
 set -e
 
 SRCROOT=$(pwd)
-ROOT=$(mktemp -d)
+
+mkdir -p $HOME/.tmp
+ROOT=$(mktemp -d -p $HOME/.tmp)
 
 # Build non-devel version
 [ -d _build/demo ] || meson setup -Denable_restic=true _build/demo
