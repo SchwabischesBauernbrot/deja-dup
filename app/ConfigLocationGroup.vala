@@ -40,12 +40,12 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
   [GtkChild]
   unowned Adw.EntryRow google_folder;
   [GtkChild]
-  unowned Gtk.Button google_reset;
+  unowned Adw.PreferencesGroup google_reset;
 
   [GtkChild]
   unowned Adw.EntryRow microsoft_folder;
   [GtkChild]
-  unowned Gtk.Button microsoft_reset;
+  unowned Adw.PreferencesGroup microsoft_reset;
 
   [GtkChild]
   unowned Adw.EntryRow remote_address;
@@ -177,7 +177,7 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
   {
     var backend = new DejaDup.BackendGoogle(google_settings);
     backend.clear_refresh_token.begin();
-    google_reset.visible = false;
+    google_reset.sensitive = false;
   }
 
   async void set_up_google_reset()
@@ -192,7 +192,7 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
   {
     var backend = new DejaDup.BackendMicrosoft(microsoft_settings);
     backend.clear_refresh_token.begin();
-    microsoft_reset.visible = false;
+    microsoft_reset.sensitive = false;
   }
 
   async void set_up_microsoft_reset()

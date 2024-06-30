@@ -7,30 +7,14 @@ SPDX-FileCopyrightText: Michael Terry
 <interface>
   <template class="ConfigFolderGroup" parent="AdwPreferencesGroup">
     <child>
-      <object class="AdwPreferencesRow" id="add_row">
-        <property name="height-request">50</property> <!-- same as AdwActionRow -->
-
-        <signal name="activate" handler="on_add_clicked"/>
-
-        <child>
-          <object class="GtkButton">
-            <property name="can-focus">false</property>
-            <property name="has-frame">false</property>
-
-            <child>
-              <object class="AdwButtonContent">
-                <property name="icon-name">list-add-symbolic</property>
-                <property name="label"
-                  bind-source="ConfigFolderGroup"
-                  bind-property="add-label"
-                />
-                <property name="use-underline">true</property>
-              </object>
-            </child>
-
-            <signal name="clicked" handler="on_add_clicked"/>
-          </object>
-        </child>
+      <object class="AdwButtonRow" id="add_row">
+        <property name="start-icon-name">list-add-symbolic</property>
+        <property name="title"
+          bind-source="ConfigFolderGroup"
+          bind-property="add-label"
+        />
+        <property name="use-underline">true</property>
+        <signal name="activated" handler="on_add_clicked"/>
       </object>
     </child>
   </template>

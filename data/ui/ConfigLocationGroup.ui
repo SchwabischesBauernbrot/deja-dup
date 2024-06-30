@@ -21,15 +21,23 @@ SPDX-FileCopyrightText: Michael Terry
       </object>
     </child>
     <child type="google">
-      <!-- Add a box wrapper so we can track visibility on button and box separately -->
-      <object class="GtkBox">
-        <property name="halign">end</property>
+      <!-- Add a bin wrapper so visibility tracking for storage method and button don't conflict -->
+      <object class="AdwBin">
         <child>
-          <object class="GtkButton" id="google_reset">
-            <property name="label" translatable="yes">_Reset Account Access</property>
+          <object class="AdwPreferencesGroup" id="google_reset">
             <property name="margin-top">12</property>
-            <property name="use-underline">true</property>
-            <signal name="clicked" handler="on_google_reset_clicked"/>
+            <child>
+              <object class="AdwButtonRow">
+                <property name="title" translatable="yes">_Reset Account Access</property>
+                <property name="use-underline">true</property>
+
+                <signal name="activated" handler="on_google_reset_clicked"/>
+
+                <style>
+                  <class name="destructive-action"/>
+                </style>
+              </object>
+            </child>
           </object>
         </child>
       </object>
@@ -44,15 +52,23 @@ SPDX-FileCopyrightText: Michael Terry
       </object>
     </child>
     <child type="microsoft">
-      <!-- Add a box wrapper so we can track visibility on button and box separately -->
-      <object class="GtkBox">
-        <property name="halign">end</property>
+      <!-- Add a bin wrapper so visibility tracking for storage method and button don't conflict -->
+      <object class="AdwBin">
         <child>
-          <object class="GtkButton" id="microsoft_reset">
-            <property name="label" translatable="yes">_Reset Account Access</property>
+          <object class="AdwPreferencesGroup" id="microsoft_reset">
             <property name="margin-top">12</property>
-            <property name="use-underline">true</property>
-            <signal name="clicked" handler="on_microsoft_reset_clicked"/>
+            <child>
+              <object class="AdwButtonRow">
+                <property name="title" translatable="yes">_Reset Account Access</property>
+                <property name="use-underline">true</property>
+
+                <signal name="activated" handler="on_microsoft_reset_clicked"/>
+
+                <style>
+                  <class name="destructive-action"/>
+                </style>
+              </object>
+            </child>
           </object>
         </child>
       </object>

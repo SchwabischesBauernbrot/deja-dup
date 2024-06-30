@@ -64,18 +64,19 @@ SPDX-FileCopyrightText: Michael Terry
           </object>
         </property>
         <child>
-          <object class="GtkButton">
-            <property name="halign">center</property>
-            <property name="hexpand">false</property>
-            <property name="label" translatable="yes">Re_set All Folders…</property>
-            <property name="margin-top">24</property>
-            <property name="use-underline">true</property>
+          <object class="AdwPreferencesGroup">
+            <property name="margin-top">32</property>
             <property name="visible" bind-source="ConfigFolderPage" bind-property="show-reset" bind-flags="sync-create"/>
-            <signal name="clicked" handler="on_reset_clicked"/>
-            <style>
-              <class name="destructive-action"/>
-              <class name="pill"/>
-            </style>
+            <child>
+              <object class="AdwButtonRow">
+                <property name="title" translatable="yes">Re_set All Folders…</property>
+                <property name="use-underline">true</property>
+                <signal name="activated" handler="on_reset_clicked"/>
+                <style>
+                  <class name="destructive-action"/>
+                </style>
+              </object>
+            </child>
           </object>
         </child>
       </object>
