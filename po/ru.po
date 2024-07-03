@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-06-08 18:20+0000\n"
-"PO-Revision-Date: 2024-06-09 13:20+0300\n"
+"POT-Creation-Date: 2024-06-19 19:23+0000\n"
+"PO-Revision-Date: 2024-06-20 11:37+0300\n"
 "Last-Translator: Artur So <arturios2005@mail.ru>\n"
 "Language-Team: Russian <ru@li.org>\n"
 "Language: ru\n"
@@ -632,7 +632,7 @@ msgstr "Ваш сеанс рабочего стола не поддержива�
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
 #. sense in that context.
-#: app/TimeCombo.vala:82
+#: app/TimeCombo.vala:94
 #, c-format
 msgid "%x %X"
 msgstr "%x %X"
@@ -669,7 +669,7 @@ msgstr "Пожалуйста, перечислите файлы для восс�
 msgid "An operation is already in progress"
 msgstr "Операция уже выполняется"
 
-#: app/main.vala:392
+#: app/main.vala:394
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -704,7 +704,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:497 data/app.metainfo.xml.in:11
+#: app/main.vala:499 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Резервные копии Déjà Dup"
 
@@ -1158,7 +1158,7 @@ msgstr "Папки, которые следует игнорировать"
 msgid "These folders are always ignored:"
 msgstr "Эти папки всегда игнорируются:"
 
-#: data/ui/ConfigFolderPage.ui:64
+#: data/ui/ConfigFolderPage.ui:70
 msgid "Re_set All Folders…"
 msgstr "Сбро_сить все папки…"
 
@@ -1409,7 +1409,7 @@ msgstr "%1$s на %2$s"
 msgid "Backup will begin when %s is connected."
 msgstr "Резервное копирование начнётся после подключения %s."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:153
+#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
 msgstr "Расположение хранилища недоступно"
 
@@ -1475,14 +1475,23 @@ msgid "The network server is not available"
 msgstr "Сетевой сервер недоступен"
 
 #: libdeja/BackendRemote.vala:154
+msgid ""
+"You must first install FUSE support for GVfs, likely provided by the gvfs-"
+"fuse package. Then log out, log back in, and try again."
+msgstr ""
+"Сначала необходимо установить поддержку FUSE для GVfs, которая, вероятно, "
+"обеспечивается пакетом gvfs-fuse. Затем выйдите из системы, войдите снова и "
+"повторите попытку."
+
+#: libdeja/BackendRemote.vala:165
 msgid "Waiting for a network connection…"
 msgstr "Ожидание сетевого подключения…"
 
-#: libdeja/BackendRemote.vala:166
+#: libdeja/BackendRemote.vala:177
 msgid "Could not mount storage location."
 msgstr "Невозможно подключить расположение хранилища."
 
-#: libdeja/BackendRemote.vala:170
+#: libdeja/BackendRemote.vala:181
 msgid ""
 "The server’s network location needs to be specified in the storage location "
 "preferences."
@@ -1490,13 +1499,13 @@ msgstr ""
 "Сетевое расположение сервера должно быть указано в настройках расположения "
 "хранилища."
 
-#: libdeja/BackendRemote.vala:175
+#: libdeja/BackendRemote.vala:186
 #, c-format
 msgid ""
 "The server’s network location ‘%s’ does not look like a network location."
 msgstr "Сетевое расположение сервера «%s» не похоже на сетевое расположение."
 
-#: libdeja/BackendRemote.vala:186
+#: libdeja/BackendRemote.vala:197
 #, c-format
 msgid "‘%s’ does not appear to be a network location."
 msgstr "Расположение «%s» не похоже на сетевое расположение."
@@ -1505,7 +1514,7 @@ msgstr "Расположение «%s» не похоже на сетевое р
 #. specific backend we need isn't installed - for whatever reason, the
 #. real scheme isn't being used and a path like the following is being
 #. used instead: file:///home/xxx/ftp:/example.com/
-#: libdeja/BackendRemote.vala:195
+#: libdeja/BackendRemote.vala:206
 #, c-format
 msgid ""
 "You must first install a gvfs backend that can connect to ‘%s’ network "
@@ -1517,7 +1526,7 @@ msgstr ""
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:203
+#: libdeja/BackendRemote.vala:214
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr "Сетевые расположения Samba должны включать имя узла и общего ресурса."
 
@@ -1621,11 +1630,11 @@ msgstr "Приостановлено (нет сети)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:353
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:350
 msgid "Backup location is too small."
 msgstr "Расположение резервного копирования слишком маленькое."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:354
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:351
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Попробуйте использовать расположение, содержащее не менее %s."
@@ -1769,6 +1778,12 @@ msgstr ""
 "Это место хранения больше не поддерживается. Вы по-прежнему можете "
 "использовать duplicity напрямую для резервного копирования или "
 "восстановления файлов."
+
+#. Translators: "external" here means a backup that Deja Dup didn't make
+#: libdeja/restic/ResticJob.vala:611
+msgctxt "non-Deja-Dup backup"
+msgid "external"
+msgstr "внешнее"
 
 #: libdeja/restic/ResticPlugin.vala:42
 msgid "Could not understand restic version."
