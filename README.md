@@ -19,7 +19,7 @@ Déjà Dup focuses on ease of use and personal, accidental data loss.
 If you need a full system backup or an archival program, you may prefer other
 backup apps.
 
-[![Download on Flathub](https://dl.flathub.org/assets/badges/flathub-badge-en.png)](https://flathub.org/apps/org.gnome.DejaDup)
+[![Get it on Flathub](https://flathub.org/api/badge?locale=en)](https://flathub.org/apps/org.gnome.DejaDup)
 
 ## Building
 
