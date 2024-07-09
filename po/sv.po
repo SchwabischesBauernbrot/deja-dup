@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-05-18 16:49+0000\n"
-"PO-Revision-Date: 2024-05-18 22:26+0200\n"
+"POT-Creation-Date: 2024-06-30 16:42+0000\n"
+"PO-Revision-Date: 2024-07-09 22:31+0200\n"
 "Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -17,34 +17,35 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: Poedit 3.4.4\n"
 
-#: app/Assistant.vala:286 app/MountOperationAssistant.vala:162
+#: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
 msgid "Co_ntinue"
 msgstr "_Fortsätt"
 
-#: app/Assistant.vala:292
+#: app/Assistant.vala:293
 msgctxt "verb"
 msgid "_Test"
 msgstr "_Testa"
 
-#: app/Assistant.vala:328
+#: app/Assistant.vala:329
 msgid "_Pause"
 msgstr "_Pausa"
 
-#: app/Assistant.vala:331
+#: app/Assistant.vala:332
 msgid "_Back"
 msgstr "_Bakåt"
 
-#: app/Assistant.vala:333
+#: app/Assistant.vala:334
 msgid "_Close"
 msgstr "_Stäng"
 
-#: app/Assistant.vala:339 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
+#: data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Avbryt"
 
-#: app/Assistant.vala:349
+#: app/Assistant.vala:350
 msgid "_Forward"
 msgstr "_Framåt"
 
@@ -132,7 +133,7 @@ msgstr "Söker av…"
 msgid "_Details"
 msgstr "_Detaljer"
 
-#: app/AssistantOperation.vala:318 app/Browser.vala:277
+#: app/AssistantOperation.vala:318 app/Browser.vala:278
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "För att fortsätta måste följande paket installeras:"
 
@@ -213,7 +214,7 @@ msgctxt "verb"
 msgid "_Install"
 msgstr "_Installera"
 
-#: app/AssistantOperation.vala:907 app/Browser.vala:279
+#: app/AssistantOperation.vala:907 app/Browser.vala:280
 msgid "Backups needs to install packages to continue"
 msgstr "Säkerhetskopior behöver installera paket för att fortsätta"
 
@@ -234,8 +235,8 @@ msgid "Restore to _specific folder"
 msgstr "Återställ till _specifik mapp"
 
 #: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
-#: data/ui/ConfigLocationGroup.ui:42 data/ui/ConfigLocationGroup.ui:81
-#: data/ui/ConfigLocationGroup.ui:90 data/ui/ConfigLocationGroup.ui:99
+#: data/ui/ConfigLocationGroup.ui:50 data/ui/ConfigLocationGroup.ui:97
+#: data/ui/ConfigLocationGroup.ui:106 data/ui/ConfigLocationGroup.ui:115
 msgid "_Folder"
 msgstr "_Mapp"
 
@@ -320,11 +321,11 @@ msgstr "Återställning pågår"
 msgid "Cannot back up automatically"
 msgstr "Kan inte säkerhetskopiera automatiskt"
 
-#: app/Browser.vala:218
+#: app/Browser.vala:219
 msgid "Authentication needed"
 msgstr "Autentisering krävs"
 
-#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:1005
+#: app/Browser.vala:388 libdeja/duplicity/DuplicityJob.vala:1006
 msgid "No backup files found"
 msgstr "Inga säkerhetskopior hittades"
 
@@ -390,6 +391,33 @@ msgid "At least %d day"
 msgid_plural "At least %d days"
 msgstr[0] "Minst %d dag"
 msgstr[1] "Minst %d dagar"
+
+#: app/ConfigFolderPage.vala:23
+msgid "Reset All Folders?"
+msgstr "Återställ alla mappar?"
+
+#: app/ConfigFolderPage.vala:24
+msgid "All changes to backed up and ignored folders will be lost."
+msgstr ""
+"Alla ändringar till säkerhetskopierade och ignorerade mappar kommer gå "
+"förlorade."
+
+#: app/ConfigFolderPage.vala:27
+msgid "Rese_t"
+msgstr "Å_terställ"
+
+#. Keep this list of rules in sync with OperationBackup's
+#. filter on include/excludes.
+#: app/ConfigFolderRow.vala:39
+msgid "This folder cannot be backed up because it is a network folder."
+msgstr "Denna mapp kan inte säkerhetskopieras för att den är en nätverksmapp."
+
+#: app/ConfigFolderRow.vala:42
+msgid ""
+"This folder cannot be backed up because Backups does not have access to it."
+msgstr ""
+"Denna mapp kan inte säkerhetskopieras för att Säkerhetskopior inte har "
+"åtkomst till den."
 
 #. *** Basic entries ***
 #: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
@@ -460,7 +488,7 @@ msgstr "Mapp"
 msgid "Choose Folder"
 msgstr "Välj mapp"
 
-#: app/MountOperationAssistant.vala:69
+#: app/MountOperationAssistant.vala:68
 msgid "Location not available"
 msgstr "Platsen är inte tillgänglig"
 
@@ -598,7 +626,7 @@ msgstr "Din skrivbordssession stöder inte sparande av lösenord."
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
 #. sense in that context.
-#: app/TimeCombo.vala:82
+#: app/TimeCombo.vala:94
 #, c-format
 msgid "%x %X"
 msgstr "%x %X"
@@ -635,7 +663,7 @@ msgstr "Lista filer att återställa"
 msgid "An operation is already in progress"
 msgstr "En operation pågår redan"
 
-#: app/main.vala:387
+#: app/main.vala:402
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -659,7 +687,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:492 data/app.metainfo.xml.in:11
+#: app/main.vala:507 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Säkerhetskopior"
 
@@ -1088,34 +1116,35 @@ msgstr "Installerar paket…"
 msgid "Location"
 msgstr "Plats"
 
-#: data/ui/ConfigFolderGroup.ui:22
-msgid "Add"
-msgstr "Lägg till"
-
 #: data/ui/ConfigFolderPage.ui:10
 msgid "Folders"
 msgstr "Mappar"
 
 #: data/ui/ConfigFolderPage.ui:13
+msgid "Add Backed _Up Folder…"
+msgstr "Lägg till _säkerhetskopierad mapp…"
+
+#: data/ui/ConfigFolderPage.ui:16
 msgid "Folders to Back Up"
 msgstr "Mappar att säkerhetskopiera"
 
-#: data/ui/ConfigFolderPage.ui:24
-msgid "These folders are always ignored:"
-msgstr "Dessa mappar ignoreras alltid:"
+#: data/ui/ConfigFolderPage.ui:21
+msgid "Add I_gnored Folder…"
+msgstr "Lägg till _ignorerad mapp…"
 
-#: data/ui/ConfigFolderPage.ui:56
+#: data/ui/ConfigFolderPage.ui:23
 msgid "Folders to Ignore"
 msgstr "Mappar att ignorera"
 
-#: data/ui/ConfigFolderRow.ui:15
-msgid ""
-"This folder cannot be backed up because Backups does not have access to it."
-msgstr ""
-"Denna mapp kan inte säkerhetskopieras för att Säkerhetskopior inte har "
-"åtkomst till den."
+#: data/ui/ConfigFolderPage.ui:28
+msgid "These folders are always ignored:"
+msgstr "Dessa mappar ignoreras alltid:"
 
-#: data/ui/ConfigFolderRow.ui:30
+#: data/ui/ConfigFolderPage.ui:72
+msgid "Re_set All Folders…"
+msgstr "Åter_ställ alla mappar…"
+
+#: data/ui/ConfigFolderRow.ui:37
 msgid "Remove"
 msgstr "Ta bort"
 
@@ -1123,11 +1152,11 @@ msgstr "Ta bort"
 msgid "Storage"
 msgstr "Lagring"
 
-#: data/ui/ConfigLocationGroup.ui:29 data/ui/ConfigLocationGroup.ui:52
+#: data/ui/ConfigLocationGroup.ui:31 data/ui/ConfigLocationGroup.ui:62
 msgid "_Reset Account Access"
 msgstr "Å_terställ kontoåtkomst"
 
-#: data/ui/ConfigLocationGroup.ui:66
+#: data/ui/ConfigLocationGroup.ui:82
 msgid "Ser_ver Address"
 msgstr "Ser_veradress"
 
@@ -1147,7 +1176,7 @@ msgstr "Översikt"
 msgid "Storage Location"
 msgstr "Lagringsplats"
 
-#: data/ui/OverviewPage.ui:49
+#: data/ui/OverviewPage.ui:64
 msgid "_Back Up Now"
 msgstr "_Säkerhetskopiera nu"
 
@@ -1180,11 +1209,11 @@ msgstr ""
 "får ont om utrymme eller behållas upp till tre månader längre för att "
 "undvika att relaterade säkerhetskopior tas bort."
 
-#: data/ui/PreferencesDialog.ui:59
+#: data/ui/PreferencesDialog.ui:61
 msgid "Labs"
 msgstr "Laboratorium"
 
-#: data/ui/PreferencesDialog.ui:63
+#: data/ui/PreferencesDialog.ui:65
 msgid "Restic"
 msgstr "Restic"
 
@@ -1362,7 +1391,7 @@ msgstr "%1$s på %2$s"
 msgid "Backup will begin when %s is connected."
 msgstr "Säkerhetskopiering startar när %s är ansluten."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:153
+#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
 msgstr "Lagringsplats inte tillgänglig"
 
@@ -1384,6 +1413,14 @@ msgstr ""
 msgid "%s on Google Drive"
 msgstr "%s på Google Drive"
 
+#: libdeja/BackendLocal.vala:69
+msgid ""
+"This folder cannot be used as a storage location because Backups does not "
+"have access to it."
+msgstr ""
+"Denna mapp kan inte användas som lagringsplats för att Säkerhetskopior inte "
+"har åtkomst till den."
+
 #. Translators: %s is a folder.
 #: libdeja/BackendMicrosoft.vala:73
 #, c-format
@@ -1402,7 +1439,7 @@ msgid "Could not log into %s servers."
 msgstr "Kunde inte logga in på %s-servrarna."
 
 #. Translators: %s is a brand name like Google or Microsoft
-#: libdeja/BackendOAuth.vala:188
+#: libdeja/BackendOAuth.vala:201
 #, c-format
 msgid "%s credentials for Déjà Dup"
 msgstr "%s-uppgifter för Déjà Dup"
@@ -1411,7 +1448,7 @@ msgstr "%s-uppgifter för Déjà Dup"
 #. to get random strings, but they are only 37 chars long. So just add two.
 #. And show the oauth consent page finally
 #. Translators: %s is a brand name like Google or Microsoft
-#: libdeja/BackendOAuth.vala:247
+#: libdeja/BackendOAuth.vala:260
 #, c-format
 msgid "You first need to allow Backups to access your %s account."
 msgstr ""
@@ -1422,27 +1459,35 @@ msgid "The network server is not available"
 msgstr "Nätverksservern är inte tillgänglig"
 
 #: libdeja/BackendRemote.vala:154
+msgid ""
+"You must first install FUSE support for GVfs, likely provided by the gvfs-"
+"fuse package. Then log out, log back in, and try again."
+msgstr ""
+"Du måste först installera FUSE-stöd för GVfs, troligen tillhandahållet av "
+"paketet gvfs-fuse. Logga sedan ut, logga in och försök igen."
+
+#: libdeja/BackendRemote.vala:165
 msgid "Waiting for a network connection…"
 msgstr "Väntar på en nätverksanslutning…"
 
-#: libdeja/BackendRemote.vala:166
+#: libdeja/BackendRemote.vala:177
 msgid "Could not mount storage location."
 msgstr "Kunde inte montera lagringsplats."
 
-#: libdeja/BackendRemote.vala:170
+#: libdeja/BackendRemote.vala:181
 msgid ""
 "The server’s network location needs to be specified in the storage location "
 "preferences."
 msgstr ""
 "Serverns nätverksplats behöver anges i inställningarna för lagringsplats."
 
-#: libdeja/BackendRemote.vala:175
+#: libdeja/BackendRemote.vala:186
 #, c-format
 msgid ""
 "The server’s network location ‘%s’ does not look like a network location."
 msgstr "Serverns nätverksplats ”%s” ser inte ut som en nätverksplats."
 
-#: libdeja/BackendRemote.vala:186
+#: libdeja/BackendRemote.vala:197
 #, c-format
 msgid "‘%s’ does not appear to be a network location."
 msgstr "”%s” verkar inte vara en nätverksplats."
@@ -1451,7 +1496,7 @@ msgstr "”%s” verkar inte vara en nätverksplats."
 #. specific backend we need isn't installed - for whatever reason, the
 #. real scheme isn't being used and a path like the following is being
 #. used instead: file:///home/xxx/ftp:/example.com/
-#: libdeja/BackendRemote.vala:195
+#: libdeja/BackendRemote.vala:206
 #, c-format
 msgid ""
 "You must first install a gvfs backend that can connect to ‘%s’ network "
@@ -1463,7 +1508,7 @@ msgstr ""
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:203
+#: libdeja/BackendRemote.vala:214
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr "Samba-nätverksplatser måste inkludera både värdnamn och delningsnamn."
 
@@ -1514,9 +1559,9 @@ msgid "Listing files…"
 msgstr "Listar filer…"
 
 #: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:315
-#: libdeja/duplicity/DuplicityJob.vala:326
-#: libdeja/duplicity/DuplicityJob.vala:362
+#: libdeja/duplicity/DuplicityJob.vala:313
+#: libdeja/duplicity/DuplicityJob.vala:324
+#: libdeja/duplicity/DuplicityJob.vala:360
 msgid "Preparing…"
 msgstr "Förbereder…"
 
@@ -1556,8 +1601,8 @@ msgstr ""
 "Din säkerhetskopia verkar vara skadad. Du bör radera säkerhetskopian och "
 "försöka igen."
 
-#: libdeja/duplicity/DuplicityJob.vala:70
-#: libdeja/duplicity/DuplicityJob.vala:135
+#: libdeja/duplicity/DuplicityJob.vala:71
+#: libdeja/duplicity/DuplicityJob.vala:136
 msgid "Paused (no network)"
 msgstr "Pausad (inget nätverk)"
 
@@ -1565,28 +1610,28 @@ msgstr "Pausad (inget nätverk)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:318
+#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:350
 msgid "Backup location is too small."
 msgstr "Plats för säkerhetskopior är för liten."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:351
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Prova att använda en plats med minst %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:492
+#: libdeja/duplicity/DuplicityJob.vala:491
 msgid "(Space for two full backups is required.)"
 msgstr "(Utrymme för två fullständiga säkerhetskopior krävs.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:513
+#: libdeja/duplicity/DuplicityJob.vala:512
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr ""
 "Säkerhetskopieringsplatsen har för lite ledigt utrymme. Frigör åtminstone %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:515
+#: libdeja/duplicity/DuplicityJob.vala:514
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1595,8 +1640,8 @@ msgstr ""
 "Säkerhetskopieringsplatsen har för lite ledigt utrymme. Prova att använda en "
 "plats med minst %s ledigt."
 
-#: libdeja/duplicity/DuplicityJob.vala:535
-#: libdeja/duplicity/DuplicityJob.vala:549
+#: libdeja/duplicity/DuplicityJob.vala:534
+#: libdeja/duplicity/DuplicityJob.vala:548
 msgid "Cleaning up…"
 msgstr "Rensar upp…"
 
@@ -1607,25 +1652,25 @@ msgstr "Rensar upp…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:633
-#: libdeja/duplicity/DuplicityJob.vala:1024 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:634
+#: libdeja/duplicity/DuplicityJob.vala:1025 libdeja/libtool/ToolJoblet.vala:115
 msgid "Failed with an unknown error."
 msgstr "Misslyckades med ett okänt fel."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:839
+#: libdeja/duplicity/DuplicityJob.vala:840
 msgid "Bad encryption password."
 msgstr "Krypteringslösenord är felaktigt."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:888
+#: libdeja/duplicity/DuplicityJob.vala:889
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Kunde inte återställa ”%s”: Filen hittades inte i säkerhetskopian"
 
-#: libdeja/duplicity/DuplicityJob.vala:899
+#: libdeja/duplicity/DuplicityJob.vala:900
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1636,53 +1681,53 @@ msgstr ""
 "den aktuella datorn är %s. Om detta inte var väntat så bör du "
 "säkerhetskopiera till en annan plats."
 
-#: libdeja/duplicity/DuplicityJob.vala:902
+#: libdeja/duplicity/DuplicityJob.vala:903
 msgid "Computer name changed"
 msgstr "Datornamnet har ändrats"
 
-#: libdeja/duplicity/DuplicityJob.vala:937
+#: libdeja/duplicity/DuplicityJob.vala:938
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Åtkomst nekades vid försök att skapa ”%s”."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:941
-#: libdeja/duplicity/DuplicityJob.vala:945
+#: libdeja/duplicity/DuplicityJob.vala:942
+#: libdeja/duplicity/DuplicityJob.vala:946
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Åtkomst nekades vid försök att läsa ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:949
+#: libdeja/duplicity/DuplicityJob.vala:950
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Åtkomst nekades vid försök att ta bort ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:956
+#: libdeja/duplicity/DuplicityJob.vala:957
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "Platsen ”%s” för säkerhetskopior finns inte."
 
-#: libdeja/duplicity/DuplicityJob.vala:962
-#: libdeja/duplicity/DuplicityJob.vala:995
+#: libdeja/duplicity/DuplicityJob.vala:963
+#: libdeja/duplicity/DuplicityJob.vala:996
 msgid "No space left."
 msgstr "Inget ledigt utrymme kvar."
 
-#: libdeja/duplicity/DuplicityJob.vala:984
+#: libdeja/duplicity/DuplicityJob.vala:985
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Fel vid läsning av filen ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:986
+#: libdeja/duplicity/DuplicityJob.vala:987
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Fel vid skrivning av filen ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:997
+#: libdeja/duplicity/DuplicityJob.vala:998
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Inget ledigt utrymme på ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1055
+#: libdeja/duplicity/DuplicityJob.vala:1056
 msgid "Uploading…"
 msgstr "Skickar…"
 
@@ -1711,6 +1756,12 @@ msgid ""
 msgstr ""
 "Denna lagringsplats stöds inte längre. Du kan fortfarande använda duplicity "
 "direkt för att säkerhetskopiera eller återställa dina filer."
+
+#. Translators: "external" here means a backup that Deja Dup didn't make
+#: libdeja/restic/ResticJob.vala:611
+msgctxt "non-Deja-Dup backup"
+msgid "external"
+msgstr "extern"
 
 #: libdeja/restic/ResticPlugin.vala:42
 msgid "Could not understand restic version."
@@ -1745,6 +1796,9 @@ msgstr ""
 "Säkerhetskopiering startar när en nätverksanslutning utan datakostnader blir "
 "tillgänglig."
 
+#~ msgid "Add"
+#~ msgstr "Lägg till"
+
 #~ msgid "déjà;deja;dup;"
 #~ msgstr "déjà;deja;dup;"
 
@@ -1772,14 +1826,8 @@ msgstr ""
 #~ msgid "Actions"
 #~ msgstr "Åtgärder"
 
-#~ msgid "Choose Folders"
-#~ msgstr "Välj mappar"
-
 #~ msgid "Restore to _specific folder:"
 #~ msgstr "Återställ till _specifik mapp:"
-
-#~ msgid "_Choose Folder…"
-#~ msgstr "_Välj mapp…"
 
 #~ msgid "_Backup location"
 #~ msgstr "_Plats för säkerhetskopior"
