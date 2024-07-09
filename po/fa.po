@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-06-10 12:39+0000\n"
-"PO-Revision-Date: 2024-06-12 14:38+0330\n"
+"POT-Creation-Date: 2024-06-19 19:23+0000\n"
+"PO-Revision-Date: 2024-07-09 20:44+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <fa@li.org>\n"
 "Language: fa\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.4.4\n"
 
 #: app/Assistant.vala:287 app/MountOperationAssistant.vala:162
 msgid "Co_ntinue"
@@ -637,7 +637,7 @@ msgstr "لطفاً پرونده‌ها را برای بازیابی فهرست �
 msgid "An operation is already in progress"
 msgstr "هم‌اکنون فرایندی در حال اجراست"
 
-#: app/main.vala:393
+#: app/main.vala:394
 msgid "translator-credits"
 msgstr ""
 "دانیال بهزادی <dani.behzi@ubuntu.com>\n"
@@ -648,7 +648,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:498 data/app.metainfo.xml.in:11
+#: app/main.vala:499 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "پشتیبان‌های دژا داپ"
 
@@ -1048,7 +1048,7 @@ msgstr "شاخه‌ها برای چشم‌پوشی"
 msgid "These folders are always ignored:"
 msgstr "این شاخه‌ها همیشه چشم‌پوشی می‌شوند:"
 
-#: data/ui/ConfigFolderPage.ui:64
+#: data/ui/ConfigFolderPage.ui:70
 msgid "Re_set All Folders…"
 msgstr "باز_نشانی همهٔ شاخه‌ها…"
 
@@ -1298,7 +1298,7 @@ msgstr "%1$s روی %2$s"
 msgid "Backup will begin when %s is connected."
 msgstr "پشتیبان هنگام وصل شدن %s آغاز خواهد شد."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:153
+#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
 msgstr "مکان ذخیره‌گاه در دسترس نیست"
 
@@ -1362,24 +1362,32 @@ msgid "The network server is not available"
 msgstr "کارساز شبکه در دسترس نیست"
 
 #: libdeja/BackendRemote.vala:154
+msgid ""
+"You must first install FUSE support for GVfs, likely provided by the gvfs-fuse package. "
+"Then log out, log back in, and try again."
+msgstr ""
+"نخست باید پشتیبانی FUSE از GVfs را که احتمالاً در بستهٔ gvfs-fuse فراهم شده نصب کنید. سپس "
+"خارج شده و دوباره وارد شوید."
+
+#: libdeja/BackendRemote.vala:165
 msgid "Waiting for a network connection…"
 msgstr "منتظر اتّصال شبکه‌ای…"
 
-#: libdeja/BackendRemote.vala:166
+#: libdeja/BackendRemote.vala:177
 msgid "Could not mount storage location."
 msgstr "نتوانست مکان ذخیره را سوار کند."
 
-#: libdeja/BackendRemote.vala:170
+#: libdeja/BackendRemote.vala:181
 msgid ""
 "The server’s network location needs to be specified in the storage location preferences."
 msgstr "مکان شبکه‌ای کارساز باید در ترجیحات مکان ذخیره‌سازی مشخّص شده باشد."
 
-#: libdeja/BackendRemote.vala:175
+#: libdeja/BackendRemote.vala:186
 #, c-format
 msgid "The server’s network location ‘%s’ does not look like a network location."
 msgstr "مکان شبکه‌ای کارساز «%s» شبیه مکان‌های شبکه‌ای نیست."
 
-#: libdeja/BackendRemote.vala:186
+#: libdeja/BackendRemote.vala:197
 #, c-format
 msgid "‘%s’ does not appear to be a network location."
 msgstr "به نظر «%s» یک مکان شبکه‌ای نیست."
@@ -1388,7 +1396,7 @@ msgstr "به نظر «%s» یک مکان شبکه‌ای نیست."
 #. specific backend we need isn't installed - for whatever reason, the
 #. real scheme isn't being used and a path like the following is being
 #. used instead: file:///home/xxx/ftp:/example.com/
-#: libdeja/BackendRemote.vala:195
+#: libdeja/BackendRemote.vala:206
 #, c-format
 msgid "You must first install a gvfs backend that can connect to ‘%s’ network locations."
 msgstr "نخست باید پسانهٔ gvfsای که بتواند به مکان‌های شبکه‌ای «%s» وصل شود نصب کنید."
@@ -1396,7 +1404,7 @@ msgstr "نخست باید پسانهٔ gvfsای که بتواند به مکان�
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:203
+#: libdeja/BackendRemote.vala:214
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr "مکن‌های شبکه‌ای سامبا باید نام میزبان و نام هم‌رسانی داشته باشند."
 
