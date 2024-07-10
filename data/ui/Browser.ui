@@ -56,9 +56,7 @@ SPDX-FileCopyrightText: Michael Terry
                             <property name="valign">center</property>
                             <property name="row-spacing">8</property>
                             <child>
-                              <object class="GtkSpinner" id="spinner">
-                                <property name="width-request">64</property>
-                                <property name="height-request">64</property>
+                              <object class="AdwSpinner" id="spinner">
                                 <property name="halign">center</property>
                                 <property name="valign">center</property>
                                 <layout>

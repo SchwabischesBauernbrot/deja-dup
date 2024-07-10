@@ -33,8 +33,6 @@ class Browser : Gtk.Grid
   unowned Gtk.GridView icon_view;
   [GtkChild]
   unowned Gtk.ColumnView list_view;
-  [GtkChild]
-  unowned Gtk.Spinner spinner;
 
 #if HAS_PACKAGEKIT
   [GtkChild]
@@ -198,7 +196,6 @@ class Browser : Gtk.Grid
 
   void switch_overlay_to_spinner() {
     switch_overlay_to("spinner");
-    spinner.spinning = true;
   }
 
   void switch_overlay_to_error(string msg) {
@@ -295,12 +292,10 @@ class Browser : Gtk.Grid
   void switch_overlay_to(string name) {
     overlay_stack.visible_child_name = name;
     overlay_stack.visible = true;
-    spinner.spinning = false;
   }
 
   void switch_overlay_off() {
     overlay_stack.visible = false;
-    spinner.spinning = false;
   }
 
   [GtkCallback]
