@@ -772,11 +772,11 @@ internal class ResticJob : DejaDup.ToolJobChain
         }
       }
       break;
-    case Mode.STATUS:
+    case Mode.LIST_SNAPSHOTS:
       append_to_chain(new ResticUnlockJoblet());
       append_to_chain(new ResticStatusJoblet());
       break;
-    case Mode.LIST:
+    case Mode.LIST_FILES:
       append_to_chain(new ResticUnlockJoblet());
       append_to_chain(new ResticListJoblet());
       break;

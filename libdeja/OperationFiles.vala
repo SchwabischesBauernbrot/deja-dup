@@ -16,7 +16,7 @@ public class DejaDup.OperationFiles : Operation
 
   public OperationFiles(Backend backend, string tag, File? source = null)
   {
-    Object(mode: ToolJob.Mode.LIST, source: source, backend: backend, tag: tag);
+    Object(mode: ToolJob.Mode.LIST_FILES, source: source, backend: backend, tag: tag);
   }
 
   construct {

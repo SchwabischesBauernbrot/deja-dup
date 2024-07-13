@@ -11,7 +11,7 @@ public class DejaDup.OperationStatus : Operation
   public signal void collection_dates(List<DejaDup.SnapshotInfo> dates);
 
   public OperationStatus(Backend backend) {
-    Object(mode: ToolJob.Mode.STATUS, backend: backend);
+    Object(mode: ToolJob.Mode.LIST_SNAPSHOTS, backend: backend);
   }
 
   protected override void connect_to_job()

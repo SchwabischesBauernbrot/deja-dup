@@ -101,7 +101,7 @@ void backup_teardown()
 
 public enum Mode {
   NONE,
-  STATUS,
+  LIST_SNAPSHOTS,
   DRY,
   BACKUP,
   VERIFY,
@@ -109,7 +109,7 @@ public enum Mode {
   REMOVE,
   RESTORE,
   RESTORE_STATUS,
-  LIST,
+  LIST_FILES,
 }
 
 string duplicity_escape(string path)
@@ -162,7 +162,7 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
     return "'restore' '--path-to-restore=%s/deja-dup/metadata' %s 'file://%s' '%s/deja-dup/metadata' %s"
       .printf(datadir.substring(1), constant_args, backupdir, datadir, end_str);
   }
-  else if (mode == Mode.LIST)
+  else if (mode == Mode.LIST_FILES)
     return "'list-current-files' %s'file://%s' %s".printf(extra, backupdir, end_str);
   else if (mode == Mode.REMOVE)
     return "'remove-all-but-n-full' '%d' '--force' 'file://%s' %s".printf(remove_n, backupdir, end_str);
@@ -180,7 +180,7 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
   if (mode == Mode.BACKUP || mode == Mode.DRY)
     args += br.is_full ? "full " : "backup ";
 
-  if (mode == Mode.STATUS || mode == Mode.RESTORE_STATUS)
+  if (mode == Mode.LIST_SNAPSHOTS || mode == Mode.RESTORE_STATUS)
     args += "collection-status ";
 
   string includes = "";
@@ -589,13 +589,13 @@ void process_duplicity_run_block(KeyFile keyfile, string run, BackupRunner br) t
   }
 
   if (type == "status")
-    mode = Mode.STATUS;
+    mode = Mode.LIST_SNAPSHOTS;
   else if (type == "status-restore")
     mode = Mode.RESTORE_STATUS; // should really consolidate the statuses
   else if (type == "dry")
     mode = Mode.DRY;
   else if (type == "list")
-    mode = Mode.LIST;
+    mode = Mode.LIST_FILES;
   else if (type == "backup")
     mode = Mode.BACKUP;
   else if (type == "verify")

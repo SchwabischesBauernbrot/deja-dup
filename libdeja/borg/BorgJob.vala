@@ -380,10 +380,10 @@ internal class BorgJob : DejaDup.ToolJobChain
         append_to_chain(new BorgRestoreJoblet(file));
       }
       break;
-    case Mode.STATUS:
+    case Mode.LIST_SNAPSHOTS:
       append_to_chain(new BorgStatusJoblet());
       break;
-    case Mode.LIST:
+    case Mode.LIST_FILES:
       append_to_chain(new BorgListJoblet());
       break;
     default:

@@ -47,9 +47,9 @@ public abstract class Operation : Object
       return _("Backing up…");
     case ToolJob.Mode.RESTORE:
       return _("Restoring…");
-    case ToolJob.Mode.STATUS:
+    case ToolJob.Mode.LIST_SNAPSHOTS:
       return _("Checking for backups…");
-    case ToolJob.Mode.LIST:
+    case ToolJob.Mode.LIST_FILES:
       return _("Listing files…");
     default:
       return _("Preparing…");

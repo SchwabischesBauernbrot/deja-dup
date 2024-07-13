@@ -61,7 +61,7 @@ public abstract class DejaDup.ToolJob : Object
   public abstract void resume ();
 
   public enum Mode {
-    INVALID, BACKUP, RESTORE, STATUS, LIST, LAST_MODE,
+    INVALID, BACKUP, RESTORE, LIST_SNAPSHOTS, LIST_FILES, LAST_MODE,
   }
   public Mode mode {get; set; default = Mode.INVALID;}
 

@@ -308,7 +308,7 @@ internal class DuplicityJob : DejaDup.ToolJob
       // We need to first check the backup status to see if we need to start
       // a full backup and to see if we should use encryption.
       if (!checked_collection_info) {
-        mode = DejaDup.ToolJob.Mode.STATUS;
+        mode = DejaDup.ToolJob.Mode.LIST_SNAPSHOTS;
         state = State.STATUS;
         action_desc = _("Preparing…");
       }
@@ -355,7 +355,7 @@ internal class DuplicityJob : DejaDup.ToolJob
       // We need to first check the backup status to see if we should use
       // encryption.
       if (!checked_collection_info) {
-        mode = DejaDup.ToolJob.Mode.STATUS;
+        mode = DejaDup.ToolJob.Mode.LIST_SNAPSHOTS;
         state = State.STATUS;
         action_desc = _("Preparing…");
       }
@@ -1064,7 +1064,7 @@ internal class DuplicityJob : DejaDup.ToolJob
 
   void process_file_stat(string date, string file, string dup_type, List<string> data, string text)
   {
-    if (mode != DejaDup.ToolJob.Mode.LIST)
+    if (mode != DejaDup.ToolJob.Mode.LIST_FILES)
       return;
     if (file == ".")
       return;
@@ -1146,7 +1146,7 @@ internal class DuplicityJob : DejaDup.ToolJob
      * this all up and report back to caller via a signal.
      * We're really only interested in the list of entries in the complete chain.
      */
-    if (mode != DejaDup.ToolJob.Mode.STATUS || got_collection_info)
+    if (mode != DejaDup.ToolJob.Mode.LIST_SNAPSHOTS || got_collection_info)
       return;
 
     var dates = new List<DejaDup.SnapshotInfo>();
@@ -1385,11 +1385,11 @@ internal class DuplicityJob : DejaDup.ToolJob
         argv.append(get_remote());
         argv.append(local_arg.get_path());
         break;
-      case DejaDup.ToolJob.Mode.STATUS:
+      case DejaDup.ToolJob.Mode.LIST_SNAPSHOTS:
         argv.prepend("collection-status");
         argv.append(get_remote());
         break;
-      case DejaDup.ToolJob.Mode.LIST:
+      case DejaDup.ToolJob.Mode.LIST_FILES:
         argv.prepend("list-current-files");
         if (tag != null && tag != "now")
           argv.append("--time=%s".printf(tag));
