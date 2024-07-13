@@ -155,12 +155,6 @@ if appstreamcli.found()
     appstreamcli,
     args: ['validate', '--no-net', deja_dup_metainfo],
   )
-elif appstream_util.found()
-  test(
-    'validate-appstream',
-    appstream_util,
-    args: ['validate-relax', '--nonet', deja_dup_metainfo],
-  )
 endif
 
 
