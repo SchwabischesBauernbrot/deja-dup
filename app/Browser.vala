@@ -62,9 +62,10 @@ class Browser : Gtk.Grid
       passphrase_loop.quit();
     });
 
-    application.operation_started.connect(() => {
-      stop_operation(); // get out of way of a real backup/restore op
-    });
+    // get out of way of a real backup/restore op
+    application.operation_started.connect(stop_operation);
+    // stop if we're closing
+    application.shutdown.connect(stop_operation);
 
     // Set up store
     store = new FileStore();
