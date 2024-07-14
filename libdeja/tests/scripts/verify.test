@@ -4,17 +4,17 @@
 [Operation]
 Type=backup
 Success=false
-Error=Your backup appears to be corrupted.  You should delete the backup and try again.
 
 [Duplicity]
 Runs=status;dry;backup;status-restore;verify;
+Error=An error occurred while validating your backup: ‘could not restore test file’.\n\nThe backup might be corrupted. Please investigate the problem or start a new, separate backup.
 
 [Duplicity verify]
 Script=echo 'Nope' > @XDG_DATA_HOME@/deja-dup/metadata/README
 
-# RESTIC-VERIFY: Disabled for now until we can fix verify
-#[Restic]
-#Runs=unlock;status;backup;verify;
-#
-#[Restic verify]
-#Script=echo 'Nope' > @XDG_DATA_HOME@/deja-dup/metadata/README
+[Restic]
+Runs=unlock;status;backup;verify;
+Error=An error occurred while validating your backup: ‘custom message’.\n\nThe backup might be corrupted. Please investigate the problem or start a new, separate backup.
+
+[Restic verify]
+Output=Fatal: custom message

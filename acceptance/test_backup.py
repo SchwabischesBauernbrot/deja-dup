@@ -223,7 +223,7 @@ class BackupTest(BaseTest):
 
         # One backup just to confirm we don't need password
         app = self.cmd("--backup")
-        self.walk_incremental_backup(app)
+        self.walk_incremental_backup(app, password=None)
 
         months_ago = GLib.DateTime.new_now_utc().add_days(-60).format_iso8601()
         self.set_string("nag-check", months_ago)
@@ -254,10 +254,6 @@ class ResticBackupTest(ResticMixin, BackupTest):
     @ddt.data(True, False)
     def test_resume(self, initial):
         super().test_resume(initial)
-
-    @expectedFailure  # verify support isn't finished yet
-    def test_nag_check(self):
-        super().test_nag_check()
 
     @skip("hostname question doesn't exist in restic")
     def test_hostname_question(self):

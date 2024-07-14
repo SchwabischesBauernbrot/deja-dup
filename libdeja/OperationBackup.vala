@@ -8,8 +8,6 @@ using GLib;
 
 public class DejaDup.OperationBackup : Operation
 {
-  File metadir;
-
   public OperationBackup(Backend backend) {
     Object(mode: ToolJob.Mode.BACKUP, backend: backend);
   }
@@ -41,29 +39,12 @@ public class DejaDup.OperationBackup : Operation
     if (success && !cancelled)
       DejaDup.update_last_run_timestamp(DejaDup.LAST_BACKUP_KEY);
 
-    if (metadir != null)
-      new RecursiveDelete(metadir).start();
-
-    // FIXME: hack around restic's issues with verifying (can't nest includes
-    //        and excludes, which breaks our canary file inside the cache).
-    //        RESTIC-VERIFY
-    var settings = get_settings();
-    var tool_name = settings.get_string(TOOL_KEY);
-
-    if (success && !cancelled && tool_name != "restic") {
+    if (success && !cancelled) {
       var verify = new OperationVerify(backend, job.tag);
       yield chain_op(verify, _("Verifying backup…"));
     } else {
       yield base.operation_finished(success, cancelled);
     }
-  }
-
-  protected override void send_action_file_changed(File file, bool actual)
-  {
-    // Intercept action_file_changed signals and ignore them if they are
-    // metadata file, the user doesn't need to see them.
-    if (!file.has_prefix(metadir))
-      base.send_action_file_changed(file, actual);
   }
 
   protected override List<string>? make_argv()
@@ -86,16 +67,6 @@ public class DejaDup.OperationBackup : Operation
     foreach (File s in include_list) {
       if (s.is_native() && install_env.is_file_available(s))
         job.includes.prepend(s);
-    }
-
-    // Insert deja-dup meta info directory
-    try {
-      metadir = get_metadir();
-      fill_metadir();
-      job.includes_priority.prepend(metadir);
-    }
-    catch (Error e) {
-      warning("%s\n", e.message);
     }
 
     job.local = File.new_for_path(install_env.get_read_root());
@@ -179,23 +150,5 @@ public class DejaDup.OperationBackup : Operation
     files.prepend(File.new_for_path("/proc"));
     files.prepend(File.new_for_path("/run"));
     files.prepend(File.new_for_path("/sys"));
-  }
-
-  void fill_metadir() throws Error
-  {
-    if (metadir == null)
-      return;
-
-    // Delete old dir, if any, and replace it
-    new RecursiveDelete(metadir).start();
-    metadir.make_directory_with_parents(null);
-
-    // Put a file in there that is one part always constant, and one part
-    // always different, for basic sanity checking.  This way, it will be
-    // included in every backup, but we can still check its contents for
-    // corruption.  We'll stuff seconds-since-epoch in it.
-    var now = new DateTime.now_utc();
-    var msg = "This folder can be safely deleted.\n%s".printf(now.format("%s"));
-    FileUtils.set_contents(Path.build_filename(metadir.get_path(), "README"), msg);
   }
 }

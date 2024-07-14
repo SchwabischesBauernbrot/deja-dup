@@ -118,4 +118,15 @@ internal abstract class DejaDup.ToolJoblet : DejaDup.ToolJob
     disconnect_inst();
     done(success, cancelled);
   }
+
+  public static string make_verification_error_message(string msg)
+  {
+    return (
+      _("An error occurred while validating your backup: ‘%s’.").printf(msg) +
+      "\n\n" +
+      _("The backup might be corrupted.") +
+      " " +
+      _("Please investigate the problem or start a new, separate backup.")
+    );
+  }
 }

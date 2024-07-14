@@ -61,13 +61,19 @@ public abstract class DejaDup.ToolJob : Object
   public abstract void resume ();
 
   public enum Mode {
-    INVALID, BACKUP, RESTORE, LIST_SNAPSHOTS, LIST_FILES, LAST_MODE,
+    INVALID,
+    BACKUP,
+    RESTORE,
+    LIST_SNAPSHOTS,
+    LIST_FILES,
+    VERIFY_BASIC, // simple verify, done after every backup
+    VERIFY_CLEAN, // the 'nag' verify (no cache, no remembered password)
+    LAST_MODE,
   }
   public Mode mode {get; set; default = Mode.INVALID;}
 
   public enum Flags {
     NO_PROGRESS,
-    NO_CACHE,
   }
   public Flags flags {get; set;}
 
@@ -77,7 +83,6 @@ public abstract class DejaDup.ToolJob : Object
   public string tag {get; set;}
 
   public List<File> includes; // BACKUP
-  public List<File> includes_priority; // BACKUP
   public List<File> excludes; // BACKUP
   public List<string> exclude_regexps; // BACKUP
 

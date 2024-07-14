@@ -183,7 +183,7 @@ public abstract class Operation : Object
     job.done.connect((d, o, c) => {operation_finished.begin(o, c);});
     job.raise_error.connect((d, s, detail) => {raise_error(s, detail);});
     job.action_desc_changed.connect((d, s) => {action_desc_changed(s);});
-    job.action_file_changed.connect((d, f, b) => {send_action_file_changed(f, b);});
+    job.action_file_changed.connect((d, f, b) => {action_file_changed(f, b);});
     job.local_file_error.connect(note_local_file_error);
     job.progress.connect((d, p) => {progress(p);});
     job.question.connect((d, t, m) => {question(t, m);});
@@ -195,11 +195,6 @@ public abstract class Operation : Object
       passphrase = null;
       restart();
     });
-  }
-
-  protected virtual void send_action_file_changed(File file, bool actual)
-  {
-    action_file_changed(file, actual);
   }
 
   public void set_passphrase(string? passphrase)

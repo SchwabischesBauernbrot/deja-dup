@@ -15,7 +15,9 @@ void metadir_ignored()
   // Current location
   tree.add(
     Path.build_filename(
-      DejaDup.get_metadir().get_path(),
+      Environment.get_user_data_dir(),
+      Config.PACKAGE,
+      "metadata",
       "README"
     ),
     FileType.REGULAR

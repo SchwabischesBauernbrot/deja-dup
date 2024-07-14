@@ -12,12 +12,10 @@ using GLib;
 public class DejaDup.OperationVerify : Operation
 {
   public string tag {get; construct;}
-  File metadir;
-  File destdir;
-  bool nag;
 
   public OperationVerify(Backend backend, string tag) {
-    Object(mode: ToolJob.Mode.RESTORE, backend: backend, tag: tag);
+    var mode = is_nag_time() ? ToolJob.Mode.VERIFY_CLEAN : ToolJob.Mode.VERIFY_BASIC;
+    Object(mode: mode, backend: backend, tag: tag);
   }
 
   construct {
@@ -26,15 +24,14 @@ public class DejaDup.OperationVerify : Operation
     // to a fresh restore after a disaster as possible.  So fresh cache, no
     // saved password, etc.  We do *not* explicitly unmount the backend,
     // because we may not be the only consumers.
-    if (is_nag_time()) {
+    if (mode == ToolJob.Mode.VERIFY_CLEAN) {
       use_cached_password = false;
-      nag = true;
     }
   }
 
   public async override void start()
   {
-    if (nag) {
+    if (mode == ToolJob.Mode.VERIFY_CLEAN) {
       var fake_state = new State();
       fake_state.backend = backend;//.ref() as DejaDup.Backend;
       set_state(fake_state);
@@ -45,48 +42,15 @@ public class DejaDup.OperationVerify : Operation
 
   protected override void connect_to_job()
   {
-    if (nag)
-      job.flags |= ToolJob.Flags.NO_CACHE;
-
-    metadir = get_metadir();
-    job.restore_files.append(metadir);
-
-    destdir = File.new_for_path("/");
-    job.local = destdir;
-
     job.tag = tag;
-
     base.connect_to_job();
   }
 
   internal async override void operation_finished(bool success, bool cancelled)
   {
-    // Verify results
-    if (success) {
-      var verified = true;
-      string contents;
-      try {
-        FileUtils.get_contents(Path.build_filename(metadir.get_path(), "README"), out contents);
-      }
-      catch (Error e) {
-        verified = false;
-      }
-
-      if (verified) {
-        var lines = contents.split("\n");
-        verified = (lines[0] == "This folder can be safely deleted.");
-      }
-
-      if (!verified) {
-        raise_error(_("Your backup appears to be corrupted.  You should delete the backup and try again."), null);
-        success = false;
-      }
-
-      if (nag)
-        update_nag_time();
+    if (success && mode == ToolJob.Mode.VERIFY_CLEAN) {
+      update_nag_time();
     }
-
-    new RecursiveDelete(metadir).start();
 
     yield base.operation_finished(success, cancelled);
   }

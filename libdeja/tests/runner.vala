@@ -853,7 +853,6 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
 
       // includes
       string[] includes = {
-        "$DATADIR/deja-dup/metadata",
         "$HOME"
       };
       foreach (var path in includes) {
@@ -954,10 +953,13 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
       break;
 
     case "verify":
-      args.append("restore");
-      args.append("--target=/");
-      args.append("--include=" + parse_path("$DATADIR/deja-dup/metadata"));
-      args.append("latest");
+      args.append("check");
+      args.append("--with-cache");
+      break;
+
+    case "verify-clean":
+      args.append("check");
+      args.append("--read-data-subset=64M");
       break;
 
     default:
@@ -981,6 +983,7 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
   string file_to_restore = null;
   int keep_last = -1;
   int keep_within = -1;
+  bool no_password = false;
   string output = null;
   int return_code = 0;
   string script = null;
@@ -990,13 +993,6 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
   var parts = run.split(" ", 2);
   var mode = parts[0];
   var group = "Restic " + run;
-
-  if (mode == "verify") {
-    // FIXME: for now, disable verify blocks for restic - we turned them off
-    //        until we can solve the nested inclusion/exclusion issue.
-    //        RESTIC-VERIFY
-    return;
-  }
 
   if (keyfile.has_group(group)) {
     if (keyfile.has_key(group, "Cancel"))
@@ -1011,6 +1007,8 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
       keep_last = keyfile.get_integer(group, "KeepLast");
     if (keyfile.has_key(group, "KeepWithin"))
       keep_within = keyfile.get_integer(group, "KeepWithin");
+    if (keyfile.has_key(group, "NoPassword"))
+      no_password = keyfile.get_boolean(group, "NoPassword");
     if (keyfile.has_key(group, "Output"))
       output = get_string_field(keyfile, group, "Output");
     if (keyfile.has_key(group, "Script"))
@@ -1024,8 +1022,6 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
     if (keyfile.has_key(group, "Snapshot"))
       snapshot = get_string_field(keyfile, group, "Snapshot");
   }
-
-  var datadir = Environment.get_variable("XDG_DATA_HOME");
 
   var dupscript = "ARGS: " + restic_args(br, mode, excludes, sym_target_excludes,
                                          includes, keep_last, keep_within,
@@ -1048,19 +1044,13 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
   if (return_code != 0)
     dupscript += "\n" + "RETURN: %d".printf(return_code);
 
-  var verify_script = ("mkdir -p %s/deja-dup/metadata && " +
-                       "echo 'This folder can be safely deleted.' > %s/deja-dup/metadata/README && " +
-                       "echo -n '0' >> %s/deja-dup/metadata/README").printf(datadir, datadir, datadir);
-  if (mode == "verify")
-    dupscript += "\n" + "SCRIPT: " + verify_script;
   if (script != null) {
-    if (mode == "verify")
-      dupscript += " && " + script;
-    else
-      dupscript += "\n" + "SCRIPT: " + script;
+    dupscript += "\n" + "SCRIPT: " + script;
   }
 
-  dupscript += "\n" + "PASSPHRASE: test";
+  if (!no_password) {
+    dupscript += "\n" + "PASSPHRASE: test";
+  }
   br.default_passphrase = true;
 
   if (output != null && output != "") {

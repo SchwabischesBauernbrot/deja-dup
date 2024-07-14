@@ -24,6 +24,7 @@ internal class DuplicityJob : DejaDup.ToolJob
 
   DuplicityInstance inst;
 
+  List<File> includes_priority;
   List<string> includes_argv;
   List<string> saved_argv;
   List<string> saved_envp;
@@ -33,6 +34,9 @@ internal class DuplicityJob : DejaDup.ToolJob
   bool existing_encrypted = false;
   string location_pretty = "";
   uint restore_files_total = 0;
+
+  File metadir = null;
+  bool verify_metadir_when_done = false;
 
   string last_bad_volume;
   uint bad_volume_count;
@@ -83,6 +87,9 @@ internal class DuplicityJob : DejaDup.ToolJob
 
   public override async void start()
   {
+    metadir = get_metadir();
+    yield convert_verify_modes();
+
     // save arguments for calling duplicity again later
     if (original_mode == DejaDup.ToolJob.Mode.INVALID)
       original_mode = mode;
@@ -93,13 +100,6 @@ internal class DuplicityJob : DejaDup.ToolJob
 
     var settings = DejaDup.get_settings();
     delete_age = settings.get_int(DejaDup.DELETE_AFTER_KEY);
-
-    /* Fake cache dir if we need to */
-    if ((flags & DejaDup.ToolJob.Flags.NO_CACHE) != 0) {
-      /* Look like a duplicity tempdir so that clean_tempdirs will clean this for us */
-      var template = Path.build_filename(yield DejaDup.get_tempdir(), "duplicity-XXXXXX");
-      forced_cache_dir = DirUtils.mkdtemp(template);
-    }
 
     /* Get custom environment from backend, if needed */
     try {
@@ -123,6 +123,7 @@ internal class DuplicityJob : DejaDup.ToolJob
     // folders that the backend needs are already created.
     if (mode == DejaDup.ToolJob.Mode.BACKUP) {
       backend.add_excludes(ref excludes);
+      fill_and_add_metadir();
       process_include_excludes();
     }
 
@@ -611,6 +612,9 @@ internal class DuplicityJob : DejaDup.ToolJob
             if (restart())
               return;
           }
+          if (verify_metadir_when_done) {
+            verify_metadir();
+          }
         }
 
         if (mode == DejaDup.ToolJob.Mode.BACKUP) {
@@ -618,6 +622,9 @@ internal class DuplicityJob : DejaDup.ToolJob
           if (delete_files_if_needed())
             return;
         }
+
+        // done with job, so let's clean up metadir if it exists
+        new DejaDup.RecursiveDelete(metadir).start();
         break;
 
       case NOT_STARTED:
@@ -651,6 +658,10 @@ internal class DuplicityJob : DejaDup.ToolJob
 
   void set_status_file(File file, bool action, bool save = true)
   {
+    // The user doesn't need to see this internal detail.
+    if (file.has_prefix(metadir))
+      return;
+
     if (save) {
       saved_status = null;
       saved_status_file = file;
@@ -1426,5 +1437,95 @@ internal class DuplicityJob : DejaDup.ToolJob
 
     /* Start duplicity instance */
     inst.start.begin(argv, envp);
+  }
+
+  // **************************************************************************
+  // * Metadir support
+  // *
+  // * The way we verify with Duplicity (because its built-in verification
+  // * with the "verify" command is not very flexible) is to insert a canary
+  // * file, then restore that file.
+  // * This will require downloading at least one volume from every backup set
+  // * in the chain (since the canary file will be in each one with slightly
+  // * different contents due to a timestamp).
+  // **************************************************************************
+
+  // The path of the canary metadata dir we insert into our backups (with a "README" file).
+  // This dir must never be excluded, or we'll end up complaining to the user.
+  // So do not put it somewhere that might get excluded (like with a CACHEDIR.TAG file).
+  // Notably, this used to be in cachedir, but we hit that problem and switched to datadir.
+  File get_metadir()
+  {
+    var datadir = Environment.get_user_data_dir();
+    var pkgdir = DejaDup.try_realpath(Path.build_filename(datadir, Config.PACKAGE));
+    return File.new_for_path(Path.build_filename(pkgdir, "metadata"));
+  }
+
+  void fill_and_add_metadir()
+  {
+    try {
+      // Delete old dir, if any, and replace it
+      new DejaDup.RecursiveDelete(metadir).start();
+      metadir.make_directory_with_parents(null);
+
+      // Put a file in there that is one part always constant, and one part
+      // always different, for basic sanity checking.  This way, it will be
+      // included in every backup, but we can still check its contents for
+      // corruption.  We'll stuff seconds-since-epoch in it.
+      var now = new DateTime.now_utc();
+      var msg = "This folder can be safely deleted.\n%s".printf(now.format("%s"));
+      FileUtils.set_contents(Path.build_filename(metadir.get_path(), "README"), msg);
+
+      includes_priority.prepend(metadir);
+    }
+    catch (Error e) {
+      warning("%s", e.message);
+    }
+  }
+
+  // Since verify can be entirely modeled with a restore action, we simply
+  // convert verify modes into restore modes. This method is safe to call
+  // regardless of mode - just make sure it happens early in the sequence.
+  async void convert_verify_modes()
+  {
+    if (mode != DejaDup.ToolJob.Mode.VERIFY_BASIC &&
+        mode != DejaDup.ToolJob.Mode.VERIFY_CLEAN)
+      return; // early exit
+
+    // Use a fresh/fake cache dir if we are in clean mode
+    if (mode == DejaDup.ToolJob.Mode.VERIFY_CLEAN) {
+      // Look like a duplicity tempdir so that clean_tempdirs will clean this for us
+      var template = Path.build_filename(yield DejaDup.get_tempdir(), "duplicity-XXXXXX");
+      forced_cache_dir = DirUtils.mkdtemp(template);
+    }
+
+    // Set up restore arguments
+    mode = DejaDup.ToolJob.Mode.RESTORE;
+    local = File.new_for_path("/");
+    verify_metadir_when_done = true;
+    restore_files = new List<File>();
+    restore_files.append(metadir);
+  }
+
+  void verify_metadir()
+  {
+    var verified = true;
+    string contents;
+    try {
+      var readme = Path.build_filename(metadir.get_path(), "README");
+      FileUtils.get_contents(readme, out contents);
+    }
+    catch (Error e) {
+      verified = false;
+    }
+
+    if (verified) {
+      var lines = contents.split("\n");
+      verified = (lines[0] == "This folder can be safely deleted.");
+    }
+
+    if (!verified) {
+      show_error(DejaDup.ToolJoblet.make_verification_error_message(_("could not restore test file")));
+    }
   }
 }

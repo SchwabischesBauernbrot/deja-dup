@@ -180,8 +180,8 @@ class BaseTest(unittest.TestCase):
         else:
             return window
 
-    def walk_incremental_backup(self, app, password=None, wait=True, title=None):
-        if self.restic:
+    def walk_incremental_backup(self, app, password="", wait=True, title=None):
+        if self.restic and password is not None:
             password = password or "resticpassword"
         if password:
             window = self.get_dialog(app)

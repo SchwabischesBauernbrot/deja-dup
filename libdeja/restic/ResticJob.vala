@@ -8,9 +8,10 @@ using GLib;
 
 /**
  * FIXME:
- * - enable verify operation (blocked by nested includes/excludes, search for RESTIC-VERIFY)
  * - removing old versions of duplicity as we make restic ones (wait until out of beta?)
  * - debug log in About menu
+ * - write errors during restore (write-errors.test)
+ * - look at fixmes in this file
  * - add README.txt to storage location
  */
 
@@ -45,9 +46,6 @@ internal class ResticJoblet : DejaDup.ToolJoblet
     var cachedir = restic_cachedir();
     if (cachedir != null)
       argv.append("--cache-dir=" + cachedir);
-
-    if ((flags & DejaDup.ToolJob.Flags.NO_CACHE) != 0)
-      argv.append("--no-cache");
 
     if (encrypt_password != null && encrypt_password != "")
       envp.append("RESTIC_PASSWORD=" + encrypt_password);
@@ -443,7 +441,6 @@ internal class ResticBackupJoblet : ResticJoblet
     // These calls make sure we include the symlink and the target dirs.
     // (Which is consistent behavior with our Duplicity tool support.)
     DejaDup.expand_links_in_list(ref includes, true);
-    DejaDup.expand_links_in_list(ref includes_priority, true);
     DejaDup.expand_links_in_list(ref excludes, false);
 
     var all_exclude_paths = new List<string>();
@@ -454,19 +451,13 @@ internal class ResticBackupJoblet : ResticJoblet
 
     foreach (var file in excludes) {
       // Avoid duplicating an exclude and an include - restic will choose exclude
-      if (!list_contains_file(includes_priority, file) &&
-          !list_contains_file(includes, file))
+      if (!list_contains_file(includes, file))
       {
         // Exclude both the dir and the dir contents - which lets us add back
         // in child contents later, in a nested include/exclude situation.
         all_exclude_paths.append(escape_path(file.get_path()));
         all_exclude_paths.append(escape_path(file.get_path()) + "/*");
       }
-    }
-    foreach (var file in includes_priority) {
-      // Un-exclude it first
-      all_exclude_paths.append("!" + escape_path(file.get_path()));
-      argv.append(file.get_path()); // doesn't need escaping
     }
     foreach (var file in includes) {
       // Un-exclude it first
@@ -515,7 +506,7 @@ internal class ResticDeleteOldBackupsJoblet : ResticDeleteJobletBase
   }
 }
 
-// Only works if you've done a StatusJoblet first (for num-snapshots value)
+// Only works if you've done a ListSnapshotsJoblet first (for num-snapshots value)
 internal class ResticDeleteOldestBackupJoblet : ResticDeleteJobletBase
 {
   protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
@@ -535,7 +526,7 @@ internal class ResticDeleteOldestBackupJoblet : ResticDeleteJobletBase
   }
 }
 
-internal class ResticStatusJoblet : ResticJoblet
+internal class ResticSnapshotsJoblet : ResticJoblet
 {
   protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
   {
@@ -741,6 +732,37 @@ internal class ResticRestoreJoblet : ResticJoblet
   }
 }
 
+internal class ResticCheckJoblet : ResticJoblet
+{
+  public bool read_data {get; construct;}
+  public ResticCheckJoblet(bool read_data)
+  {
+    Object(read_data: read_data);
+  }
+
+  protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
+  {
+    base.prepare_args(ref argv, ref envp);
+
+    argv.append("check");
+
+    if (read_data) {
+      // 64M is arbitrary - enough to test four "packs" (with the default pack
+      // size of 16MiB), but still respectful of bandwidth.
+      argv.append("--read-data-subset=64M");
+    } else {
+      // Read as little data as possible
+      argv.append("--with-cache");
+    }
+  }
+
+  protected override void handle_fatal_error(string msg)
+  {
+    var new_msg = make_verification_error_message(msg);
+    base.handle_fatal_error(new_msg);
+  }
+}
+
 internal class ResticJob : DejaDup.ToolJobChain
 {
   public override async void start()
@@ -753,8 +775,8 @@ internal class ResticJob : DejaDup.ToolJobChain
       var delete_after = settings.get_int(DejaDup.DELETE_AFTER_KEY);
 
       append_to_chain(new ResticUnlockJoblet());
-      // only need status call if we run out of space, but quick to do always
-      append_to_chain(new ResticStatusJoblet());
+      // only need snapshots call if we run out of space, but it's quick to do always
+      append_to_chain(new ResticSnapshotsJoblet());
       append_to_chain(new ResticBackupJoblet());
       if (delete_after > 0)
         append_to_chain(new ResticDeleteOldBackupsJoblet(delete_after));
@@ -774,11 +796,18 @@ internal class ResticJob : DejaDup.ToolJobChain
       break;
     case Mode.LIST_SNAPSHOTS:
       append_to_chain(new ResticUnlockJoblet());
-      append_to_chain(new ResticStatusJoblet());
+      append_to_chain(new ResticSnapshotsJoblet());
       break;
     case Mode.LIST_FILES:
       append_to_chain(new ResticUnlockJoblet());
       append_to_chain(new ResticListJoblet());
+      break;
+    case Mode.VERIFY_BASIC:
+      append_to_chain(new ResticCheckJoblet(false));
+      break;
+    case Mode.VERIFY_CLEAN:
+      append_to_chain(new ResticUnlockJoblet());
+      append_to_chain(new ResticCheckJoblet(true));
       break;
     default:
       warning("Unknown mode %d", mode);
