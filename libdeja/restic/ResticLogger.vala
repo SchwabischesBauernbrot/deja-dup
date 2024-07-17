@@ -81,4 +81,3 @@ public class DejaDup.ResticLogger : Object
     }
   }
 }
-

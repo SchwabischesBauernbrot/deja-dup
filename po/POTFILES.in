@@ -117,6 +117,7 @@ libdeja/libtool/ToolJobChain.vala
 libdeja/libtool/ToolJoblet.vala
 libdeja/restic/ResticInstance.vala
 libdeja/restic/ResticJob.vala
+libdeja/restic/ResticLogger.vala
 libdeja/restic/ResticPlugin.vala
 monitor/BackupInterface.vala
 monitor/GameMode.vala
