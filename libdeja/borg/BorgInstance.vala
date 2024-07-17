@@ -10,6 +10,11 @@ internal class BorgInstance : ToolInstance
 {
   public signal void message(Json.Reader reader);
 
+  protected override string _name()
+  {
+    return "borg";
+  }
+
   protected override void _send_error(Error e)
   {
     // FIXME message({"ERROR", "1"}, null, e.message);

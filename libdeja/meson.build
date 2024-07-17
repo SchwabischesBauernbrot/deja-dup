@@ -49,6 +49,7 @@ libdeja = shared_library(
   'libtool/ToolJoblet.vala',
   'restic/ResticInstance.vala',
   'restic/ResticJob.vala',
+  'restic/ResticLogger.vala',
   'restic/ResticPlugin.vala',
   dependencies: [
     gio_dep,

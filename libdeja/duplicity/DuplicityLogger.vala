@@ -195,40 +195,17 @@ class Stanza : Object
 
     if (this.data != null) {
       foreach (var line in this.data)
-        val += "\n" + obscured_freeform_text(obscurer, line);
+        val += "\n" + obscurer.replace_freeform_text(line);
     }
 
     foreach (var line in this.text.split("\n")) {
-      val += "\n. " + obscured_freeform_text(obscurer, line);
+      val += "\n. " + obscurer.replace_freeform_text(line);
     }
 
     return val;
   }
 
   // *****************
-
-  static string obscured_freeform_text(DejaDup.LogObscurer obscurer, string input)
-  {
-    // We do not have to be brilliant. Err on the side of caution and obscure
-    // more than we need.
-    // Examples of duplicity output that we have to handle:
-    // . Writing xxx of type reg
-    // . Deleting /tmp/duplicity-6hlzxj66-tempdir/mktemp-g_blz8bm-2
-    // . Releasing lockfile b'/.../lockfile'
-    // . Ignoring file (rejected by backup set) 'xxx'
-
-    // doesn't perfectly handle embedded quotes, but that's mostly fine
-    var tokens = input.split_set(" '\"");
-    string[] result = {};
-    foreach (var token in tokens) {
-      if (token.contains("/") ||
-          (token != "." && !token.has_suffix(".") && token.contains(".")))
-        result += obscurer.replace_path(token);
-      else
-        result += obscurer.replace_word_if_present(token);
-    }
-    return string.joinv(" ", result);
-  }
 
   // If start is < 0, starts at word.length - 1.
   static int num_suffix(string word, char ch, long start = -1)

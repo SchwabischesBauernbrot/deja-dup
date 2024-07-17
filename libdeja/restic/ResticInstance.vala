@@ -13,6 +13,11 @@ internal class ResticInstance : ToolInstance
   public signal void bad_password();
   public signal void fatal_error(string msg);
 
+  protected override string _name()
+  {
+    return "restic";
+  }
+
   protected override void _send_error(Error e)
   {
     fatal_error(e.message);

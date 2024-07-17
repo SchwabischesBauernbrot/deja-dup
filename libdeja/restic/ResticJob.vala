@@ -9,10 +9,10 @@ using GLib;
 /**
  * FIXME:
  * - removing old versions of duplicity as we make restic ones (wait until out of beta?)
- * - debug log in About menu
  * - write errors during restore (write-errors.test)
- * - look at fixmes in this file
  * - add README.txt to storage location
+ * - look at fixmes in this file
+ * - look at restic bugs in gitlab
  */
 
 internal class ResticJoblet : DejaDup.ToolJoblet

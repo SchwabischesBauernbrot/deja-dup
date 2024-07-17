@@ -80,4 +80,27 @@ public class DejaDup.LogObscurer : Object
 
     return scheme + replace_path(uri.substring(scheme.length));
   }
+
+  public string replace_freeform_text(string input)
+  {
+    // We do not have to be brilliant. Err on the side of caution and obscure
+    // more than we need.
+    // Examples of duplicity output that we have to handle:
+    // . Writing xxx of type reg
+    // . Deleting /tmp/duplicity-6hlzxj66-tempdir/mktemp-g_blz8bm-2
+    // . Releasing lockfile b'/.../lockfile'
+    // . Ignoring file (rejected by backup set) 'xxx'
+
+    // doesn't perfectly handle embedded quotes, but that's mostly fine
+    var tokens = input.split_set(" '\"");
+    string[] result = {};
+    foreach (var token in tokens) {
+      if (token.contains("/") ||
+          (token != "." && !token.has_suffix(".") && token.contains(".")))
+        result += replace_path(token);
+      else
+        result += replace_word_if_present(token);
+    }
+    return string.joinv(" ", result);
+  }
 }

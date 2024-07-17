@@ -71,6 +71,8 @@ internal abstract class ToolInstance : Object
       cont_child();
   }
 
+  protected abstract string _name();
+
   protected abstract void _send_error(Error e);
 
   // true if we finished the stanza
@@ -204,11 +206,14 @@ internal abstract class ToolInstance : Object
         stanza += line;
 
         try {
-          if (_process_line(stanza, line))
+          if (_process_line(stanza, line)) {
+            add_stanza_to_tail(stanza);
             stanza = "";
+          }
         }
         catch (Error err) {
           warning("%s\n", err.message);
+          add_stanza_to_tail(stanza);
           stanza = "";
         }
       }
@@ -258,6 +263,8 @@ internal abstract class ToolInstance : Object
     watch_id = 0;
     Process.close_pid(pid);
 
+    write_tail_to_cache();
+
     process_done = true;
     if (read_loop == null)
       send_done_for_status();
@@ -274,5 +281,41 @@ internal abstract class ToolInstance : Object
     child_pid = (Pid)0;
     done(success, cancelled);
     read_loop.quit();
+  }
+
+  // Keeps track of recent processed stanzas
+  Queue<string> tail;
+  void add_stanza_to_tail(string stanza)
+  {
+    if (tail == null)
+      tail = new Queue<string>();
+
+    tail.push_tail(stanza);
+    while (tail.get_length() > 50) {
+      tail.pop_head();
+    }
+  }
+
+  void write_tail_to_cache()
+  {
+    if (tail == null)
+      return;
+
+    var cachedir = Environment.get_user_cache_dir();
+    if (cachedir == null)
+      return;
+
+    var cachefile = Path.build_filename(cachedir, Config.PACKAGE, _name() + ".log");
+
+    var contents = "";
+    foreach (var stanza in tail.head)
+      contents += stanza + "\n";
+
+    try {
+      FileUtils.set_contents(cachefile, contents);
+    }
+    catch (Error e) {
+      info("%s", e.message);
+    }
   }
 }

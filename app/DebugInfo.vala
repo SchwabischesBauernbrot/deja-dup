@@ -28,6 +28,11 @@ public class DebugInfo
       text += "\nLatest Duplicity Log:\n%s".printf(log);
     }
 
+    var restic_log = DejaDup.ResticLogger.from_cache_log(obscurer);
+    if (restic_log != null) {
+      text += "\nLatest Restic Log:\n%s".printf(restic_log);
+    }
+
     return "```\n%s\n```".printf(text.chomp());
   }
 
