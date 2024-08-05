@@ -33,16 +33,7 @@ public class ResticPlugin : DejaDup.ToolPlugin
     if (has_been_setup)
       return;
 
-    string output;
-    Process.spawn_sync(null, {restic_command(), "version"}, null,
-                       SpawnFlags.SEARCH_PATH, null, out output);
-
-    var tokens = output.split(" ");
-    if (tokens == null || tokens.length < 2)
-      throw new SpawnError.FAILED(_("Could not understand restic version."));
-
-    // sample output: "restic 0.12.0 compiled with go1.15.8 on linux/amd64"
-    this.version = tokens[1].strip();
+    this.version = discover_version();
 
     int major, minor, micro;
     if (!DejaDup.parse_version(version, out major, out minor, out micro))
@@ -55,6 +46,49 @@ public class ResticPlugin : DejaDup.ToolPlugin
     }
 
     has_been_setup = true;
+  }
+
+  string? parse_json_version(string line)
+  {
+    if (!line.has_prefix("{"))
+      return null;
+    try {
+      var parser = new Json.Parser.immutable_new();
+      parser.load_from_data(line);
+      var root = parser.get_root();
+      var object = root.get_object();
+      return object.get_string_member("version");
+    }
+    catch (Error err) {
+      return null;
+    }
+  }
+
+  string discover_version() throws SpawnError
+  {
+    string output;
+    Process.spawn_sync(null, {restic_command(), "version", "--json"}, null,
+                       SpawnFlags.SEARCH_PATH, null, out output);
+
+    // Output looks like:
+    // {"version":"0.17.0","go_version":"go1.22.2","go_os":"linux","go_arch":"amd64"}
+
+    // Let's be defensive about the future and scan for multiple lines.
+    // (Maybe some random non-JSON output happens, or an exit error blob.)
+    var lines = output.split("\n");
+    foreach (var line in lines) {
+      var version = parse_json_version(line);
+      if (version != null)
+        return version;
+    }
+
+    // We didn't find a JSON version.
+    // Let's assume it's an old release (pre 0.17) without a JSON version.
+    // Sample output: "restic 0.12.0 compiled with go1.22.2 on linux/amd64"
+    var tokens = output.split(" ");
+    if (tokens == null || tokens.length < 2)
+      throw new SpawnError.FAILED(_("Could not understand restic version."));
+    return tokens[1].strip();
   }
 
   public override string get_version() throws Error
