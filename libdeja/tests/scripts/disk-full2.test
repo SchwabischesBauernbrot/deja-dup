@@ -44,6 +44,7 @@ Output=^
 [Restic backup 1]
 #Fatal: blarg blarg: no space left on device
 Output=^
+Return=1
 
 [Restic forget]
 KeepLast=1
@@ -51,3 +52,4 @@ KeepLast=1
 [Restic backup 2]
 #Fatal: blarg blarg: no space left on device
 Output=^
+Return=1

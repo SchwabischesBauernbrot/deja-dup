@@ -25,3 +25,4 @@ Runs=unlock;status;backup;
 # duplicity's format for the test runner's error matching. We don't currently
 # parse restic's error, outside of detecting the leading 'Fatal:'
 Output=Fatal: Permission denied when trying to create ‘/local’.
+Return=1

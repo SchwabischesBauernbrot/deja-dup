@@ -18,3 +18,4 @@ Runs=unlock;status;backup 1;init;backup 2;verify;
 
 [Restic backup 1]
 Output=Fatal: unable to open config file: blarg
+Return=10

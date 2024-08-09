@@ -1067,7 +1067,7 @@ void process_restic_block(KeyFile keyfile, string group, BackupRunner br) throws
   var version = "9.9.99";
   if (keyfile.has_key(group, "Version"))
     version = get_string_field(keyfile, group, "Version");
-  add_to_mockscript("ARGS: version\n\nrestic %s compiled with go1.15.8 on linux/amd64\n".printf(version));
+  add_to_mockscript("ARGS: version --json\n\nrestic %s compiled with go1.15.8 on linux/amd64\n".printf(version));
 
   if (keyfile.has_key(group, "Error"))
     br.error_str = keyfile.get_string(group, "Error");

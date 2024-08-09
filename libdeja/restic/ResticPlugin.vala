@@ -26,7 +26,7 @@ public class ResticPlugin : DejaDup.ToolPlugin
   }
 
   const int REQUIRED_MAJOR = 0;
-  const int REQUIRED_MINOR = 14;
+  const int REQUIRED_MINOR = 17;
   const int REQUIRED_MICRO = 0;
   void do_initial_setup () throws Error
   {

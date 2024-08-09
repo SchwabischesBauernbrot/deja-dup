@@ -25,9 +25,7 @@ internal class ResticJoblet : DejaDup.ToolJoblet
   protected override ToolInstance make_instance() {
     var instance = new ResticInstance();
     add_handler(instance.message.connect(handle_message));
-    add_handler(instance.bad_password.connect(handle_bad_password));
     add_handler(instance.fatal_error.connect(handle_fatal_error));
-    add_handler(instance.no_repository.connect(handle_no_repository));
     return instance;
   }
 
@@ -111,6 +109,7 @@ internal class ResticJoblet : DejaDup.ToolJoblet
   }
 
   protected virtual void handle_no_repository() {}
+  protected virtual bool handle_out_of_space() {return false;}
 
   protected override void handle_done(bool success, bool cancelled)
   {
@@ -119,8 +118,22 @@ internal class ResticJoblet : DejaDup.ToolJoblet
     base.handle_done(success, cancelled);
   }
 
-  protected virtual void handle_fatal_error(string msg)
+  protected virtual void handle_fatal_error(int code, string msg)
   {
+    switch (code)
+    {
+      case ResticInstance.ERROR_NO_REPOSITORY:
+        handle_no_repository();
+        return;
+      case ResticInstance.ERROR_BAD_PASSWORD:
+        bad_encryption_password();
+        return;
+      case ResticInstance.ERROR_OUT_OF_SPACE:
+        if (handle_out_of_space())
+          return;
+        break;
+    }
+
     if (ignore_errors)
       return;
 
@@ -165,25 +178,9 @@ internal class ResticJoblet : DejaDup.ToolJoblet
     return "--repo=" + repo;
   }
 
-  string? get_msgid(Json.Reader reader)
+  void handle_message(string? msgid, Json.Reader reader)
   {
-    string msgid = null;
-    if (reader.read_member("message_type"))
-      msgid = reader.get_string_value();
-    reader.end_member();
-
-    return msgid;
-  }
-
-  void handle_message(Json.Reader reader)
-  {
-    var msgid = get_msgid(reader);
     process_message(msgid, reader);
-  }
-
-  void handle_bad_password()
-  {
-    bad_encryption_password();
   }
 
   string? restic_cachedir()
@@ -273,26 +270,15 @@ internal class ResticBackupJoblet : ResticJoblet
     base.handle_done(success, cancelled);
   }
 
-  protected override void handle_fatal_error(string msg)
+  protected override bool handle_out_of_space()
   {
-    // FIXME: make this more official with a json output line or return code.
-    // Restic behavior when low on space:
-    // - If zero bytes are available, it can't create a lock file and errors out.
-    //   (With a bare stdout message, so we don't detect and report the message.)
-    // - If there isn't enough space for a chunk of data, it reports a fatal
-    //   "no space left on device" error. Which we catch here. We can resume
-    //   the backup from the last index written, once we free up some space.
-    // - Although sometimes it instead jumps to 100% and sits there forever... 🤷
-    // - If there isn't enough space to even prune (because it repacks some data),
-    //   then... I'm not fully sure, it's hard to reproduce.
-    if (msg.has_suffix(": no space left on device") && chain_get_num_snapshots() > 1) {
+    if (chain_get_num_snapshots() > 1) {
       chain.prepend_to_chain(new ResticBackupJoblet()); // 2nd
       chain.prepend_to_chain(new ResticDeleteOldestBackupJoblet()); // 1st
       ignore_errors = true; // ignore the non-zero exit status
-      return;
+      return true;
     }
-
-    base.handle_fatal_error(msg);
+    return false;
   }
 
   protected override async void prepare() throws Error
@@ -668,17 +654,6 @@ internal class ResticRestoreJoblet : ResticJoblet
     Object(restore_file: restore_file, percentage: percentage);
   }
 
-  construct {
-    // FIXME: restic will error out even for benign errors like "we can't
-    // set file properties on /home":
-    // ```
-    // ignoring error for /home: UtimesNano: operation not permitted
-    // Fatal: There were 1 errors
-    // ```
-    // We need a more nuanced approach here.
-    ignore_errors = true;
-  }
-
   protected override void handle_done(bool success, bool cancelled)
   {
     if (success)
@@ -756,10 +731,10 @@ internal class ResticCheckJoblet : ResticJoblet
     }
   }
 
-  protected override void handle_fatal_error(string msg)
+  protected override void handle_fatal_error(int code, string msg)
   {
     var new_msg = make_verification_error_message(msg);
-    base.handle_fatal_error(new_msg);
+    base.handle_fatal_error(code, new_msg);
   }
 }
 

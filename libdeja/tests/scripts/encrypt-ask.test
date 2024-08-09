@@ -72,6 +72,8 @@ Runs=unlock 1;unlock 2;unlock 3;status;backup;verify;
 
 [Restic unlock 1]
 Output=Fatal: wrong password or no key found
+Return=1
 
 [Restic unlock 2]
 Output=Fatal: an empty password is not a password
+Return=1

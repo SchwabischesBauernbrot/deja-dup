@@ -18,3 +18,4 @@ Error=An error occurred while validating your backup: ‘custom message’.\n\nT
 
 [Restic verify]
 Output=Fatal: custom message
+Return=1

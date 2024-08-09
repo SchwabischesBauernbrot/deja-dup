@@ -11,6 +11,7 @@ SPDX-FileCopyrightText: Michael Terry
 
 ##### Packaging
 - Require libadwaita 1.6
+- Require restic 0.17 (if restic is enabled)
 
 # 46.1
 - Fix backing up to and restoring from WebDAV servers
