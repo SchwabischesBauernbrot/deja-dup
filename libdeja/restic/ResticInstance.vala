@@ -86,9 +86,7 @@ internal class ResticInstance : ToolInstance
   {
     // Handle a few cases that aren't converted to a code yet
     // FIXME: need to fix these upstream to emit a json message instead
-    if (message == "Fatal: wrong password or no key found" ||
-        message == "Fatal: an empty password is not a password" ||
-        message == "Fatal: Fatal: an empty password is not a password") {
+    if (message == "Fatal: wrong password or no key found") {
       code = ERROR_BAD_PASSWORD;
     } else if (message.has_suffix(": no space left on device")) {
       // Restic behavior when low on space:

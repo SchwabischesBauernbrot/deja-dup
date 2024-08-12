@@ -29,4 +29,6 @@ OutputScript=true
 Encrypted=true
 
 # No Restic test
-# cannot have an unencrypted repo
+# redundant with encrypt-ask
+# restic doesn't have encryption without password - like, it doens't sometimes
+# pull metadata from a local cache like duplicity does.

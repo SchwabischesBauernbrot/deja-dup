@@ -6,6 +6,7 @@ SPDX-FileCopyrightText: Michael Terry
 # 47.alpha
 - Fix a case of "another duplicity instance is already running" error
 - Use new adwaita widgets (button rows and spinner)
+- Restic: Allow creating a no-password backup
 - Restic: Enable post-backup verification checks
 - Restic: Show logs in troubleshooting dialog
 

@@ -157,11 +157,7 @@ class BaseTest(unittest.TestCase):
         window.button("Forward").click()  # storage location
 
         # window might have closed if auto-launched, so regrab it
-        if self.restic:
-            window = self.get_dialog(app)
-            password = password or "resticpassword"
-        else:
-            window = self.get_dialog(app)
+        window = self.get_dialog(app)
         if password:
             window.child(roleName="text", label="Encryption password").text = password
             window.child(roleName="text", label="Confirm password").text = password
@@ -181,8 +177,6 @@ class BaseTest(unittest.TestCase):
             return window
 
     def walk_incremental_backup(self, app, password="", wait=True, title=None):
-        if self.restic and password is not None:
-            password = password or "resticpassword"
         if password:
             window = self.get_dialog(app)
             window.child(roleName="text", label="Encryption password").typeText(

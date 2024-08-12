@@ -9,7 +9,6 @@ using GLib;
 public abstract class DejaDup.ToolPlugin : Object
 {
   public string name {get; protected set;}
-  public bool requires_encryption {get; protected set; default = false;}
   public abstract string get_version() throws Error;
   public virtual string[] get_dependencies() {return {};} // list of what-provides hints
   public abstract DejaDup.ToolJob create_job() throws Error;

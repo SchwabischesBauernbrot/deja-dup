@@ -42,7 +42,6 @@ public abstract class AssistantOperation : Assistant
   protected Gtk.Widget password_page {get; private set;}
   protected Gtk.Widget nag_page {get; private set;}
   protected bool nagged;
-  List<Gtk.Widget> encryption_choice_widgets;
   List<Gtk.Widget> first_password_widgets;
   MainLoop password_ask_loop;
 
@@ -353,7 +352,7 @@ public abstract class AssistantOperation : Assistant
     encrypt_enabled.title = _("_Password-protect your backup");
     encrypt_enabled.notify["active"].connect(check_password_validity);
     group.add(encrypt_enabled);
-    encryption_choice_widgets.append(encrypt_enabled);
+    first_password_widgets.append(encrypt_enabled);
 
     encrypt_entry = new Adw.PasswordEntryRow();
     encrypt_entry.activates_default = true;
@@ -773,15 +772,11 @@ public abstract class AssistantOperation : Assistant
 
   void configure_password_page(bool first)
   {
-    if (first && DejaDup.get_tool().requires_encryption)
-      set_page_title(password_page, _("Set Encryption Password"));
-    else if (first)
+    if (first)
       set_page_title(password_page, _("Require Password?"));
     else
       set_page_title(password_page, _("Encryption Password Needed"));
 
-    foreach (Gtk.Widget w in encryption_choice_widgets)
-      w.visible = first && !DejaDup.get_tool().requires_encryption;
     foreach (Gtk.Widget w in first_password_widgets)
       w.visible = first;
 

@@ -278,7 +278,6 @@ class BackupRunner : Object
   public bool is_full = false; // we don't often give INFO 3 which triggers is_full()
   public bool is_first = false;
   public int passphrases = 0;
-  public bool default_passphrase = false;
 
   public void run()
   {
@@ -325,8 +324,6 @@ class BackupRunner : Object
     op.progress.connect((percent) => {
     });
 
-    if (default_passphrase)
-      op.set_passphrase("test");
     op.passphrase_required.connect(() => {
       Test.message("Passphrase required");
       if (passphrases == 0)
@@ -814,7 +811,7 @@ int restic_path_cmp(string a, string b)
 string restic_args(BackupRunner br, string mode, string[] extra_excludes,
                    string[] sym_target_excludes, string[] extra_includes,
                    int keep_last, int keep_within, string? file_to_restore,
-                   string? snapshot)
+                   string? snapshot, bool no_password)
 {
   var cachedir = Environment.get_variable("XDG_CACHE_HOME");
   var configdir = Environment.get_variable("XDG_CONFIG_HOME");
@@ -840,6 +837,8 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
   args.append("--json");
   args.append("--cleanup-cache");
   args.append("--cache-dir=%s/deja-dup/restic".printf(cachedir));
+  if (no_password)
+    args.append("--insecure-no-password");
   args.append("'--repo=" + backupdir + "'");
 
   switch (mode) {
@@ -983,7 +982,7 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
   string file_to_restore = null;
   int keep_last = -1;
   int keep_within = -1;
-  bool no_password = false;
+  bool passphrase = false;
   string output = null;
   int return_code = 0;
   string script = null;
@@ -1007,8 +1006,8 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
       keep_last = keyfile.get_integer(group, "KeepLast");
     if (keyfile.has_key(group, "KeepWithin"))
       keep_within = keyfile.get_integer(group, "KeepWithin");
-    if (keyfile.has_key(group, "NoPassword"))
-      no_password = keyfile.get_boolean(group, "NoPassword");
+    if (keyfile.has_key(group, "Passphrase"))
+      passphrase = keyfile.get_boolean(group, "Passphrase");
     if (keyfile.has_key(group, "Output"))
       output = get_string_field(keyfile, group, "Output");
     if (keyfile.has_key(group, "Script"))
@@ -1025,7 +1024,7 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
 
   var dupscript = "ARGS: " + restic_args(br, mode, excludes, sym_target_excludes,
                                          includes, keep_last, keep_within,
-                                         file_to_restore, snapshot);
+                                         file_to_restore, snapshot, !passphrase);
 
   if (cancel) {
     dupscript += "\n" + "DELAY: 10";
@@ -1048,10 +1047,10 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
     dupscript += "\n" + "SCRIPT: " + script;
   }
 
-  if (!no_password) {
-    dupscript += "\n" + "PASSPHRASE: test";
+  dupscript += "\n" + "PASSPHRASE:";
+  if (passphrase) {
+    dupscript += " test";
   }
-  br.default_passphrase = true;
 
   if (output != null && output != "") {
     // GLib prior to 2.59 added an extra \n to output, but we need \n\n

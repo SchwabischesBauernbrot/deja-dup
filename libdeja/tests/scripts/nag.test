@@ -68,8 +68,22 @@ Runs=unlock 1;unlock 2;status;backup;unlock 3;unlock 4;verify-clean;
 Output=Fatal: wrong password or no key found
 Return=1
 
+[Restic unlock 2]
+Passphrase=true
+
+[Restic status]
+Passphrase=true
+
+[Restic backup]
+Passphrase=true
+
 [Restic unlock 3]
 # In the "nag" flow, the operation clears password state
-NoPassword=true
 Output=Fatal: wrong password or no key found
 Return=1
+
+[Restic unlock 4]
+Passphrase=true
+
+[Restic verify-clean]
+Passphrase=true

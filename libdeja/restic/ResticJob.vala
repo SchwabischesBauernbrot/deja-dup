@@ -45,7 +45,11 @@ internal class ResticJoblet : DejaDup.ToolJoblet
     if (cachedir != null)
       argv.append("--cache-dir=" + cachedir);
 
-    if (encrypt_password != null && encrypt_password != "")
+    if (encrypt_password == null || encrypt_password == "") {
+      argv.append("--insecure-no-password");
+      envp.append("RESTIC_PASSWORD=");
+    }
+    else
       envp.append("RESTIC_PASSWORD=" + encrypt_password);
 
     // Fill envp with rclone config if needed

@@ -14,10 +14,6 @@ public class ResticPlugin : DejaDup.ToolPlugin
   construct
   {
     name = "restic";
-
-    // Restic requires a password as a matter of policy:
-    // https://github.com/restic/restic/issues/1018
-    requires_encryption = true;
   }
 
   public override string[] get_dependencies()
