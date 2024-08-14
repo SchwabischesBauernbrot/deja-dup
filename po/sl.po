@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-07-15 23:32+0000\n"
-"PO-Revision-Date: 2024-07-16 22:55+0200\n"
+"POT-Creation-Date: 2024-08-14 15:32+0000\n"
+"PO-Revision-Date: 2024-08-14 23:45+0200\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <sl@li.org>\n"
 "Language: sl\n"
@@ -109,7 +109,7 @@ msgstr "Ustvarjanje varnostne kopije …"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:860
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
 msgid "Backups needs your input to continue"
 msgstr "Program zahteva odziv pred nadaljevanjem"
 
@@ -141,28 +141,32 @@ msgstr "_Podrobnosti"
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "Za nadaljevanje je treba namestiti navedene pakete:"
 
+#: app/AssistantOperation.vala:350
+msgid "Wrong encryption password. Try again."
+msgstr "Napačno geslo za šifriranje. Poskusite znova."
+
 #. always default to encrypted
-#: app/AssistantOperation.vala:352
+#: app/AssistantOperation.vala:361
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
 msgstr ""
 "Za obnovitev datotek je zahtevano geslo. Geslo si zapišite na varno mesto."
 
-#: app/AssistantOperation.vala:353
+#: app/AssistantOperation.vala:362
 msgid "_Password-protect your backup"
 msgstr "Zaščita varnostne kopije z _geslom"
 
-#: app/AssistantOperation.vala:360 app/AssistantOperation.vala:403
+#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
 #: data/ui/PassphraseDialog.ui:18
 msgid "E_ncryption password"
 msgstr "_Šifrirno geslo"
 
-#: app/AssistantOperation.vala:369
+#: app/AssistantOperation.vala:378
 msgid "Confir_m password"
 msgstr "Potrdi _geslo"
 
-#: app/AssistantOperation.vala:391
+#: app/AssistantOperation.vala:400
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
@@ -172,52 +176,48 @@ msgstr ""
 "v nujnih primerih tudi pridobili, ponovno vnesite geslo za šifriranje ter "
 "opravite kratek preizkus obnavljanja."
 
-#: app/AssistantOperation.vala:410
+#: app/AssistantOperation.vala:419
 msgid "Test every two _months"
 msgstr "Preizkusi vsake dva _meseca"
 
-#: app/AssistantOperation.vala:437
+#: app/AssistantOperation.vala:446
 msgid "_Grant Access"
 msgstr "_Dovoli dostop"
 
-#: app/AssistantOperation.vala:502
+#: app/AssistantOperation.vala:511
 msgid "Install Packages"
 msgstr "Namesti pakete"
 
-#: app/AssistantOperation.vala:517
+#: app/AssistantOperation.vala:526
 msgid "Summary"
 msgstr "Povzetek"
 
-#: app/AssistantOperation.vala:539
+#: app/AssistantOperation.vala:548
 msgid "Restore Test"
 msgstr "Preizkus obnavljanja"
 
-#: app/AssistantOperation.vala:547
+#: app/AssistantOperation.vala:556
 msgid "Grant Access"
 msgstr "Dovoli dostop"
 
-#: app/AssistantOperation.vala:777
-msgid "Set Encryption Password"
-msgstr "Nastavi šifrirno geslo"
-
-#: app/AssistantOperation.vala:779
+#: app/AssistantOperation.vala:786
 msgid "Require Password?"
 msgstr "Ali naj bo geslo zahtevano?"
 
-#: app/AssistantOperation.vala:781
+#: app/AssistantOperation.vala:788
 msgid "Encryption Password Needed"
 msgstr "Zahtevano je šifrirno geslo"
 
-#: app/AssistantOperation.vala:828
+#: app/AssistantOperation.vala:835
 msgid "Backups needs your encryption password to continue"
 msgstr "Varnostna kopija zahteva šifrirno geslo pred nadaljevanjem"
 
-#: app/AssistantOperation.vala:902 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Namesti"
 
-#: app/AssistantOperation.vala:907 app/Browser.vala:278
+#: app/AssistantOperation.vala:914 app/Browser.vala:278
 msgid "Backups needs to install packages to continue"
 msgstr "Pred nadaljevanjem je treba namestiti dodatne pakete"
 
@@ -1608,11 +1608,11 @@ msgstr "Premor (ni omrežne povezave)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:348
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:338
 msgid "Backup location is too small."
 msgstr "Mesto varnostnega kopiranja je premajhno."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:349
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:339
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Poskusite uporabiti mesto z vsaj %s prostora."
@@ -1775,21 +1775,17 @@ msgid "Please investigate the problem or start a new, separate backup."
 msgstr "Raziščite težavo ali zaženite novo, ločeno varnostno kopiranje."
 
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:602
+#: libdeja/restic/ResticJob.vala:592
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "zunanji"
 
-#: libdeja/restic/ResticPlugin.vala:42
-msgid "Could not understand restic version."
-msgstr "Ni mogoče raztolmačiti različice restic."
-
-#: libdeja/restic/ResticPlugin.vala:49
+#: libdeja/restic/ResticPlugin.vala:36
 #, c-format
 msgid "Could not understand restic version ‘%s’."
 msgstr "Ni mogoče raztolmačiti različice restic »%s«."
 
-#: libdeja/restic/ResticPlugin.vala:52
+#: libdeja/restic/ResticPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%d of restic, but only found version "
@@ -1798,7 +1794,11 @@ msgstr ""
 "Zahtevana je različica programa restic vsaj %d.%d.%d, najdena pa je le "
 "različica %d.%d.%d."
 
-#: libdeja/restic/ResticPlugin.vala:91
+#: libdeja/restic/ResticPlugin.vala:86
+msgid "Could not understand restic version."
+msgstr "Ni mogoče raztolmačiti različice restic."
+
+#: libdeja/restic/ResticPlugin.vala:121
 msgid "This storage location is not yet supported."
 msgstr "To mesto shranjevanja še ni podprto."
 
