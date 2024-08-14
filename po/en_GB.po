@@ -1,119 +1,713 @@
 # English (United Kingdom) translation for deja-dup
 # Copyright (c) 2014 Rosetta Contributors and Canonical Ltd 2014
 # SPDX-License-Identifier: GPL-3.0-or-later
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2014.
+# Andi Chandler <andi@gowling.com>, 2024.
+# Bruce Cowan <bruce@bcowan.me.uk>, 2024.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
-"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2020-06-21 21:37-0400\n"
-"PO-Revision-Date: 2020-05-20 08:14+0000\n"
-"Last-Translator: Michael Terry <mike@mterry.name>\n"
-"Language-Team: English (United Kingdom) <en_GB@li.org>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
+"POT-Creation-Date: 2024-08-12 19:46+0000\n"
+"PO-Revision-Date: 2024-08-14 11:21+0100\n"
+"Last-Translator: Bruce Cowan <bruce@bcowan.me.uk>\n"
+"Language-Team: English - United Kingdom <en@li.org>\n"
+"Language: en_GB\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:15+0000\n"
-"X-Generator: Launchpad (build 1cbd0aa39df153c901321817f9b57cf3f232b507)\n"
+"X-Generator: Poedit 3.4.4\n"
 
-#. Translators: Monitor in this sense means something akin to 'watcher', not
-#. a computer screen.  This program acts like a daemon that kicks off
-#. backups at scheduled times.
-#: data/org.gnome.DejaDup.Monitor.desktop.in:6 monitor/monitor.vala:246
-msgid "Backup Monitor"
-msgstr "Backup Monitor"
+#: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
+msgid "Co_ntinue"
+msgstr "Co_ntinue"
 
-#: data/org.gnome.DejaDup.Monitor.desktop.in:7
-msgid "Schedules backups at regular intervals"
-msgstr "Schedules backups at regular intervals"
+#: app/Assistant.vala:293
+msgctxt "verb"
+msgid "_Test"
+msgstr "_Test"
 
-#: data/org.gnome.DejaDup.Monitor.desktop.in:9
-#: data/org.gnome.DejaDup.desktop.in:9
-msgid "@icon@"
-msgstr "@icon@"
+#: app/Assistant.vala:329
+msgid "_Pause"
+msgstr "_Pause"
+
+#: app/Assistant.vala:332
+msgid "_Back"
+msgstr "_Back"
+
+#: app/Assistant.vala:334
+msgid "_Close"
+msgstr "_Close"
+
+#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
+#: data/ui/PassphraseDialog.ui:29
+msgid "_Cancel"
+msgstr "_Cancel"
+
+#: app/Assistant.vala:350
+msgid "_Forward"
+msgstr "_Forward"
+
+#: app/AssistantBackup.vala:21
+msgctxt "back up is verb"
+msgid "Back Up"
+msgstr "Back Up"
+
+#: app/AssistantBackup.vala:28
+msgctxt "back up is verb"
+msgid "_Back Up"
+msgstr "_Back Up"
+
+#: app/AssistantBackup.vala:67
+msgid ""
+"The following folders cannot be backed up because Backups does not have "
+"access to them:"
+msgstr ""
+"The following folders cannot be backed up because Backups does not have "
+"access to them:"
+
+#: app/AssistantBackup.vala:83
+msgid "Creating the first backup.  This may take a while."
+msgstr "Creating the first backup.  This may take a while."
+
+#: app/AssistantBackup.vala:84
+msgid ""
+"Creating a fresh backup to protect against backup corruption.  This will "
+"take longer than normal."
+msgstr ""
+"Creating a fresh backup to protect against backup corruption.  This will "
+"take longer than normal."
+
+#. Translators:  This is the phrase 'Backing up' in the larger phrase
+#. "Backing up '%s'".  %s is a filename.
+#: app/AssistantBackup.vala:99
+msgid "Backing up:"
+msgstr "Backing up:"
+
+#: app/AssistantBackup.vala:108
+msgid "Backup Failed"
+msgstr "Backup Failed"
+
+#: app/AssistantBackup.vala:111
+msgid "Backup Finished"
+msgstr "Backup Finished"
+
+#. Also leave ourselves up if we just finished a restore test.
+#: app/AssistantBackup.vala:115
+msgid "Your files were successfully backed up and tested."
+msgstr "Your files were successfully backed up and tested."
+
+#: app/AssistantBackup.vala:122
+msgid "Backing Up…"
+msgstr "Backing Up…"
+
+#. In the unlikely event the user turned on automatic backups but never
+#. made a backup, we should tell them if we start up and need to be
+#. configured for first time.
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:855
+msgid "Backups needs your input to continue"
+msgstr "Backups needs your input to continue"
+
+#: app/AssistantBackup.vala:149
+msgid "Backup in progress"
+msgstr "Backup in progress"
+
+#: app/AssistantLocation.vala:15
+msgid "Restore From Where?"
+msgstr "Restore From Where?"
+
+#: app/AssistantLocation.vala:23
+msgid "_Search"
+msgstr "_Search"
+
+#: app/AssistantOperation.vala:165
+msgid "Scanning:"
+msgstr "Scanning:"
+
+#: app/AssistantOperation.vala:166
+msgid "Scanning…"
+msgstr "Scanning…"
+
+#: app/AssistantOperation.vala:270
+msgid "_Details"
+msgstr "_Details"
+
+#: app/AssistantOperation.vala:317 app/Browser.vala:276
+msgid "In order to continue, the following packages need to be installed:"
+msgstr "In order to continue, the following packages need to be installed:"
+
+#. always default to encrypted
+#: app/AssistantOperation.vala:351
+msgid ""
+"You will need your password to restore your files. You might want to write "
+"it down."
+msgstr ""
+"You will need your password to restore your files. You might want to write "
+"it down."
+
+#: app/AssistantOperation.vala:352
+msgid "_Password-protect your backup"
+msgstr "_Password-protect your backup"
+
+#: app/AssistantOperation.vala:359 app/AssistantOperation.vala:402
+#: data/ui/PassphraseDialog.ui:18
+msgid "E_ncryption password"
+msgstr "E_ncryption password"
+
+#: app/AssistantOperation.vala:368
+msgid "Confir_m password"
+msgstr "Confir_m password"
+
+#: app/AssistantOperation.vala:390
+msgid ""
+"In order to check that you will be able to retrieve your files in the case "
+"of an emergency, please enter your encryption password again to perform a "
+"brief restore test."
+msgstr ""
+"In order to check that you will be able to retrieve your files in the case "
+"of an emergency, please enter your encryption password again to perform a "
+"brief restore test."
+
+#: app/AssistantOperation.vala:409
+msgid "Test every two _months"
+msgstr "Test every two _months"
+
+#: app/AssistantOperation.vala:436
+msgid "_Grant Access"
+msgstr "_Grant Access"
+
+#: app/AssistantOperation.vala:501
+msgid "Install Packages"
+msgstr "Install Packages"
+
+#: app/AssistantOperation.vala:516
+msgid "Summary"
+msgstr "Summary"
+
+#: app/AssistantOperation.vala:538
+msgid "Restore Test"
+msgstr "Restore Test"
+
+#: app/AssistantOperation.vala:546
+msgid "Grant Access"
+msgstr "Grant Access"
+
+#: app/AssistantOperation.vala:776
+msgid "Require Password?"
+msgstr "Require Password?"
+
+#: app/AssistantOperation.vala:778
+msgid "Encryption Password Needed"
+msgstr "Encryption Password Needed"
+
+#: app/AssistantOperation.vala:823
+msgid "Backups needs your encryption password to continue"
+msgstr "Backups needs your encryption password to continue"
+
+#: app/AssistantOperation.vala:897 data/ui/Browser.ui:240
+msgctxt "verb"
+msgid "_Install"
+msgstr "_Install"
+
+#: app/AssistantOperation.vala:902 app/Browser.vala:278
+msgid "Backups needs to install packages to continue"
+msgstr "Backups needs to install packages to continue"
+
+#: app/AssistantRestore.vala:59 data/ui/MainWindow.ui:38
+msgid "Restore"
+msgstr "Restore"
+
+#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:43
+msgid "_Restore"
+msgstr "_Restore"
+
+#: app/AssistantRestore.vala:152
+msgid "Restore files to _original locations"
+msgstr "Restore files to _original locations"
+
+#: app/AssistantRestore.vala:166
+msgid "Restore to _specific folder"
+msgstr "Restore to _specific folder"
+
+#: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
+#: data/ui/ConfigLocationGroup.ui:50 data/ui/ConfigLocationGroup.ui:97
+#: data/ui/ConfigLocationGroup.ui:106 data/ui/ConfigLocationGroup.ui:115
+msgid "_Folder"
+msgstr "_Folder"
+
+#: app/AssistantRestore.vala:201
+msgid "Backups does not have permission to restore the following files:"
+msgstr "Backups does not have permission to restore the following files:"
+
+#: app/AssistantRestore.vala:264
+msgid "Backup location"
+msgstr "Backup location"
+
+#. Translators: label for the date from which we are restoring
+#: app/AssistantRestore.vala:279
+msgid "Restore date"
+msgstr "Restore date"
+
+#. Translators: label for the folder into which we putting restored files
+#: app/AssistantRestore.vala:288
+msgid "Restore folder"
+msgstr "Restore folder"
+
+#: app/AssistantRestore.vala:312
+msgid "Checking for Backups…"
+msgstr "Checking for Backups…"
+
+#: app/AssistantRestore.vala:320
+msgid "Restore From When?"
+msgstr "Restore From When?"
+
+#: app/AssistantRestore.vala:331
+msgid "Restore to Where?"
+msgstr "Restore to Where?"
+
+#. Translators:  This is the word 'Restoring' in the phrase
+#. "Restoring '%s'".  %s is a filename.
+#: app/AssistantRestore.vala:364
+msgid "Restoring:"
+msgstr "Restoring:"
+
+#: app/AssistantRestore.vala:376
+msgid "No backups to restore"
+msgstr "No backups to restore"
+
+#: app/AssistantRestore.vala:454
+msgid "Original location"
+msgstr "Original location"
+
+#: app/AssistantRestore.vala:468
+msgid "File to restore"
+msgid_plural "Files to restore"
+msgstr[0] "File to restore"
+msgstr[1] "Files to restore"
+
+#: app/AssistantRestore.vala:493
+msgid "Restore Failed"
+msgstr "Restore Failed"
+
+#: app/AssistantRestore.vala:495
+msgid "Restore Finished"
+msgstr "Restore Finished"
+
+#. if it *is* visible, a header will be set already
+#: app/AssistantRestore.vala:498
+msgid "Your files were successfully restored."
+msgstr "Your files were successfully restored."
+
+#: app/AssistantRestore.vala:501
+msgid "Your file was successfully restored."
+msgid_plural "Your files were successfully restored."
+msgstr[0] "Your file was successfully restored."
+msgstr[1] "Your files were successfully restored."
+
+#: app/AssistantRestore.vala:508 libdeja/Operation.vala:49
+msgid "Restoring…"
+msgstr "Restoring…"
+
+#: app/AssistantRestore.vala:578
+msgid "Restore in progress"
+msgstr "Restore in progress"
+
+#: app/Background.vala:79
+msgid "Cannot back up automatically"
+msgstr "Cannot back up automatically"
+
+#: app/Browser.vala:217
+msgid "Authentication needed"
+msgstr "Authentication needed"
+
+#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1017
+msgid "No backup files found"
+msgstr "No backup files found"
+
+#: app/ConfigAutoBackupRow.vala:21
+msgid "Back Up _Automatically"
+msgstr "Back Up _Automatically"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:37
+msgid "Next backup is today."
+msgstr "Next backup is today."
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:39
+msgid "Next backup would be today."
+msgstr "Next backup would be today."
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:46
+msgid "Next backup is tomorrow."
+msgstr "Next backup is tomorrow."
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:48
+msgid "Next backup would be tomorrow."
+msgstr "Next backup would be tomorrow."
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:56
+#, c-format
+msgid "Next backup is %d day from now."
+msgid_plural "Next backup is %d days from now."
+msgstr[0] "Next backup is %d day from now."
+msgstr[1] "Next backup is %d days from now."
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:61
+#, c-format
+msgid "Next backup would be %d day from now."
+msgid_plural "Next backup would be %d days from now."
+msgstr[0] "Next backup would be %d day from now."
+msgstr[1] "Next backup would be %d days from now."
+
+#: app/ConfigDeleteRow.vala:12
+msgid "At least three months"
+msgstr "At least three months"
+
+#: app/ConfigDeleteRow.vala:13
+msgid "At least six months"
+msgstr "At least six months"
+
+#: app/ConfigDeleteRow.vala:14
+msgid "At least a year"
+msgstr "At least a year"
+
+#: app/ConfigDeleteRow.vala:15
+msgid "Forever"
+msgstr "Forever"
+
+#: app/ConfigDeleteRow.vala:22
+#, c-format
+msgid "At least %d day"
+msgid_plural "At least %d days"
+msgstr[0] "At least %d day"
+msgstr[1] "At least %d days"
+
+#: app/ConfigFolderPage.vala:23
+#| msgid "Restore folder"
+msgid "Reset All Folders?"
+msgstr "Reset All Folders?"
+
+#: app/ConfigFolderPage.vala:24
+msgid "All changes to backed up and ignored folders will be lost."
+msgstr "All changes to backed up and ignored folders will be lost."
+
+#: app/ConfigFolderPage.vala:27
+msgid "Rese_t"
+msgstr "Rese_t"
+
+#. Keep this list of rules in sync with OperationBackup's
+#. filter on include/excludes.
+#: app/ConfigFolderRow.vala:39
+#| msgid ""
+#| "This folder cannot be backed up because Backups does not have access to "
+#| "it."
+msgid "This folder cannot be backed up because it is a network folder."
+msgstr "This folder cannot be backed up because it is a network folder."
+
+#: app/ConfigFolderRow.vala:42
+msgid ""
+"This folder cannot be backed up because Backups does not have access to it."
+msgstr ""
+"This folder cannot be backed up because Backups does not have access to it."
+
+#. *** Basic entries ***
+#: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
+msgid "Google Drive"
+msgstr "Google Drive"
+
+#: app/ConfigLocationRow.vala:54 libdeja/BackendMicrosoft.vala:70
+msgid "Microsoft OneDrive"
+msgstr "Microsoft OneDrive"
+
+#: app/ConfigLocationRow.vala:56
+msgid "Local Folder"
+msgstr "Local Folder"
+
+#: app/ConfigLocationRow.vala:58
+msgid "Network Server"
+msgstr "Network Server"
+
+#. *** Old deprecated cloud entries, kept just for a kinder migration ***
+#: app/ConfigLocationRow.vala:63
+msgid "Google Cloud Storage"
+msgstr "Google Cloud Storage"
+
+#: app/ConfigLocationRow.vala:65
+msgid "OpenStack Swift"
+msgstr "OpenStack Swift"
+
+#: app/ConfigLocationRow.vala:67
+msgid "Rackspace Cloud Files"
+msgstr "Rackspace Cloud Files"
+
+#: app/ConfigLocationRow.vala:69
+msgid "Amazon S3"
+msgstr "Amazon S3"
+
+#: app/ConfigPeriodRow.vala:19
+msgid "Daily"
+msgstr "Daily"
+
+#: app/ConfigPeriodRow.vala:22
+msgid "Weekly"
+msgstr "Weekly"
+
+#: app/ConfigPeriodRow.vala:29
+#, c-format
+msgid "Every %d day"
+msgid_plural "Every %d days"
+msgstr[0] "Every %d day"
+msgstr[1] "Every %d days"
+
+#: app/ConfigResticRow.vala:12
+msgid "Use _Restic instead of Duplicity"
+msgstr "Use _Restic instead of Duplicity"
+
+#: app/FileStore.vala:196
+msgid "File"
+msgstr "File"
+
+#: app/FileStore.vala:198
+msgid "Link"
+msgstr "Link"
+
+#: app/FileStore.vala:200
+msgid "Folder"
+msgstr "Folder"
+
+#: app/FolderChooserButton.vala:21
+msgid "Choose Folder"
+msgstr "Choose Folder"
+
+#: app/MountOperationAssistant.vala:68
+msgid "Location not available"
+msgstr "Location not available"
+
+#: app/Notifications.vala:13
+msgid "Starting scheduled backup"
+msgstr "Starting scheduled backup"
+
+#: app/Notifications.vala:18
+msgid "Scheduled backup delayed"
+msgstr "Scheduled backup delayed"
+
+#: app/Notifications.vala:25
+msgid "Backup completed"
+msgstr "Backup completed"
+
+#: app/Notifications.vala:30
+msgid "Backup finished"
+msgstr "Backup finished"
+
+#: app/Notifications.vala:31
+msgid "But not all files were successfully backed up."
+msgstr "But not all files were successfully backed up."
+
+#: app/Notifications.vala:35 data/ui/SnapBanner.ui:12
+msgid "This snap release is deprecated and might not receive updates."
+msgstr "This snap release is deprecated and might not receive updates."
+
+#: app/Notifications.vala:41
+msgid "Backup failed"
+msgstr "Backup failed"
+
+#: app/Notifications.vala:53
+msgid "Restore failed"
+msgstr "Restore failed"
+
+#: app/Notifications.vala:79
+msgid "Keep your files safe by backing up regularly"
+msgstr "Keep your files safe by backing up regularly"
+
+#: app/Notifications.vala:80
+msgid ""
+"Important documents, data, and settings can be protected by storing them in "
+"a backup. In the case of a disaster, you would be able to recover them from "
+"that backup."
+msgstr ""
+"Important documents, data, and settings can be protected by storing them in "
+"a backup. In the case of a disaster, you would be able to recover them from "
+"that backup."
+
+#: app/Notifications.vala:85
+msgid "Don’t Show Again"
+msgstr "Don’t Show Again"
+
+#: app/Notifications.vala:86
+msgid "Open Backups"
+msgstr "Open Backups"
+
+#: app/PreferencesDialog.vala:28
+msgid ""
+"Restic is a another backup tool that can be used under the hood instead of "
+"Duplicity."
+msgstr ""
+"Restic is a another backup tool that can be used under the hood instead of "
+"Duplicity."
+
+#: app/PreferencesDialog.vala:29
+msgid ""
+"It is hoped that Restic will enable new features more easily in the future."
+msgstr ""
+"It is hoped that Restic will enable new features more easily in the future."
+
+#: app/PreferencesDialog.vala:31
+msgid "This is an experimental feature and may be removed at any time."
+msgstr "This is an experimental feature and may be removed at any time."
+
+#: app/PreferencesDialog.vala:32
+msgid "Use caution, but any testing you can manage is appreciated."
+msgstr "Use caution, but any testing you can manage is appreciated."
+
+#. Translators: the %s formatting is a link start and end.
+#: app/PreferencesDialog.vala:35
+#, c-format
+msgid "Please %sreport%s successes or failures when enabled."
+msgstr "Please %sreport%s successes or failures when enabled."
+
+#. Check for some really simple/common friendly names
+#: app/RecentBackupRow.vala:39
+msgid "Today"
+msgstr "Today"
+
+#: app/RecentBackupRow.vala:41
+msgid "Yesterday"
+msgstr "Yesterday"
+
+#. Translators: sentence case
+#: app/RecentBackupRow.vala:50
+#, c-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d day ago"
+msgstr[1] "%d days ago"
+
+#. Translators: this is used like "Most Recent Backup: None"
+#: app/RecentBackupRow.vala:62
+msgctxt "backups"
+msgid "None"
+msgstr "None"
+
+#: app/RestoreHeaderBar.vala:19 app/RestoreHeaderBar.vala:20
+msgid "Back"
+msgstr "Back"
+
+#: app/RestoreHeaderBar.vala:26 app/RestoreHeaderBar.vala:27
+#: data/ui/RestoreToolbarView.ui:22
+msgid "Search"
+msgstr "Search"
+
+#: app/SavePasswordRow.vala:14
+msgid "_Remember password"
+msgstr "_Remember password"
+
+#: app/SavePasswordRow.vala:33
+msgid "Cannot remember password"
+msgstr "Cannot remember password"
+
+#: app/SavePasswordRow.vala:34
+msgid "Your desktop session does not support saving passwords."
+msgstr "Your desktop session does not support saving passwords."
+
+#. Translators: %x is the current date, %X is the current time.
+#. This will be in a list with other strings that just have %x (the
+#. current date).  So make sure if you change this, it still makes
+#. sense in that context.
+#: app/TimeCombo.vala:94
+#, c-format
+msgid "%x %X"
+msgstr "%x %X"
+
+#: app/WidgetUtils.vala:15
+msgid "_OK"
+msgstr "_OK"
+
+#: app/WidgetUtils.vala:22
+msgid ""
+"(Note that you will have to grant access every time because your desktop "
+"session does not support saving credentials.)"
+msgstr ""
+"(Note that you will have to grant access every time because your desktop "
+"session does not support saving credentials.)"
+
+#: app/main.vala:22 monitor/monitor.vala:19
+msgid "Show version"
+msgstr "Show version"
+
+#: app/main.vala:23
+msgid "Restore given files"
+msgstr "Restore given files"
+
+#: app/main.vala:24
+msgid "Immediately start a backup"
+msgstr "Immediately start a backup"
+
+#: app/main.vala:90
+msgid "Please list files to restore"
+msgstr "Please list files to restore"
+
+#: app/main.vala:96 app/main.vala:109
+msgid "An operation is already in progress"
+msgstr "An operation is already in progress"
+
+#: app/main.vala:402
+msgid "translator-credits"
+msgstr ""
+"Andi Chandler <andi@gowling.com\n"
+"Bruce Cowan <bruce@bcowan.me.uk>\n"
+"\n"
+"Launchpad Contributions:\n"
+"  Anthony Harrington https://launchpad.net/~linuxchemist\n"
+"  Chris Warrick https://launchpad.net/~kwpolska\n"
+"  Huygens https://launchpad.net/~huygens-25\n"
+"  Jonathon Hodges https://launchpad.net/~jonblondie\n"
+"  Jonjo https://launchpad.net/~jonjo\n"
+"  Mathieu Divaret https://launchpad.net/~joots\n"
+"  Michael Terry https://launchpad.net/~mterry\n"
+"  Nick Trew https://launchpad.net/~vxnick\n"
+"  Sohrab https://launchpad.net/~sohrab-naushad\n"
+"  faph https://launchpad.net/~faph\n"
+"  gareth https://launchpad.net/~garethbaxter"
 
 #. Translators: The name is a play on the French phrase "déjà vu" meaning
 #. "already seen", but with the "vu" replaced with "dup".  "Dup" in this
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: data/org.gnome.DejaDup.appdata.xml.in:15 deja-dup/main.vala:325
+#: app/main.vala:507 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Backups"
 
-#: data/org.gnome.DejaDup.appdata.xml.in:16
-msgid "Keep your important documents safe from disaster"
-msgstr "Keep your important documents safe from disaster"
-
-#: data/org.gnome.DejaDup.appdata.xml.in:18
-msgid ""
-"Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses duplicity as the "
-"backend."
-msgstr ""
-"Déjà Dup is a simple backup tool. It dispels the complexity of backing up "
-"the Right Way (encrypted, off-site, and regular) and uses duplicity as the "
-"backend."
-
-#: data/org.gnome.DejaDup.appdata.xml.in:20
-msgid ""
-"Support for local, remote, or cloud backup locations such as Google Drive"
-msgstr ""
-"Support for local, remote, or cloud backup locations such as Google Drive"
-
-#: data/org.gnome.DejaDup.appdata.xml.in:21
-msgid "Securely encrypts and compresses your data"
-msgstr "Securely encrypts and compresses your data"
-
-#: data/org.gnome.DejaDup.appdata.xml.in:22
-msgid ""
-"Incrementally backs up, letting you restore from any particular backup"
-msgstr ""
-"Incrementally backs up, letting you restore from any particular backup"
-
-#: data/org.gnome.DejaDup.appdata.xml.in:23
-msgid "Schedules regular backups"
-msgstr "Schedules regular backups"
-
-#: data/org.gnome.DejaDup.appdata.xml.in:24
-msgid "Integrates well into your GNOME desktop"
-msgstr "Integrates well into your GNOME desktop"
-
-#: data/org.gnome.DejaDup.appdata.xml.in:26
-msgid ""
-"Déjà Dup focuses on ease of use and recovering from personal, accidental "
-"data loss. If you need a full system backup or an archival program, you may "
-"prefer other backup apps."
-msgstr ""
-"Déjà Dup focuses on ease of use and recovering from personal, accidental "
-"data loss. If you need a full system backup or an archival program, you may "
-"prefer other backup apps."
-
-#: data/org.gnome.DejaDup.desktop.in:6 deja-dup/MainWindow.vala:25
+#: data/app.desktop.in:6 data/ui/MainWindow.ui:9
 msgid "Backups"
 msgstr "Backups"
 
-#: data/org.gnome.DejaDup.desktop.in:7
-msgid "Change your backup settings"
-msgstr "Change your backup settings"
+#: data/app.desktop.in:7 data/app.metainfo.xml.in:12
+msgid "Protect yourself from data loss"
+msgstr "Protect yourself from data loss"
 
-#. Translators: Add whatever keywords you want in your language, separated by semicolons
 #. These keywords are used when searching for applications in dashes, etc.
-#: data/org.gnome.DejaDup.desktop.in:21
-msgid "déjà;deja;dup;"
-msgstr "déjà;deja;dup;"
+#. Keep the English keywords and add your own keywords in your language, separated by semicolons.
+#: data/app.desktop.in:29
+msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
+msgstr "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 
-#: data/org.gnome.DejaDup.desktop.in:28
+#: data/app.desktop.in:37
 msgid "Back Up"
 msgstr "Backup"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:13
+#: data/app.gschema.xml.in:25
 msgid "Folders to save"
 msgstr "Folders to save"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:14
+#: data/app.gschema.xml.in:26
 msgid ""
 "This list of directories will be backed up. Reserved values $HOME, $DESKTOP, "
 "$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, "
@@ -129,11 +723,11 @@ msgstr ""
 "by the user’s username and can be anywhere in the path. Relative entries are "
 "relative to the user’s home directory."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:18
+#: data/app.gschema.xml.in:30
 msgid "Folders to ignore"
 msgstr "Folders to ignore"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:19
+#: data/app.gschema.xml.in:31
 msgid ""
 "This list of directories will not be backed up. Reserved values $HOME, "
 "$DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, "
@@ -149,11 +743,11 @@ msgstr ""
 "Reserved value $USER is replaced by the user’s username and can be anywhere "
 "in the path. Relative entries are relative to the user’s home directory."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:23
+#: data/app.gschema.xml.in:35
 msgid "The last time Déjà Dup was run"
 msgstr "The last time Déjà Dup was run"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:24
+#: data/app.gschema.xml.in:36
 msgid ""
 "The last time Déjà Dup was successfully run. This time should be in ISO 8601 "
 "format."
@@ -161,11 +755,11 @@ msgstr ""
 "The last time Déjà Dup was successfully run. This time should be in ISO 8601 "
 "format."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:28
+#: data/app.gschema.xml.in:40
 msgid "The last time Déjà Dup backed up"
 msgstr "The last time Déjà Dup backed up"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:29
+#: data/app.gschema.xml.in:41
 msgid ""
 "The last time Déjà Dup successfully completed a backup. This time should be "
 "in ISO 8601 format."
@@ -173,11 +767,11 @@ msgstr ""
 "The last time Déjà Dup successfully completed a backup. This time should be "
 "in ISO 8601 format."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:33
+#: data/app.gschema.xml.in:45
 msgid "The last time Déjà Dup restored"
 msgstr "The last time Déjà Dup restored"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:34
+#: data/app.gschema.xml.in:46
 msgid ""
 "The last time Déjà Dup successfully completed a restore. This time should be "
 "in ISO 8601 format."
@@ -185,29 +779,29 @@ msgstr ""
 "The last time Déjà Dup successfully completed a restore. This time should be "
 "in ISO 8601 format."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:38
+#: data/app.gschema.xml.in:50
 msgid "Whether to periodically back up"
 msgstr "Whether to periodically back up"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:39
+#: data/app.gschema.xml.in:51
 msgid "Whether to automatically back up on a regular schedule."
 msgstr "Whether to automatically back up on a regular schedule."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:43
+#: data/app.gschema.xml.in:55
 msgid "How often to periodically back up"
 msgstr "How often to periodically back up"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:44
+#: data/app.gschema.xml.in:56
 msgid "The number of days between backups."
 msgstr "The number of days between backups."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:48
+#: data/app.gschema.xml.in:60
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about backing up"
 msgstr ""
 "The last time Déjà Dup checked whether it should prompt about backing up"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:49
+#: data/app.gschema.xml.in:61
 msgid ""
 "When a user logs in, the Déjà Dup monitor checks whether it should prompt "
 "about backing up. This is used to increase discoverability for users that "
@@ -219,13 +813,13 @@ msgstr ""
 "don’t know about backups. This time should be either ‘disabled’ to turn off "
 "this check or in ISO 8601 format."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:53
+#: data/app.gschema.xml.in:65
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
 msgstr ""
 "The last time Déjà Dup checked whether it should prompt about your password"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:54
+#: data/app.gschema.xml.in:66
 msgid ""
 "In order to prevent you from forgetting your passwords, Déjà Dup will "
 "occasionally notify you to confirm the password. This time should be either "
@@ -235,11 +829,11 @@ msgstr ""
 "occasionally notify you to confirm the password. This time should be either "
 "‘disabled’ to turn off this check, or in ISO 8601 format."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:58
+#: data/app.gschema.xml.in:70
 msgid "How long to keep backup files"
 msgstr "How long to keep backup files"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:59
+#: data/app.gschema.xml.in:71
 msgid ""
 "The number of days to keep backup files on the backup location. A value of 0 "
 "means forever. This is a minimum number of days; the files may be kept "
@@ -249,11 +843,11 @@ msgstr ""
 "means forever. This is a minimum number of days; the files may be kept "
 "longer."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:63
+#: data/app.gschema.xml.in:75
 msgid "How long to wait between full backups"
 msgstr "How long to wait between full backups"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:64
+#: data/app.gschema.xml.in:76
 msgid ""
 "Déjà Dup needs to occasionally make fresh full backups. This is the number "
 "of days to wait between full backups."
@@ -261,11 +855,11 @@ msgstr ""
 "Déjà Dup needs to occasionally make fresh full backups. This is the number "
 "of days to wait between full backups."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:68
+#: data/app.gschema.xml.in:80
 msgid "Whether to use metered networks"
 msgstr "Whether to use metered networks"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:69
+#: data/app.gschema.xml.in:81
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups over metered network "
 "connections (like 4G)."
@@ -273,11 +867,49 @@ msgstr ""
 "If false, Déjà Dup will refuse to run scheduled backups over metered network "
 "connections (like 4G)."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:88
+#: data/app.gschema.xml.in:85
+msgid "Command to run before the backup tool"
+msgstr "Command to run before the backup tool"
+
+#: data/app.gschema.xml.in:86
+msgid ""
+"Useful if you need to manually mount a folder, for example. If this command "
+"fails, the backup won't start."
+msgstr ""
+"Useful if you need to manually mount a folder, for example. If this command "
+"fails, the backup won't start."
+
+#: data/app.gschema.xml.in:90
+msgid "Command to run after the backup tool"
+msgstr "Command to run after the backup tool"
+
+#: data/app.gschema.xml.in:91
+msgid ""
+"Useful if you need to clean up after your setup command. Failures are "
+"ignored."
+msgstr ""
+"Useful if you need to clean up after your setup command. Failures are "
+"ignored."
+
+#: data/app.gschema.xml.in:95
+msgid "Command to run around the backup tool"
+msgstr "Command to run around the backup tool"
+
+#: data/app.gschema.xml.in:96
+msgid ""
+"Useful if you need to limit resources or otherwise wrap the execution of the "
+"tool command. An example value might be 'trickle -u 500' which would result "
+"in deja-dup running 'trickle -u 500 duplicity …'."
+msgstr ""
+"Useful if you need to limit resources or otherwise wrap the execution of the "
+"tool command. An example value might be 'trickle -u 500' which would result "
+"in deja-dup running 'trickle -u 500 duplicity …'."
+
+#: data/app.gschema.xml.in:124
 msgid "Type of location to store backup"
 msgstr "Type of location to store backup"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:89
+#: data/app.gschema.xml.in:125
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
@@ -285,14 +917,13 @@ msgstr ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:100
-#: data/org.gnome.DejaDup.gschema.xml.in:123
-#: data/org.gnome.DejaDup.gschema.xml.in:136
-#: data/org.gnome.DejaDup.gschema.xml.in:144
+#: data/app.gschema.xml.in:137 data/app.gschema.xml.in:160
+#: data/app.gschema.xml.in:173 data/app.gschema.xml.in:181
+#: data/app.gschema.xml.in:188
 msgid "The folder where backups are stored"
 msgstr "The folder where backups are stored"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:101
+#: data/app.gschema.xml.in:138
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
@@ -300,11 +931,11 @@ msgstr ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:108
+#: data/app.gschema.xml.in:145
 msgid "UUID"
 msgstr "UUID"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:109
+#: data/app.gschema.xml.in:146
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
@@ -312,23 +943,23 @@ msgstr ""
 "The unique filesystem identifier for the drive, used to recognise the drive "
 "when it is plugged in."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:113
+#: data/app.gschema.xml.in:150 data/ui/Browser.ui:313
 msgid "Name"
 msgstr "Name"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:114
+#: data/app.gschema.xml.in:151
 msgid "The name of the external drive."
 msgstr "The name of the external drive."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:118
+#: data/app.gschema.xml.in:155
 msgid "Icon"
 msgstr "Icon"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:119
+#: data/app.gschema.xml.in:156
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "The icon of the external drive, as a serialised GIcon."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:124
+#: data/app.gschema.xml.in:161
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
@@ -336,15 +967,15 @@ msgstr ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:131
+#: data/app.gschema.xml.in:168
 msgid "The server address"
 msgstr "The server address"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:132
+#: data/app.gschema.xml.in:169
 msgid "The URI of the remote server location."
 msgstr "The URI of the remote server location."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:137
+#: data/app.gschema.xml.in:174
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
@@ -352,957 +983,590 @@ msgstr ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:145
+#: data/app.metainfo.xml.in:14
 msgid ""
-"The folder path where backups are stored. Paths can be absolute or relative "
-"to the host."
+"Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
+"Right Way (encrypted, off-site, and regular) and uses duplicity as the "
+"backend."
 msgstr ""
-"The folder path where backups are stored. Paths can be absolute or relative "
-"to the host."
+"Déjà Dup is a simple backup tool. It dispels the complexity of backing up "
+"the Right Way (encrypted, off-site, and regular) and uses duplicity as the "
+"backend."
 
-#: data/ui/help-overlay.ui:19
-msgctxt "shortcut window"
-msgid "General"
-msgstr "General"
-
-#: data/ui/help-overlay.ui:24
-msgctxt "shortcut window"
-msgid "Show help"
+#: data/app.metainfo.xml.in:16
+msgid ""
+"Support for local, remote, or cloud backup locations such as Google Drive"
 msgstr ""
+"Support for local, remote, or cloud backup locations such as Google Drive"
 
-#: data/ui/help-overlay.ui:31
-msgctxt "shortcut window"
-msgid "Open menu"
+#: data/app.metainfo.xml.in:17
+msgid "Securely encrypts and compresses your data"
+msgstr "Securely encrypts and compresses your data"
+
+#: data/app.metainfo.xml.in:18
+msgid "Incrementally backs up, letting you restore from any particular backup"
+msgstr "Incrementally backs up, letting you restore from any particular backup"
+
+#: data/app.metainfo.xml.in:19
+msgid "Schedules regular backups"
+msgstr "Schedules regular backups"
+
+#: data/app.metainfo.xml.in:20
+msgid "Integrates well into your GNOME desktop"
+msgstr "Integrates well into your GNOME desktop"
+
+#: data/app.metainfo.xml.in:22
+msgid ""
+"Déjà Dup focuses on ease of use and recovering from personal, accidental "
+"data loss. If you need a full system backup or an archival program, you may "
+"prefer other backup apps."
 msgstr ""
+"Déjà Dup focuses on ease of use and recovering from personal, accidental "
+"data loss. If you need a full system backup or an archival program, you may "
+"prefer other backup apps."
 
-#: data/ui/help-overlay.ui:38
-msgctxt "shortcut window"
-msgid "Quit"
-msgstr "Quit"
+#: data/app.metainfo.xml.in:96
+msgid "Back up your files automatically — set it and forget it"
+msgstr "Back up your files automatically — set it and forget it"
 
-#: data/ui/help-overlay.ui:45
-msgctxt "shortcut window"
-msgid "Keyboard shortcuts"
+#: data/app.metainfo.xml.in:100
+msgid "Restoring is a breeze — browse your files and select which to restore"
+msgstr "Restoring is a breeze — browse your files and select which to restore"
+
+#: data/app.metainfo.xml.in:104
+msgid "Back up to the cloud, a network server, or a local drive"
+msgstr "Back up to the cloud, a network server, or a local drive"
+
+#: data/app.metainfo.xml.in:108
+msgid ""
+"Take control of your backup by choosing exactly which folders to include"
 msgstr ""
+"Take control of your backup by choosing exactly which folders to include"
 
-#: data/ui/help-overlay.ui:53
-msgctxt "shortcut window"
-msgid "Browsing Backed Up Files"
-msgstr ""
+#. Translators: Monitor in this sense means something akin to 'watcher', not
+#. a computer screen.  This program acts like a daemon that kicks off
+#. backups at scheduled times.
+#: data/monitor.desktop.in:6 monitor/monitor.vala:132
+msgid "Backup Monitor"
+msgstr "Backup Monitor"
 
-#: data/ui/help-overlay.ui:58
-msgctxt "shortcut window"
-msgid "Search"
-msgstr ""
+#: data/monitor.desktop.in:7
+msgid "Schedules backups at regular intervals"
+msgstr "Schedules backups at regular intervals"
 
-#: data/ui/help-overlay.ui:65
-msgctxt "shortcut window"
-msgid "Go back"
-msgstr ""
+#: data/ui/Browser.ui:27 data/ui/Browser.ui:306
+msgid "Files"
+msgstr "Files"
 
-#: data/ui/main.ui:46
-msgid "Back"
-msgstr ""
-
-#: data/ui/main.ui:86
-msgid "Select"
-msgstr ""
-
-#: data/ui/main.ui:112 data/ui/main.ui:184
-msgid "Search"
-msgstr ""
-
-#: data/ui/main.ui:156 data/ui/main.ui:771 deja-dup/Assistant.vala:338
-msgid "_Cancel"
-msgstr "_Cancel"
-
-#: data/ui/main.ui:249
-msgid "Keep your important files safe in a backup."
-msgstr ""
-
-#: data/ui/main.ui:261
-msgid "Create My First _Backup"
-msgstr ""
-
-#: data/ui/main.ui:277
-msgid "_Restore From a Previous Backup"
-msgstr ""
-
-#: data/ui/main.ui:310 data/ui/preferences.ui:117
-msgid "Automatic backup"
-msgstr "Automatic backup"
-
-#: data/ui/main.ui:325
-msgid "Back up _automatically"
-msgstr ""
-
-#: data/ui/main.ui:352
-msgid "_Back Up Now"
-msgstr ""
-
-#: data/ui/main.ui:381
-msgid "Overview"
-msgstr "Overview"
-
-#: data/ui/main.ui:395 deja-dup/AssistantRestore.vala:70
-msgid "_Restore"
-msgstr "_Restore"
-
-#: data/ui/main.ui:413 deja-dup/AssistantRestore.vala:139
-msgid "_Date"
-msgstr "_Date"
-
-#: data/ui/main.ui:533
+#. Translators: this means scanning the storage location data files, not the source folders
+#: data/ui/Browser.ui:72
 msgid "Scanning backup files…"
-msgstr ""
+msgstr "Scanning backup files…"
 
-#: data/ui/main.ui:567
+#: data/ui/Browser.ui:89
+msgid "Folder is Empty"
+msgstr "Folder is Empty"
+
+#: data/ui/Browser.ui:100
+msgid "No Results Found"
+msgstr "No Results Found"
+
+#: data/ui/Browser.ui:101
+msgid "Try a different search"
+msgstr "Try a different search"
+
+#: data/ui/Browser.ui:128
 msgid "_Retry"
-msgstr ""
+msgstr "_Retry"
 
-#: data/ui/main.ui:606
+#: data/ui/Browser.ui:165
 msgid "_Connect"
-msgstr ""
+msgstr "_Connect"
 
-#: data/ui/main.ui:635
+#: data/ui/Browser.ui:190
 msgid "Encryption password needed"
 msgstr "Encryption password needed"
 
-#: data/ui/main.ui:646
+#: data/ui/Browser.ui:204
 msgid "_Enter Password"
-msgstr ""
+msgstr "_Enter Password"
 
-#: data/ui/main.ui:750 deja-dup/AssistantRestore.vala:66
-msgid "Restore"
-msgstr "Restore"
+#: data/ui/Browser.ui:277
+msgid "Installing packages…"
+msgstr "Installing packages…"
 
-#: data/ui/main.ui:780
-msgid "Con_tinue"
-msgstr ""
+#: data/ui/Browser.ui:392
+msgid "Location"
+msgstr "Location"
 
-#: data/ui/main.ui:848 deja-dup/AssistantOperation.vala:384
-#: deja-dup/AssistantOperation.vala:455
-msgid "E_ncryption password"
-msgstr "E_ncryption password"
+#: data/ui/ConfigFolderPage.ui:10
+msgid "Folders"
+msgstr "Folders"
 
-#: data/ui/main.ui:859 deja-dup/AssistantOperation.vala:414
-#: deja-dup/AssistantOperation.vala:464
-msgid "_Show password"
-msgstr "_Show password"
+#: data/ui/ConfigFolderPage.ui:13
+#| msgid "Back Up Now…"
+msgid "Add Backed _Up Folder…"
+msgstr "Add Backed _Up Folder…"
 
-#: data/ui/main.ui:874 deja-dup/AssistantOperation.vala:421
-#: deja-dup/MountOperationAssistant.vala:27
-msgid "_Remember password"
-msgstr "_Remember password"
+#: data/ui/ConfigFolderPage.ui:16
+msgid "Folders to Back Up"
+msgstr "Folders to Back Up"
 
-#: data/ui/menus.ui:12
-msgid "_Preferences"
-msgstr ""
+#: data/ui/ConfigFolderPage.ui:21
+#| msgid "_Choose Folder…"
+msgid "Add I_gnored Folder…"
+msgstr "Add I_gnored Folder…"
 
-#: data/ui/menus.ui:16
-msgid "_Keyboard Shortcuts"
-msgstr "_Keyboard Shortcuts"
+#: data/ui/ConfigFolderPage.ui:23
+msgid "Folders to Ignore"
+msgstr "Folders to Ignore"
 
-#: data/ui/menus.ui:20
-msgid "_Help"
-msgstr "_Help"
+#: data/ui/ConfigFolderPage.ui:28
+msgid "These folders are always ignored:"
+msgstr "These folders are always ignored:"
 
-#: data/ui/menus.ui:24
-msgid "_About Backups"
-msgstr "_About Backups"
+#: data/ui/ConfigFolderPage.ui:72
+#| msgid "_Choose Folder…"
+msgid "Re_set All Folders…"
+msgstr "Re_set All Folders…"
 
-#: data/ui/menus.ui:32
-msgid "Select _All"
-msgstr ""
+#: data/ui/ConfigFolderRow.ui:37
+msgid "Remove"
+msgstr "Remove"
 
-#: data/ui/menus.ui:36
-msgid "Select _None"
-msgstr ""
-
-#: data/ui/preferences.ui:27
+#: data/ui/ConfigLocationGroup.ui:9
 msgid "Storage"
 msgstr "Storage"
 
-#: data/ui/preferences.ui:32
+#: data/ui/ConfigLocationGroup.ui:31 data/ui/ConfigLocationGroup.ui:62
+msgid "_Reset Account Access"
+msgstr "_Reset Account Access"
+
+#: data/ui/ConfigLocationGroup.ui:82
+msgid "Ser_ver Address"
+msgstr "Ser_ver Address"
+
+#: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
-msgstr ""
+msgstr "_Location"
 
-#: data/ui/preferences.ui:78
-msgid "_Keep Backups"
-msgstr ""
+#: data/ui/HelpButton.ui:28
+msgid "Help"
+msgstr "Help"
 
-#: data/ui/preferences.ui:87
-msgid ""
-"The oldest backups will still be deleted earlier if the location is low on "
-"space."
-msgstr ""
+#: data/ui/MainWindow.ui:27
+msgid "Overview"
+msgstr "Overview"
 
-#: data/ui/preferences.ui:101
+#: data/ui/OverviewPage.ui:37
+#| msgid "Storage location"
+msgid "Storage Location"
+msgstr "Storage Location"
+
+#: data/ui/OverviewPage.ui:64
+msgid "_Back Up Now"
+msgstr "_Back Up Now"
+
+#: data/ui/PassphraseDialog.ui:30
+msgid "Con_tinue"
+msgstr "Con_tinue"
+
+#: data/ui/PreferencesDialog.ui:13
+msgid "General"
+msgstr "General"
+
+#: data/ui/PreferencesDialog.ui:19
 msgid "Schedule"
 msgstr "Schedule"
 
-#: data/ui/preferences.ui:107
-msgid "Back Up _Automatically"
-msgstr ""
-
-#: data/ui/preferences.ui:129
+#: data/ui/PreferencesDialog.ui:25
 msgid "Automatic Backup _Frequency"
-msgstr ""
+msgstr "Automatic Backup _Frequency"
 
-#: data/ui/preferences.ui:147
-msgid "Folders to Back Up"
-msgstr ""
+#: data/ui/PreferencesDialog.ui:31
+msgid "_Keep Backups"
+msgstr "_Keep Backups"
 
-#: data/ui/preferences.ui:153
-msgid "Includes"
-msgstr ""
-
-#: data/ui/preferences.ui:162
-msgid "Folders to Ignore"
-msgstr ""
-
-#: data/ui/preferences.ui:168
-msgid "Excludes"
-msgstr ""
-
-#: data/ui/preferences.ui:177
-msgid "Preferences"
-msgstr "Preferences"
-
-#. Translators: storage as in "where to store the backup"
-#: data/ui/preferences.ui:233
-msgid "_Storage Location"
-msgstr ""
-
-#: data/ui/preferences.ui:270 data/ui/preferences.ui:354
-#: data/ui/preferences.ui:392 data/ui/preferences.ui:459
-msgid "_Folder"
-msgstr "_Folder"
-
-#: data/ui/preferences.ui:294
-msgid "_Reset Account Access"
-msgstr ""
-
-#: data/ui/preferences.ui:326
-msgid "_Network Location"
-msgstr "_Network Location"
-
-#: data/ui/preferences.ui:433 libdeja/BackendUnsupported.vala:29
+#: data/ui/PreferencesDialog.ui:38
 msgid ""
-"This storage location is no longer supported. You can still use duplicity "
-"directly to back up or restore your files."
+"The oldest backups will still be deleted earlier if the location is low on "
+"space or kept up to three months longer to avoid deleting related backups."
 msgstr ""
+"The oldest backups will still be deleted earlier if the location is low on "
+"space or kept up to three months longer to avoid deleting related backups."
 
-#: data/ui/preferences.ui:475
-msgid "_Choose Folder…"
-msgstr "_Choose Folder…"
+#: data/ui/PreferencesDialog.ui:61
+msgid "Labs"
+msgstr "Labs"
 
-#: data/ui/server-hint.ui:21
-msgid "Network Locations"
-msgstr "Network Locations"
+#: data/ui/PreferencesDialog.ui:65
+msgid "Restic"
+msgstr "Restic"
+
+#: data/ui/PrimaryMenuButton.ui:15
+msgid "Main Menu"
+msgstr "Main Menu"
+
+#: data/ui/PrimaryMenuButton.ui:22
+msgid "_Select All"
+msgstr "_Select All"
+
+#: data/ui/PrimaryMenuButton.ui:29
+msgid "_Preferences"
+msgstr "_Preferences"
+
+#: data/ui/PrimaryMenuButton.ui:33
+msgid "_Keyboard Shortcuts"
+msgstr "_Keyboard Shortcuts"
+
+#: data/ui/PrimaryMenuButton.ui:37
+msgid "_Help"
+msgstr "_Help"
+
+#: data/ui/PrimaryMenuButton.ui:41
+msgid "_About Backups"
+msgstr "_About Backups"
+
+#: data/ui/RecentBackupRow.ui:10
+msgid "Most Recent Backup"
+msgstr "Most Recent Backup"
+
+#: data/ui/ServerAddressHelp.ui:15
+msgid "Server Addresses"
+msgstr "Server Addresses"
 
 #. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
-#: data/ui/server-hint.ui:34
+#: data/ui/ServerAddressHelp.ui:27
 msgid ""
-"Network locations are made up of a protocol prefix, an address, and "
-"sometimes a path depending on the protocol. Examples:"
+"Server addresses are made up of a protocol prefix, an address, and sometimes "
+"a path depending on the protocol. Examples:"
 msgstr ""
-"Network locations are made up of a protocol prefix, an address, and "
-"sometimes a path depending on the protocol. Examples:"
+"Server addresses are made up of a protocol prefix, an address, and sometimes "
+"a path depending on the protocol. Examples:"
 
-#: data/ui/server-hint.ui:69
+#: data/ui/ServerAddressHelp.ui:53
 msgid "Available Protocols"
 msgstr "Available Protocols"
 
-#: data/ui/server-hint.ui:83
+#: data/ui/ServerAddressHelp.ui:66
 msgid "AppleTalk"
 msgstr "AppleTalk"
 
-#: data/ui/server-hint.ui:94
+#: data/ui/ServerAddressHelp.ui:76
 msgid "File Transfer Protocol"
 msgstr "File Transfer Protocol"
 
-#: data/ui/server-hint.ui:105
+#: data/ui/ServerAddressHelp.ui:86
 msgid "Network File System"
 msgstr "Network File System"
 
-#: data/ui/server-hint.ui:116
+#: data/ui/ServerAddressHelp.ui:96
 msgid "Samba"
 msgstr "Samba"
 
-#: data/ui/server-hint.ui:127
+#: data/ui/ServerAddressHelp.ui:106
 msgid "SSH File Transfer Protocol"
 msgstr "SSH File Transfer Protocol"
 
-#: data/ui/server-hint.ui:138
+#: data/ui/ServerAddressHelp.ui:116
 msgid "WebDAV"
 msgstr "WebDAV"
 
-#: data/ui/server-hint.ui:149
+#: data/ui/ServerAddressHelp.ui:126
 msgid "Prefix"
 msgstr "Prefix"
 
 #. Translators: do not translate ftp:// and ftps://
-#: data/ui/server-hint.ui:174
+#: data/ui/ServerAddressHelp.ui:149
 msgid "ftp:// or ftps://"
 msgstr "ftp:// or ftps://"
 
-#: data/ui/server-hint.ui:196
+#: data/ui/ServerAddressHelp.ui:169
 msgid "smb://"
 msgstr "smb://"
 
 #. Translators: do not translate sftp:// and ssh://
-#: data/ui/server-hint.ui:207
+#: data/ui/ServerAddressHelp.ui:179
 msgid "sftp:// or ssh://"
 msgstr "sftp:// or ssh://"
 
 #. Translators: do not translate dav:// and davs://
-#: data/ui/server-hint.ui:218
+#: data/ui/ServerAddressHelp.ui:189
 msgid "dav:// or davs://"
 msgstr "dav:// or davs://"
 
-#: deja-dup/Assistant.vala:282
-msgid "Co_ntinue"
-msgstr "Co_ntinue"
-
-#: deja-dup/Assistant.vala:288
-msgctxt "verb"
-msgid "_Test"
-msgstr "_Test"
-
-#: deja-dup/Assistant.vala:324
-msgid "_Resume Later"
-msgstr "_Resume Later"
-
-#: deja-dup/Assistant.vala:330
-msgid "_Back"
-msgstr "_Back"
-
-#: deja-dup/Assistant.vala:332
-msgid "_Close"
-msgstr "_Close"
-
-#: deja-dup/Assistant.vala:349
-msgid "_Forward"
-msgstr "_Forward"
-
-#: deja-dup/AssistantBackup.vala:19
-msgctxt "back up is verb"
-msgid "Back Up"
-msgstr "Back Up"
-
-#: deja-dup/AssistantBackup.vala:26
-msgctxt "back up is verb"
-msgid "_Back Up"
-msgstr "_Back Up"
-
-#: deja-dup/AssistantBackup.vala:81
-msgid "Creating the first backup.  This may take a while."
-msgstr "Creating the first backup.  This may take a while."
-
-#: deja-dup/AssistantBackup.vala:82
-msgid ""
-"Creating a fresh backup to protect against backup corruption.  This will "
-"take longer than normal."
-msgstr ""
-"Creating a fresh backup to protect against backup corruption.  This will "
-"take longer than normal."
-
-#. Translators:  This is the phrase 'Backing up' in the larger phrase
-#. "Backing up '%s'".  %s is a filename.
-#: deja-dup/AssistantBackup.vala:113
-msgid "Backing up:"
-msgstr "Backing up:"
-
-#: deja-dup/AssistantBackup.vala:122
-msgid "Backup Failed"
-msgstr "Backup Failed"
-
-#: deja-dup/AssistantBackup.vala:125
-msgid "Backup Finished"
-msgstr "Backup Finished"
-
-#. Also leave ourselves up if we just finished a restore test.
-#: deja-dup/AssistantBackup.vala:129
-msgid "Your files were successfully backed up and tested."
-msgstr "Your files were successfully backed up and tested."
-
-#: deja-dup/AssistantBackup.vala:136
-msgid "Backing Up…"
-msgstr "Backing Up..."
-
-#: deja-dup/AssistantOperation.vala:165
-msgid "Scanning:"
-msgstr "Scanning:"
-
-#: deja-dup/AssistantOperation.vala:166
-msgid "Scanning…"
-msgstr "Scanning…"
-
-#: deja-dup/AssistantOperation.vala:270
-msgid "_Details"
-msgstr "_Details"
-
-#: deja-dup/AssistantOperation.vala:315
-msgid "In order to continue, the following packages need to be installed:"
-msgstr "In order to continue, the following packages need to be installed:"
-
-#: deja-dup/AssistantOperation.vala:351
-msgid "_Allow restoring without a password"
-msgstr "_Allow restoring without a password"
-
-#: deja-dup/AssistantOperation.vala:357
-msgid "_Password-protect your backup"
-msgstr "_Password-protect your backup"
-
-#: deja-dup/AssistantOperation.vala:369
-msgid ""
-"You will need your password to restore your files. You might want to write "
-"it down."
-msgstr ""
-"You will need your password to restore your files. You might want to write "
-"it down."
-
-#: deja-dup/AssistantOperation.vala:401
-msgid "Confir_m password"
-msgstr "Confir_m password"
-
-#: deja-dup/AssistantOperation.vala:440
-msgid ""
-"In order to check that you will be able to retrieve your files in the case "
-"of an emergency, please enter your encryption password again to perform a "
-"brief restore test."
-msgstr ""
-"In order to check that you will be able to retrieve your files in the case "
-"of an emergency, please enter your encryption password again to perform a "
-"brief restore test."
-
-#: deja-dup/AssistantOperation.vala:469
-msgid "Test every two _months"
-msgstr "Test every two _months"
-
-#: deja-dup/AssistantOperation.vala:501
-msgid "_Grant Access"
-msgstr "_Grant Access"
-
-#: deja-dup/AssistantOperation.vala:563
-msgid "Install Packages"
-msgstr "Install Packages"
-
-#: deja-dup/AssistantOperation.vala:578
-msgid "Summary"
-msgstr "Summary"
-
-#: deja-dup/AssistantOperation.vala:600
-msgid "Restore Test"
-msgstr "Restore Test"
-
-#: deja-dup/AssistantOperation.vala:608
-msgid "Grant Access"
-msgstr "Grant Access"
-
-#. For most, don't do anything special.  Show generic 'unknown error'
-#. message, but provide the exception text for better bug reports.
-#. Plus, sometimes it may clue the user in to what's wrong.
-#. But first, try to restart without a cache, since that seems to quite
-#. frequently fix odd metadata errors with duplicity.  If we hit an error
-#. a second time, we'll show the unknown error message.
-#: deja-dup/AssistantOperation.vala:690
-#: libdeja/tools/duplicity/DuplicityJob.vala:707
-#: libdeja/tools/duplicity/DuplicityJob.vala:1090
-msgid "Failed with an unknown error."
-msgstr "Failed with an unknown error."
-
-#: deja-dup/AssistantOperation.vala:863
-msgid "Require Password?"
-msgstr "Require Password?"
-
-#: deja-dup/AssistantOperation.vala:865
-msgid "Encryption Password Needed"
-msgstr "Encryption Password Needed"
-
-#: deja-dup/AssistantOperation.vala:989
-msgctxt "verb"
-msgid "_Install"
-msgstr "_Install"
-
-#: deja-dup/AssistantRestore.vala:97
-msgid "_Backup location"
-msgstr "_Backup location"
-
-#: deja-dup/AssistantRestore.vala:118
-msgid "Restore From Where?"
-msgstr "Restore From Where?"
-
-#: deja-dup/AssistantRestore.vala:185
-msgid "Restore files to _original locations"
-msgstr "Restore files to _original locations"
-
-#: deja-dup/AssistantRestore.vala:195
-msgid "Restore to _specific folder"
-msgstr "Restore to _specific folder"
-
-#: deja-dup/AssistantRestore.vala:207
-msgid "Choose destination for restored files"
-msgstr "Choose destination for restored files"
-
-#: deja-dup/AssistantRestore.vala:215
-msgid "Restore _folder"
-msgstr "Restore _folder"
-
-#: deja-dup/AssistantRestore.vala:228
-msgid "Backups does not have permission to restore the following files:"
-msgstr ""
-
-#: deja-dup/AssistantRestore.vala:292
-msgid "Backup location"
-msgstr "Backup location"
-
-#: deja-dup/AssistantRestore.vala:307
-msgid "Restore date"
-msgstr "Restore date"
-
-#: deja-dup/AssistantRestore.vala:315
-msgid "Restore folder"
-msgstr "Restore folder"
-
-#: deja-dup/AssistantRestore.vala:341
-msgid "Checking for Backups…"
-msgstr "Checking for Backups…"
-
-#: deja-dup/AssistantRestore.vala:349
-msgid "Restore From When?"
-msgstr "Restore From When?"
-
-#: deja-dup/AssistantRestore.vala:360
-msgid "Restore to Where?"
-msgstr "Restore to Where?"
-
-#. Translators:  This is the word 'Restoring' in the phrase
-#. "Restoring '%s'".  %s is a filename.
-#: deja-dup/AssistantRestore.vala:395
-msgid "Restoring:"
-msgstr "Restoring:"
-
-#. If we didn't see any dates...  Must not be any backups on the backend
-#: deja-dup/AssistantRestore.vala:405
-msgid "No backups to restore"
-msgstr "No backups to restore"
-
-#: deja-dup/AssistantRestore.vala:514
-msgid "Original location"
-msgstr "Original location"
-
-#: deja-dup/AssistantRestore.vala:525
-msgid "File to restore"
-msgid_plural "Files to restore"
-msgstr[0] "File to restore"
-msgstr[1] "Files to restore"
-
-#: deja-dup/AssistantRestore.vala:546
-msgid "Restore Failed"
-msgstr "Restore Failed"
-
-#: deja-dup/AssistantRestore.vala:548
-msgid "Restore Finished"
-msgstr "Restore Finished"
-
-#. if it *is* visible, a header will be set already
-#: deja-dup/AssistantRestore.vala:551
-msgid "Your files were successfully restored."
-msgstr "Your files were successfully restored."
-
-#: deja-dup/AssistantRestore.vala:554
-msgid "Your file was successfully restored."
-msgid_plural "Your files were successfully restored."
-msgstr[0] "Your file was successfully restored."
-msgstr[1] "Your files were successfully restored."
-
-#: deja-dup/AssistantRestore.vala:561 libdeja/Operation.vala:45
-msgid "Restoring…"
-msgstr "Restoring…"
-
-#: deja-dup/Browser.vala:201
-msgid "Click on items to select them"
-msgstr ""
-
-#: deja-dup/Browser.vala:203
-#, c-format
-msgid "%u selected"
-msgid_plural "%u selected"
-msgstr[0] ""
-msgstr[1] ""
-
-#: deja-dup/Browser.vala:380
-msgid "Authentication needed"
-msgstr ""
-
-#: deja-dup/ConfigDelete.vala:16
-msgid "At least six months"
-msgstr "At least six months"
-
-#: deja-dup/ConfigDelete.vala:17
-msgid "At least a year"
-msgstr "At least a year"
-
-#: deja-dup/ConfigDelete.vala:18
-msgid "Forever"
-msgstr "Forever"
-
-#: deja-dup/ConfigDelete.vala:27
-#, c-format
-msgid "At least %d day"
-msgid_plural "At least %d days"
-msgstr[0] "At least %d day"
-msgstr[1] "At least %d days"
-
-#: deja-dup/ConfigFolderList.vala:51
-msgid "Remove"
-msgstr "Remove"
-
-#: deja-dup/ConfigFolderList.vala:69
-msgid "Add"
-msgstr "Add"
-
-#: deja-dup/ConfigFolderList.vala:79
-msgid "Choose folders"
-msgstr "Choose folders"
-
-#: deja-dup/ConfigFolderList.vala:81
-msgid "_Add"
-msgstr "_Add"
-
-#. *** Basic entries ***
-#: deja-dup/ConfigLocationCombo.vala:72 deja-dup/ConfigLocationCombo.vala:266
-#: libdeja/BackendGoogle.vala:86
-msgid "Google Drive"
-msgstr "Google Drive"
-
-#: deja-dup/ConfigLocationCombo.vala:73
-msgid "Local Folder"
-msgstr "Local Folder"
-
-#: deja-dup/ConfigLocationCombo.vala:74
-msgid "Network Server"
-msgstr "Network Server"
-
-#: deja-dup/ConfigLocationCombo.vala:264
-msgid "Google Cloud Storage"
-msgstr "Google Cloud Storage"
-
-#: deja-dup/ConfigLocationCombo.vala:268
-msgid "OpenStack Swift"
-msgstr "OpenStack Swift"
-
-#: deja-dup/ConfigLocationCombo.vala:270
-msgid "Rackspace Cloud Files"
-msgstr "Rackspace Cloud Files"
-
-#: deja-dup/ConfigLocationCombo.vala:272
-msgid "Amazon S3"
-msgstr "Amazon S3"
-
-#: deja-dup/ConfigLocationGrid.vala:109
-msgid "Choose Folder"
-msgstr "Choose Folder"
-
-#: deja-dup/ConfigLocationGrid.vala:112
-msgid "_OK"
-msgstr "_OK"
-
-#: deja-dup/ConfigPeriod.vala:24
-msgid "Daily"
-msgstr "Daily"
-
-#: deja-dup/ConfigPeriod.vala:25
-msgid "Weekly"
-msgstr "Weekly"
-
-#: deja-dup/ConfigPeriod.vala:34
-#, c-format
-msgid "Every %d day"
-msgid_plural "Every %d days"
-msgstr[0] "Every %d day"
-msgstr[1] "Every %d days"
-
-#. Check for some really simple/common friendly names
-#: deja-dup/ConfigStatusLabel.vala:46
-msgid "Next backup is today."
-msgstr "Next backup is today."
-
-#: deja-dup/ConfigStatusLabel.vala:48
-msgid "Next backup is tomorrow."
-msgstr "Next backup is tomorrow."
-
-#: deja-dup/ConfigStatusLabel.vala:56
-#, c-format
-msgid "Next backup is %d day from now."
-msgid_plural "Next backup is %d days from now."
-msgstr[0] "Next backup is %d day from now."
-msgstr[1] "Next backup is %d days from now."
-
-#. Check for some really simple/common friendly names
-#: deja-dup/ConfigStatusLabel.vala:73
-msgid "Last backup was today."
-msgstr "Last backup was today."
-
-#: deja-dup/ConfigStatusLabel.vala:75
-msgid "Last backup was yesterday."
-msgstr "Last backup was yesterday."
-
-#: deja-dup/ConfigStatusLabel.vala:83
-#, c-format
-msgid "Last backup was %d day ago."
-msgid_plural "Last backup was %d days ago."
-msgstr[0] "Last backup was yesterday."
-msgstr[1] "Last backup was %d days ago."
-
-#: deja-dup/ConfigStatusLabel.vala:96
-msgid "No recent backups."
-msgstr "No recent backups."
-
-#: deja-dup/ConfigStatusLabel.vala:102
-msgid "No backup scheduled."
-msgstr "No backup scheduled."
-
-#: deja-dup/MountOperationAssistant.vala:23
-msgid "Connect to Server"
-msgstr "Connect to Server"
-
-#: deja-dup/MountOperationAssistant.vala:24
-msgid "_Username"
-msgstr "_Username"
-
-#: deja-dup/MountOperationAssistant.vala:25
-msgid "_Password"
-msgstr "_Password"
-
-#: deja-dup/MountOperationAssistant.vala:26
-msgid "S_how password"
-msgstr "S_how password"
-
-#: deja-dup/MountOperationAssistant.vala:66
-msgid "Location not available"
-msgstr "Location not available"
-
-#: deja-dup/MountOperationAssistant.vala:148
-msgid "Connect _anonymously"
-msgstr "Connect _anonymously"
-
-#: deja-dup/MountOperationAssistant.vala:152
-msgid "Connect as u_ser"
-msgstr "Connect as u_ser"
-
-#. Translators: this is a Windows networking domain
-#: deja-dup/MountOperationAssistant.vala:195
-msgid "_Domain"
-msgstr "_Domain"
-
-#: deja-dup/Prompt.vala:18
-msgid "Keep your files safe by backing up regularly"
-msgstr "Keep your files safe by backing up regularly"
-
-#: deja-dup/Prompt.vala:23
-msgid ""
-"Important documents, data, and settings can be protected by storing them in "
-"a backup. In the case of a disaster, you would be able to recover them from "
-"that backup."
-msgstr ""
-"Important documents, data, and settings can be protected by storing them in "
-"a backup. In the case of a disaster, you would be able to recover them from "
-"that backup."
-
-#: deja-dup/Prompt.vala:30
-msgid "_Don't Show Again"
-msgstr "_Don't Show Again"
-
-#: deja-dup/Prompt.vala:38
-msgid "_Open Backup Settings"
-msgstr "_Open Backup Settings"
-
-#: deja-dup/StatusIcon.vala:45
-msgid "Backup completed"
-msgstr "Backup completed"
-
-#: deja-dup/StatusIcon.vala:50
-msgid "Backup finished"
-msgstr "Backup finished"
-
-#: deja-dup/StatusIcon.vala:51
-msgid ""
-"Not all files were successfully backed up.  See dialog for more details."
-msgstr ""
-"Not all files were successfully backed up. See the dialogue for more details."
-
-#: deja-dup/StatusIcon.vala:81
-msgid "Starting scheduled backup"
-msgstr "Starting scheduled backup"
-
-#. Translators: %x is the current date, %X is the current time.
-#. This will be in a list with other strings that just have %x (the
-#. current date).  So make sure if you change this, it still makes
-#. sense in that context.
-#: deja-dup/TimeCombo.vala:85
-#, c-format
-msgid "%x %X"
-msgstr "%x %X"
-
-#: deja-dup/WidgetUtils.vala:22
-#, c-format
-msgid "Could not display %s"
-msgstr "Could not display %s"
-
-#: deja-dup/main.vala:20 monitor/monitor.vala:24
-msgid "Show version"
-msgstr "Show version"
-
-#: deja-dup/main.vala:21
-msgid "Restore given files"
-msgstr "Restore given files"
-
-#: deja-dup/main.vala:22
-msgid "Immediately start a backup"
-msgstr "Immediately start a backup"
-
-#: deja-dup/main.vala:81 deja-dup/main.vala:96
-msgid "An operation is already in progress"
-msgstr "An operation is already in progress"
-
-#: deja-dup/main.vala:213
-msgid "Scheduled backup delayed"
-msgstr "Scheduled backup delayed"
-
-#: deja-dup/main.vala:244
-msgid "translator-credits"
-msgstr ""
-"Launchpad Contributions:\n"
-"  Andi Chandler https://launchpad.net/~bing\n"
-"  Anthony Harrington https://launchpad.net/~linuxchemist\n"
-"  Bruce Cowan https://launchpad.net/~bruce89-deactivatedaccount\n"
-"  Chris Warrick https://launchpad.net/~kwpolska\n"
-"  Huygens https://launchpad.net/~huygens-25\n"
-"  Jonathon Hodges https://launchpad.net/~jonblondie\n"
-"  Jonjo https://launchpad.net/~jonjo\n"
-"  Mathieu Divaret https://launchpad.net/~joots\n"
-"  Michael Terry https://launchpad.net/~mterry\n"
-"  Nick Trew https://launchpad.net/~vxnick\n"
-"  Sohrab https://launchpad.net/~sohrab-naushad\n"
-"  faph https://launchpad.net/~faph\n"
-"  gareth https://launchpad.net/~garethbaxter"
+#: data/ui/SnapBanner.ui:11
+msgid "_Learn More"
+msgstr "_Learn More"
+
+#: data/ui/TimeCombo.ui:15
+msgid "_Date"
+msgstr "_Date"
+
+#: data/ui/WelcomePage.ui:17
+msgid "Welcome to Backups"
+msgstr "Welcome to Backups"
+
+#: data/ui/WelcomePage.ui:40
+msgid "Create Your First _Backup"
+msgstr "Create Your First _Backup"
+
+#: data/ui/WelcomePage.ui:61
+msgid "_Restore From a Previous Backup"
+msgstr "_Restore From a Previous Backup"
+
+#: data/ui/help-overlay.ui:16
+msgctxt "shortcut window"
+msgid "General"
+msgstr "General"
+
+#: data/ui/help-overlay.ui:20
+msgctxt "shortcut window"
+msgid "Show help"
+msgstr "Show help"
+
+#: data/ui/help-overlay.ui:26
+msgctxt "shortcut window"
+msgid "Open menu"
+msgstr "Open menu"
+
+#: data/ui/help-overlay.ui:32
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Quit"
+
+#: data/ui/help-overlay.ui:38
+msgctxt "shortcut window"
+msgid "Preferences"
+msgstr "Preferences"
+
+#: data/ui/help-overlay.ui:44
+msgctxt "shortcut window"
+msgid "Keyboard shortcuts"
+msgstr "Keyboard shortcuts"
+
+#: data/ui/help-overlay.ui:51
+msgctxt "shortcut window"
+msgid "Browsing Backed Up Files"
+msgstr "Browsing Backed Up Files"
+
+#: data/ui/help-overlay.ui:55
+msgctxt "shortcut window"
+msgid "Search"
+msgstr "Search"
+
+#: data/ui/help-overlay.ui:61
+msgctxt "shortcut window"
+msgid "Go back"
+msgstr "Go back"
+
+#: data/ui/help-overlay.ui:67
+msgctxt "shortcut window"
+msgid "Select all"
+msgstr "Select all"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:78 libdeja/CommonUtils.vala:484
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:487
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s on %2$s"
 
-#: libdeja/BackendDrive.vala:85
+#: libdeja/BackendDrive.vala:83
 #, c-format
 msgid "Backup will begin when %s is connected."
 msgstr "Backup will begin when %s is connected."
 
-#: libdeja/BackendDrive.vala:174 libdeja/BackendRemote.vala:141
+#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
 msgstr "Storage location not available"
 
-#: libdeja/BackendDrive.vala:174
+#: libdeja/BackendDrive.vala:250
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Waiting for ‘%s’ to become connected…"
 
-#: libdeja/BackendGoogle.vala:70 libdeja/BackendRemote.vala:116
-#: monitor/monitor.vala:72
+#: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
+#: monitor/ReadyWatcher.vala:160
 msgid "Backup will begin when a network connection becomes available."
 msgstr "Backup will begin when a network connection becomes available."
 
 #. Translators: %s is a folder.
-#: libdeja/BackendGoogle.vala:89
+#: libdeja/BackendGoogle.vala:77
 #, c-format
 msgid "%s on Google Drive"
 msgstr "%s on Google Drive"
 
-#: libdeja/BackendGoogle.vala:132
-msgid "Could not log into Google servers."
-msgstr "Could not log into Google servers."
+#: libdeja/BackendLocal.vala:69
+#| msgid ""
+#| "This folder cannot be backed up because Backups does not have access to "
+#| "it."
+msgid ""
+"This folder cannot be used as a storage location because Backups does not "
+"have access to it."
+msgstr ""
+"This folder cannot be used as a storage location because Backups does not "
+"have access to it."
 
-#: libdeja/BackendGoogle.vala:220
-msgid "Google credentials for Déjà Dup"
-msgstr "Google credentials for Déjà Dup"
+#. Translators: %s is a folder.
+#: libdeja/BackendMicrosoft.vala:73
+#, c-format
+msgid "%s on Microsoft OneDrive"
+msgstr "%s on Microsoft OneDrive"
 
-#: libdeja/BackendGoogle.vala:321
-msgid "You first need to allow Backups to access your Google account."
-msgstr "You first need to allow Backups to access your Google account."
+#. Duplicity requires a folder, and this is a reasonable restriction.
+#: libdeja/BackendMicrosoft.vala:111
+msgid "You must provide a Microsoft OneDrive folder."
+msgstr "You must provide a Microsoft OneDrive folder."
 
-#: libdeja/BackendRemote.vala:98
+#. Translators: %s is a brand name like Microsoft or Google
+#: libdeja/BackendOAuth.vala:93
+#, c-format
+msgid "Could not log into %s servers."
+msgstr "Could not log into %s servers."
+
+#. Translators: %s is a brand name like Google or Microsoft
+#: libdeja/BackendOAuth.vala:201
+#, c-format
+msgid "%s credentials for Déjà Dup"
+msgstr "%s credentials for Déjà Dup"
+
+#. We need a random string between 43 and 128 chars. UUIDs are an easy way
+#. to get random strings, but they are only 37 chars long. So just add two.
+#. And show the oauth consent page finally
+#. Translators: %s is a brand name like Google or Microsoft
+#: libdeja/BackendOAuth.vala:260
+#, c-format
+msgid "You first need to allow Backups to access your %s account."
+msgstr "You first need to allow Backups to access your %s account."
+
+#: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
 msgstr "The network server is not available"
 
-#: libdeja/BackendRemote.vala:142
+#: libdeja/BackendRemote.vala:154
+msgid ""
+"You must first install FUSE support for GVfs, likely provided by the gvfs-"
+"fuse package. Then log out, log back in, and try again."
+msgstr ""
+"You must first install FUSE support for GVfs, likely provided by the gvfs-"
+"fuse package. Then log out, log back in, and try again."
+
+#: libdeja/BackendRemote.vala:165
 msgid "Waiting for a network connection…"
 msgstr "Waiting for a network connection…"
 
-#: libdeja/BackendRemote.vala:155
+#: libdeja/BackendRemote.vala:177
 msgid "Could not mount storage location."
 msgstr "Could not mount storage location."
+
+#: libdeja/BackendRemote.vala:181
+msgid ""
+"The server’s network location needs to be specified in the storage location "
+"preferences."
+msgstr ""
+"The server’s network location needs to be specified in the storage location "
+"preferences."
+
+#: libdeja/BackendRemote.vala:186
+#, c-format
+msgid ""
+"The server’s network location ‘%s’ does not look like a network location."
+msgstr ""
+"The server’s network location ‘%s’ does not look like a network location."
+
+#: libdeja/BackendRemote.vala:197
+#, c-format
+msgid "‘%s’ does not appear to be a network location."
+msgstr "‘%s’ does not appear to be a network location."
+
+#. This means that we either couldn't talk to the gvfs daemon or the
+#. specific backend we need isn't installed - for whatever reason, the
+#. real scheme isn't being used and a path like the following is being
+#. used instead: file:///home/xxx/ftp:/example.com/
+#: libdeja/BackendRemote.vala:206
+#, c-format
+msgid ""
+"You must first install a gvfs backend that can connect to ‘%s’ network "
+"locations."
+msgstr ""
+"You must first install a GVFS backend that can connect to ‘%s’ network "
+"locations."
 
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:161
-msgid ""
-"Samba network locations must include both a hostname and a share name."
-msgstr ""
-"Samba network locations must include both a hostname and a share name."
-
-#: libdeja/CommonUtils.vala:457
-msgid "Access Granted"
-msgstr "Access Granted"
-
-#: libdeja/CommonUtils.vala:458
-msgid "Backups will now continue. You can close this page."
-msgstr "Backups will now continue. You can close this page."
+#: libdeja/BackendRemote.vala:214
+msgid "Samba network locations must include both a hostname and a share name."
+msgstr "Samba network locations must include both a hostname and a share name."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:535
+#: libdeja/CommonUtils.vala:540
 #, c-format
 msgid "Home (%s)"
 msgstr "Home (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:540
+#: libdeja/CommonUtils.vala:545
 msgid "Home"
 msgstr "Home"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:545
+#: libdeja/CommonUtils.vala:550
 msgid "Trash"
-msgstr "Rubbish Bin"
+msgstr "Wastebasket"
 
-#: libdeja/CommonUtils.vala:607
+#: libdeja/CommonUtils.vala:612
 msgid "Backup encryption password"
 msgstr "Backup encryption password"
 
-#: libdeja/Operation.vala:43
+#: libdeja/InstallEnvFlatpak.vala:111
+msgid ""
+"Make sure Backups has permission to run in the background in your desktop "
+"session’s settings and try again."
+msgstr ""
+"Make sure Backups has permission to run in the background in your desktop "
+"session’s settings and try again."
+
+#. no portal support :(
+#: libdeja/InstallEnvFlatpak.vala:176
+msgid ""
+"Your desktop session does not support automatically starting Flatpak apps."
+msgstr ""
+"Your desktop session does not support automatically starting Flatpak apps."
+
+#: libdeja/Operation.vala:47
 msgid "Backing up…"
 msgstr "Backing up…"
 
-#: libdeja/Operation.vala:47
+#: libdeja/Operation.vala:51
 msgid "Checking for backups…"
 msgstr "Checking for backups…"
 
-#: libdeja/Operation.vala:49
+#: libdeja/Operation.vala:53
 msgid "Listing files…"
 msgstr "Listing files…"
 
-#: libdeja/Operation.vala:51 libdeja/Operation.vala:81
-#: libdeja/tools/duplicity/DuplicityJob.vala:381
-#: libdeja/tools/duplicity/DuplicityJob.vala:392
-#: libdeja/tools/duplicity/DuplicityJob.vala:428
+#: libdeja/Operation.vala:55 libdeja/Operation.vala:85
+#: libdeja/duplicity/DuplicityJob.vala:314
+#: libdeja/duplicity/DuplicityJob.vala:325
+#: libdeja/duplicity/DuplicityJob.vala:361
 msgid "Preparing…"
 msgstr "Preparing…"
 
-#: libdeja/OperationBackup.vala:27 libdeja/OperationVerify.vala:41
+#: libdeja/Operation.vala:96
+msgid "Custom tool setup failed."
+msgstr "Custom tool setup failed."
+
+#: libdeja/OperationBackup.vala:27
+msgid ""
+"Could not back up the following files.  Please make sure you are able to "
+"open them."
+msgstr ""
+"Could not back up the following files.  Please make sure you are able to "
+"open them."
+
+#: libdeja/OperationBackup.vala:44 libdeja/OperationVerify.vala:39
 msgid "Verifying backup…"
 msgstr "Verifying backup…"
 
@@ -1310,75 +1574,84 @@ msgstr "Verifying backup…"
 msgid "Restoring files…"
 msgstr "Restoring files…"
 
-#: libdeja/OperationVerify.vala:78
+#: libdeja/OperationRestore.vala:54
 msgid ""
-"Your backup appears to be corrupted.  You should delete the backup and try "
-"again."
+"Could not restore the following files.  Please make sure you are able to "
+"write to them."
 msgstr ""
-"Your backup appears to be corrupted.  You should delete the backup and try "
-"again."
+"Could not restore the following files.  Please make sure you are able to "
+"write to them."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:79
-#: libdeja/tools/duplicity/DuplicityJob.vala:162
+#: libdeja/duplicity/DuplicityJob.vala:75
+#: libdeja/duplicity/DuplicityJob.vala:137
 msgid "Paused (no network)"
 msgstr "Paused (no network)"
 
+#. Is the disk not even big enough to possibly hold what we need?
+#. Don't bother checking whether this is first or later backup.
+#. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/tools/duplicity/DuplicityJob.vala:538
-#, c-format
-msgid "Backup location is too small. Try using one with at least %s."
-msgstr "Backup location is too small. Try using one with at least %s."
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:338
+msgid "Backup location is too small."
+msgstr "Backup location is too small."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:563
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:339
+#, c-format
+msgid "Try using a location with at least %s."
+msgstr "Try using a location with at least %s."
+
+#: libdeja/duplicity/DuplicityJob.vala:492
+msgid "(Space for two full backups is required.)"
+msgstr "(Space for two full backups is required.)"
+
+#. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
+#: libdeja/duplicity/DuplicityJob.vala:513
 #, c-format
 msgid ""
-"Backup location does not have enough free space. Try using one with at least "
-"%s."
+"Backup location does not have enough free space. Please free up at least %s."
 msgstr ""
-"Backup location does not have enough free space. Try using one with at least "
-"%s."
+"Backup location does not have enough free space. Please free up at least %s."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:584
-#: libdeja/tools/duplicity/DuplicityJob.vala:598
+#: libdeja/duplicity/DuplicityJob.vala:515
+#, c-format
+msgid ""
+"Backup location does not have enough free space. Try using a location with "
+"at least %s free."
+msgstr ""
+"Backup location does not have enough free space. Try using a location with "
+"at least %s free."
+
+#: libdeja/duplicity/DuplicityJob.vala:535
+#: libdeja/duplicity/DuplicityJob.vala:549
 msgid "Cleaning up…"
 msgstr "Cleaning up…"
 
-#. OK, we succeeded yay!  But some files didn't make it into the backup
-#. because we couldn't read them.  So tell the user so they don't think
-#. everything is hunky dory.
-#: libdeja/tools/duplicity/DuplicityJob.vala:671
-msgid ""
-"Could not back up the following files.  Please make sure you are able to "
-"open them."
-msgstr ""
-"Could not back up the following files.  Please make sure you are able to "
-"open them."
-
-#. OK, we succeeded yay!  But some files didn't actually restore
-#. because we couldn't write to them.  So tell the user so they
-#. don't think everything is hunky dory.
-#: libdeja/tools/duplicity/DuplicityJob.vala:687
-msgid ""
-"Could not restore the following files.  Please make sure you are able to "
-"write to them."
-msgstr ""
-"Could not restore the following files.  Please make sure you are able to "
-"write to them."
+#. For most, don't do anything special.  Show generic 'unknown error'
+#. message, but provide the exception text for better bug reports.
+#. Plus, sometimes it may clue the user in to what's wrong.
+#. But first, try to restart without a cache, since that seems to quite
+#. frequently fix odd metadata errors with duplicity.  If we hit an error
+#. a second time, we'll show the unknown error message.
+#. Should emit some sort of error...
+#: libdeja/duplicity/DuplicityJob.vala:641
+#: libdeja/duplicity/DuplicityJob.vala:1036 libdeja/libtool/ToolJoblet.vala:115
+msgid "Failed with an unknown error."
+msgstr "Failed with an unknown error."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/tools/duplicity/DuplicityJob.vala:909
+#: libdeja/duplicity/DuplicityJob.vala:851
 msgid "Bad encryption password."
 msgstr "Bad encryption password."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/tools/duplicity/DuplicityJob.vala:954
+#: libdeja/duplicity/DuplicityJob.vala:900
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Could not restore ‘%s’: File not found in backup"
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:965
+#: libdeja/duplicity/DuplicityJob.vala:911
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1389,70 +1662,67 @@ msgstr ""
 "name is %s.  If this is unexpected, you should back up to a different "
 "location."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:968
+#: libdeja/duplicity/DuplicityJob.vala:914
 msgid "Computer name changed"
 msgstr "Computer name changed"
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1003
+#: libdeja/duplicity/DuplicityJob.vala:949
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Permission denied when trying to create ‘%s’."
 
 #. assume error is on backend side
-#: libdeja/tools/duplicity/DuplicityJob.vala:1007
-#: libdeja/tools/duplicity/DuplicityJob.vala:1011
+#: libdeja/duplicity/DuplicityJob.vala:953
+#: libdeja/duplicity/DuplicityJob.vala:957
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Permission denied when trying to read ‘%s’."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1015
+#: libdeja/duplicity/DuplicityJob.vala:961
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Permission denied when trying to delete ‘%s’."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1022
+#: libdeja/duplicity/DuplicityJob.vala:968
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "Backup location ‘%s’ does not exist."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1028
-#: libdeja/tools/duplicity/DuplicityJob.vala:1061
+#: libdeja/duplicity/DuplicityJob.vala:974
+#: libdeja/duplicity/DuplicityJob.vala:1007
 msgid "No space left."
 msgstr "No space left."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1050
+#: libdeja/duplicity/DuplicityJob.vala:996
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Error reading file ‘%s’."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1052
+#: libdeja/duplicity/DuplicityJob.vala:998
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Error writing file ‘%s’."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1063
+#: libdeja/duplicity/DuplicityJob.vala:1009
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "No space left in ‘%s’."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1071
-msgid "No backup files found"
-msgstr "No backup files found"
-
-#: libdeja/tools/duplicity/DuplicityJob.vala:1121
+#: libdeja/duplicity/DuplicityJob.vala:1067
 msgid "Uploading…"
 msgstr "Uploading…"
 
-#: libdeja/tools/duplicity/DuplicityPlugin.vala:33
-msgid "Could not understand duplicity version."
-msgstr "Could not understand duplicity version."
+#: libdeja/duplicity/DuplicityJob.vala:1528
+#| msgid "Could not restore ‘%s’: Not a valid file location"
+msgid "could not restore test file"
+msgstr "could not restore test file"
 
-#: libdeja/tools/duplicity/DuplicityPlugin.vala:43
+#: libdeja/duplicity/DuplicityPlugin.vala:36
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
 msgstr "Could not understand duplicity version ‘%s’."
 
-#: libdeja/tools/duplicity/DuplicityPlugin.vala:46
+#: libdeja/duplicity/DuplicityPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
@@ -1461,32 +1731,202 @@ msgstr ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
 "version %d.%d.%.2d"
 
-#: monitor/monitor.vala:75
+#: libdeja/duplicity/DuplicityPlugin.vala:71
+msgid "Could not understand duplicity version."
+msgstr "Could not understand duplicity version."
+
+#: libdeja/duplicity/DuplicityPlugin.vala:106
+msgid ""
+"This storage location is no longer supported. You can still use duplicity "
+"directly to back up or restore your files."
+msgstr ""
+"This storage location is no longer supported. You can still use duplicity "
+"directly to back up or restore your files."
+
+#: libdeja/libtool/ToolJoblet.vala:125
+#, c-format
+msgid "An error occurred while validating your backup: ‘%s’."
+msgstr "An error occurred while validating your backup: ‘%s’."
+
+#: libdeja/libtool/ToolJoblet.vala:127
+msgid "The backup might be corrupted."
+msgstr "The backup might be corrupted."
+
+#: libdeja/libtool/ToolJoblet.vala:129
+msgid "Please investigate the problem or start a new, separate backup."
+msgstr "Please investigate the problem or start a new, separate backup."
+
+#. Translators: "external" here means a backup that Deja Dup didn't make
+#: libdeja/restic/ResticJob.vala:592
+msgctxt "non-Deja-Dup backup"
+msgid "external"
+msgstr "external"
+
+#: libdeja/restic/ResticPlugin.vala:36
+#, c-format
+msgid "Could not understand restic version ‘%s’."
+msgstr "Could not understand restic version ‘%s’."
+
+#: libdeja/restic/ResticPlugin.vala:39
+#, c-format
+msgid ""
+"Backups requires at least version %d.%d.%d of restic, but only found version "
+"%d.%d.%d"
+msgstr ""
+"Backups requires at least version %d.%d.%d of restic, but only found version "
+"%d.%d.%d"
+
+#: libdeja/restic/ResticPlugin.vala:86
+msgid "Could not understand restic version."
+msgstr "Could not understand restic version."
+
+#: libdeja/restic/ResticPlugin.vala:121
+msgid "This storage location is not yet supported."
+msgstr "This storage location is not yet supported."
+
+#: monitor/ReadyWatcher.vala:151
+msgid "Backup will begin when power saver mode is no longer active."
+msgstr "Backup will begin when power saver mode is no longer active."
+
+#: monitor/ReadyWatcher.vala:165
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr ""
 "Backup will begin when an unmetered network connection becomes available."
 
-#~ msgid "Folder"
-#~ msgstr "Folder"
+#~ msgid "Set Encryption Password"
+#~ msgstr "Set Encryption Password"
 
-#~ msgid "File"
-#~ msgstr "File"
+#~ msgid "déjà;deja;dup;"
+#~ msgstr "déjà;deja;dup;"
+
+#~ msgid "Add"
+#~ msgstr "Add"
+
+#~ msgid ""
+#~ "Your backup appears to be corrupted.  You should delete the backup and "
+#~ "try again."
+#~ msgstr ""
+#~ "Your backup appears to be corrupted.  You should delete the backup and "
+#~ "try again."
+
+#~ msgid "_Resume Later"
+#~ msgstr "_Resume Later"
+
+#~ msgid "_Username"
+#~ msgstr "_Username"
+
+#~ msgid "_Password"
+#~ msgstr "_Password"
+
+#~ msgid "Backups needs your password to continue"
+#~ msgstr "Backups needs your password to continue"
+
+#~ msgid "Connect _anonymously"
+#~ msgstr "Connect _anonymously"
+
+#~ msgid "Connect as u_ser"
+#~ msgstr "Connect as u_ser"
+
+#~ msgid "_Domain"
+#~ msgstr "_Domain"
+
+#~ msgid "@icon@"
+#~ msgstr "@icon@"
+
+#~ msgid "Keep your important documents safe from disaster"
+#~ msgstr "Keep your important documents safe from disaster"
+
+#~ msgid "Change your backup settings"
+#~ msgstr "Change your backup settings"
+
+#~ msgid ""
+#~ "The folder path where backups are stored. Paths can be absolute or "
+#~ "relative to the host."
+#~ msgstr ""
+#~ "The folder path where backups are stored. Paths can be absolute or "
+#~ "relative to the host."
+
+#~ msgid "Automatic backup"
+#~ msgstr "Automatic backup"
+
+#~ msgid "_Show password"
+#~ msgstr "_Show password"
+
+#~ msgid "Network Locations"
+#~ msgstr "Network Locations"
+
+#~ msgid "_Allow restoring without a password"
+#~ msgstr "_Allow restoring without a password"
+
+#~ msgid "_Backup location"
+#~ msgstr "_Backup location"
+
+#~ msgid "Choose destination for restored files"
+#~ msgstr "Choose destination for restored files"
+
+#~ msgid "Restore _folder"
+#~ msgstr "Restore _folder"
+
+#~ msgid "Choose folders"
+#~ msgstr "Choose folders"
+
+#~ msgid "_Add"
+#~ msgstr "_Add"
+
+#~ msgid "Last backup was today."
+#~ msgstr "Last backup was today."
+
+#~ msgid "Last backup was yesterday."
+#~ msgstr "Last backup was yesterday."
+
+#, c-format
+#~ msgid "Last backup was %d day ago."
+#~ msgid_plural "Last backup was %d days ago."
+#~ msgstr[0] "Last backup was yesterday."
+#~ msgstr[1] "Last backup was %d days ago."
+
+#~ msgid "No backup scheduled."
+#~ msgstr "No backup scheduled."
+
+#~ msgid "Connect to Server"
+#~ msgstr "Connect to Server"
+
+#~ msgid "S_how password"
+#~ msgstr "S_how password"
+
+#~ msgid "_Open Backup Settings"
+#~ msgstr "_Open Backup Settings"
+
+#~ msgid ""
+#~ "Not all files were successfully backed up.  See dialog for more details."
+#~ msgstr ""
+#~ "Not all files were successfully backed up. See the dialogue for more "
+#~ "details."
+
+#, c-format
+#~ msgid "Could not display %s"
+#~ msgstr "Could not display %s"
+
+#~ msgid "Access Granted"
+#~ msgstr "Access Granted"
+
+#~ msgid "Backups will now continue. You can close this page."
+#~ msgstr "Backups will now continue. You can close this page."
 
 #~ msgid "Categories"
 #~ msgstr "Categories"
-
-#~ msgid "You must provide a directory, not a file"
-#~ msgstr "You must provide a directory, not a file"
 
 #~ msgctxt "verb"
 #~ msgid "_Keep"
 #~ msgstr "_Keep"
 
 #~ msgid ""
-#~ "Old backups will be deleted earlier if the storage location is low on space."
+#~ "Old backups will be deleted earlier if the storage location is low on "
+#~ "space."
 #~ msgstr ""
-#~ "Old backups will be deleted earlier if the storage location is low on space."
+#~ "Old backups will be deleted earlier if the storage location is low on "
+#~ "space."
 
 #~ msgid "Scheduling"
 #~ msgstr "Scheduling"
@@ -1496,10 +1936,6 @@ msgstr ""
 
 #~ msgid "Day"
 #~ msgstr "Day"
-
-#, c-format
-#~ msgid "Could not restore ‘%s’: Not a valid file location"
-#~ msgstr "Could not restore ‘%s’: Not a valid file location"
 
 #~ msgid "Backup location is too small.  Try using one with more space."
 #~ msgstr "Backup location is too small.  Try using one with more space."
@@ -1532,7 +1968,8 @@ msgstr ""
 #~ msgstr "Amazon S3 Access Key ID"
 
 #~ msgid "Your Amazon S3 Access Key Identifier. This acts as your S3 username."
-#~ msgstr "Your Amazon S3 Access Key Identifier. This acts as your S3 username."
+#~ msgstr ""
+#~ "Your Amazon S3 Access Key Identifier. This acts as your S3 username."
 
 #~ msgid "The Amazon S3 bucket name to use"
 #~ msgstr "The Amazon S3 bucket name to use"
@@ -1568,11 +2005,11 @@ msgstr ""
 #~ msgstr "The Google Cloud Storage bucket name to use"
 
 #~ msgid ""
-#~ "Which Google Cloud Storage bucket to store files in. This does not need to "
-#~ "exist already. Only legal hostname strings are valid."
+#~ "Which Google Cloud Storage bucket to store files in. This does not need "
+#~ "to exist already. Only legal hostname strings are valid."
 #~ msgstr ""
-#~ "Which Google Cloud Storage bucket to store files in. This does not need to "
-#~ "exist already. Only legal hostname strings are valid."
+#~ "Which Google Cloud Storage bucket to store files in. This does not need "
+#~ "to exist already. Only legal hostname strings are valid."
 
 #~ msgid "The Google Cloud Storage folder"
 #~ msgstr "The Google Cloud Storage folder"
@@ -1581,11 +2018,11 @@ msgstr ""
 #~ msgstr "The Rackspace Cloud Files container"
 
 #~ msgid ""
-#~ "Which Rackspace Cloud Files container to store files in. This does not need "
-#~ "to exist already. Only legal hostname strings are valid."
+#~ "Which Rackspace Cloud Files container to store files in. This does not "
+#~ "need to exist already. Only legal hostname strings are valid."
 #~ msgstr ""
-#~ "Which Rackspace Cloud Files container to store files in. This does not need "
-#~ "to exist already. Only legal hostname strings are valid."
+#~ "Which Rackspace Cloud Files container to store files in. This does not "
+#~ "need to exist already. Only legal hostname strings are valid."
 
 #~ msgid "Your Rackspace username"
 #~ msgstr "Your Rackspace username"
@@ -1637,10 +2074,6 @@ msgstr ""
 
 #~ msgid "Privileges are required to restore files to system locations"
 #~ msgstr "Privileges are required to restore files to system locations"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Help"
-#~ msgstr "Help"
 
 #~ msgctxt "shortcut window"
 #~ msgid "Shortcuts"
@@ -1713,9 +2146,6 @@ msgstr ""
 #~ msgid "_Storage location"
 #~ msgstr "_Storage location"
 
-#~ msgid "Storage location"
-#~ msgstr "Storage location"
-
 #~ msgid "_Automatic backup"
 #~ msgstr "_Automatic backup"
 
@@ -1737,19 +2167,13 @@ msgstr ""
 #~ "You can restore the entire backup with the %s button or use %s to either "
 #~ "revert individual files or restore missing ones."
 
-#~ msgid "Back Up Now…"
-#~ msgstr "Back Up Now…"
-
 #, c-format
 #~ msgid ""
-#~ "You should <a href=''>enable</a> automatic backups or use the %s button to "
-#~ "start one now."
+#~ "You should <a href=''>enable</a> automatic backups or use the %s button "
+#~ "to start one now."
 #~ msgstr ""
-#~ "You should <a href=''>enable</a> automatic backups or use the %s button to "
-#~ "start one now."
-
-#~ msgid "A backup automatically starts every day."
-#~ msgstr "A backup automatically starts every day."
+#~ "You should <a href=''>enable</a> automatic backups or use the %s button "
+#~ "to start one now."
 
 #~ msgid "A backup automatically starts every week."
 #~ msgstr "A backup automatically starts every week."
@@ -1798,16 +2222,11 @@ msgstr ""
 #~ msgid "Week"
 #~ msgstr "Week"
 
-#, c-format
-#~ msgid "%d day"
-#~ msgid_plural "%d days"
-#~ msgstr[0] "%d day"
-#~ msgstr[1] "%d days"
-
 #~ msgid "Backup will begin when a storage location is configured"
 #~ msgstr "Backup will begin when a storage location is configured"
 
-#~ msgid "Waiting for Online Accounts to be configured in your backup settings…"
+#~ msgid ""
+#~ "Waiting for Online Accounts to be configured in your backup settings…"
 #~ msgstr ""
 #~ "Waiting for Online Accounts to be configured in your backup settings…"
 
@@ -1871,16 +2290,14 @@ msgstr ""
 #~ msgid "Backup tool is broken.  Your installation is incomplete."
 #~ msgstr "Backup tool is broken.  Your installation is incomplete."
 
-#~ msgid "Could not start backup tool"
-#~ msgstr "Could not start backup tool"
-
 #~ msgid "Invalid ID."
 #~ msgstr "Invalid ID."
 
 #~ msgid "Invalid secret key."
 #~ msgstr "Invalid secret key."
 
-#~ msgid "Your Amazon Web Services account is not signed up for the S3 service."
+#~ msgid ""
+#~ "Your Amazon Web Services account is not signed up for the S3 service."
 #~ msgstr ""
 #~ "Your Amazon Web Services account is not signed up for the S3 service."
 
@@ -1889,11 +2306,11 @@ msgstr ""
 
 #, c-format
 #~ msgid ""
-#~ "Déjà Dup Backup Tool requires at least version %d.%d.%.2d of duplicity, but "
-#~ "only found version %d.%d.%.2d"
+#~ "Déjà Dup Backup Tool requires at least version %d.%d.%.2d of duplicity, "
+#~ "but only found version %d.%d.%.2d"
 #~ msgstr ""
-#~ "Déjà Dup Backup Tool requires at least version %d.%d.%.2d of duplicity, but "
-#~ "only found version %d.%d.%.2d"
+#~ "Déjà Dup Backup Tool requires at least version %d.%d.%.2d of duplicity, "
+#~ "but only found version %d.%d.%.2d"
 
 #~ msgid ""
 #~ "Support for local, remote, or cloud backup locations such as Google Drive "
@@ -1909,6 +2326,8 @@ msgstr ""
 #~ msgstr "Déjà Dup Backup Tool will now continue. You can close this page."
 
 #~ msgid ""
-#~ "You first need to allow Déjà Dup Backup Tool to access your Google account."
+#~ "You first need to allow Déjà Dup Backup Tool to access your Google "
+#~ "account."
 #~ msgstr ""
-#~ "You first need to allow Déjà Dup Backup Tool to access your Google account."
+#~ "You first need to allow Déjà Dup Backup Tool to access your Google "
+#~ "account."
