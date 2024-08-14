@@ -34,6 +34,7 @@ public abstract class AssistantOperation : Assistant
   Gtk.Label backend_install_packages;
   Gtk.ProgressBar backend_install_progress;
 
+  Gtk.Label encrypt_error;
   Adw.PasswordEntryRow nag_entry;
   Adw.PasswordEntryRow encrypt_entry;
   Adw.PasswordEntryRow confirm_entry;
@@ -343,8 +344,17 @@ public abstract class AssistantOperation : Assistant
     var page = new Adw.Clamp();
     DejaDup.set_margins(page, 12);
 
+    var box = new Gtk.Box(Gtk.Orientation.VERTICAL, 12);
+    page.child = box;
+
+    encrypt_error = new Gtk.Label(_("Wrong encryption password. Try again."));
+    encrypt_error.add_css_class("error");
+    encrypt_error.wrap = true;
+    encrypt_error.xalign = 0;
+    box.append(encrypt_error);
+
     var group = new Adw.PreferencesGroup();
-    page.child = group;
+    box.append(group);
 
     encrypt_enabled = new SwitchRow();
     encrypt_enabled.active = true; // always default to encrypted
@@ -779,6 +789,8 @@ public abstract class AssistantOperation : Assistant
 
     foreach (Gtk.Widget w in first_password_widgets)
       w.visible = first;
+
+    encrypt_error.visible = encrypt_entry.text_length > 0;
 
     check_password_validity();
     encrypt_entry.select_region(0, -1);
