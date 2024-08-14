@@ -825,15 +825,6 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
 
   List<string> args = null;
 
-  switch (mode) {
-    case "restore":
-      args.append("dir"); // runner treats all files as directories for now
-      args.append(Path.build_filename(test_home, "restore"));
-      args.append(file_to_restore == null ? "/" : parse_path(file_to_restore));
-      args.append("restic");
-      break;
-  }
-
   args.append("--json");
   args.append("--cleanup-cache");
   args.append("--cache-dir=%s/deja-dup/restic".printf(cachedir));
@@ -936,9 +927,12 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
       break;
 
     case "restore":
-      args.append("dump");
-      args.append(snapshot);
-      args.append(file_to_restore == null ? "/" : parse_path(file_to_restore));
+      var target = file_to_restore == null ? "/" : parse_path(file_to_restore);
+      args.append("restore");
+      args.append("--sparse");
+      args.append(snapshot + ":" + Path.get_dirname(target));
+      args.append("--include=" + restic_escape(Path.get_basename(target)));
+      args.append("--target=" + Path.build_filename(test_home, "restore"));
       break;
 
     case "status":

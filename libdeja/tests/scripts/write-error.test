@@ -20,3 +20,12 @@ Runs=status-restore;restore;
 #. [Errno 13] real error
 Output=true
 ExtraArgs=--time=error-tag
+
+[Restic]
+Runs=unlock;restore;
+
+[Restic restore]
+#{"message_type": "error", "item": "@TEST_HOME@/1"}
+#{"message_type": "error", "item": "@TEST_HOME@/2"}
+Output=^
+Snapshot=error-tag

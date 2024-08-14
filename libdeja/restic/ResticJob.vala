@@ -9,9 +9,8 @@ using GLib;
 /**
  * FIXME:
  * - removing old versions of duplicity as we make restic ones (wait until out of beta?)
- * - write errors during restore (write-errors.test)
  * - add README.txt to storage location
- * - look at fixmes in this file
+ * - look at fixmes in this file and ResticInstance.vala
  * - look at restic bugs in gitlab
  */
 
@@ -616,13 +615,13 @@ internal class ResticListJoblet : ResticJoblet
 
   protected override bool process_message(string? msgid, Json.Reader reader)
   {
-    if (msgid == null)
-      return process_file(reader);
+    if (msgid == "node")
+      return process_node(reader);
 
     return false;
   }
 
-  bool process_file(Json.Reader reader)
+  bool process_node(Json.Reader reader)
   {
     reader.read_member("type");
     var restic_type = reader.get_string_value();
@@ -666,48 +665,44 @@ internal class ResticRestoreJoblet : ResticJoblet
     base.handle_done(success, cancelled);
   }
 
-  string dump_to_command()
+  bool process_error(Json.Reader reader)
   {
-    var testing_str = Environment.get_variable("DEJA_DUP_TESTING");
-    if (testing_str != null && int.parse(testing_str) > 0)
-      return "restic-dump-to";
+    reader.read_member("item");
+    var item = reader.get_string_value();
+    reader.end_member();
 
-    var restic_dump_to_str = Environment.get_variable("DEJA_DUP_RESTIC_DUMP_TO_EXEC");
-    if (restic_dump_to_str != null)
-      return restic_dump_to_str;
+    if (item != null && item != "")
+      local_file_error(item);
 
-    return Path.build_filename(Config.PKG_LIBEXEC_DIR, "restic-dump-to");
+    return true;
+  }
+
+  protected override bool process_message(string? msgid, Json.Reader reader)
+  {
+    if (msgid == "error")
+      return process_error(reader);
+
+    return false;
   }
 
   protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
   {
-    // We use a wrapper script to handle the details of "restic dump" sometimes
-    // giving back a tar file and sometimes a direct file to stdout. Easier to
-    // handle that sort of piping in a shell script. This script wants a few
-    // arguments, including the file type, which we'll look up from the file tree.
     var local_target = restore_file == null ? "/" : restore_file.get_path();
     var remote_target = tree.original_path(local_target);
-    var nodekind = FileType.DIRECTORY;
-    if (restore_file != null) {
-      var node = tree.file_to_node(restore_file);
-      if (node != null)
-        nodekind = node.kind;
-    }
-
-    argv.append(dump_to_command());
-    argv.append(nodekind == FileType.DIRECTORY ? "dir" : "reg");
-    // Dir to place file in
-    if (local.get_parent() == null) // original location
-      argv.append(Path.get_dirname(local_target));
-    else
-      argv.append(local.get_path());
-    argv.append(remote_target);
+    var remote_target_dir = Path.get_dirname(remote_target);
+    var remote_target_file = Path.get_basename(remote_target);
 
     base.prepare_args(ref argv, ref envp);
 
-    argv.append("dump");
-    argv.append(tag);
-    argv.append(remote_target);
+    argv.append("restore");
+    argv.append("--sparse");
+    argv.append("%s:%s".printf(tag, remote_target_dir));
+    argv.append("--include=" + escape_path(remote_target_file));
+
+    if (local.get_parent() == null) // original location
+      argv.append("--target=" + Path.get_dirname(local_target));
+    else
+      argv.append("--target=" + local.get_path());
   }
 }
 
