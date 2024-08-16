@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-08-14 15:32+0000\n"
-"PO-Revision-Date: 2024-08-14 20:56+0300\n"
+"POT-Creation-Date: 2024-08-14 22:26+0000\n"
+"PO-Revision-Date: 2024-08-16 22:52+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -139,7 +139,6 @@ msgid "In order to continue, the following packages need to be installed:"
 msgstr "Щоб продовжити, потрібно встановити наступні пакунки:"
 
 #: app/AssistantOperation.vala:350
-#| msgid "Bad encryption password."
 msgid "Wrong encryption password. Try again."
 msgstr "Помилковий пароль шифрування. Повторіть спробу."
 
@@ -1624,11 +1623,11 @@ msgstr "Призупинено (мережа відсутня)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:338
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:339
 msgid "Backup location is too small."
 msgstr "Місця для резервних копій замало."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:339
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:340
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Спробуйте скористатися місцем, де вільно принаймні %s."
@@ -1793,8 +1792,14 @@ msgid "Please investigate the problem or start a new, separate backup."
 msgstr ""
 "Будь ласка, розв'яжіть проблему або створіть нову окрему резервну копію."
 
+#: libdeja/restic/ResticJob.vala:177
+#, c-format
+#| msgid "Could not mount storage location."
+msgid "Could not find storage location ‘%s’."
+msgstr "Не вдалося знайти місце зберігання «%s»."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:592
+#: libdeja/restic/ResticJob.vala:593
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "зовнішня"
