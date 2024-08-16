@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-07-15 23:32+0000\n"
-"PO-Revision-Date: 2024-07-26 15:43+0330\n"
+"POT-Creation-Date: 2024-08-14 22:26+0000\n"
+"PO-Revision-Date: 2024-08-16 15:07+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <fa@li.org>\n"
 "Language: fa\n"
@@ -100,7 +100,7 @@ msgstr "پشتیبان‌گیری…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:860
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
 msgid "Backups needs your input to continue"
 msgstr "پشتیبان‌ها برای ادامه به ورودی‌تان نیاز دارد"
 
@@ -132,26 +132,30 @@ msgstr "_جزییات"
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "برای ادامه، بسته‌های زیر باید نصب شوند:"
 
+#: app/AssistantOperation.vala:350
+msgid "Wrong encryption password. Try again."
+msgstr "گذرواژهٔ رمزنگاری اشتباه. تلاش دوباره."
+
 #. always default to encrypted
-#: app/AssistantOperation.vala:352
+#: app/AssistantOperation.vala:361
 msgid "You will need your password to restore your files. You might want to write it down."
 msgstr ""
 "شما به گذرواژه‌تان برای بازیابی پرونده‌هایتان نیاز خواهید داشت. شاید بخواهید جایی بنویسیدش."
 
-#: app/AssistantOperation.vala:353
+#: app/AssistantOperation.vala:362
 msgid "_Password-protect your backup"
 msgstr "محافظت _گذرواژه‌ای از پشتیبان‌تان"
 
-#: app/AssistantOperation.vala:360 app/AssistantOperation.vala:403
+#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
 #: data/ui/PassphraseDialog.ui:18
 msgid "E_ncryption password"
 msgstr "گذرواژهٔ _رمزگذاری"
 
-#: app/AssistantOperation.vala:369
+#: app/AssistantOperation.vala:378
 msgid "Confir_m password"
 msgstr "_تأیید گذرواژه"
 
-#: app/AssistantOperation.vala:391
+#: app/AssistantOperation.vala:400
 msgid ""
 "In order to check that you will be able to retrieve your files in the case of an "
 "emergency, please enter your encryption password again to perform a brief restore test."
@@ -159,52 +163,48 @@ msgstr ""
 "برای بررسی این که در شرایط اورژانسی قادر به بازیابی پرونده‌هایتان خواهید بود، لطفاً گذرواژهٔ "
 "رمزگذاری‌تان را دوباره وارد کنید تا یک آزمون بازیابی مختصر انجام شود."
 
-#: app/AssistantOperation.vala:410
+#: app/AssistantOperation.vala:419
 msgid "Test every two _months"
 msgstr "هر دو _ماه یک‌بار آزموده شود"
 
-#: app/AssistantOperation.vala:437
+#: app/AssistantOperation.vala:446
 msgid "_Grant Access"
 msgstr "_اعطای دسترسی"
 
-#: app/AssistantOperation.vala:502
+#: app/AssistantOperation.vala:511
 msgid "Install Packages"
 msgstr "نصب بسته‌ها"
 
-#: app/AssistantOperation.vala:517
+#: app/AssistantOperation.vala:526
 msgid "Summary"
 msgstr "خلاصه"
 
-#: app/AssistantOperation.vala:539
+#: app/AssistantOperation.vala:548
 msgid "Restore Test"
 msgstr "آزمون بازیابی"
 
-#: app/AssistantOperation.vala:547
+#: app/AssistantOperation.vala:556
 msgid "Grant Access"
 msgstr "اعطای دسترسی"
 
-#: app/AssistantOperation.vala:777
-msgid "Set Encryption Password"
-msgstr "تنظیم گذرواژهٔ رمزگذاری"
-
-#: app/AssistantOperation.vala:779
+#: app/AssistantOperation.vala:786
 msgid "Require Password?"
 msgstr "نیازمند گذرواژه باشد؟"
 
-#: app/AssistantOperation.vala:781
+#: app/AssistantOperation.vala:788
 msgid "Encryption Password Needed"
 msgstr "گذرواژهٔ رمزگذاری نیاز است"
 
-#: app/AssistantOperation.vala:828
+#: app/AssistantOperation.vala:835
 msgid "Backups needs your encryption password to continue"
 msgstr "پشتیبان‌ها برای دامه به گذرواژهٔ رمزگذاری‌تان نیاز دارد"
 
-#: app/AssistantOperation.vala:902 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_نصب"
 
-#: app/AssistantOperation.vala:907 app/Browser.vala:278
+#: app/AssistantOperation.vala:914 app/Browser.vala:278
 msgid "Backups needs to install packages to continue"
 msgstr "پشتیبان‌ها برای ادامه نیاز به نصب چند بسته دارد"
 
@@ -1488,11 +1488,11 @@ msgstr "مکث شده (بدون شبکه)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:348
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:339
 msgid "Backup location is too small."
 msgstr "مکان پشتیبان بیش از حد کوچک است."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:349
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:340
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "استفاده از مکانی با کمینهٔ %s را بیازمایید."
@@ -1643,28 +1643,33 @@ msgstr "ممکن است پشتیبان خراب شده باشد."
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "لطفاً مشکل را بررسی کرده تا پشتیبان جدید جداگانه‌ای آغاز کنید."
 
+#: libdeja/restic/ResticJob.vala:177
+#, c-format
+msgid "Could not find storage location ‘%s’."
+msgstr "نتوانست مکان ذخیرهٔ «%s» را بیابد."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:602
+#: libdeja/restic/ResticJob.vala:593
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "خارجی"
 
-#: libdeja/restic/ResticPlugin.vala:42
-msgid "Could not understand restic version."
-msgstr "نتوانست نگارش رستیک را بفهمد."
-
-#: libdeja/restic/ResticPlugin.vala:49
+#: libdeja/restic/ResticPlugin.vala:36
 #, c-format
 msgid "Could not understand restic version ‘%s’."
 msgstr "نتوانست نگارش «%s» رستیک را بفهمد."
 
-#: libdeja/restic/ResticPlugin.vala:52
+#: libdeja/restic/ResticPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%d of restic, but only found version %d.%d.%d"
 msgstr "پشتیبان‌ها نیاز به کمینهٔ نگارش %Id.%Id.%Id رستیک دارد، ولی نگارش %Id.%Id.%Id پیدا شد"
 
-#: libdeja/restic/ResticPlugin.vala:91
+#: libdeja/restic/ResticPlugin.vala:86
+msgid "Could not understand restic version."
+msgstr "نتوانست نگارش رستیک را بفهمد."
+
+#: libdeja/restic/ResticPlugin.vala:121
 msgid "This storage location is not yet supported."
 msgstr "مکان ذخیره هنوز پشتیبانی نمی‌شود."
 
@@ -1675,6 +1680,9 @@ msgstr "پشتیبان‌گیری هنگامی که دیگر حالت ذخیره
 #: monitor/ReadyWatcher.vala:165
 msgid "Backup will begin when an unmetered network connection becomes available."
 msgstr "پشتیبان گیری هنگامی که اتّصال شبکه‌ای اندازه‌گیری نشده‌ای موجود باشد آغاز خواهد شد."
+
+#~ msgid "Set Encryption Password"
+#~ msgstr "تنظیم گذرواژهٔ رمزگذاری"
 
 #~ msgid "Your backup appears to be corrupted.  You should delete the backup and try again."
 #~ msgstr "پشتیبانتان خراب به نظر می‌رسد.  باید پشتیبان را حرف کرده و دوباره تلاش کنید."
