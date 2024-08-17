@@ -1,15 +1,14 @@
 # Hindi translation for deja-dup
 # Copyright (c) 2014 Rosetta Contributors and Canonical Ltd 2014
 # SPDX-License-Identifier: GPL-3.0-or-later
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2014.
 # Scrambled777 <weblate.scrambled777@simplelogin.com>, 2024.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-07-15 23:32+0000\n"
-"PO-Revision-Date: 2024-07-16 07:59+0530\n"
+"POT-Creation-Date: 2024-08-14 22:26+0000\n"
+"PO-Revision-Date: 2024-08-15 08:57+0530\n"
 "Last-Translator: Scrambled777 <weblate.scrambled777@simplelogin.com>\n"
 "Language-Team: Hindi <indlinux-hindi@lists.sourceforge.net>\n"
 "Language: hi\n"
@@ -105,7 +104,7 @@ msgstr "बैकअप लिया जा रहा है…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:860
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
 msgid "Backups needs your input to continue"
 msgstr "जारी रखने के लिए Backups को आपके आगत की आवश्यकता है"
 
@@ -137,8 +136,12 @@ msgstr "विवरण (_D)"
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "जारी रखने के लिए, निम्नलिखित पैकेजों को स्थापित करना होगा:"
 
+#: app/AssistantOperation.vala:350
+msgid "Wrong encryption password. Try again."
+msgstr "गलत कूटलेखन पासवर्ड। पुनः प्रयास करें।"
+
 #. always default to encrypted
-#: app/AssistantOperation.vala:352
+#: app/AssistantOperation.vala:361
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
@@ -146,20 +149,20 @@ msgstr ""
 "अपनी फाइलें पुनर्स्थापित करने के लिए आपको अपने पासवर्ड की आवश्यकता होगी। हो सकता है आप "
 "इसे लिखना चाहें।"
 
-#: app/AssistantOperation.vala:353
+#: app/AssistantOperation.vala:362
 msgid "_Password-protect your backup"
 msgstr "बैकअप को पासवर्ड-सुरक्षित करें (_P)"
 
-#: app/AssistantOperation.vala:360 app/AssistantOperation.vala:403
+#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
 #: data/ui/PassphraseDialog.ui:18
 msgid "E_ncryption password"
 msgstr "कूटलेखन पासवर्ड (_n)"
 
-#: app/AssistantOperation.vala:369
+#: app/AssistantOperation.vala:378
 msgid "Confir_m password"
 msgstr "पासवर्ड की पुष्टि करें (_m)"
 
-#: app/AssistantOperation.vala:391
+#: app/AssistantOperation.vala:400
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
@@ -168,52 +171,48 @@ msgstr ""
 "यह जांचने के लिए कि आप आपातकालीन स्थिति में अपनी फाइलें पुनः प्राप्त कर पाएंगे, कृपया एक "
 "संक्षिप्त पुनर्स्थापना परीक्षण करने के लिए अपना कूटलेखन पासवर्ड फिर से दर्ज करें।"
 
-#: app/AssistantOperation.vala:410
+#: app/AssistantOperation.vala:419
 msgid "Test every two _months"
 msgstr "हर दो महीने में परीक्षण (_m)"
 
-#: app/AssistantOperation.vala:437
+#: app/AssistantOperation.vala:446
 msgid "_Grant Access"
 msgstr "अनुमति प्रदान करें (_G)"
 
-#: app/AssistantOperation.vala:502
+#: app/AssistantOperation.vala:511
 msgid "Install Packages"
 msgstr "पैकेज स्थापित करें"
 
-#: app/AssistantOperation.vala:517
+#: app/AssistantOperation.vala:526
 msgid "Summary"
 msgstr "सारांश"
 
-#: app/AssistantOperation.vala:539
+#: app/AssistantOperation.vala:548
 msgid "Restore Test"
 msgstr "पुनर्स्थापित परीक्षण"
 
-#: app/AssistantOperation.vala:547
+#: app/AssistantOperation.vala:556
 msgid "Grant Access"
 msgstr "अनुमति प्रदान करें"
 
-#: app/AssistantOperation.vala:777
-msgid "Set Encryption Password"
-msgstr "कूटलेखन पासवर्ड निर्धारित करें"
-
-#: app/AssistantOperation.vala:779
+#: app/AssistantOperation.vala:786
 msgid "Require Password?"
 msgstr "पासवर्ड की आवश्यकता है?"
 
-#: app/AssistantOperation.vala:781
+#: app/AssistantOperation.vala:788
 msgid "Encryption Password Needed"
 msgstr "कूटलेखन पासवर्ड की आवश्यकता है"
 
-#: app/AssistantOperation.vala:828
+#: app/AssistantOperation.vala:835
 msgid "Backups needs your encryption password to continue"
 msgstr "जारी रखने के लिए Backups को आपके कूटलेखन पासवर्ड की आवश्यकता है"
 
-#: app/AssistantOperation.vala:902 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "स्थापित करें (_I)"
 
-#: app/AssistantOperation.vala:907 app/Browser.vala:278
+#: app/AssistantOperation.vala:914 app/Browser.vala:278
 msgid "Backups needs to install packages to continue"
 msgstr "जारी रखने के लिए Backups को पैकेज स्थापित करने की आवश्यकता है"
 
@@ -1555,11 +1554,11 @@ msgstr "विरामित (कोई नेटवर्क नहीं)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:348
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:339
 msgid "Backup location is too small."
 msgstr "बैकअप स्थान बहुत छोटा है।"
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:349
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:340
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "कम से कम %s वाले स्थान का उपयोग करने का प्रयास करें।"
@@ -1717,22 +1716,23 @@ msgstr "बैकअप ख़राब हो सकता है।"
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "कृपया समस्या की जांच करें या नया, अलग बैकअप शुरू करें।"
 
+#: libdeja/restic/ResticJob.vala:177
+#, c-format
+msgid "Could not find storage location ‘%s’."
+msgstr "स्टोरेज स्थान ‘%s’ नहीं मिला।"
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:602
+#: libdeja/restic/ResticJob.vala:593
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "बाहरी"
 
-#: libdeja/restic/ResticPlugin.vala:42
-msgid "Could not understand restic version."
-msgstr "Restic संस्करण समझ समझ नहीं सका।"
-
-#: libdeja/restic/ResticPlugin.vala:49
+#: libdeja/restic/ResticPlugin.vala:36
 #, c-format
 msgid "Could not understand restic version ‘%s’."
 msgstr "Restic संस्करण ‘%s’ को समझ नहीं सका।"
 
-#: libdeja/restic/ResticPlugin.vala:52
+#: libdeja/restic/ResticPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%d of restic, but only found version "
@@ -1741,7 +1741,11 @@ msgstr ""
 "बैकअप के लिए restic के कम से कम संस्करण %d.%d.%d की आवश्यकता है, लेकिन केवल संस्करण %d."
 "%d.%d ही मिला"
 
-#: libdeja/restic/ResticPlugin.vala:91
+#: libdeja/restic/ResticPlugin.vala:86
+msgid "Could not understand restic version."
+msgstr "Restic संस्करण समझ समझ नहीं सका।"
+
+#: libdeja/restic/ResticPlugin.vala:121
 msgid "This storage location is not yet supported."
 msgstr "यह स्टोरेज स्थान अभी तक समर्थित नहीं है।"
 
@@ -1753,10 +1757,3 @@ msgstr "बैकअप तब शुरू होगा जब पावर स
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "बिना मीटरयुक्त नेटवर्क कनेक्शन उपलब्ध होने पर बैकअप शुरू हो जाएगा।"
-
-#~ msgid ""
-#~ "Your backup appears to be corrupted.  You should delete the backup and "
-#~ "try again."
-#~ msgstr ""
-#~ "आपका बैकअप दूषित प्रतीत होता है। आपको बैकअप हटा देना चाहिए और पुनः प्रयास करना "
-#~ "चाहिए।"
