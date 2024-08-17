@@ -12,8 +12,7 @@ internal class ResticInstance : ToolInstance
   public signal void fatal_error(int code, string msg);
 
   // Custom codes
-  public const int ERROR_BAD_PASSWORD = -1;
-  public const int ERROR_OUT_OF_SPACE = -2;
+  public const int ERROR_OUT_OF_SPACE = -1;
 
   // Official restic codes
   public const int ERROR_GENERIC = 1;
@@ -21,6 +20,7 @@ internal class ResticInstance : ToolInstance
   public const int ERROR_INVALID_SOURCE_DATA = 3;
   public const int ERROR_NO_REPOSITORY = 10;
   public const int ERROR_ALREADY_LOCKED = 11;
+  public const int ERROR_BAD_PASSWORD = 12;
   public const int ERROR_CANCELED = 130;
 
   string last_fatal_message = null;
