@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-07-26 12:13+0000\n"
-"PO-Revision-Date: 2024-08-09 17:14+0200\n"
+"POT-Creation-Date: 2024-08-14 22:26+0000\n"
+"PO-Revision-Date: 2024-08-17 22:22+0200\n"
 "Last-Translator: Balázs Úr <ur.balazs at fsf dot hu>\n"
 "Language-Team: Hungarian <openscope at fsf dot hu>\n"
 "Language: hu\n"
@@ -106,7 +106,7 @@ msgstr "Biztonsági mentés…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:860
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
 msgid "Backups needs your input to continue"
 msgstr "A Biztonsági mentéseknek a válaszára van szüksége a folytatáshoz"
 
@@ -138,29 +138,34 @@ msgstr "_Részletek"
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "A folytatáshoz telepíteni kell az alábbi csomagokat:"
 
+#: app/AssistantOperation.vala:350
+#| msgid "Bad encryption password."
+msgid "Wrong encryption password. Try again."
+msgstr "Rossz titkosítási jelszó. Próbálja újra."
+
 #. always default to encrypted
-#: app/AssistantOperation.vala:352
+#: app/AssistantOperation.vala:361
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
 msgstr ""
-"A jelszóra szüksége lesz a fájlok helyreállításhoz. Talán érdemes lenne"
-" feljegyeznie."
+"A jelszóra szüksége lesz a fájlok helyreállításhoz. Talán érdemes lenne "
+"feljegyeznie."
 
-#: app/AssistantOperation.vala:353
+#: app/AssistantOperation.vala:362
 msgid "_Password-protect your backup"
 msgstr "_Védje jelszóval a biztonsági mentést"
 
-#: app/AssistantOperation.vala:360 app/AssistantOperation.vala:403
+#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
 #: data/ui/PassphraseDialog.ui:18
 msgid "E_ncryption password"
 msgstr "Titkosítási _jelszó"
 
-#: app/AssistantOperation.vala:369
+#: app/AssistantOperation.vala:378
 msgid "Confir_m password"
 msgstr "Jelszó _megerősítése"
 
-#: app/AssistantOperation.vala:391
+#: app/AssistantOperation.vala:400
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
@@ -170,53 +175,49 @@ msgstr ""
 "fájlok, adja meg a titkosítási jelszót egy gyors helyreállítási teszt "
 "elvégzéséhez."
 
-#: app/AssistantOperation.vala:410
+#: app/AssistantOperation.vala:419
 msgid "Test every two _months"
 msgstr "Ellenőrzés két _havonta"
 
-#: app/AssistantOperation.vala:437
+#: app/AssistantOperation.vala:446
 msgid "_Grant Access"
 msgstr "_Hozzáférés megadása"
 
-#: app/AssistantOperation.vala:502
+#: app/AssistantOperation.vala:511
 msgid "Install Packages"
 msgstr "Csomagok telepítése"
 
-#: app/AssistantOperation.vala:517
+#: app/AssistantOperation.vala:526
 msgid "Summary"
 msgstr "Összegzés"
 
-#: app/AssistantOperation.vala:539
+#: app/AssistantOperation.vala:548
 msgid "Restore Test"
 msgstr "Helyreállítási teszt"
 
-#: app/AssistantOperation.vala:547
+#: app/AssistantOperation.vala:556
 msgid "Grant Access"
 msgstr "Hozzáférés megadása"
 
-#: app/AssistantOperation.vala:777
-msgid "Set Encryption Password"
-msgstr "Titkosítási jelszó beállítása"
-
-#: app/AssistantOperation.vala:779
+#: app/AssistantOperation.vala:786
 msgid "Require Password?"
 msgstr "Szükséges legyen a jelszó megadása?"
 
-#: app/AssistantOperation.vala:781
+#: app/AssistantOperation.vala:788
 msgid "Encryption Password Needed"
 msgstr "Titkosítási jelszó szükséges"
 
-#: app/AssistantOperation.vala:828
+#: app/AssistantOperation.vala:835
 msgid "Backups needs your encryption password to continue"
 msgstr ""
 "A Biztonsági mentéseknek a titkosítási jelszavára van szüksége a folytatáshoz"
 
-#: app/AssistantOperation.vala:902 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Telepítés"
 
-#: app/AssistantOperation.vala:907 app/Browser.vala:278
+#: app/AssistantOperation.vala:914 app/Browser.vala:278
 msgid "Backups needs to install packages to continue"
 msgstr ""
 "A Biztonsági mentéseknek csomagok telepítésére van szüksége a folytatáshoz"
@@ -398,7 +399,6 @@ msgstr[0] "Legalább %d napig"
 msgstr[1] "Legalább %d napig"
 
 #: app/ConfigFolderPage.vala:23
-#| msgid "Restore folder"
 msgid "Reset All Folders?"
 msgstr "Visszaállítja az összes mappát?"
 
@@ -413,9 +413,6 @@ msgstr "_Visszaállítás"
 #. Keep this list of rules in sync with OperationBackup's
 #. filter on include/excludes.
 #: app/ConfigFolderRow.vala:39
-#| msgid ""
-#| "This folder cannot be backed up because Backups does not have access to "
-#| "it."
 msgid "This folder cannot be backed up because it is a network folder."
 msgstr "Ez a mappa nem menthető, mert hálózati mappa."
 
@@ -1423,15 +1420,12 @@ msgid "%s on Google Drive"
 msgstr "%s a Google Drive-on"
 
 #: libdeja/BackendLocal.vala:69
-#| msgid ""
-#| "This folder cannot be backed up because Backups does not have access to "
-#| "it."
 msgid ""
 "This folder cannot be used as a storage location because Backups does not "
 "have access to it."
 msgstr ""
-"Ez a mappa nem használható tárolóhelyként, mert a Biztonsági mentéseknek"
-" nincs hozzáférése."
+"Ez a mappa nem használható tárolóhelyként, mert a Biztonsági mentéseknek "
+"nincs hozzáférése."
 
 #. Translators: %s is a folder.
 #: libdeja/BackendMicrosoft.vala:73
@@ -1476,9 +1470,9 @@ msgid ""
 "You must first install FUSE support for GVfs, likely provided by the gvfs-"
 "fuse package. Then log out, log back in, and try again."
 msgstr ""
-"Először telepítenie kell a FUSE-támogatást a GVfs-hez, amelyet valószínűleg a"
-" gvfs-fuse csomag biztosít. Azután jelentkezzen ki, jelentkezzen vissza, majd"
-" próbálja újra."
+"Először telepítenie kell a FUSE-támogatást a GVfs-hez, amelyet valószínűleg "
+"a gvfs-fuse csomag biztosít. Azután jelentkezzen ki, jelentkezzen vissza, "
+"majd próbálja újra."
 
 #: libdeja/BackendRemote.vala:165
 msgid "Waiting for a network connection…"
@@ -1486,7 +1480,7 @@ msgstr "Várakozás hálózati kapcsolatra…"
 
 #: libdeja/BackendRemote.vala:177
 msgid "Could not mount storage location."
-msgstr "A tárolóhely csatolása sikertelen."
+msgstr "Nem sikerült csatolni a tárolóhelyet."
 
 #: libdeja/BackendRemote.vala:181
 msgid ""
@@ -1592,8 +1586,8 @@ msgid ""
 "Could not back up the following files.  Please make sure you are able to "
 "open them."
 msgstr ""
-"Néhány fájlról nem lehetett mentést készíteni. Győződjön meg róla, hogy meg "
-"tudja ezeket nyitni."
+"Nem sikerült biztonsági mentést készíteni a következő fájlokról. Győződjön"
+" meg arról, hogy meg tudja-e ezeket nyitni."
 
 #: libdeja/OperationBackup.vala:44 libdeja/OperationVerify.vala:39
 msgid "Verifying backup…"
@@ -1608,8 +1602,8 @@ msgid ""
 "Could not restore the following files.  Please make sure you are able to "
 "write to them."
 msgstr ""
-"Nem állíthatók helyre a következő fájlok. Győződjön meg róla, hogy van írási "
-"joga rájuk."
+"Nem sikerült helyreállítani a következő fájlokat. Győződjön meg arról, hogy"
+" van-e írási joga rájuk."
 
 #: libdeja/duplicity/DuplicityJob.vala:75
 #: libdeja/duplicity/DuplicityJob.vala:137
@@ -1620,11 +1614,11 @@ msgstr "Szüneteltetve (nincs hálózat)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:348
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:339
 msgid "Backup location is too small."
 msgstr "A biztonsági mentés helye túl kicsi."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:349
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:340
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Próbálkozzon egy legalább %s szabad területtel rendelkező hellyel."
@@ -1749,7 +1743,7 @@ msgstr "nem sikerült helyreállítani a tesztfájlt"
 #: libdeja/duplicity/DuplicityPlugin.vala:36
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
-msgstr "Ismeretlen duplicity verzió: „%s”."
+msgstr "Nem sikerült értelmezni a duplicity verzióját: „%s”."
 
 #: libdeja/duplicity/DuplicityPlugin.vala:39
 #, c-format
@@ -1762,7 +1756,7 @@ msgstr ""
 
 #: libdeja/duplicity/DuplicityPlugin.vala:71
 msgid "Could not understand duplicity version."
-msgstr "Ismeretlen duplicity verzió."
+msgstr "Nem sikerült értelmezni a duplicity verzióját."
 
 #: libdeja/duplicity/DuplicityPlugin.vala:106
 msgid ""
@@ -1784,24 +1778,27 @@ msgstr "A biztonsági mentés sérült lehet."
 #: libdeja/libtool/ToolJoblet.vala:129
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr ""
-"Vizsgálja meg a problémát, vagy indítson egy új, különálló biztonsági mentést."
+"Vizsgálja meg a problémát, vagy indítson egy új, különálló biztonsági "
+"mentést."
+
+#: libdeja/restic/ResticJob.vala:177
+#, c-format
+#| msgid "Could not mount storage location."
+msgid "Could not find storage location ‘%s’."
+msgstr "Nem sikerült megtalálni a(z) „%s” tárolóhelyet."
 
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:602
+#: libdeja/restic/ResticJob.vala:593
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "külső"
 
-#: libdeja/restic/ResticPlugin.vala:42
-msgid "Could not understand restic version."
-msgstr "Ismeretlen restic verzió."
-
-#: libdeja/restic/ResticPlugin.vala:49
+#: libdeja/restic/ResticPlugin.vala:36
 #, c-format
 msgid "Could not understand restic version ‘%s’."
-msgstr "Ismeretlen restic verzió: „%s”."
+msgstr "Nem sikerült értelmezni a restic verzióját: „%s”."
 
-#: libdeja/restic/ResticPlugin.vala:52
+#: libdeja/restic/ResticPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%d of restic, but only found version "
@@ -1810,7 +1807,11 @@ msgstr ""
 "A biztonsági mentéshez legalább %d.%d.%d verziójú resticre van szükség, de "
 "csak %d.%d.%d található."
 
-#: libdeja/restic/ResticPlugin.vala:91
+#: libdeja/restic/ResticPlugin.vala:86
+msgid "Could not understand restic version."
+msgstr "Nem sikerült értelmezni a restic verzióját."
+
+#: libdeja/restic/ResticPlugin.vala:121
 msgid "This storage location is not yet supported."
 msgstr "Ez a tárolóhely még nem támogatott."
 
