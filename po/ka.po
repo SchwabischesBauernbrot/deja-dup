@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-07-15 23:32+0000\n"
-"PO-Revision-Date: 2024-07-16 05:48+0200\n"
+"POT-Creation-Date: 2024-08-14 22:26+0000\n"
+"PO-Revision-Date: 2024-08-17 03:52+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <ka@li.org>\n"
 "Language: ka\n"
@@ -104,7 +104,7 @@ msgstr "მარქაფი…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:860
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
 msgid "Backups needs your input to continue"
 msgstr "მარქაფის გასაგრძელებლად თქვენი ყურადღებაა საჭირო"
 
@@ -136,27 +136,31 @@ msgstr "_დეტალები"
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "გასაგრძელებლად, აუცილებელია, შემდეგი პაკეტების დაყენება:"
 
+#: app/AssistantOperation.vala:350
+msgid "Wrong encryption password. Try again."
+msgstr "არასწორი დაშიფვრის პაროლი. თავიდან სცადეთ."
+
 #. always default to encrypted
-#: app/AssistantOperation.vala:352
+#: app/AssistantOperation.vala:361
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
 msgstr "ფაილების აღსადგენად თქვენი პაროლი დაგჭირდებათ. სჯობს, ჩაიწეროთ ის."
 
-#: app/AssistantOperation.vala:353
+#: app/AssistantOperation.vala:362
 msgid "_Password-protect your backup"
 msgstr "თქვენი მარქაფების პაროლით დაცვა"
 
-#: app/AssistantOperation.vala:360 app/AssistantOperation.vala:403
+#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
 #: data/ui/PassphraseDialog.ui:18
 msgid "E_ncryption password"
 msgstr "_დაშიფვრის პაროლი"
 
-#: app/AssistantOperation.vala:369
+#: app/AssistantOperation.vala:378
 msgid "Confir_m password"
 msgstr "_პაროლის დადასურება"
 
-#: app/AssistantOperation.vala:391
+#: app/AssistantOperation.vala:400
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
@@ -166,52 +170,48 @@ msgstr ""
 "მდგომარეობის შემთხვევაში, შეიყვანეთ თქვენი დაშიფვრის პაროლი კიდევ ერთხელ და "
 "ჩვენ მოკლე აღდგენის ტესტს გავუშვებთ."
 
-#: app/AssistantOperation.vala:410
+#: app/AssistantOperation.vala:419
 msgid "Test every two _months"
 msgstr "ტესტირება _ყოველ ორ თვეში"
 
-#: app/AssistantOperation.vala:437
+#: app/AssistantOperation.vala:446
 msgid "_Grant Access"
 msgstr "წვდომის _მინიჭება"
 
-#: app/AssistantOperation.vala:502
+#: app/AssistantOperation.vala:511
 msgid "Install Packages"
 msgstr "პაკეტების დაყენება"
 
-#: app/AssistantOperation.vala:517
+#: app/AssistantOperation.vala:526
 msgid "Summary"
 msgstr "შეჯამება"
 
-#: app/AssistantOperation.vala:539
+#: app/AssistantOperation.vala:548
 msgid "Restore Test"
 msgstr "აღდგენის ტესტი"
 
-#: app/AssistantOperation.vala:547
+#: app/AssistantOperation.vala:556
 msgid "Grant Access"
 msgstr "უარი წვდომაზე"
 
-#: app/AssistantOperation.vala:777
-msgid "Set Encryption Password"
-msgstr "დაშიფვრის პაროლის დაყენება"
-
-#: app/AssistantOperation.vala:779
+#: app/AssistantOperation.vala:786
 msgid "Require Password?"
 msgstr "მოვითხოვო პაროლი?"
 
-#: app/AssistantOperation.vala:781
+#: app/AssistantOperation.vala:788
 msgid "Encryption Password Needed"
 msgstr "საჭიროა დაშიფვრის პაროლი"
 
-#: app/AssistantOperation.vala:828
+#: app/AssistantOperation.vala:835
 msgid "Backups needs your encryption password to continue"
 msgstr "მარქაფის გასაგრძელებლად თქვენი დაშიფვრის პაროლია საჭირო"
 
-#: app/AssistantOperation.vala:902 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_დაყენება"
 
-#: app/AssistantOperation.vala:907 app/Browser.vala:278
+#: app/AssistantOperation.vala:914 app/Browser.vala:278
 msgid "Backups needs to install packages to continue"
 msgstr "მარქაფის გასაგრძელებლად საჭიროა შემდეგი პაკეტების დაყენება"
 
@@ -1569,11 +1569,11 @@ msgstr "შეჩერებულია (ქსელი გათიშულ
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:348
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:339
 msgid "Backup location is too small."
 msgstr "მარქაფის მდებარეობა ძალიან პატარაა."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:349
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:340
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "სცადეთ, მდებარეობა, სულ ცოტა %s-ით გამოიყენოთ."
@@ -1732,22 +1732,23 @@ msgstr "მარქაფი, შეიძლება, დაზიანე�
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "გამოიძიეთ პრობლემა, ან ახალი, სხვა მარქაფი შექმენით."
 
+#: libdeja/restic/ResticJob.vala:177
+#, c-format
+msgid "Could not find storage location ‘%s’."
+msgstr "საცავის მდებარეობის ('%s') პოვნა შეუძლებელია."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:602
+#: libdeja/restic/ResticJob.vala:593
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "გარე"
 
-#: libdeja/restic/ResticPlugin.vala:42
-msgid "Could not understand restic version."
-msgstr "Restic-ის ვერსიის მიღება შეუძლებელია."
-
-#: libdeja/restic/ResticPlugin.vala:49
+#: libdeja/restic/ResticPlugin.vala:36
 #, c-format
 msgid "Could not understand restic version ‘%s’."
 msgstr "Restic-ის ვერსიის ('%s') მიღება შეუძლებელია."
 
-#: libdeja/restic/ResticPlugin.vala:52
+#: libdeja/restic/ResticPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%d of restic, but only found version "
@@ -1756,7 +1757,11 @@ msgstr ""
 "Backups-ს Restic-ის მინიმალური ვერსია %d.%d.%d ესაჭიროება, მაგრამ "
 "აღმოჩენილია ვერსია %d.%d.%d"
 
-#: libdeja/restic/ResticPlugin.vala:91
+#: libdeja/restic/ResticPlugin.vala:86
+msgid "Could not understand restic version."
+msgstr "Restic-ის ვერსიის მიღება შეუძლებელია."
+
+#: libdeja/restic/ResticPlugin.vala:121
 msgid "This storage location is not yet supported."
 msgstr "ეს საცავის მდებარეობა ჯერ მხარდაჭერილი არაა."
 
@@ -1770,6 +1775,9 @@ msgstr ""
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "მარქაფი მაშინ დაიწყება, როცა ქსელი გაზომვადი არ იქნება."
+
+#~ msgid "Set Encryption Password"
+#~ msgstr "დაშიფვრის პაროლის დაყენება"
 
 #~ msgid ""
 #~ "Your backup appears to be corrupted.  You should delete the backup and "
