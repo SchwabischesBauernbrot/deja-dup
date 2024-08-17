@@ -36,7 +36,7 @@ Git checkouts include a [Makefile](Makefile) that make setting up a sandboxed de
 
 To make sure you can build against the latest GNOME libraries, it helps to install the GNOME SDK.
 
-1. [Install flatpak](https://flatpak.org/setup/) and `flatpak-builder`.
+1. [Install flatpak](https://flatpak.org/setup/) and `make`.
 1. `make devenv-setup` (this will install the GNOME SDK flatpaks and also build & install our own devel flatpak locally)
 1. `make devenv`
 
