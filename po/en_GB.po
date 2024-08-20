@@ -8,9 +8,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-08-12 19:46+0000\n"
-"PO-Revision-Date: 2024-08-14 11:21+0100\n"
-"Last-Translator: Bruce Cowan <bruce@bcowan.me.uk>\n"
+"POT-Creation-Date: 2024-08-14 22:26+0000\n"
+"PO-Revision-Date: 2024-08-16 16:32+0100\n"
+"Last-Translator: Andi Chandler <andi@gowling.com>\n"
 "Language-Team: English - United Kingdom <en@li.org>\n"
 "Language: en_GB\n"
 "MIME-Version: 1.0\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:15+0000\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.4.2\n"
 
 #: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
 msgid "Co_ntinue"
@@ -106,7 +106,7 @@ msgstr "Backing Up…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:855
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
 msgid "Backups needs your input to continue"
 msgstr "Backups needs your input to continue"
 
@@ -122,24 +122,29 @@ msgstr "Restore From Where?"
 msgid "_Search"
 msgstr "_Search"
 
-#: app/AssistantOperation.vala:165
+#: app/AssistantOperation.vala:166
 msgid "Scanning:"
 msgstr "Scanning:"
 
-#: app/AssistantOperation.vala:166
+#: app/AssistantOperation.vala:167
 msgid "Scanning…"
 msgstr "Scanning…"
 
-#: app/AssistantOperation.vala:270
+#: app/AssistantOperation.vala:271
 msgid "_Details"
 msgstr "_Details"
 
-#: app/AssistantOperation.vala:317 app/Browser.vala:276
+#: app/AssistantOperation.vala:318 app/Browser.vala:276
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "In order to continue, the following packages need to be installed:"
 
+#: app/AssistantOperation.vala:350
+#| msgid "Bad encryption password."
+msgid "Wrong encryption password. Try again."
+msgstr "Wrong encryption password. Try again."
+
 #. always default to encrypted
-#: app/AssistantOperation.vala:351
+#: app/AssistantOperation.vala:361
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
@@ -147,20 +152,20 @@ msgstr ""
 "You will need your password to restore your files. You might want to write "
 "it down."
 
-#: app/AssistantOperation.vala:352
+#: app/AssistantOperation.vala:362
 msgid "_Password-protect your backup"
 msgstr "_Password-protect your backup"
 
-#: app/AssistantOperation.vala:359 app/AssistantOperation.vala:402
+#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
 #: data/ui/PassphraseDialog.ui:18
 msgid "E_ncryption password"
 msgstr "E_ncryption password"
 
-#: app/AssistantOperation.vala:368
+#: app/AssistantOperation.vala:378
 msgid "Confir_m password"
 msgstr "Confir_m password"
 
-#: app/AssistantOperation.vala:390
+#: app/AssistantOperation.vala:400
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
@@ -170,48 +175,48 @@ msgstr ""
 "of an emergency, please enter your encryption password again to perform a "
 "brief restore test."
 
-#: app/AssistantOperation.vala:409
+#: app/AssistantOperation.vala:419
 msgid "Test every two _months"
 msgstr "Test every two _months"
 
-#: app/AssistantOperation.vala:436
+#: app/AssistantOperation.vala:446
 msgid "_Grant Access"
 msgstr "_Grant Access"
 
-#: app/AssistantOperation.vala:501
+#: app/AssistantOperation.vala:511
 msgid "Install Packages"
 msgstr "Install Packages"
 
-#: app/AssistantOperation.vala:516
+#: app/AssistantOperation.vala:526
 msgid "Summary"
 msgstr "Summary"
 
-#: app/AssistantOperation.vala:538
+#: app/AssistantOperation.vala:548
 msgid "Restore Test"
 msgstr "Restore Test"
 
-#: app/AssistantOperation.vala:546
+#: app/AssistantOperation.vala:556
 msgid "Grant Access"
 msgstr "Grant Access"
 
-#: app/AssistantOperation.vala:776
+#: app/AssistantOperation.vala:786
 msgid "Require Password?"
 msgstr "Require Password?"
 
-#: app/AssistantOperation.vala:778
+#: app/AssistantOperation.vala:788
 msgid "Encryption Password Needed"
 msgstr "Encryption Password Needed"
 
-#: app/AssistantOperation.vala:823
+#: app/AssistantOperation.vala:835
 msgid "Backups needs your encryption password to continue"
 msgstr "Backups needs your encryption password to continue"
 
-#: app/AssistantOperation.vala:897 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Install"
 
-#: app/AssistantOperation.vala:902 app/Browser.vala:278
+#: app/AssistantOperation.vala:914 app/Browser.vala:278
 msgid "Backups needs to install packages to continue"
 msgstr "Backups needs to install packages to continue"
 
@@ -390,7 +395,6 @@ msgstr[0] "At least %d day"
 msgstr[1] "At least %d days"
 
 #: app/ConfigFolderPage.vala:23
-#| msgid "Restore folder"
 msgid "Reset All Folders?"
 msgstr "Reset All Folders?"
 
@@ -405,9 +409,6 @@ msgstr "Rese_t"
 #. Keep this list of rules in sync with OperationBackup's
 #. filter on include/excludes.
 #: app/ConfigFolderRow.vala:39
-#| msgid ""
-#| "This folder cannot be backed up because Backups does not have access to "
-#| "it."
 msgid "This folder cannot be backed up because it is a network folder."
 msgstr "This folder cannot be backed up because it is a network folder."
 
@@ -1104,7 +1105,6 @@ msgid "Folders"
 msgstr "Folders"
 
 #: data/ui/ConfigFolderPage.ui:13
-#| msgid "Back Up Now…"
 msgid "Add Backed _Up Folder…"
 msgstr "Add Backed _Up Folder…"
 
@@ -1113,7 +1113,6 @@ msgid "Folders to Back Up"
 msgstr "Folders to Back Up"
 
 #: data/ui/ConfigFolderPage.ui:21
-#| msgid "_Choose Folder…"
 msgid "Add I_gnored Folder…"
 msgstr "Add I_gnored Folder…"
 
@@ -1126,7 +1125,6 @@ msgid "These folders are always ignored:"
 msgstr "These folders are always ignored:"
 
 #: data/ui/ConfigFolderPage.ui:72
-#| msgid "_Choose Folder…"
 msgid "Re_set All Folders…"
 msgstr "Re_set All Folders…"
 
@@ -1159,7 +1157,6 @@ msgid "Overview"
 msgstr "Overview"
 
 #: data/ui/OverviewPage.ui:37
-#| msgid "Storage location"
 msgid "Storage Location"
 msgstr "Storage Location"
 
@@ -1398,9 +1395,6 @@ msgid "%s on Google Drive"
 msgstr "%s on Google Drive"
 
 #: libdeja/BackendLocal.vala:69
-#| msgid ""
-#| "This folder cannot be backed up because Backups does not have access to "
-#| "it."
 msgid ""
 "This folder cannot be used as a storage location because Backups does not "
 "have access to it."
@@ -1591,11 +1585,11 @@ msgstr "Paused (no network)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:338
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:339
 msgid "Backup location is too small."
 msgstr "Backup location is too small."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:339
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:340
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Try using a location with at least %s."
@@ -1713,7 +1707,6 @@ msgid "Uploading…"
 msgstr "Uploading…"
 
 #: libdeja/duplicity/DuplicityJob.vala:1528
-#| msgid "Could not restore ‘%s’: Not a valid file location"
 msgid "could not restore test file"
 msgstr "could not restore test file"
 
@@ -1756,8 +1749,14 @@ msgstr "The backup might be corrupted."
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "Please investigate the problem or start a new, separate backup."
 
+#: libdeja/restic/ResticJob.vala:177
+#, c-format
+#| msgid "Could not mount storage location."
+msgid "Could not find storage location ‘%s’."
+msgstr "Could not find storage location ‘%s’."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:592
+#: libdeja/restic/ResticJob.vala:593
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "external"
