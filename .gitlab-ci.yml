@@ -21,7 +21,7 @@ flatpak:
     APP_ID: org.gnome.DejaDupDevel
     BUNDLE: org.gnome.DejaDupDevel.flatpak
     FLATPAK_MODULE: deja-dup
-    MANIFEST_PATH: flatpak/org.gnome.DejaDupDevel.yaml
+    MANIFEST_PATH: flatpak/org.gnome.DejaDupDevel.json
     RUNTIME_REPO: https://nightly.gnome.org/gnome-nightly.flatpakrepo
 
 nightly:

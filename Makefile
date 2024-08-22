@@ -98,17 +98,7 @@ flatpak:
 		--force-clean \
 		--state-dir=_build/.flatpak-builder \
 		_build/flatpak \
-		flatpak/org.gnome.DejaDupDevel.yaml
-
-.PHONY: flatpak-update
-flatpak-update:
-	cd flatpak; \
-	for p in fasteners; do \
-		name=$$(echo $$p | grep -oE '[^[:space:]]+$$'); \
-		echo $$name; \
-		../../flatpak-builder-tools/pip/flatpak-pip-generator --yaml --runtime org.gnome.Sdk//master --output $$name $$p; \
-		sed -i '1i# SPDX-License-Identifier\: GPL-3.0-or-later\n# SPDX-FileCopyrightText\: Michael Terry\n---' $$name.yaml; \
-	done
+		flatpak/org.gnome.DejaDupDevel.json
 
 .PHONY: black
 black:
