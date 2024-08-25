@@ -30,38 +30,37 @@ And look at [meson_options.txt](meson_options.txt) for all the extra build optio
 # Building from a Git Clone
 
 This is recommended if you intend to contribute back a patch.
-Git checkouts include a [Makefile](Makefile) that make setting up a sandboxed development environment easier.
 
-## Set Up the GNOME SDK
+## Using GNOME Builder
 
-To make sure you can build against the latest GNOME libraries, it helps to install the GNOME SDK.
+This is the easiest option.
+Read the [online instructions](https://welcome.gnome.org/de/app/DejaDup/#working-on-the-code)
+for setting up Builder.
 
-1. [Install flatpak](https://flatpak.org/setup/) and `make`.
-1. `make devenv-setup` (this will install the GNOME SDK flatpaks and also build & install our own devel flatpak locally)
-1. `make devenv`
+Builder will install dependencies, build, and run Déjà Dup for you.
 
-Now you're inside a flatpak container (`org.gnome.DejaDupDevel`) with all dependencies installed.
-From here, you can build and run `deja-dup` like so: `make && deja-dup`.
+## Using Meson
 
-## Building
+Déjà Dup is also a standard Meson project, so you can use all the usual commands.
 
- * To build: `make`
- * To install: `make install DESTDIR=/tmp/deja-dup`
+You'll need to install a bunch of dependencies (and might need very new versions).
+Running in a [toolbox](https://containertoolbx.org/) or similar container might help.
+
+Meson setup will complain about each missing dependency,
+and you can install them from your distro as you go.
+
+[PACKAGING.md](PACKAGING.md) will also give some pointers at required versions.
+
+- `meson setup _build`
+- `meson compile -C _build`
+- `meson devenv -C _build deja-dup`
+- `meson test -C _build`
 
 # Folder Layout
  * libdeja: non-GUI library that wraps policy and hides complexity of duplicity
  * app: GNOME UI for libdeja
  * monitor: the deja-dup-monitor user daemon
  * data: shared schemas, icons, etc
-
-# Testing
-
-From inside a devenv shell, you can iterate as you develop by just running `deja-dup` directly.
-
-But if you want to actually run the test suite, that's easy too:
-
-* Running all unit tests: `meson test -C _build`
-* Running one unit test: `meson test -C _build -v script-threshold-inc`
 
 # Copyright
 

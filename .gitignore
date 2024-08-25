@@ -5,6 +5,7 @@
 /_build/
 /.buildconfig
 /.cache/
+/.flatpak-builder/
 /acceptance/config.ini
 /flatpak/.flatpak-builder
 /tests/data/
