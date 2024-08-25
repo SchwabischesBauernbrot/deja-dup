@@ -24,7 +24,7 @@ flatpak:
     MANIFEST_PATH: flatpak/org.gnome.DejaDupDevel.json
     RUNTIME_REPO: https://nightly.gnome.org/gnome-nightly.flatpakrepo
 
-nightly:
-  extends: .publish_nightly
-  dependencies:
-    - flatpak
+#nightly:
+#  extends: .publish_nightly
+#  dependencies:
+#    - flatpak
