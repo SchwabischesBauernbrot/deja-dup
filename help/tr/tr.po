@@ -1,12 +1,11 @@
 # SPDX-License-Identifier: CC-BY-SA-4.0
-# Copyright Sabri Ünal <libreajans@gmail.com>
-
+# Copyright Sabri Ünal <yakushabb@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"POT-Creation-Date: 2023-03-11 19:26+0000\n"
+"POT-Creation-Date: 2024-07-26 12:14+0000\n"
 "PO-Revision-Date: 2023-03-11 22:45+0300\n"
-"Last-Translator: Sabri Ünal <libreajans@gmail.com>\n"
+"Last-Translator: Sabri Ünal <yakushabb@gmail.com>\n"
 "Language-Team: \n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
@@ -19,7 +18,7 @@ msgstr ""
 msgctxt "_"
 msgid "translator-credits"
 msgstr ""
-"Sabri Ünal <libreajans@gmail.com>, 2023.\n"
+"Sabri Ünal <yakushabb@gmail.com>, 2023.\n"
 "Emin Tufan Çetin <etcetin@gmail.com>, 2023."
 
 #. (itstool) path: info/desc
@@ -133,9 +132,9 @@ msgid ""
 "xref=\"license\">comes with no warranty</link>. So please be polite and "
 "patient."
 msgstr ""
-"Unutmayın ki sorularınızı yanıtlayanlar gönüllüdür ve <app>Déjà Dup</"
-"app> iyi çalışması amaçlanmış olsa da, <link xref=\"license\">hiçbir garanti "
-"ile gelmez</link>. Bu nedenle lütfen kibar ve sabırlı olun."
+"Unutmayın ki sorularınızı yanıtlayanlar gönüllüdür ve <app>Déjà Dup</app> "
+"iyi çalışması amaçlanmış olsa da, <link xref=\"license\">hiçbir garanti ile "
+"gelmez</link>. Bu nedenle lütfen kibar ve sabırlı olun."
 
 #. (itstool) path: info/desc
 #: C/contribute.page:13
@@ -266,11 +265,11 @@ msgid ""
 "Dup</app> and get your data back."
 msgstr ""
 "<app>Déjà Dup</app> başarısız olabilir. Belki geri yüklemeye çalıştığınızda "
-"çöker ya da hata verir. Gerçekten verilerinize gereksindiğinizde "
-"karşılaşmak istemediğiniz son şey hatadır. <link href=\"https://gitlab.gnome."
-"org/World/deja-dup/-/issues/new\">Yardım talebi</link> gönderebilirsiniz. "
-"Aynı zamanda, arızalı <app>Déjà Dup</app> ile çalışmak ve verilerinizi "
-"kurtarmak için deneyebileceğiniz birkaç yaklaşım bulunmaktadır."
+"çöker ya da hata verir. Gerçekten verilerinize gereksindiğinizde karşılaşmak "
+"istemediğiniz son şey hatadır. <link href=\"https://gitlab.gnome.org/World/"
+"deja-dup/-/issues/new\">Yardım talebi</link> gönderebilirsiniz. Aynı "
+"zamanda, arızalı <app>Déjà Dup</app> ile çalışmak ve verilerinizi kurtarmak "
+"için deneyebileceğiniz birkaç yaklaşım bulunmaktadır."
 
 #. (itstool) path: note/p
 #: C/restore-worst-case.page:25
@@ -334,8 +333,8 @@ msgid ""
 "encrypt the backup, try this:"
 msgstr ""
 "İlk deneyeceğimiz şey tüm verilerinizi basitçe geri yüklemektir. "
-"Dosyalarınızın bir dış sürücüde <_:file-1/> olarak bağlandığını ve "
-"yedeği şifrelediğinizi varsayarsak, şu komutu deneyebilirsiniz:"
+"Dosyalarınızın bir dış sürücüde <_:file-1/> olarak bağlandığını ve yedeği "
+"şifrelediğinizi varsayarsak, şu komutu deneyebilirsiniz:"
 
 #. (itstool) path: section/p
 #: C/restore-worst-case.page:43
@@ -355,9 +354,9 @@ msgid ""
 "above. See below for how to connect to your chosen backup location."
 msgstr ""
 "Eğer uzak sunucuya veya buluta yedeklediyseniz, <app>duplicity</app> ile "
-"kullanacağınız söz dizimi, yukarıdaki dış sürücü örneğinden başka "
-"olacaktır. Seçtiğiniz yedekleme konumuna nasıl bağlanacağınızla ilgili "
-"aşağıdaki bilgilere bakın."
+"kullanacağınız söz dizimi, yukarıdaki dış sürücü örneğinden başka olacaktır. "
+"Seçtiğiniz yedekleme konumuna nasıl bağlanacağınızla ilgili aşağıdaki "
+"bilgilere bakın."
 
 #. (itstool) path: note/p
 #: C/restore-worst-case.page:48
@@ -641,8 +640,8 @@ msgid ""
 "If you'd like to use an external drive as a storage location, plug it in and "
 "it will show up in the list."
 msgstr ""
-"Eğer dış sürücüyü depolama konumu olarak kullanmak istiyorsanız, "
-"takmanız yeterlidir ve listede görünür."
+"Eğer dış sürücüyü depolama konumu olarak kullanmak istiyorsanız, takmanız "
+"yeterlidir ve listede görünür."
 
 #. (itstool) path: note/p
 #: C/prefs.page:30
@@ -687,9 +686,9 @@ msgid ""
 "and/or not scheduled when in Power Saver or Game Mode."
 msgstr ""
 "Kendiliğinden yedeklemelerin ne sıklıkta yapılacağını seçin. Günün tam saati "
-"özelleştirilemez, ancak oluyorsa yedeklemeler gece yarısı "
-"yapılacaktır. Ek olarak, Güç Tutumu veya Oyun Kipiʼndeyse "
-"kendiliğinden yedeklemeler duraklatılır ya da yapılmaz."
+"özelleştirilemez, ancak oluyorsa yedeklemeler gece yarısı yapılacaktır. Ek "
+"olarak, Güç Tutumu veya Oyun Kipiʼndeyse kendiliğinden yedeklemeler "
+"duraklatılır ya da yapılmaz."
 
 #. (itstool) path: item/title
 #: C/prefs.page:41
@@ -734,9 +733,9 @@ msgid ""
 msgstr ""
 "Yedeklenecek klasörlerin listesini seçin. Listeyi değiştirmek için <gui "
 "style=\"button\">Ekle</gui> ya da <gui style=\"button\">Kaldır</gui> "
-"düğmelerine basın. Yalnızca kendi verilerinizi yedeklemek istiyorsanız, başka "
-"bölümlerde dosyalarınız yoksa, öntanımlı olan <gui>Ev</gui> dizini yeterli "
-"olabilir."
+"düğmelerine basın. Yalnızca kendi verilerinizi yedeklemek istiyorsanız, "
+"başka bölümlerde dosyalarınız yoksa, öntanımlı olan <gui>Ev</gui> dizini "
+"yeterli olabilir."
 
 #. (itstool) path: item/title
 #: C/prefs.page:50
@@ -807,8 +806,8 @@ msgid ""
 msgstr ""
 "Sisteminizi yeni duruma getirin. Örneğin, yeni kurulum ya da eski bir "
 "bilgisayarda yeni hesap oluşturun. Hemen rahatlayıp ayarları "
-"özelleştirmeyin. Yaptığınız özelleştirmeler geri yükleme yaparsanız "
-"yiteceği için, önceki ayarlarınız geri yüklenene dek bekleyin."
+"özelleştirmeyin. Yaptığınız özelleştirmeler geri yükleme yaparsanız yiteceği "
+"için, önceki ayarlarınız geri yüklenene dek bekleyin."
 
 #. (itstool) path: item/p
 #: C/restore-full.page:25
@@ -817,8 +816,7 @@ msgid ""
 "package it for you. Otherwise, install it from flathub or the snap store."
 msgstr ""
 "Sonrasında <app>Déjà Dup</app>ʼı kurmanız gerekiyor. Dağıtımınız bunu "
-"paketlemiş olabilir. Paketlenmemişse, flathub ya da snap mağazasından "
-"kurun."
+"paketlemiş olabilir. Paketlenmemişse, flathub ya da snap mağazasından kurun."
 
 #. (itstool) path: section/title
 #: C/restore-full.page:29
