@@ -3,18 +3,18 @@
 # Copyright (c) 2014 Rosetta Contributors and Canonical Ltd 2014
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
-# Copyright (C) 2015-2023 deja-dup's COPYRIGHT HOLDER
+# Copyright (C) 2015-2024 deja-dup's COPYRIGHT HOLDER
 # This file is distributed under the same license as the deja-dup package.
 #
-# Sabri Ünal <libreajans@gmail.com>, 2022-2024.
+# Sabri Ünal <yakushabb@gmail.com>, 2022-2024.
 # Emin Tufan Çetin <etcetin@gmail.com>, 2020-2024.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-07-29 17:45+0000\n"
-"PO-Revision-Date: 2024-07-30 00:05+0300\n"
+"POT-Creation-Date: 2024-08-27 07:57+0000\n"
+"PO-Revision-Date: 2024-08-25 00:15+0300\n"
 "Last-Translator: Sabri Ünal <yakushabb@gmail.com>\n"
 "Language-Team: Türkçe <takim@gnome.org.tr>\n"
 "Language: tr\n"
@@ -108,7 +108,7 @@ msgstr "Yedekleniyor…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:860
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
 msgid "Backups needs your input to continue"
 msgstr "Yedekler, sürmek için girdinize gereksiniyor"
 
@@ -140,8 +140,12 @@ msgstr "_Ayrıntılar"
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "Sürdürmek için şu paketler kurulmalıdır:"
 
+#: app/AssistantOperation.vala:350
+msgid "Wrong encryption password. Try again."
+msgstr "Yanlış şifreleme parolası. Yeniden deneyin."
+
 #. always default to encrypted
-#: app/AssistantOperation.vala:352
+#: app/AssistantOperation.vala:361
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
@@ -149,20 +153,20 @@ msgstr ""
 "Dosyalarınızı geri yüklemek için parola gereklidir. Bunu bir yere yazmak "
 "isteyebilirsiniz."
 
-#: app/AssistantOperation.vala:353
+#: app/AssistantOperation.vala:362
 msgid "_Password-protect your backup"
 msgstr "_Yedeğinizi parolayla koruyun"
 
-#: app/AssistantOperation.vala:360 app/AssistantOperation.vala:403
+#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
 #: data/ui/PassphraseDialog.ui:18
 msgid "E_ncryption password"
 msgstr "_Şifreleme parolası"
 
-#: app/AssistantOperation.vala:369
+#: app/AssistantOperation.vala:378
 msgid "Confir_m password"
 msgstr "Parolayı _doğrula"
 
-#: app/AssistantOperation.vala:391
+#: app/AssistantOperation.vala:400
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
@@ -172,52 +176,48 @@ msgstr ""
 "lütfen şifreleme parolanızı yeniden girin ve kısa bir geri yükleme sınaması "
 "yapın."
 
-#: app/AssistantOperation.vala:410
+#: app/AssistantOperation.vala:419
 msgid "Test every two _months"
 msgstr "Her iki _ayda bir sına"
 
-#: app/AssistantOperation.vala:437
+#: app/AssistantOperation.vala:446
 msgid "_Grant Access"
 msgstr "_Erişime İzin Ver"
 
-#: app/AssistantOperation.vala:502
+#: app/AssistantOperation.vala:511
 msgid "Install Packages"
 msgstr "Paketleri Kur"
 
-#: app/AssistantOperation.vala:517
+#: app/AssistantOperation.vala:526
 msgid "Summary"
 msgstr "Özet"
 
-#: app/AssistantOperation.vala:539
+#: app/AssistantOperation.vala:548
 msgid "Restore Test"
 msgstr "Geri Yükleme Sınaması"
 
-#: app/AssistantOperation.vala:547
+#: app/AssistantOperation.vala:556
 msgid "Grant Access"
 msgstr "Erişime İzin Ver"
 
-#: app/AssistantOperation.vala:777
-msgid "Set Encryption Password"
-msgstr "Şifreleme Parolası Belirle"
-
-#: app/AssistantOperation.vala:779
+#: app/AssistantOperation.vala:786
 msgid "Require Password?"
 msgstr "Parola istesin mi?"
 
-#: app/AssistantOperation.vala:781
+#: app/AssistantOperation.vala:788
 msgid "Encryption Password Needed"
 msgstr "Şifreleme Parolası Gerekli"
 
-#: app/AssistantOperation.vala:828
+#: app/AssistantOperation.vala:835
 msgid "Backups needs your encryption password to continue"
 msgstr "Yedekler, sürmek için şifreleme parolanıza gereksiniyor"
 
-#: app/AssistantOperation.vala:902 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Kur"
 
-#: app/AssistantOperation.vala:907 app/Browser.vala:278
+#: app/AssistantOperation.vala:914 app/Browser.vala:278
 msgid "Backups needs to install packages to continue"
 msgstr "Yedekler, sürmek için paket kurulumuna gereksiniyor"
 
@@ -1424,8 +1424,8 @@ msgid ""
 "You must first install FUSE support for GVfs, likely provided by the gvfs-"
 "fuse package. Then log out, log back in, and try again."
 msgstr ""
-"Öncelikle, büyük olasılıkla gvfs-fuse paketince sağlanan GVfs için FUSE desteğini "
-"kurmanız gerekir. Sonra oturumu kapatıp açın ve yeniden deneyin."
+"Öncelikle, büyük olasılıkla gvfs-fuse paketince sağlanan GVfs için FUSE "
+"desteğini kurmanız gerekir. Sonra oturumu kapatıp açın ve yeniden deneyin."
 
 #: libdeja/BackendRemote.vala:165
 msgid "Waiting for a network connection…"
@@ -1563,11 +1563,11 @@ msgstr "Duraklatıldı (ağ yok)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:348
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:339
 msgid "Backup location is too small."
 msgstr "Yedekleme konumu çok küçük."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:349
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:340
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "En az %s alanlı bir konum kullanmayı deneyin."
@@ -1725,22 +1725,23 @@ msgstr "Yedek bozulmuş olabilir."
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "Lütfen sorunu araştırın ya da yeni, ayrı bir yedekleme başlatın."
 
+#: libdeja/restic/ResticJob.vala:177
+#, c-format
+msgid "Could not find storage location ‘%s’."
+msgstr "‘%s’ depolama konumu bulunamadı."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:602
+#: libdeja/restic/ResticJob.vala:593
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "dış"
 
-#: libdeja/restic/ResticPlugin.vala:42
-msgid "Could not understand restic version."
-msgstr "Restic sürümü anlaşılamadı."
-
-#: libdeja/restic/ResticPlugin.vala:49
+#: libdeja/restic/ResticPlugin.vala:36
 #, c-format
 msgid "Could not understand restic version ‘%s’."
 msgstr "Restic sürümü ‘%s’ anlaşılamadı."
 
-#: libdeja/restic/ResticPlugin.vala:52
+#: libdeja/restic/ResticPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%d of restic, but only found version "
@@ -1749,7 +1750,11 @@ msgstr ""
 "Yedekler, en az %d.%d.%d sürümünde restic gerektirir ancak yalnızca %d.%d.%d "
 "sürümü bulunmuştur"
 
-#: libdeja/restic/ResticPlugin.vala:91
+#: libdeja/restic/ResticPlugin.vala:86
+msgid "Could not understand restic version."
+msgstr "Restic sürümü anlaşılamadı."
+
+#: libdeja/restic/ResticPlugin.vala:121
 msgid "This storage location is not yet supported."
 msgstr "Bu depolama konumu henüz desteklenmiyor."
 
@@ -1761,40 +1766,3 @@ msgstr "Güç tutumu kipi etkin olmadığında yedekleme başlayacaktır."
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "Ölçülmemiş ağ bağlantısı olduğunda yedekleme başlayacaktır."
-
-#~ msgid ""
-#~ "Your backup appears to be corrupted.  You should delete the backup and "
-#~ "try again."
-#~ msgstr ""
-#~ "Yedeklemeniz bozulmuş gibi görünüyor. Yedeği silip yeniden denemeniz "
-#~ "gerekiyor."
-
-#~ msgid "Add"
-#~ msgstr "Ekle"
-
-#~ msgid "déjà;deja;dup;"
-#~ msgstr "déjà;deja;dup;backup;yedek;yedekle;archive;arşiv;arşivleme;"
-
-#~ msgid "_Resume Later"
-#~ msgstr "_Daha Sonra Sürdür"
-
-#~ msgid "_Username"
-#~ msgstr "_Kullanıcı Adı"
-
-#~ msgid "_Password"
-#~ msgstr "_Parola"
-
-#~ msgid "Backups needs your password to continue"
-#~ msgstr "Yedekler, sürmek için parolanıza gereksiniyor"
-
-#~ msgid "Connect _anonymously"
-#~ msgstr "_Kimliğini belirtmeden bağlan"
-
-#~ msgid "Connect as u_ser"
-#~ msgstr "_Kullanıcı olarak bağlan"
-
-#~ msgid "_Domain"
-#~ msgstr "_Alan Adı"
-
-#~ msgid "Actions"
-#~ msgstr "Eylemler"
