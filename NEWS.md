@@ -6,6 +6,8 @@ SPDX-FileCopyrightText: Michael Terry
 # 47.alpha
 - Fix a case of "another duplicity instance is already running" error
 - Use new adwaita widgets (button rows and spinner)
+- Exclude Steam flatpak folder by default too
+  (in addition to normal Steam folder)
 - Restic: Allow creating a no-password backup
 - Restic: Enable post-backup verification checks
 - Restic: Show logs in troubleshooting dialog

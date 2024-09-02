@@ -46,6 +46,7 @@ SPDX-FileCopyrightText: Michael Terry
 ~/.var/app/*/cache
 ~/.var/app/*/config/Cache
 ~/.var/app/*/config/Code Cache
+~/.var/app/com.valvesoftware.Steam/.steam/root
 ~/snap/*/*/.cache
 ~/snap/*/*/.config/Cache
 ~/snap/*/*/.config/Code Cache

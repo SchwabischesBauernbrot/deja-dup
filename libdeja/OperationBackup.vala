@@ -136,6 +136,7 @@ public class DejaDup.OperationBackup : Operation
       files.prepend(home.resolve_relative_path(".gvfs"));
       files.prepend(home.resolve_relative_path(".Private")); // encrypted copies of stuff in $HOME
       files.prepend(home.resolve_relative_path(".steam/root"));
+      files.prepend(home.resolve_relative_path(".var/app/com.valvesoftware.Steam/.steam/root"));
       files.prepend(home.resolve_relative_path(".xsession-errors"));
       regexps.prepend(Path.build_filename(home_dir, ".var/app/*/cache")); // flatpak
       regexps.prepend(Path.build_filename(home_dir, "snap/*/*/.cache"));

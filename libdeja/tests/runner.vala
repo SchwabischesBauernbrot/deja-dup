@@ -200,7 +200,9 @@ string duplicity_args(BackupRunner br, Mode mode = Mode.NONE, bool encrypted = f
     includes += include_args;
 
     string[] excludes1 = {"~/Downloads", "$TRASH", "~/.xsession-errors", tempdir,
-                          "~/.steam/root", "~/.Private", "~/.gvfs", "~/.ccache",
+                          "~/.steam/root",
+                          "~/.var/app/com.valvesoftware.Steam/.steam/root",
+                          "~/.Private", "~/.gvfs", "~/.ccache",
                           "%s/deja-dup".printf(cachedir), "~/.cache"};
     foreach (string ex in excludes1) {
       ex = ex.replace("~", Environment.get_home_dir());
