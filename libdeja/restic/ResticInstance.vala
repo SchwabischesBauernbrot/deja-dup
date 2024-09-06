@@ -23,12 +23,6 @@ internal class ResticInstance : ToolInstance
   public const int ERROR_BAD_PASSWORD = 12;
   public const int ERROR_CANCELED = 130;
 
-  string last_fatal_message = null;
-
-  construct {
-    exited.connect(handle_exit);
-  }
-
   protected override string _name()
   {
     return "restic";
@@ -48,12 +42,6 @@ internal class ResticInstance : ToolInstance
 
   protected override bool _process_line(string stanza, string line) throws Error
   {
-    if (line.has_prefix("Fatal: ")) {
-      // Wait to signal this error out until we see the exit code
-      last_fatal_message = line;
-      return true;
-    }
-
     // Most messages are dictionaries, but the snapshots command gives an array
     var is_stanza = (line.has_prefix("{") && line.has_suffix("}")) ||
                     (line.has_prefix("[") && line.has_suffix("]"));
@@ -84,14 +72,10 @@ internal class ResticInstance : ToolInstance
 
   void process_exit_error(int code, string message)
   {
-    // Handle a few cases that aren't converted to a code yet
+    // Handle cases that aren't converted to a code yet
     // FIXME: need to fix these upstream to emit a json message instead
-    if (message == "Fatal: wrong password or no key found") {
-      code = ERROR_BAD_PASSWORD;
-    } else if (message.has_suffix(": no space left on device")) {
+    if (message.has_suffix(": no space left on device")) {
       // Restic behavior when low on space:
-      // - If zero bytes are available, it can't create a lock file and errors out.
-      //   (With a bare stdout message, so we don't detect and report the message.)
       // - If there isn't enough space for a chunk of data, it reports a fatal
       //   "no space left on device" error. Which we catch here. We can resume
       //   the backup from the last index written, once we free up some space.
@@ -119,17 +103,6 @@ internal class ResticInstance : ToolInstance
     var message = reader.get_string_value();
     reader.end_member();
 
-    last_fatal_message = null;
     process_exit_error(code, message);
-  }
-
-  void handle_exit(int code)
-  {
-    if (code == 0 || last_fatal_message == null)
-      return;
-
-    // This path is for old-school restic (<= 0.17),
-    // which didn't have JSON output for exit errors
-    process_exit_error(code, last_fatal_message);
   }
 }
