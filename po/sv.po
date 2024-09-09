@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-07-15 23:32+0000\n"
-"PO-Revision-Date: 2024-07-16 11:14+0200\n"
+"POT-Creation-Date: 2024-08-14 22:26+0000\n"
+"PO-Revision-Date: 2024-08-15 00:39+0200\n"
 "Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -105,7 +105,7 @@ msgstr "Säkerhetskopierar…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:860
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
 msgid "Backups needs your input to continue"
 msgstr "Säkerhetskopior kräver inmatning från dig för att fortsätta"
 
@@ -137,8 +137,12 @@ msgstr "_Detaljer"
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "För att fortsätta måste följande paket installeras:"
 
+#: app/AssistantOperation.vala:350
+msgid "Wrong encryption password. Try again."
+msgstr "Fel krypteringslösenord. Försök igen."
+
 #. always default to encrypted
-#: app/AssistantOperation.vala:352
+#: app/AssistantOperation.vala:361
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
@@ -146,20 +150,20 @@ msgstr ""
 "Du behöver ditt lösenord för att återställa dina filer. Du bör skriva ner "
 "lösenordet och spara det."
 
-#: app/AssistantOperation.vala:353
+#: app/AssistantOperation.vala:362
 msgid "_Password-protect your backup"
 msgstr "_Lösenordsskydda din säkerhetskopia"
 
-#: app/AssistantOperation.vala:360 app/AssistantOperation.vala:403
+#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
 #: data/ui/PassphraseDialog.ui:18
 msgid "E_ncryption password"
 msgstr "Kr_ypteringslösenord"
 
-#: app/AssistantOperation.vala:369
+#: app/AssistantOperation.vala:378
 msgid "Confir_m password"
 msgstr "B_ekräfta lösenordet"
 
-#: app/AssistantOperation.vala:391
+#: app/AssistantOperation.vala:400
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
@@ -169,52 +173,48 @@ msgstr ""
 "skriv ditt krypteringslösenord igen för att utföra ett snabbt "
 "återställningstest."
 
-#: app/AssistantOperation.vala:410
+#: app/AssistantOperation.vala:419
 msgid "Test every two _months"
 msgstr "Testa varannan _månad"
 
-#: app/AssistantOperation.vala:437
+#: app/AssistantOperation.vala:446
 msgid "_Grant Access"
 msgstr "_Bevilja åtkomst"
 
-#: app/AssistantOperation.vala:502
+#: app/AssistantOperation.vala:511
 msgid "Install Packages"
 msgstr "Installera paket"
 
-#: app/AssistantOperation.vala:517
+#: app/AssistantOperation.vala:526
 msgid "Summary"
 msgstr "Sammandrag"
 
-#: app/AssistantOperation.vala:539
+#: app/AssistantOperation.vala:548
 msgid "Restore Test"
 msgstr "Återställningstest"
 
-#: app/AssistantOperation.vala:547
+#: app/AssistantOperation.vala:556
 msgid "Grant Access"
 msgstr "Bevilja åtkomst"
 
-#: app/AssistantOperation.vala:777
-msgid "Set Encryption Password"
-msgstr "Ställ in krypteringslösenord"
-
-#: app/AssistantOperation.vala:779
+#: app/AssistantOperation.vala:786
 msgid "Require Password?"
 msgstr "Kräv lösenord?"
 
-#: app/AssistantOperation.vala:781
+#: app/AssistantOperation.vala:788
 msgid "Encryption Password Needed"
 msgstr "Krypteringslösenord krävs"
 
-#: app/AssistantOperation.vala:828
+#: app/AssistantOperation.vala:835
 msgid "Backups needs your encryption password to continue"
 msgstr "Säkerhetskopior behöver ditt krypteringslösenord för att fortsätta"
 
-#: app/AssistantOperation.vala:902 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Installera"
 
-#: app/AssistantOperation.vala:907 app/Browser.vala:278
+#: app/AssistantOperation.vala:914 app/Browser.vala:278
 msgid "Backups needs to install packages to continue"
 msgstr "Säkerhetskopior behöver installera paket för att fortsätta"
 
@@ -1602,11 +1602,11 @@ msgstr "Pausad (inget nätverk)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:348
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:339
 msgid "Backup location is too small."
 msgstr "Plats för säkerhetskopior är för liten."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:349
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:340
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Prova att använda en plats med minst %s."
@@ -1766,22 +1766,23 @@ msgstr "Säkerhetskopian kan vara trasig."
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "Undersök problemet eller starta en ny, separat säkerhetskopia."
 
+#: libdeja/restic/ResticJob.vala:177
+#, c-format
+msgid "Could not find storage location ‘%s’."
+msgstr "Kunde inte hitta lagringsplatsen ”%s”."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:602
+#: libdeja/restic/ResticJob.vala:593
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "extern"
 
-#: libdeja/restic/ResticPlugin.vala:42
-msgid "Could not understand restic version."
-msgstr "Kunde inte förstå restic-version."
-
-#: libdeja/restic/ResticPlugin.vala:49
+#: libdeja/restic/ResticPlugin.vala:36
 #, c-format
 msgid "Could not understand restic version ‘%s’."
 msgstr "Kunde inte förstå duplicity-versionen ”%s”."
 
-#: libdeja/restic/ResticPlugin.vala:52
+#: libdeja/restic/ResticPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%d of restic, but only found version "
@@ -1790,7 +1791,11 @@ msgstr ""
 "Säkerhetskopior kräver minst version %d.%d.%d av restic, men hittade endast "
 "version %d.%d.%d"
 
-#: libdeja/restic/ResticPlugin.vala:91
+#: libdeja/restic/ResticPlugin.vala:86
+msgid "Could not understand restic version."
+msgstr "Kunde inte förstå restic-version."
+
+#: libdeja/restic/ResticPlugin.vala:121
 msgid "This storage location is not yet supported."
 msgstr "Denna lagringsplats stöds inte ännu."
 
@@ -1804,6 +1809,9 @@ msgid ""
 msgstr ""
 "Säkerhetskopiering startar när en nätverksanslutning utan datakostnader blir "
 "tillgänglig."
+
+#~ msgid "Set Encryption Password"
+#~ msgstr "Ställ in krypteringslösenord"
 
 #~ msgid ""
 #~ "Your backup appears to be corrupted.  You should delete the backup and "
