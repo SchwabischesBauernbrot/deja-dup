@@ -880,12 +880,13 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
         restic_exc(tempdir),
         restic_exc("$HOME/.xsession-errors"),
         restic_exc("$HOME/.steam/root"),
+        restic_exc("$HOME/.var/app/com.valvesoftware.Steam/.steam/root"),
         restic_exc("$HOME/.Private"),
         restic_exc("$HOME/.gvfs"),
         restic_exc("$HOME/.ccache"),
         restic_exc("$CACHEDIR/deja-dup", false),
         restic_exc("$HOME/.cache"),
-        restic_exc("$CACHEDIR", false)
+        restic_exc("$CACHEDIR", false),
       };
       string[] excludes_from_includes = {};
       foreach (var inc in includes)

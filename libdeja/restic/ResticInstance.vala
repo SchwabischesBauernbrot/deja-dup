@@ -101,6 +101,8 @@ internal class ResticInstance : ToolInstance
 
     reader.read_member("message");
     var message = reader.get_string_value();
+    if (message == null)
+      message = "";
     reader.end_member();
 
     process_exit_error(code, message);

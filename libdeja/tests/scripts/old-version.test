@@ -13,4 +13,4 @@ Error=Backups requires at least version 2.1.00 of duplicity, but only found vers
 
 [Restic]
 Version=0.13.0
-Error=Backups requires at least version 0.17.0 of restic, but only found version 0.13.0
+Error=Backups requires at least version 0.17.1 of restic, but only found version 0.13.0

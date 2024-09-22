@@ -69,8 +69,7 @@ Passphrase=true
 Runs=unlock 1;unlock 2;status 1;backup 1;unlock 3;status 2;backup 2;verify;
 
 [Restic unlock 1]
-Output=Fatal: wrong password or no key found
-Return=1
+Output={"message_type": "exit_error", "code": 12}
 
 [Restic unlock 2]
 Passphrase=true
@@ -80,8 +79,7 @@ Passphrase=true
 
 [Restic backup 1]
 Passphrase=true
-Output=Fatal: wrong password or no key found
-Return=1
+Output={"message_type": "exit_error", "code": 12}
 
 [Restic unlock 3]
 Passphrase=true

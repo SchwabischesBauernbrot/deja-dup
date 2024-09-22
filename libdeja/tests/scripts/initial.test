@@ -17,5 +17,5 @@ Output=true
 Runs=unlock;status;backup 1;init;backup 2;verify;
 
 [Restic backup 1]
-Output=Fatal: unable to open config file: blarg
+Output={"message_type": "exit_error", "code": 10}
 Return=10
