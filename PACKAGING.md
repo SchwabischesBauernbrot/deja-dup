@@ -23,7 +23,7 @@ patch, try reading [CONTRIBUTING.md](CONTRIBUTING.md) instead.
 You can also see these listed in [meson.build](meson.build), but for your
 convenience:
 
-- Adwaita 1.5
+- Adwaita 1.6
 - GLib 2.76
 - GTK 4.12
 - JSON-GLib 1.2

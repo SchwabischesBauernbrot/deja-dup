@@ -17,5 +17,5 @@ Runs=unlock;status;backup;verify;
 Error=An error occurred while validating your backup: ‘custom message’.\n\nThe backup might be corrupted. Please investigate the problem or start a new, separate backup.
 
 [Restic verify]
-Output=Fatal: custom message
+Output={"message_type": "exit_error", "message": "Fatal: custom message"}
 Return=1
