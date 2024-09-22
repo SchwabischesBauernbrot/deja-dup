@@ -28,4 +28,5 @@ Runs=unlock;restore;
 #{"message_type": "error", "item": "@TEST_HOME@/1"}
 #{"message_type": "error", "item": "@TEST_HOME@/2"}
 Output=^
+Return=1
 Snapshot=error-tag

@@ -145,7 +145,7 @@ class PreferencesTest(BaseTest):
 
         # Remove most
         def remove_buttons(x):
-            return x.roleName == "push button" and x.name == "Remove"
+            return x.roleName == "button" and x.name == "Remove"
 
         count = len(labels)
         for i in range(len(labels) - 1):

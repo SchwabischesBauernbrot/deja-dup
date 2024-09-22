@@ -47,7 +47,7 @@ class Gtk4Node:
         # Buttons with mnemonics seem to show up with their mnemonic and normal
         # labels jammed together. So look for the label instead, not name.
         return self._wrapShowingMethod(
-            self.node.child, label=name, roleName="push button", *args, **kwargs
+            self.node.child, label=name, roleName="button", *args, **kwargs
         )
 
     def child(self, *args, **kwargs):

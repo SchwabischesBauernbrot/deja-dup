@@ -219,7 +219,7 @@ class BaseTest(unittest.TestCase):
         return app.child(roleName="dialog")
 
     def click_restore_button(self, parent):
-        parent.child(roleName="push button", name="Restore").click()
+        parent.child(roleName="button", name="Restore").click()
 
     def get_config(self, section, option, fallback=None, required=True):
         if not self.config:
