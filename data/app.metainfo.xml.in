@@ -110,6 +110,12 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
+    <release version="47.0" date="2024-09-22">
+      <description>
+        <p>UI and Restic support improvements</p>
+      </description>
+      <url>https://gitlab.gnome.org/World/deja-dup/-/releases/47.0</url>
+    </release>
     <release version="46.1" date="2024-06-23">
       <description>
         <p>Fix connecting to WebDAV servers</p>

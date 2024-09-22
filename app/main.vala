@@ -362,41 +362,18 @@ public class DejaDupApp : Adw.Application
     dialog.issue_url = "https://gitlab.gnome.org/World/deja-dup/-/issues/new";
     dialog.license_type = Gtk.License.GPL_3_0;
     dialog.release_notes = """
-      <p>46.1</p>
+      <p>47.0</p>
       <ul>
-        <li>Fix backing up to and restoring from WebDAV servers</li>
-        <li>Fix a "I/O socket timeout" error when connecting to Google Drive
-            and Microsoft OneDrive servers (or at least, reduce its frequency)</li>
-        <li>Add a warning dialog if GVfs FUSE is not installed</li>
-      </ul>
-
-      <p>46.0</p>
-      <ul>
-        <li>Use modern Adwaita dialogs</li>
-        <li>Show storage location on the main overview page</li>
-        <li>Show a nice warning if we can't connect to a secrets service or gvfs</li>
-        <li>Stop showing an error when your cache dir has a CACHEDIR.TAG file</li>
-        <li>Handle a wider variety of odd gvfs mount options during backups</li>
-        <li>Rename "Resume Later" to "Pause" during backups to reduce confusion</li>
-        <li>Show a "Reset All Folders" button in the include/exclude preferences</li>
-        <li>Give feedback when include/exclude/storage folders are invalid in some
-             way (either remote URLs for includes or folders inside the flatpak)</li>
-        <li>Fix rare crash if an unknown gsetting value is encountered.</li>
-        <li>Fix OAuth token parsing on some newer versions of libsoup/glib.</li>
-        <li>Stop double-mounting fstab entries</li>
-        <li>Exclude Electron cache dirs by default</li>
-        <li>Duplicity: Use rclone to connect to Microsoft OneDrive and Google Drive and
-            FUSE to connect to remote locations, for better reliability</li>
-        <li>Duplicity: Fix an error about "old signatures and incremental specified".</li>
-        <li>Duplicity: Save memory by not keeping a record of every file changed.</li>
-        <li>Duplicity: Work around a bug in 2.2.0+ that sometimes chops off a command
-            line argument when resuming a backup.</li>
-        <li>Restic: Fix OAuth token refreshing.</li>
-        <li>Restic: Delete old snapshots as needed, to make space.</li>
-        <li>Restic: Ignore restic environment variables we didn't set.</li>
-        <li>Restic: Handle a changed HOME dir during restores.</li>
-        <li>Restic: Handle nested includes/excludes correctly.</li>
-        <li>Restic: Allow restoring from other hostnames or non-Deja-Dup snapshots.</li>
+        <li>Fix a case of "another duplicity instance is already running" error</li>
+        <li>Mention when an encryption password is wrong, rather than just
+            re-showing the password prompt without explanation</li>
+        <li>Use new adwaita widgets (button rows and spinner)</li>
+        <li>Exclude Steam flatpak folder by default too
+            (in addition to normal Steam folder)</li>
+        <li>Restic: Allow creating a no-password backup</li>
+        <li>Restic: Enable post-backup verification checks</li>
+        <li>Restic: Show logs in troubleshooting dialog</li>
+        <li>Restic: Show per-file errors during restore</li>
       </ul>
     """;
     dialog.translator_credits = _("translator-credits");

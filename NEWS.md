@@ -3,14 +3,17 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
-# 47.alpha
+# 47.0
 - Fix a case of "another duplicity instance is already running" error
+- Mention when an encryption password is wrong, rather than just
+  re-showing the password prompt without explanation
 - Use new adwaita widgets (button rows and spinner)
 - Exclude Steam flatpak folder by default too
   (in addition to normal Steam folder)
 - Restic: Allow creating a no-password backup
 - Restic: Enable post-backup verification checks
 - Restic: Show logs in troubleshooting dialog
+- Restic: Show per-file errors during restore
 
 ##### Packaging
 - Require libadwaita 1.6
