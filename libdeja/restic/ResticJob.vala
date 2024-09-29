@@ -659,8 +659,22 @@ internal class ResticRestoreJoblet : ResticJoblet
     Object(restore_file: restore_file, percentage: percentage);
   }
 
+  bool fatal_error_issued = false;
+
+  protected override void handle_fatal_error(int code, string msg)
+  {
+    fatal_error_issued = true;
+    base.handle_fatal_error(code, msg);
+  }
+
   protected override void handle_done(bool success, bool cancelled)
   {
+    // Restic returns a 1 exit status without an exit_error message
+    // if there were any internal per-file errors. But we prefer to
+    // treat that as a success.
+    if (!fatal_error_issued && !success)
+      success = true;
+
     if (success)
       progress(percentage);
 
@@ -673,8 +687,9 @@ internal class ResticRestoreJoblet : ResticJoblet
     var item = reader.get_string_value();
     reader.end_member();
 
-    if (item != null && item != "")
+    if (item != null && item != "") {
       local_file_error(item);
+    }
 
     return true;
   }

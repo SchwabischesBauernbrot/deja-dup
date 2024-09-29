@@ -153,7 +153,7 @@ class BrowserTest(BaseTest):
         self.window.child(
             roleName="list item", name="Restore to specific folder"
         ).click()
-        self.window.child(roleName="push button", name="Choose Folder").click()
+        self.window.child(roleName="button", name="Choose Folder").click()
         os.makedirs(where, exist_ok=True)
         dlg = self.get_file_chooser("Select a Folder")
         typeText(where + "\n")
@@ -265,7 +265,7 @@ class BrowserTest(BaseTest):
 
         # test dir navigation (could go in any test, but thrown in here)
         view = self.app.child(roleName="table")
-        back = self.app.child(roleName="push button", name="Back")
+        back = self.app.child(roleName="button", name="Back")
         assert not back.sensitive
         assert len(view.children) == 3
         dir1 = view.child(roleName="label", name="dir1")

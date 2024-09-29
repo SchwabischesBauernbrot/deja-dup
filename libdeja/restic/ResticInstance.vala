@@ -23,6 +23,12 @@ internal class ResticInstance : ToolInstance
   public const int ERROR_BAD_PASSWORD = 12;
   public const int ERROR_CANCELED = 130;
 
+  bool had_exit_error = false;
+
+  construct {
+    exited.connect(handle_exit);
+  }
+
   protected override string _name()
   {
     return "restic";
@@ -105,6 +111,22 @@ internal class ResticInstance : ToolInstance
       message = "";
     reader.end_member();
 
+    had_exit_error = true;
     process_exit_error(code, message);
+  }
+
+  void handle_exit(int code)
+  {
+    if (code == 0 || had_exit_error)
+      return;
+
+    // Sometimes Restic doesn't emit an exit_error message like it should.
+    // But we only care if we can detect/process the code.
+    // It also returns an error without an actual message in cases like
+    // restoring where there are some per-file errors, which we don't want
+    // to handle as an error. So we only process this if the code is above 1.
+    // Generic ToolInstance handling will handle the 1 case.
+    if (code > 1)
+      process_exit_error(code, _("Failed with an unknown error."));
   }
 }
