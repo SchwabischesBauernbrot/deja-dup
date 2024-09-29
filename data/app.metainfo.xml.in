@@ -110,7 +110,7 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
-    <release version="47.0" date="2024-09-22">
+    <release version="47.0" date="2024-09-29">
       <description>
         <p>UI and Restic support improvements</p>
       </description>
