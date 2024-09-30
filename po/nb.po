@@ -1,116 +1,701 @@
-# Norwegian Bokmal translation for deja-dup
-# Copyright (c) 2014 Rosetta Contributors and Canonical Ltd 2014
-# SPDX-License-Identifier: GPL-3.0-or-later
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2014.
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
+#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: deja-dup\n"
-"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2020-06-21 21:37-0400\n"
-"PO-Revision-Date: 2019-03-29 09:43+0000\n"
-"Last-Translator: Michael Terry <mike@mterry.name>\n"
-"Language-Team: Norwegian Bokmal <nb@li.org>\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
+"POT-Creation-Date: 2024-09-22 21:27+0000\n"
+"PO-Revision-Date: 2024-09-30 21:19+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: nb\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Launchpad (build 1cbd0aa39df153c901321817f9b57cf3f232b507)\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.4.4\n"
 
-#. Translators: Monitor in this sense means something akin to 'watcher', not
-#. a computer screen.  This program acts like a daemon that kicks off
-#. backups at scheduled times.
-#: data/org.gnome.DejaDup.Monitor.desktop.in:6 monitor/monitor.vala:246
-msgid "Backup Monitor"
-msgstr "Planlegging av sikkerhetskopiering"
+#: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
+msgid "Co_ntinue"
+msgstr "_Fortsett"
 
-#: data/org.gnome.DejaDup.Monitor.desktop.in:7
-msgid "Schedules backups at regular intervals"
-msgstr "Tar en sikkerhetskopi med jevne mellomrom"
+#: app/Assistant.vala:293
+msgctxt "verb"
+msgid "_Test"
+msgstr "_Test"
 
-#: data/org.gnome.DejaDup.Monitor.desktop.in:9
-#: data/org.gnome.DejaDup.desktop.in:9
-msgid "@icon@"
+#: app/Assistant.vala:329
+msgid "_Pause"
+msgstr "_Pause"
+
+#: app/Assistant.vala:332
+msgid "_Back"
+msgstr "_Tilbake"
+
+#: app/Assistant.vala:334
+msgid "_Close"
+msgstr "_Lukk"
+
+#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
+#: data/ui/PassphraseDialog.ui:29
+msgid "_Cancel"
+msgstr "_Avbryt"
+
+#: app/Assistant.vala:350
+msgid "_Forward"
+msgstr "_Videre"
+
+#: app/AssistantBackup.vala:21
+msgctxt "back up is verb"
+msgid "Back Up"
+msgstr "Sikkerhetskopier"
+
+#: app/AssistantBackup.vala:28
+msgctxt "back up is verb"
+msgid "_Back Up"
+msgstr "_Sikkerhetskopier"
+
+#: app/AssistantBackup.vala:67
+msgid ""
+"The following folders cannot be backed up because Backups does not have "
+"access to them:"
 msgstr ""
+"Disse mappene kan ikke sikkerhetskopieres fordi Déjà Dup mangler tilgang til "
+"dem:"
+
+#: app/AssistantBackup.vala:83
+msgid "Creating the first backup.  This may take a while."
+msgstr "Tar en grunnkopi. Dette kan ta en stund."
+
+#: app/AssistantBackup.vala:84
+msgid ""
+"Creating a fresh backup to protect against backup corruption.  This will "
+"take longer than normal."
+msgstr ""
+"Tar en ny grunnkopi for å sikre kvaliteten på filene. Dette kan ta en stund."
+
+#. Translators:  This is the phrase 'Backing up' in the larger phrase
+#. "Backing up '%s'".  %s is a filename.
+#: app/AssistantBackup.vala:99
+msgid "Backing up:"
+msgstr "Sikkerhetskopierer:"
+
+#: app/AssistantBackup.vala:108
+msgid "Backup Failed"
+msgstr "Sikkerhetskopiering mislyktes"
+
+#: app/AssistantBackup.vala:111
+msgid "Backup Finished"
+msgstr "Sikkerhetskopiering fullført"
+
+#. Also leave ourselves up if we just finished a restore test.
+#: app/AssistantBackup.vala:115
+msgid "Your files were successfully backed up and tested."
+msgstr "Filene dine har blitt sikkerhetskopiert og testet."
+
+#: app/AssistantBackup.vala:122
+msgid "Backing Up…"
+msgstr "Sikkerhetskopierer…"
+
+#. In the unlikely event the user turned on automatic backups but never
+#. made a backup, we should tell them if we start up and need to be
+#. configured for first time.
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
+msgid "Backups needs your input to continue"
+msgstr "Sikkerhetskopiering må settes opp for å gjennomføres"
+
+#: app/AssistantBackup.vala:149
+msgid "Backup in progress"
+msgstr "Sikkerhetskopierer filer"
+
+#: app/AssistantLocation.vala:15
+msgid "Restore From Where?"
+msgstr "Gjenopprett fra hvor?"
+
+#: app/AssistantLocation.vala:23
+msgid "_Search"
+msgstr "_Søk"
+
+#: app/AssistantOperation.vala:166
+msgid "Scanning:"
+msgstr "Skanner:"
+
+#: app/AssistantOperation.vala:167
+msgid "Scanning…"
+msgstr "Skanner…"
+
+#: app/AssistantOperation.vala:271
+msgid "_Details"
+msgstr "_Detaljer"
+
+#: app/AssistantOperation.vala:318 app/Browser.vala:276
+msgid "In order to continue, the following packages need to be installed:"
+msgstr "For å fortsette, må dette innholdet installeres:"
+
+#: app/AssistantOperation.vala:350
+msgid "Wrong encryption password. Try again."
+msgstr "Feil krypteringspassord. Prøv igjen."
+
+#. always default to encrypted
+#: app/AssistantOperation.vala:361
+msgid ""
+"You will need your password to restore your files. You might want to write "
+"it down."
+msgstr ""
+"Passordet vil være nødvendig for å gjenopprette filene dine. Oppbevar det på "
+"et sikkert sted."
+
+#: app/AssistantOperation.vala:362
+msgid "_Password-protect your backup"
+msgstr "_Passordbeskyttelse"
+
+#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
+#: data/ui/PassphraseDialog.ui:18
+msgid "E_ncryption password"
+msgstr "_Krypteringspassord"
+
+#: app/AssistantOperation.vala:378
+msgid "Confir_m password"
+msgstr "_Bekreft passord"
+
+#: app/AssistantOperation.vala:400
+msgid ""
+"In order to check that you will be able to retrieve your files in the case "
+"of an emergency, please enter your encryption password again to perform a "
+"brief restore test."
+msgstr ""
+"For å bekrefte at du vil kunne gjenopprette filene dine i et nødstilfelle, "
+"skriv inn krypteringspassordet igjen for å gjennomføre en rask test."
+
+#: app/AssistantOperation.vala:419
+msgid "Test every two _months"
+msgstr "Test _annenhver måned"
+
+#: app/AssistantOperation.vala:446
+msgid "_Grant Access"
+msgstr "_Gi tilgang"
+
+#: app/AssistantOperation.vala:511
+msgid "Install Packages"
+msgstr "Installer innhold"
+
+#: app/AssistantOperation.vala:526
+msgid "Summary"
+msgstr "Sammendrag"
+
+#: app/AssistantOperation.vala:548
+msgid "Restore Test"
+msgstr "Gjenopprettingstest"
+
+#: app/AssistantOperation.vala:556
+msgid "Grant Access"
+msgstr "Gi tilgang"
+
+#: app/AssistantOperation.vala:786
+msgid "Require Password?"
+msgstr "Kreve passord?"
+
+#: app/AssistantOperation.vala:788
+msgid "Encryption Password Needed"
+msgstr "Krypteringspassord kreves"
+
+#: app/AssistantOperation.vala:835
+msgid "Backups needs your encryption password to continue"
+msgstr "Skriv inn krypteringspassordet ditt for å fortsette"
+
+#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
+msgctxt "verb"
+msgid "_Install"
+msgstr "_Installer"
+
+#: app/AssistantOperation.vala:914 app/Browser.vala:278
+msgid "Backups needs to install packages to continue"
+msgstr "Installer dette innholdet for å fortsette"
+
+#: app/AssistantRestore.vala:59 data/ui/MainWindow.ui:38
+msgid "Restore"
+msgstr "Gjenopprett"
+
+#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:43
+msgid "_Restore"
+msgstr "_Gjenopprett"
+
+#: app/AssistantRestore.vala:152
+msgid "Restore files to _original locations"
+msgstr "Gjenopprett filer til _opprinnelige plasseringer"
+
+#: app/AssistantRestore.vala:166
+msgid "Restore to _specific folder"
+msgstr "Gjenopprett til _spesifikk mappe"
+
+#: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
+#: data/ui/ConfigLocationGroup.ui:50 data/ui/ConfigLocationGroup.ui:97
+#: data/ui/ConfigLocationGroup.ui:106 data/ui/ConfigLocationGroup.ui:115
+msgid "_Folder"
+msgstr "_Mappe"
+
+#: app/AssistantRestore.vala:201
+msgid "Backups does not have permission to restore the following files:"
+msgstr "Déjà Dup mangler tillatelse til å gjenopprette disse filene:"
+
+#: app/AssistantRestore.vala:264
+msgid "Backup location"
+msgstr "Plassering"
+
+#. Translators: label for the date from which we are restoring
+#: app/AssistantRestore.vala:279
+msgid "Restore date"
+msgstr "Dato"
+
+#. Translators: label for the folder into which we putting restored files
+#: app/AssistantRestore.vala:288
+msgid "Restore folder"
+msgstr "Mappe"
+
+#: app/AssistantRestore.vala:312
+msgid "Checking for Backups…"
+msgstr "Ser etter sikkerhetskopier…"
+
+#: app/AssistantRestore.vala:320
+msgid "Restore From When?"
+msgstr "Gjenopprett fra når?"
+
+#: app/AssistantRestore.vala:331
+msgid "Restore to Where?"
+msgstr "Gjenopprett til hvor?"
+
+#. Translators:  This is the word 'Restoring' in the phrase
+#. "Restoring '%s'".  %s is a filename.
+#: app/AssistantRestore.vala:364
+msgid "Restoring:"
+msgstr "Gjenoppretter:"
+
+#: app/AssistantRestore.vala:376
+msgid "No backups to restore"
+msgstr "Ingen sikkerhetskopier å gjenopprette"
+
+#: app/AssistantRestore.vala:454
+msgid "Original location"
+msgstr "Opprinnelig plassering"
+
+#: app/AssistantRestore.vala:468
+msgid "File to restore"
+msgid_plural "Files to restore"
+msgstr[0] "Fil å gjenopprette"
+msgstr[1] "Filer å gjenopprette"
+
+#: app/AssistantRestore.vala:493
+msgid "Restore Failed"
+msgstr "Gjenoppretting mislyktes"
+
+#: app/AssistantRestore.vala:495
+msgid "Restore Finished"
+msgstr "Gjenoppretting fullført"
+
+#. if it *is* visible, a header will be set already
+#: app/AssistantRestore.vala:498
+msgid "Your files were successfully restored."
+msgstr "Filene dine ble gjenopprettet."
+
+#: app/AssistantRestore.vala:501
+msgid "Your file was successfully restored."
+msgid_plural "Your files were successfully restored."
+msgstr[0] "Filen ble gjenopprettet."
+msgstr[1] "Filene dine ble gjenopprettet."
+
+#: app/AssistantRestore.vala:508 libdeja/Operation.vala:49
+msgid "Restoring…"
+msgstr "Gjenoppretter…"
+
+#: app/AssistantRestore.vala:578
+msgid "Restore in progress"
+msgstr "Gjenoppretter filer"
+
+#: app/Background.vala:79
+msgid "Cannot back up automatically"
+msgstr "Automatisk gjenoppretting kan ikke gjennomføres"
+
+#: app/Browser.vala:217
+msgid "Authentication needed"
+msgstr "Autentisering kreves"
+
+#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1017
+msgid "No backup files found"
+msgstr "Fant ingen filer å sikkerhetskopiere"
+
+#: app/ConfigAutoBackupRow.vala:21
+msgid "Back Up _Automatically"
+msgstr "Sikkerhetskopier _automatisk"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:37
+msgid "Next backup is today."
+msgstr "Neste sikkerhetskopiering skjer i dag."
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:39
+msgid "Next backup would be today."
+msgstr "Neste sikkerhetskopiering ville ha skjedd i dag."
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:46
+msgid "Next backup is tomorrow."
+msgstr "Neste sikkerhetskopiering skjer i morgen."
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:48
+msgid "Next backup would be tomorrow."
+msgstr "Neste sikkerhetskopiering ville ha skjedd i morgen."
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:56
+#, c-format
+msgid "Next backup is %d day from now."
+msgid_plural "Next backup is %d days from now."
+msgstr[0] "Neste sikkerhetskopiering skjer om %d dag."
+msgstr[1] "Neste sikkerhetskopiering skjer om %d dager."
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:61
+#, c-format
+msgid "Next backup would be %d day from now."
+msgid_plural "Next backup would be %d days from now."
+msgstr[0] "Neste sikkerhetskopiering ville ha skjedd om %d dag."
+msgstr[1] "Neste sikkerhetskopiering ville ha skjedd om %d dager."
+
+#: app/ConfigDeleteRow.vala:12
+msgid "At least three months"
+msgstr "Minst 3 måneder"
+
+#: app/ConfigDeleteRow.vala:13
+msgid "At least six months"
+msgstr "Minst 6 måneder"
+
+#: app/ConfigDeleteRow.vala:14
+msgid "At least a year"
+msgstr "Minst 1 år"
+
+#: app/ConfigDeleteRow.vala:15
+msgid "Forever"
+msgstr "For alltid"
+
+#: app/ConfigDeleteRow.vala:22
+#, c-format
+msgid "At least %d day"
+msgid_plural "At least %d days"
+msgstr[0] "Minst %d dag"
+msgstr[1] "Minst %d dager"
+
+#: app/ConfigFolderPage.vala:23
+msgid "Reset All Folders?"
+msgstr "Tilbakestille alle mapper?"
+
+#: app/ConfigFolderPage.vala:24
+msgid "All changes to backed up and ignored folders will be lost."
+msgstr ""
+"Alle endringer gjort på sikkerhetskopierte og ignorerte mapper vil forsvinne."
+
+#: app/ConfigFolderPage.vala:27
+msgid "Rese_t"
+msgstr "_Tilbakestill"
+
+#. Keep this list of rules in sync with OperationBackup's
+#. filter on include/excludes.
+#: app/ConfigFolderRow.vala:39
+msgid "This folder cannot be backed up because it is a network folder."
+msgstr "Dette er en nettverksmappe, og kan ikke sikkerhetskopieres."
+
+#: app/ConfigFolderRow.vala:42
+msgid ""
+"This folder cannot be backed up because Backups does not have access to it."
+msgstr ""
+"Denne mappen kan ikke sikkerhetskopieres. Déjà Dup mangler tilgang til den."
+
+#. *** Basic entries ***
+#: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
+msgid "Google Drive"
+msgstr "Google Drive"
+
+#: app/ConfigLocationRow.vala:54 libdeja/BackendMicrosoft.vala:70
+msgid "Microsoft OneDrive"
+msgstr "Microsoft OneDrive"
+
+#: app/ConfigLocationRow.vala:56
+msgid "Local Folder"
+msgstr "Lokal mappe"
+
+#: app/ConfigLocationRow.vala:58
+msgid "Network Server"
+msgstr "Nettverkstjener"
+
+#. *** Old deprecated cloud entries, kept just for a kinder migration ***
+#: app/ConfigLocationRow.vala:63
+msgid "Google Cloud Storage"
+msgstr "Google Cloud Storage"
+
+#: app/ConfigLocationRow.vala:65
+msgid "OpenStack Swift"
+msgstr "OpenStack Swift"
+
+#: app/ConfigLocationRow.vala:67
+msgid "Rackspace Cloud Files"
+msgstr "Rackspace Cloud Files"
+
+#: app/ConfigLocationRow.vala:69
+msgid "Amazon S3"
+msgstr "Amazon S3"
+
+#: app/ConfigPeriodRow.vala:19
+msgid "Daily"
+msgstr "Daglig"
+
+#: app/ConfigPeriodRow.vala:22
+msgid "Weekly"
+msgstr "Ukentlig"
+
+#: app/ConfigPeriodRow.vala:29
+#, c-format
+msgid "Every %d day"
+msgid_plural "Every %d days"
+msgstr[0] "Hver %d. dag"
+msgstr[1] "Hver %d. dag"
+
+#: app/ConfigResticRow.vala:12
+msgid "Use _Restic instead of Duplicity"
+msgstr "Bruk _Restic i stedet for Duplicity"
+
+#: app/FileStore.vala:196
+msgid "File"
+msgstr "Fil"
+
+#: app/FileStore.vala:198
+msgid "Link"
+msgstr "Adresse"
+
+#: app/FileStore.vala:200
+msgid "Folder"
+msgstr "Mappe"
+
+#: app/FolderChooserButton.vala:21
+msgid "Choose Folder"
+msgstr "Velg mappe"
+
+#: app/MountOperationAssistant.vala:68
+msgid "Location not available"
+msgstr "Fant ikke plassering"
+
+#: app/Notifications.vala:13
+msgid "Starting scheduled backup"
+msgstr "Starter planlagt sikkerhetskopiering"
+
+#: app/Notifications.vala:18
+msgid "Scheduled backup delayed"
+msgstr "Planlagt sikkerhetskopiering utsatt"
+
+#: app/Notifications.vala:25
+msgid "Backup completed"
+msgstr "Sikkerhetskopiering fullført"
+
+#: app/Notifications.vala:30
+msgid "Backup finished"
+msgstr "Sikkerhetskopiering avsluttet"
+
+#: app/Notifications.vala:31
+msgid "But not all files were successfully backed up."
+msgstr "Enkelte filer ble ikke sikkerhetskopiert."
+
+#: app/Notifications.vala:35 data/ui/SnapBanner.ui:12
+msgid "This snap release is deprecated and might not receive updates."
+msgstr ""
+"Denne Snap-baserte utgaven er foreldet, og vil potensielt ikke få "
+"oppdateringer."
+
+#: app/Notifications.vala:41
+msgid "Backup failed"
+msgstr "Sikkerhetskopiering mislyktes"
+
+#: app/Notifications.vala:53
+msgid "Restore failed"
+msgstr "Gjenoppretting mislyktes"
+
+#: app/Notifications.vala:79
+msgid "Keep your files safe by backing up regularly"
+msgstr "Sikkerhetskopier filene dine"
+
+#: app/Notifications.vala:80
+msgid ""
+"Important documents, data, and settings can be protected by storing them in "
+"a backup. In the case of a disaster, you would be able to recover them from "
+"that backup."
+msgstr ""
+"Viktige dokumenter, data og innstillinger kan beskyttes ved å "
+"sikkerhetskopiere dem. I et nødstilfelle vil du kunne gjenopprette dem fra "
+"sikkerhetskopien."
+
+#: app/Notifications.vala:85
+msgid "Don’t Show Again"
+msgstr "Ikke vis igjen"
+
+#: app/Notifications.vala:86
+msgid "Open Backups"
+msgstr "Åpne Déjà Dup"
+
+#: app/PreferencesDialog.vala:28
+msgid ""
+"Restic is a another backup tool that can be used under the hood instead of "
+"Duplicity."
+msgstr ""
+"Restic er et alternativt verktøy til sikkerhetskopiering som kan brukes i "
+"stedet for Duplicity."
+
+#: app/PreferencesDialog.vala:29
+msgid ""
+"It is hoped that Restic will enable new features more easily in the future."
+msgstr ""
+"Å bytte til Restic vil muligens åpne for utvidet funksjonalitet i fremtiden."
+
+#: app/PreferencesDialog.vala:31
+msgid "This is an experimental feature and may be removed at any time."
+msgstr ""
+"Dette er for øyeblikket eksperimentelt, og kan forsvinne når som helst."
+
+#: app/PreferencesDialog.vala:32
+msgid "Use caution, but any testing you can manage is appreciated."
+msgstr ""
+"Restic bør slås på med varsomhet, men all testing og innrapportering av feil "
+"settes stor pris på."
+
+#. Translators: the %s formatting is a link start and end.
+#: app/PreferencesDialog.vala:35
+#, c-format
+msgid "Please %sreport%s successes or failures when enabled."
+msgstr "%sMeld fra%s om hva som fungerer og hva som ikke gjør det."
+
+#. Check for some really simple/common friendly names
+#: app/RecentBackupRow.vala:39
+msgid "Today"
+msgstr "I dag"
+
+#: app/RecentBackupRow.vala:41
+msgid "Yesterday"
+msgstr "I går"
+
+#. Translators: sentence case
+#: app/RecentBackupRow.vala:50
+#, c-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d dag siden"
+msgstr[1] "%d dager siden"
+
+#. Translators: this is used like "Most Recent Backup: None"
+#: app/RecentBackupRow.vala:62
+msgctxt "backups"
+msgid "None"
+msgstr "Ingen"
+
+#: app/RestoreHeaderBar.vala:19 app/RestoreHeaderBar.vala:20
+msgid "Back"
+msgstr "Tilbake"
+
+#: app/RestoreHeaderBar.vala:26 app/RestoreHeaderBar.vala:27
+#: data/ui/RestoreToolbarView.ui:22
+msgid "Search"
+msgstr "Søk"
+
+#: app/SavePasswordRow.vala:14
+msgid "_Remember password"
+msgstr "_Husk passord"
+
+#: app/SavePasswordRow.vala:33
+msgid "Cannot remember password"
+msgstr "Lagring av passord mislyktes"
+
+#: app/SavePasswordRow.vala:34
+msgid "Your desktop session does not support saving passwords."
+msgstr "Systemet støtter ikke lagring av passord."
+
+#. Translators: %x is the current date, %X is the current time.
+#. This will be in a list with other strings that just have %x (the
+#. current date).  So make sure if you change this, it still makes
+#. sense in that context.
+#: app/TimeCombo.vala:94
+#, c-format
+msgid "%x %X"
+msgstr "%x %X"
+
+#: app/WidgetUtils.vala:15
+msgid "_OK"
+msgstr "_Lukk"
+
+#: app/WidgetUtils.vala:22
+msgid ""
+"(Note that you will have to grant access every time because your desktop "
+"session does not support saving credentials.)"
+msgstr ""
+"(Du vil bli nødt til å gi tilgang hver gang fordi systemet ikke støtter "
+"lagring av innloggingsinformasjon.)"
+
+#: app/main.vala:22 monitor/monitor.vala:19
+msgid "Show version"
+msgstr "Vis versjon"
+
+#: app/main.vala:23
+msgid "Restore given files"
+msgstr "Gjenopprett filer"
+
+#: app/main.vala:24
+msgid "Immediately start a backup"
+msgstr "Start sikkerhetskopiering"
+
+#: app/main.vala:90
+msgid "Please list files to restore"
+msgstr "Angi filer som skal gjenopprettes"
+
+#: app/main.vala:96 app/main.vala:109
+msgid "An operation is already in progress"
+msgstr "En prosess er allerede i gang"
+
+#: app/main.vala:379
+msgid "translator-credits"
+msgstr "Brage Fuglseth https://bragefuglseth.dev"
 
 #. Translators: The name is a play on the French phrase "déjà vu" meaning
 #. "already seen", but with the "vu" replaced with "dup".  "Dup" in this
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: data/org.gnome.DejaDup.appdata.xml.in:15 deja-dup/main.vala:325
+#: app/main.vala:484 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
-msgstr ""
+msgstr "Déjà Dup"
 
-#: data/org.gnome.DejaDup.appdata.xml.in:16
-msgid "Keep your important documents safe from disaster"
-msgstr "Beskytt viktige dokumenter mot ulykkeshendelser"
-
-#: data/org.gnome.DejaDup.appdata.xml.in:18
-msgid ""
-"Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses duplicity as the "
-"backend."
-msgstr ""
-"Déjà Dup er et enkelt verktøy for sikkerhetskopiering. Det hjelper deg - via "
-"programmet duplicity - med å ta sikkerhetskopi på rett måte: kryptert, "
-"fysisk adskilt fra pc-en din, og regelmessig."
-
-#: data/org.gnome.DejaDup.appdata.xml.in:20
-msgid ""
-"Support for local, remote, or cloud backup locations such as Google Drive"
-msgstr ""
-
-#: data/org.gnome.DejaDup.appdata.xml.in:21
-msgid "Securely encrypts and compresses your data"
-msgstr "Krypterer og komprimerer dataene dine på en sikker måte"
-
-#: data/org.gnome.DejaDup.appdata.xml.in:22
-msgid ""
-"Incrementally backs up, letting you restore from any particular backup"
-msgstr ""
-"Lager økende (også kalt inkrementelle) sikkerhetskopier, og lar deg "
-"gjenopprette fra den kopien du ønsker"
-
-#: data/org.gnome.DejaDup.appdata.xml.in:23
-msgid "Schedules regular backups"
-msgstr "Planlegger regemessig sikkerhetskopiering"
-
-#: data/org.gnome.DejaDup.appdata.xml.in:24
-msgid "Integrates well into your GNOME desktop"
-msgstr "Godt integrert på GNOME-skrivebordet"
-
-#: data/org.gnome.DejaDup.appdata.xml.in:26
-msgid ""
-"Déjà Dup focuses on ease of use and recovering from personal, accidental "
-"data loss. If you need a full system backup or an archival program, you may "
-"prefer other backup apps."
-msgstr ""
-
-#: data/org.gnome.DejaDup.desktop.in:6 deja-dup/MainWindow.vala:25
+#: data/app.desktop.in:6 data/ui/MainWindow.ui:9
 msgid "Backups"
+msgstr "Déjà Dup"
+
+#: data/app.desktop.in:7 data/app.metainfo.xml.in:12
+msgid "Protect yourself from data loss"
+msgstr "Vern om filene dine"
+
+#. These keywords are used when searching for applications in dashes, etc.
+#. Keep the English keywords and add your own keywords in your language, separated by semicolons.
+#: data/app.desktop.in:29
+msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
+msgstr "sikkerhetskopiering;backups;arkivering;duplicity;"
+
+#: data/app.desktop.in:37
+msgid "Back Up"
 msgstr "Sikkerhetskopier"
 
-#: data/org.gnome.DejaDup.desktop.in:7
-msgid "Change your backup settings"
-msgstr "Endre innstillinger for sikkerhetskopiering"
-
-#. Translators: Add whatever keywords you want in your language, separated by semicolons
-#. These keywords are used when searching for applications in dashes, etc.
-#: data/org.gnome.DejaDup.desktop.in:21
-msgid "déjà;deja;dup;"
-msgstr "déjà;deja;dup;"
-
-#: data/org.gnome.DejaDup.desktop.in:28
-msgid "Back Up"
-msgstr "Ta sikkerhetskopi"
-
-#: data/org.gnome.DejaDup.gschema.xml.in:13
+#: data/app.gschema.xml.in:25
 msgid "Folders to save"
-msgstr "Mapper som skal lagres"
+msgstr "Mapper å lagre"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:14
+#: data/app.gschema.xml.in:26
 msgid ""
 "This list of directories will be backed up. Reserved values $HOME, $DESKTOP, "
 "$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, "
@@ -119,12 +704,18 @@ msgid ""
 "by the user’s username and can be anywhere in the path. Relative entries are "
 "relative to the user’s home directory."
 msgstr ""
+"Liste over mapper som skal sikkerhetskopieres. De reserverte navnene $HOME, "
+"$DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, "
+"$TEMPLATES, $TRASH og $VIDEOS kan brukes for å angi XDG-standardmapper, og "
+"kan brukes som starten på en mer spesifikk adresse, for eksempel «$HOME/"
+"undermappe». $USER vil byttes ut med brukernavn, og kan benyttes hvor som "
+"helst i adressen."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:18
+#: data/app.gschema.xml.in:30
 msgid "Folders to ignore"
-msgstr "Mapper som skal hoppes over"
+msgstr "Ignorerte mapper"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:19
+#: data/app.gschema.xml.in:31
 msgid ""
 "This list of directories will not be backed up. Reserved values $HOME, "
 "$DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, "
@@ -133,645 +724,876 @@ msgid ""
 "Reserved value $USER is replaced by the user’s username and can be anywhere "
 "in the path. Relative entries are relative to the user’s home directory."
 msgstr ""
+"Liste over mapper som ikke skal sikkerhetskopieres. De reserverte navnene "
+"$HOME, $DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, "
+"$TEMPLATES, $TRASH og $VIDEOS kan brukes for å angi XDG-standardmapper, og "
+"kan brukes som starten på en mer spesifikk adresse, for eksempel «$HOME/"
+"undermappe». $USER vil byttes ut med brukernavn, og kan benyttes hvor som "
+"helst i adressen."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:23
+#: data/app.gschema.xml.in:35
 msgid "The last time Déjà Dup was run"
-msgstr "Sist gang Déjà Dup ble brukt"
+msgstr "Siste start"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:24
+#: data/app.gschema.xml.in:36
 msgid ""
 "The last time Déjà Dup was successfully run. This time should be in ISO 8601 "
 "format."
 msgstr ""
-"Sist gang Déjà Dup ble kjørt. (Dette tidspunktet skal være angitt i formatet "
-"ISO 8601.)"
+"Tidspunktet for forrige vellykede oppstart av Déjà Dup, oppgitt i ISO 8601-"
+"formatet."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:28
+#: data/app.gschema.xml.in:40
 msgid "The last time Déjà Dup backed up"
-msgstr "Sist Déjà Dup tok en sikkerhetskopi"
+msgstr "Siste sikkerhetskopiering"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:29
+#: data/app.gschema.xml.in:41
 msgid ""
 "The last time Déjà Dup successfully completed a backup. This time should be "
 "in ISO 8601 format."
 msgstr ""
-"Sist gang Déjà Dup gjennomførte en vellykket sikkerhetskopiering. (Dette "
-"tidspunktet skal være angitt i formatet ISO 8601.)"
+"Tidspunktet for forrige vellykkede sikkerhetskopiering, oppgitt i ISO 8601-"
+"formatet."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:33
+#: data/app.gschema.xml.in:45
 msgid "The last time Déjà Dup restored"
-msgstr "Sist Déjà Dup gjennoprettet en sikkerhetskopi"
+msgstr "Siste gjenoppretting"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:34
+#: data/app.gschema.xml.in:46
 msgid ""
 "The last time Déjà Dup successfully completed a restore. This time should be "
 "in ISO 8601 format."
 msgstr ""
-"Sist gang Déjà Dup gjennomførte en vellykket sikkerhetskopiering. (Dette "
-"tidspunktet skal være angitt i formatet ISO 8601.)"
+"Tidspunktet for forrige vellykkede gjenoppretting, oppgitt i ISO 8601-"
+"formatet."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:38
+#: data/app.gschema.xml.in:50
 msgid "Whether to periodically back up"
-msgstr "Om det skal tas jevnlige sikkerhetskopier"
+msgstr "Automatisk sikkerhetskopiering"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:39
+#: data/app.gschema.xml.in:51
 msgid "Whether to automatically back up on a regular schedule."
-msgstr "Om det skal tas sikkerhetskopier automatisk etter en tidsplan."
+msgstr "Om det skal tas regelmessige sikkerhetskopier."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:43
+#: data/app.gschema.xml.in:55
 msgid "How often to periodically back up"
-msgstr "Hvor ofte sikkerhetskopiene skal tas"
+msgstr "Tid mellom regelmessige sikkerhetskopieringer"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:44
+#: data/app.gschema.xml.in:56
 msgid "The number of days between backups."
-msgstr "Antall dager mellom sikkerthetskopieringer."
+msgstr "Antall dager mellom hver automatiske sikkerhetskopiering."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:48
+#: data/app.gschema.xml.in:60
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about backing up"
-msgstr "Forrige gang Déjà Dup sjekket om det burde be om sikkerhetskopiering"
+msgstr "Siste påminnelsessjekk"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:49
+#: data/app.gschema.xml.in:61
 msgid ""
 "When a user logs in, the Déjà Dup monitor checks whether it should prompt "
 "about backing up. This is used to increase discoverability for users that "
 "don’t know about backups. This time should be either ‘disabled’ to turn off "
 "this check or in ISO 8601 format."
 msgstr ""
-"Når en bruker logger inn, sjekker Déjà Dup-monitoren om den skal spørre ham "
-"eller henne om å ta sikkerhetskopi. Dette er aktivert som standard for å "
-"gjøre det enkelt for nye brukere å lage en plan for sikkerhetskopiering. "
-"Sett tiden til «deaktivert» for å ikke foreta denne sjekken. Ellers skal "
-"tiden være oppgitt i formatet ISO 8601."
+"Tidspunktet appen sist sjekket om den skal vise en påminnelse om å "
+"sikkerhetskopiere, oppgitt i ISO 8601-formatet eller satt til «disabled» for "
+"å slå det av."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:53
+#: data/app.gschema.xml.in:65
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
-msgstr "Sist gang Déjà Dup sjekket om det skulle spørre etter passord"
+msgstr "Siste passordsjekk"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:54
+#: data/app.gschema.xml.in:66
 msgid ""
 "In order to prevent you from forgetting your passwords, Déjà Dup will "
 "occasionally notify you to confirm the password. This time should be either "
 "‘disabled’ to turn off this check or in ISO 8601 format."
 msgstr ""
-"Du blir spurt om å bekrefte passordet ditt en gang i blant, for å unngå at "
-"du glemmer det. Tidsintervallet mellom disse forespørslene skal enten være "
-"«deaktivert» for å skru av funksjonen, eller oppgis i ISO 8601-format."
+"Tidspunktet appen sist sjekket om den skal be om inntasting av passord for å "
+"hindre at det glemmes, oppgitt i ISO 8601-formatet eller satt til «disabled» "
+"for å slå det av."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:58
+#: data/app.gschema.xml.in:70
 msgid "How long to keep backup files"
-msgstr "Hvor lenge sikkerhetskopiene skal beholdes"
+msgstr "Levetid til sikkerhetskopier"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:59
+#: data/app.gschema.xml.in:71
 msgid ""
 "The number of days to keep backup files on the backup location. A value of 0 "
 "means forever. This is a minimum number of days; the files may be kept "
 "longer."
 msgstr ""
-"Hvor mange dager sikkerhetskopiene skal være lagret. En verdi på 0 betyr at "
-"de aldri slettes. Dette er det minste antallet dager de forblir lagret, de "
-"kan bli liggende lenger."
+"Antall dager sikkerhetskopier skal beholdes. Hvis denne innstillingen er "
+"satt til 0, vil de beholdes for alltid. Den angitte levetiden er kun et "
+"minstekrav, det kan hende at filene beholdes lenger."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:63
+#: data/app.gschema.xml.in:75
 msgid "How long to wait between full backups"
-msgstr "Hvor ofte det skal kjøres en full sikkerhetskopi"
+msgstr "Tid mellom nye grunnkopier"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:64
+#: data/app.gschema.xml.in:76
 msgid ""
 "Déjà Dup needs to occasionally make fresh full backups. This is the number "
 "of days to wait between full backups."
-msgstr ""
-"Déjà Dup må utføre fulle sikkerhetskopier av og til. Her oppgir du antall "
-"dager som skal løpe mellom fulle sikkerhetskopier."
+msgstr "Antall dager mellom hver gang Déjà Dup sikkerhetskopierer alt på nytt."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:68
+#: data/app.gschema.xml.in:80
 msgid "Whether to use metered networks"
-msgstr ""
+msgstr "Bruk forbruksmålte tilkoblinger"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:69
+#: data/app.gschema.xml.in:81
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups over metered network "
 "connections (like 4G)."
 msgstr ""
+"Hvis denne innstillingen er av, vil ikke Déjà Dup ta sikkerhetskopier over "
+"forbruksmålte tilkoblinger, som mobildata."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:88
+#: data/app.gschema.xml.in:85
+msgid "Command to run before the backup tool"
+msgstr "Kommando før sikkerhetskopiering"
+
+#: data/app.gschema.xml.in:86
+msgid ""
+"Useful if you need to manually mount a folder, for example. If this command "
+"fails, the backup won't start."
+msgstr ""
+"En valgfri kommando som kjøres før sikkerhetskopieringen starter, og for "
+"eksempel kan brukes til å montere en mappe manuelt. Hvis kommandoen "
+"mislykkes, vil ikke sikkerhetskopieringen starte."
+
+#: data/app.gschema.xml.in:90
+msgid "Command to run after the backup tool"
+msgstr "Kommando etter sikkerhetskopiering"
+
+#: data/app.gschema.xml.in:91
+msgid ""
+"Useful if you need to clean up after your setup command. Failures are "
+"ignored."
+msgstr ""
+"En valgfri kommando som kjøres etter at sikkerhetskopieringen er fullført, "
+"og for eksempel kan brukes til å rydde opp etter kommandoen som ble kjørt "
+"før. Hvis kommandoen mislykkes, vil ikke Déjà Dup gjøre noe med det."
+
+#: data/app.gschema.xml.in:95
+msgid "Command to run around the backup tool"
+msgstr "Kommando rundt sikkerhetskopiering"
+
+#: data/app.gschema.xml.in:96
+msgid ""
+"Useful if you need to limit resources or otherwise wrap the execution of the "
+"tool command. An example value might be 'trickle -u 500' which would result "
+"in deja-dup running 'trickle -u 500 duplicity …'."
+msgstr ""
+"Kan brukes til å holde ressursbruken lav eller sette andre begrensninger på "
+"sikkerhetskopieringen."
+
+#: data/app.gschema.xml.in:124
 msgid "Type of location to store backup"
-msgstr "Type plassering for å lagre sikkerhetskopiene"
+msgstr "Plasseringstype til lagring av sikkerhetskopi"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:89
+#: data/app.gschema.xml.in:125
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
 msgstr ""
-"Typen plassering for sikkerhetskopiene. Hvis 'auto' er valgt, velges en "
-"standard etter hva som er tilgjengelig."
+"Typen plassering sikkerhetskopien skal lagres på. Hvis «auto» brukes, vil "
+"plasseringstypen bli avgjort ut fra hva som er tilgjengelig."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:100
-#: data/org.gnome.DejaDup.gschema.xml.in:123
-#: data/org.gnome.DejaDup.gschema.xml.in:136
-#: data/org.gnome.DejaDup.gschema.xml.in:144
+#: data/app.gschema.xml.in:137 data/app.gschema.xml.in:160
+#: data/app.gschema.xml.in:173 data/app.gschema.xml.in:181
+#: data/app.gschema.xml.in:188
 msgid "The folder where backups are stored"
-msgstr "Mappa hvor sikkerhetskopier skal lagres"
+msgstr "Mappe til lagring av sikkerhetskopi"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:101
+#: data/app.gschema.xml.in:138
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
 msgstr ""
+"Mappen sikkerhetskopien skal lagres i. Adressen kan angis i forhold til "
+"systemet eller hjemmemappen din."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:108
+#: data/app.gschema.xml.in:145
 msgid "UUID"
-msgstr ""
+msgstr "ID til lagringsenhet"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:109
+#: data/app.gschema.xml.in:146
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
 msgstr ""
+"Den unike ID-en til den eksterne lagringsenheten, brukt til å gjenkjenne "
+"enheten når den kobles til."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:113
+#: data/app.gschema.xml.in:150 data/ui/Browser.ui:313
 msgid "Name"
-msgstr ""
+msgstr "Navn"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:114
+#: data/app.gschema.xml.in:151
 msgid "The name of the external drive."
-msgstr ""
+msgstr "Navnet på den eksterne lagringsenheten."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:118
+#: data/app.gschema.xml.in:155
 msgid "Icon"
-msgstr ""
+msgstr "Ikon"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:119
+#: data/app.gschema.xml.in:156
 msgid "The icon of the external drive, as a serialized GIcon."
-msgstr ""
+msgstr "Ikonet til den eksterne lagringsenheten, som et GIcon."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:124
+#: data/app.gschema.xml.in:161
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
 msgstr ""
+"Mappen sikkerhetskopien lagres i. Adressen angis i forhold til "
+"lagringsenheten."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:131
+#: data/app.gschema.xml.in:168
 msgid "The server address"
-msgstr ""
+msgstr "Tjeneradresse"
 
-#: data/org.gnome.DejaDup.gschema.xml.in:132
+#: data/app.gschema.xml.in:169
 msgid "The URI of the remote server location."
-msgstr ""
+msgstr "Adressen til den eksterne tjeneren."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:137
+#: data/app.gschema.xml.in:174
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
 msgstr ""
+"Mappen sikkerhetskopien lagres i. Adressen angis i forhold til systemet."
 
-#: data/org.gnome.DejaDup.gschema.xml.in:145
+#: data/app.metainfo.xml.in:14
 msgid ""
-"The folder path where backups are stored. Paths can be absolute or relative "
-"to the host."
+"Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
+"Right Way (encrypted, off-site, and regular) and uses duplicity as the "
+"backend."
 msgstr ""
+"Vær føre var med Déjà Dup! Denne appen hjelper deg med å ta sikkerhetskopier "
+"på den rette måten, ved hjelp av det gjennomprøvde og svært solide Duplicity-"
+"systemet."
 
-#: data/ui/help-overlay.ui:19
-msgctxt "shortcut window"
-msgid "General"
+#: data/app.metainfo.xml.in:16
+msgid ""
+"Support for local, remote, or cloud backup locations such as Google Drive"
+msgstr "Lagring av sikkerhetskopier lokalt, eksternt eller i skyen"
+
+#: data/app.metainfo.xml.in:17
+msgid "Securely encrypts and compresses your data"
+msgstr "Sikker kryptering og komprimering"
+
+#: data/app.metainfo.xml.in:18
+msgid "Incrementally backs up, letting you restore from any particular backup"
 msgstr ""
+"Gradvis kopiering over tid, som muliggjør gjenoppretting av spesifikke kopier"
 
-#: data/ui/help-overlay.ui:24
-msgctxt "shortcut window"
-msgid "Show help"
+#: data/app.metainfo.xml.in:19
+msgid "Schedules regular backups"
+msgstr "Regelmessige sikkerhetskopieringer"
+
+#: data/app.metainfo.xml.in:20
+msgid "Integrates well into your GNOME desktop"
+msgstr "God integrering med systemet ditt"
+
+#: data/app.metainfo.xml.in:22
+msgid ""
+"Déjà Dup focuses on ease of use and recovering from personal, accidental "
+"data loss. If you need a full system backup or an archival program, you may "
+"prefer other backup apps."
 msgstr ""
+"Déjà Dup sitt hovedfokus er å beskytte vanlige folk mot tap av personlige "
+"filer. Hvis du ønsker å sikkerhetskopiere hele systemet ditt eller arkivere "
+"filene dine permanent, kan det hende at du bør se etter andre løsninger."
 
-#: data/ui/help-overlay.ui:31
-msgctxt "shortcut window"
-msgid "Open menu"
-msgstr ""
+#: data/app.metainfo.xml.in:96
+msgid "Back up your files automatically — set it and forget it"
+msgstr "Automatisk sikkerhetskopiering"
 
-#: data/ui/help-overlay.ui:38
-msgctxt "shortcut window"
-msgid "Quit"
-msgstr ""
+#: data/app.metainfo.xml.in:100
+msgid "Restoring is a breeze — browse your files and select which to restore"
+msgstr "Gjenoppretting på et blunk"
 
-#: data/ui/help-overlay.ui:45
-msgctxt "shortcut window"
-msgid "Keyboard shortcuts"
-msgstr ""
+#: data/app.metainfo.xml.in:104
+msgid "Back up to the cloud, a network server, or a local drive"
+msgstr "Sikkerhetskopier til skyen, en nettverkstjener eller en lokal disk"
 
-#: data/ui/help-overlay.ui:53
-msgctxt "shortcut window"
-msgid "Browsing Backed Up Files"
-msgstr ""
+#: data/app.metainfo.xml.in:108
+msgid ""
+"Take control of your backup by choosing exactly which folders to include"
+msgstr "Velg nøyaktig hvilke mapper som skal sikkerhetskopieres"
 
-#: data/ui/help-overlay.ui:58
-msgctxt "shortcut window"
-msgid "Search"
-msgstr ""
+#. Translators: Monitor in this sense means something akin to 'watcher', not
+#. a computer screen.  This program acts like a daemon that kicks off
+#. backups at scheduled times.
+#: data/monitor.desktop.in:6 monitor/monitor.vala:132
+msgid "Backup Monitor"
+msgstr "Déjà Dup-bakgrunnstjeneste"
 
-#: data/ui/help-overlay.ui:65
-msgctxt "shortcut window"
-msgid "Go back"
-msgstr ""
+#: data/monitor.desktop.in:7
+msgid "Schedules backups at regular intervals"
+msgstr "Regelmessige sikkerhetskopieringer"
 
-#: data/ui/main.ui:46
-msgid "Back"
-msgstr ""
+#: data/ui/Browser.ui:27 data/ui/Browser.ui:306
+msgid "Files"
+msgstr "Filer"
 
-#: data/ui/main.ui:86
-msgid "Select"
-msgstr ""
-
-#: data/ui/main.ui:112 data/ui/main.ui:184
-msgid "Search"
-msgstr ""
-
-#: data/ui/main.ui:156 data/ui/main.ui:771 deja-dup/Assistant.vala:338
-msgid "_Cancel"
-msgstr "_Avbryt"
-
-#: data/ui/main.ui:249
-msgid "Keep your important files safe in a backup."
-msgstr ""
-
-#: data/ui/main.ui:261
-msgid "Create My First _Backup"
-msgstr ""
-
-#: data/ui/main.ui:277
-msgid "_Restore From a Previous Backup"
-msgstr ""
-
-#: data/ui/main.ui:310 data/ui/preferences.ui:117
-msgid "Automatic backup"
-msgstr ""
-
-#: data/ui/main.ui:325
-msgid "Back up _automatically"
-msgstr ""
-
-#: data/ui/main.ui:352
-msgid "_Back Up Now"
-msgstr ""
-
-#: data/ui/main.ui:381
-msgid "Overview"
-msgstr "Oversikt"
-
-#: data/ui/main.ui:395 deja-dup/AssistantRestore.vala:70
-msgid "_Restore"
-msgstr "_Gjenopprett"
-
-#: data/ui/main.ui:413 deja-dup/AssistantRestore.vala:139
-msgid "_Date"
-msgstr "_Dato"
-
-#: data/ui/main.ui:533
+#. Translators: this means scanning the storage location data files, not the source folders
+#: data/ui/Browser.ui:72
 msgid "Scanning backup files…"
-msgstr ""
+msgstr "Laster inn…"
 
-#: data/ui/main.ui:567
+#: data/ui/Browser.ui:89
+msgid "Folder is Empty"
+msgstr "Mappen er tom"
+
+#: data/ui/Browser.ui:100
+msgid "No Results Found"
+msgstr "Ingen treff"
+
+#: data/ui/Browser.ui:101
+msgid "Try a different search"
+msgstr "Prøv et annet søk"
+
+#: data/ui/Browser.ui:128
 msgid "_Retry"
-msgstr ""
+msgstr "_Prøv igjen"
 
-#: data/ui/main.ui:606
+#: data/ui/Browser.ui:165
 msgid "_Connect"
-msgstr ""
+msgstr "_Koble til"
 
-#: data/ui/main.ui:635
+#: data/ui/Browser.ui:190
 msgid "Encryption password needed"
-msgstr "Passord for kryptering behøves"
+msgstr "Krypteringspassord kreves"
 
-#: data/ui/main.ui:646
+#: data/ui/Browser.ui:204
 msgid "_Enter Password"
-msgstr ""
+msgstr "_Oppgi passord"
 
-#: data/ui/main.ui:750 deja-dup/AssistantRestore.vala:66
-msgid "Restore"
-msgstr "Gjenopprett"
+#: data/ui/Browser.ui:277
+msgid "Installing packages…"
+msgstr "Installerer innhold…"
 
-#: data/ui/main.ui:780
-msgid "Con_tinue"
-msgstr ""
+#: data/ui/Browser.ui:392
+msgid "Location"
+msgstr "Plassering"
 
-#: data/ui/main.ui:848 deja-dup/AssistantOperation.vala:384
-#: deja-dup/AssistantOperation.vala:455
-msgid "E_ncryption password"
-msgstr "Kr_ypteringspassord"
+#: data/ui/ConfigFolderPage.ui:10
+msgid "Folders"
+msgstr "Mapper"
 
-#: data/ui/main.ui:859 deja-dup/AssistantOperation.vala:414
-#: deja-dup/AssistantOperation.vala:464
-msgid "_Show password"
-msgstr "Vi_s passord"
+#: data/ui/ConfigFolderPage.ui:13
+msgid "Add Backed _Up Folder…"
+msgstr "Legg til _mappe…"
 
-#: data/ui/main.ui:874 deja-dup/AssistantOperation.vala:421
-#: deja-dup/MountOperationAssistant.vala:27
-msgid "_Remember password"
-msgstr "Husk passo_rd"
+#: data/ui/ConfigFolderPage.ui:16
+msgid "Folders to Back Up"
+msgstr "Kopierte mapper"
 
-#: data/ui/menus.ui:12
-msgid "_Preferences"
-msgstr ""
+#: data/ui/ConfigFolderPage.ui:21
+msgid "Add I_gnored Folder…"
+msgstr "Legg til _ignorert mappe…"
 
-#: data/ui/menus.ui:16
-msgid "_Keyboard Shortcuts"
-msgstr ""
+#: data/ui/ConfigFolderPage.ui:23
+msgid "Folders to Ignore"
+msgstr "Ignorerte mapper"
 
-#: data/ui/menus.ui:20
-msgid "_Help"
-msgstr "_Hjelp"
+#: data/ui/ConfigFolderPage.ui:28
+msgid "These folders are always ignored:"
+msgstr "Disse mappene ignoreres alltid:"
 
-#: data/ui/menus.ui:24
-msgid "_About Backups"
-msgstr ""
+#: data/ui/ConfigFolderPage.ui:73
+msgid "Re_set All Folders…"
+msgstr "_Tilbakestill mapper…"
 
-#: data/ui/menus.ui:32
-msgid "Select _All"
-msgstr ""
+#: data/ui/ConfigFolderRow.ui:37
+msgid "Remove"
+msgstr "Fjern"
 
-#: data/ui/menus.ui:36
-msgid "Select _None"
-msgstr ""
-
-#: data/ui/preferences.ui:27
+#: data/ui/ConfigLocationGroup.ui:9
 msgid "Storage"
 msgstr "Lagring"
 
-#: data/ui/preferences.ui:32
+#: data/ui/ConfigLocationGroup.ui:31 data/ui/ConfigLocationGroup.ui:62
+msgid "_Reset Account Access"
+msgstr "_Tilbakestill tilgang"
+
+#: data/ui/ConfigLocationGroup.ui:82
+msgid "Ser_ver Address"
+msgstr "_Adresse"
+
+#: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
-msgstr ""
+msgstr "_Plassering"
 
-#: data/ui/preferences.ui:78
+#: data/ui/HelpButton.ui:28
+msgid "Help"
+msgstr "Hjelp"
+
+#: data/ui/MainWindow.ui:27
+msgid "Overview"
+msgstr "Oversikt"
+
+#: data/ui/OverviewPage.ui:37
+msgid "Storage Location"
+msgstr "Lagringsplassering"
+
+#: data/ui/OverviewPage.ui:64
+msgid "_Back Up Now"
+msgstr "_Sikkerhetskopier nå"
+
+#: data/ui/PassphraseDialog.ui:30
+msgid "Con_tinue"
+msgstr "_Fortsett"
+
+#: data/ui/PreferencesDialog.ui:13
+msgid "General"
+msgstr "Generelt"
+
+#: data/ui/PreferencesDialog.ui:19
+msgid "Schedule"
+msgstr "Planlegging"
+
+#: data/ui/PreferencesDialog.ui:25
+msgid "Automatic Backup _Frequency"
+msgstr "Kopierings_frekvens"
+
+#: data/ui/PreferencesDialog.ui:31
 msgid "_Keep Backups"
-msgstr ""
+msgstr "_Behold sikkerhetskopier"
 
-#: data/ui/preferences.ui:87
+#: data/ui/PreferencesDialog.ui:38
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
-"space."
+"space or kept up to three months longer to avoid deleting related backups."
 msgstr ""
+"Behold sikkerhetskopier 3 måneder lenger enn vanlig. De eldste "
+"sikkerhetskopiene vil fortsatt slettes tidligere hvis plasseringen har lite "
+"lagringsplass."
 
-#: data/ui/preferences.ui:101
-msgid "Schedule"
-msgstr "Tidsplan"
+#: data/ui/PreferencesDialog.ui:61
+msgid "Labs"
+msgstr "Eksperimentelt"
 
-#: data/ui/preferences.ui:107
-msgid "Back Up _Automatically"
-msgstr ""
+#: data/ui/PreferencesDialog.ui:65
+msgid "Restic"
+msgstr "Restic"
 
-#: data/ui/preferences.ui:129
-msgid "Automatic Backup _Frequency"
-msgstr ""
+#: data/ui/PrimaryMenuButton.ui:15
+msgid "Main Menu"
+msgstr "Hovedmeny"
 
-#: data/ui/preferences.ui:147
-msgid "Folders to Back Up"
-msgstr ""
+#: data/ui/PrimaryMenuButton.ui:22
+msgid "_Select All"
+msgstr "_Velg alt"
 
-#: data/ui/preferences.ui:153
-msgid "Includes"
-msgstr ""
+#: data/ui/PrimaryMenuButton.ui:29
+msgid "_Preferences"
+msgstr "_Innstillinger"
 
-#: data/ui/preferences.ui:162
-msgid "Folders to Ignore"
-msgstr ""
+#: data/ui/PrimaryMenuButton.ui:33
+msgid "_Keyboard Shortcuts"
+msgstr "_Tastatursnarveier"
 
-#: data/ui/preferences.ui:168
-msgid "Excludes"
-msgstr ""
+#: data/ui/PrimaryMenuButton.ui:37
+msgid "_Help"
+msgstr "_Hjelp"
 
-#: data/ui/preferences.ui:177
-msgid "Preferences"
-msgstr "Brukervalg"
+#: data/ui/PrimaryMenuButton.ui:41
+msgid "_About Backups"
+msgstr "_Om Déjá Dup"
 
-#. Translators: storage as in "where to store the backup"
-#: data/ui/preferences.ui:233
-msgid "_Storage Location"
-msgstr ""
+#: data/ui/RecentBackupRow.ui:10
+msgid "Most Recent Backup"
+msgstr "Siste sikkerhetskopi"
 
-#: data/ui/preferences.ui:270 data/ui/preferences.ui:354
-#: data/ui/preferences.ui:392 data/ui/preferences.ui:459
-msgid "_Folder"
-msgstr "_Mappe"
-
-#: data/ui/preferences.ui:294
-msgid "_Reset Account Access"
-msgstr ""
-
-#: data/ui/preferences.ui:326
-msgid "_Network Location"
-msgstr "_Nettverkssted"
-
-#: data/ui/preferences.ui:433 libdeja/BackendUnsupported.vala:29
-msgid ""
-"This storage location is no longer supported. You can still use duplicity "
-"directly to back up or restore your files."
-msgstr ""
-
-#: data/ui/preferences.ui:475
-msgid "_Choose Folder…"
-msgstr "_Velg mappe …"
-
-#: data/ui/server-hint.ui:21
-msgid "Network Locations"
-msgstr "Nettverksteder"
+#: data/ui/ServerAddressHelp.ui:15
+msgid "Server Addresses"
+msgstr "Tjeneradresser"
 
 #. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
-#: data/ui/server-hint.ui:34
+#: data/ui/ServerAddressHelp.ui:27
 msgid ""
-"Network locations are made up of a protocol prefix, an address, and "
-"sometimes a path depending on the protocol. Examples:"
+"Server addresses are made up of a protocol prefix, an address, and sometimes "
+"a path depending on the protocol. Examples:"
 msgstr ""
-"Nettverksteder består av protokoll-prefiks, tjeneradresse, og i enkelte "
-"tilfeller en sti. For eksempel:"
+"Tjeneradresser består av et prefiks, en adresse, og noen ganger en sti, "
+"avhengig av protokollen som brukes. Eksempler:"
 
-#: data/ui/server-hint.ui:69
+#: data/ui/ServerAddressHelp.ui:53
 msgid "Available Protocols"
-msgstr ""
+msgstr "Tilgjengelige protokoller"
 
-#: data/ui/server-hint.ui:83
+#: data/ui/ServerAddressHelp.ui:66
 msgid "AppleTalk"
-msgstr ""
+msgstr "AppleTalk"
 
-#: data/ui/server-hint.ui:94
+#: data/ui/ServerAddressHelp.ui:76
 msgid "File Transfer Protocol"
-msgstr ""
+msgstr "File Transfer Protocol"
 
-#: data/ui/server-hint.ui:105
+#: data/ui/ServerAddressHelp.ui:86
 msgid "Network File System"
-msgstr ""
+msgstr "Network File System"
 
-#: data/ui/server-hint.ui:116
+#: data/ui/ServerAddressHelp.ui:96
 msgid "Samba"
-msgstr ""
+msgstr "Samba"
 
-#: data/ui/server-hint.ui:127
+#: data/ui/ServerAddressHelp.ui:106
 msgid "SSH File Transfer Protocol"
-msgstr ""
+msgstr "SSH File Transfer Protocol"
 
-#: data/ui/server-hint.ui:138
+#: data/ui/ServerAddressHelp.ui:116
 msgid "WebDAV"
 msgstr "WebDAV"
 
-#: data/ui/server-hint.ui:149
+#: data/ui/ServerAddressHelp.ui:126
 msgid "Prefix"
-msgstr ""
+msgstr "Prefiks"
 
 #. Translators: do not translate ftp:// and ftps://
-#: data/ui/server-hint.ui:174
+#: data/ui/ServerAddressHelp.ui:149
 msgid "ftp:// or ftps://"
-msgstr ""
+msgstr "ftp:// eller ftps://"
 
-#: data/ui/server-hint.ui:196
+#: data/ui/ServerAddressHelp.ui:169
 msgid "smb://"
-msgstr ""
+msgstr "smb://"
 
 #. Translators: do not translate sftp:// and ssh://
-#: data/ui/server-hint.ui:207
+#: data/ui/ServerAddressHelp.ui:179
 msgid "sftp:// or ssh://"
-msgstr ""
+msgstr "sftp:// eller ssh://"
 
 #. Translators: do not translate dav:// and davs://
-#: data/ui/server-hint.ui:218
+#: data/ui/ServerAddressHelp.ui:189
 msgid "dav:// or davs://"
-msgstr ""
+msgstr "dav:// eller davs://"
 
-#: deja-dup/Assistant.vala:282
-msgid "Co_ntinue"
-msgstr "Fo_rtsett"
+#: data/ui/SnapBanner.ui:11
+msgid "_Learn More"
+msgstr "_Lær mer"
 
-#: deja-dup/Assistant.vala:288
-msgctxt "verb"
-msgid "_Test"
-msgstr "_Test"
+#: data/ui/TimeCombo.ui:15
+msgid "_Date"
+msgstr "_Dato"
 
-#: deja-dup/Assistant.vala:324
-msgid "_Resume Later"
-msgstr "Fortsett _senere"
+#: data/ui/WelcomePage.ui:17
+msgid "Welcome to Backups"
+msgstr "Velkommen til Déjà Dup"
 
-#: deja-dup/Assistant.vala:330
-msgid "_Back"
-msgstr "_Tilbake"
+#: data/ui/WelcomePage.ui:40
+msgid "Create Your First _Backup"
+msgstr "_Sikkerhetskopier"
 
-#: deja-dup/Assistant.vala:332
-msgid "_Close"
-msgstr "_Lukk"
+#: data/ui/WelcomePage.ui:61
+msgid "_Restore From a Previous Backup"
+msgstr "_Gjenopprett"
 
-#: deja-dup/Assistant.vala:349
-msgid "_Forward"
-msgstr "_Fremover"
+#: data/ui/help-overlay.ui:16
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Generelt"
 
-#: deja-dup/AssistantBackup.vala:19
-msgctxt "back up is verb"
-msgid "Back Up"
-msgstr "Ta sikkerhetskopi"
+#: data/ui/help-overlay.ui:20
+msgctxt "shortcut window"
+msgid "Show help"
+msgstr "Vis hjelp"
 
-#: deja-dup/AssistantBackup.vala:26
-msgctxt "back up is verb"
-msgid "_Back Up"
-msgstr "_Ta sikkerhetskopi"
+#: data/ui/help-overlay.ui:26
+msgctxt "shortcut window"
+msgid "Open menu"
+msgstr "Vis hovedmeny"
 
-#: deja-dup/AssistantBackup.vala:81
-msgid "Creating the first backup.  This may take a while."
-msgstr "Lager den første sikkerhetskopien. Dette kan ta lang tid."
+#: data/ui/help-overlay.ui:32
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Avslutt"
 
-#: deja-dup/AssistantBackup.vala:82
+#: data/ui/help-overlay.ui:38
+msgctxt "shortcut window"
+msgid "Preferences"
+msgstr "Vis innstillinger"
+
+#: data/ui/help-overlay.ui:44
+msgctxt "shortcut window"
+msgid "Keyboard shortcuts"
+msgstr "Vis tastatursnarveier"
+
+#: data/ui/help-overlay.ui:51
+msgctxt "shortcut window"
+msgid "Browsing Backed Up Files"
+msgstr "Filutforsking"
+
+#: data/ui/help-overlay.ui:55
+msgctxt "shortcut window"
+msgid "Search"
+msgstr "Søk"
+
+#: data/ui/help-overlay.ui:61
+msgctxt "shortcut window"
+msgid "Go back"
+msgstr "Gå tilbake"
+
+#: data/ui/help-overlay.ui:67
+msgctxt "shortcut window"
+msgid "Select all"
+msgstr "Velg alt"
+
+#. Translators: %2$s is the name of a removable drive, %1$s is a folder
+#. on that removable drive.
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:487
+#, c-format
+msgid "%1$s on %2$s"
+msgstr "%1$s på %2$s"
+
+#: libdeja/BackendDrive.vala:83
+#, c-format
+msgid "Backup will begin when %s is connected."
+msgstr "Sikkerhetskopieringen vil starte når %s kobles til."
+
+#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
+msgid "Storage location not available"
+msgstr "Lagringsplasseringen er utilgjengelig"
+
+#: libdeja/BackendDrive.vala:250
+#, c-format
+msgid "Waiting for ‘%s’ to become connected…"
+msgstr "Venter på tilkobling av «%s»…"
+
+#: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
+#: monitor/ReadyWatcher.vala:160
+msgid "Backup will begin when a network connection becomes available."
+msgstr "Sikkerhetskopieringen vil starte når enheten tilkobles nettet."
+
+#. Translators: %s is a folder.
+#: libdeja/BackendGoogle.vala:77
+#, c-format
+msgid "%s on Google Drive"
+msgstr "%s på Google Drive"
+
+#: libdeja/BackendLocal.vala:69
 msgid ""
-"Creating a fresh backup to protect against backup corruption.  This will "
-"take longer than normal."
+"This folder cannot be used as a storage location because Backups does not "
+"have access to it."
 msgstr ""
-"Lager en ny fullstendig sikkerhetskopi for å unngå problemer med korrupte "
-"data. Dette tar lengre tid enn normalt."
+"Denne mappen kan ikke brukes som lagringsplassering. Déjà Dup har ikke "
+"tilgang til den."
 
-#. Translators:  This is the phrase 'Backing up' in the larger phrase
-#. "Backing up '%s'".  %s is a filename.
-#: deja-dup/AssistantBackup.vala:113
-msgid "Backing up:"
-msgstr "Sikkerhetskopierer:"
+#. Translators: %s is a folder.
+#: libdeja/BackendMicrosoft.vala:73
+#, c-format
+msgid "%s on Microsoft OneDrive"
+msgstr "%s på OneDrive"
 
-#: deja-dup/AssistantBackup.vala:122
-msgid "Backup Failed"
-msgstr "Feil ved sikkerhetskopiering"
+#. Duplicity requires a folder, and this is a reasonable restriction.
+#: libdeja/BackendMicrosoft.vala:111
+msgid "You must provide a Microsoft OneDrive folder."
+msgstr "Oppgi en OneDrive-mappe for å fortsette."
 
-#: deja-dup/AssistantBackup.vala:125
-msgid "Backup Finished"
-msgstr "Sikkerhetskopiering ferdig"
+#. Translators: %s is a brand name like Microsoft or Google
+#: libdeja/BackendOAuth.vala:93
+#, c-format
+msgid "Could not log into %s servers."
+msgstr "Kobling til %s mislyktes."
 
-#. Also leave ourselves up if we just finished a restore test.
-#: deja-dup/AssistantBackup.vala:129
-msgid "Your files were successfully backed up and tested."
-msgstr "Filene dine ble sikkerhetskopiert, og kopien er kontrollert."
+#. Translators: %s is a brand name like Google or Microsoft
+#: libdeja/BackendOAuth.vala:201
+#, c-format
+msgid "%s credentials for Déjà Dup"
+msgstr "%s-innloggingsinformasjon til Déjà Dup"
 
-#: deja-dup/AssistantBackup.vala:136
-msgid "Backing Up…"
-msgstr "Sikkerhetskopierer …"
+#. We need a random string between 43 and 128 chars. UUIDs are an easy way
+#. to get random strings, but they are only 37 chars long. So just add two.
+#. And show the oauth consent page finally
+#. Translators: %s is a brand name like Google or Microsoft
+#: libdeja/BackendOAuth.vala:260
+#, c-format
+msgid "You first need to allow Backups to access your %s account."
+msgstr "Déjà Dup trenger tilgang til %s-kontoen din."
 
-#: deja-dup/AssistantOperation.vala:165
-msgid "Scanning:"
-msgstr "Leser:"
+#: libdeja/BackendRemote.vala:94
+msgid "The network server is not available"
+msgstr "Nettverkstjeneren er utilgjengelig"
 
-#: deja-dup/AssistantOperation.vala:166
-msgid "Scanning…"
-msgstr "Leser …"
-
-#: deja-dup/AssistantOperation.vala:270
-msgid "_Details"
-msgstr "_Detaljer"
-
-#: deja-dup/AssistantOperation.vala:315
-msgid "In order to continue, the following packages need to be installed:"
-msgstr ""
-
-#: deja-dup/AssistantOperation.vala:351
-msgid "_Allow restoring without a password"
-msgstr "_Tillat gjenoppretting uten passord"
-
-#: deja-dup/AssistantOperation.vala:357
-msgid "_Password-protect your backup"
-msgstr "Passordbeskytt sikkerhetskopien"
-
-#: deja-dup/AssistantOperation.vala:369
+#: libdeja/BackendRemote.vala:154
 msgid ""
-"You will need your password to restore your files. You might want to write "
-"it down."
+"You must first install FUSE support for GVfs, likely provided by the gvfs-"
+"fuse package. Then log out, log back in, and try again."
 msgstr ""
-"Du kommer til å trenge passordet for å gjenopprette filene. Det er lurt å "
-"skrive det ned."
+"FUSE-støtte for GVfs må installeres for å fortsette, mest sannsynlig gjennom "
+"pakken «gvfs-fuse». Logg så ut og inn igjen."
 
-#: deja-dup/AssistantOperation.vala:401
-msgid "Confir_m password"
-msgstr "_Bekreft passord"
+#: libdeja/BackendRemote.vala:165
+msgid "Waiting for a network connection…"
+msgstr "Venter på nettverkstilkobling…"
 
-#: deja-dup/AssistantOperation.vala:440
+#: libdeja/BackendRemote.vala:177
+msgid "Could not mount storage location."
+msgstr "Montering av lagringsplassering mislyktes."
+
+#: libdeja/BackendRemote.vala:181
 msgid ""
-"In order to check that you will be able to retrieve your files in the case "
-"of an emergency, please enter your encryption password again to perform a "
-"brief restore test."
+"The server’s network location needs to be specified in the storage location "
+"preferences."
+msgstr "Tjenerens nettverksplassering må oppgis i innstillingene."
+
+#: libdeja/BackendRemote.vala:186
+#, c-format
+msgid ""
+"The server’s network location ‘%s’ does not look like a network location."
+msgstr "«%s» er ikke en gyldig nettverksplassering."
+
+#: libdeja/BackendRemote.vala:197
+#, c-format
+msgid "‘%s’ does not appear to be a network location."
+msgstr "«%s» er ikke en gyldig nettverksplassering."
+
+#. This means that we either couldn't talk to the gvfs daemon or the
+#. specific backend we need isn't installed - for whatever reason, the
+#. real scheme isn't being used and a path like the following is being
+#. used instead: file:///home/xxx/ftp:/example.com/
+#: libdeja/BackendRemote.vala:206
+#, c-format
+msgid ""
+"You must first install a gvfs backend that can connect to ‘%s’ network "
+"locations."
 msgstr ""
-"Skriv inn krypteringspassordet ditt igjen for å kjøre en liten "
-"gjenopprettingstest, slik at du vet at filene dine kan gjenopprettes i "
-"tilfelle det blir nødvendig."
+"En GVfs-tjeneste for «%s»-nettverksplasseringer må installeres for å "
+"fortsette."
 
-#: deja-dup/AssistantOperation.vala:469
-msgid "Test every two _months"
-msgstr "Test annenhver _måned"
-
-#: deja-dup/AssistantOperation.vala:501
-msgid "_Grant Access"
+#. Special sanity check for some edge cases like smb:// where if the user
+#. just puts in smb://server/ as the root, GIO thinks it's a valid root,
+#. but the share never ends up mounted.
+#: libdeja/BackendRemote.vala:214
+msgid "Samba network locations must include both a hostname and a share name."
 msgstr ""
+"Samba-nettverksplasseringer må bestå av både et tjenernavn og et delingsnavn."
 
-#: deja-dup/AssistantOperation.vala:563
-msgid "Install Packages"
+#. Translators: this is the home folder and %s is the user's username
+#: libdeja/CommonUtils.vala:540
+#, c-format
+msgid "Home (%s)"
+msgstr "Hjem (%s)"
+
+#. Translators: this is the home folder
+#: libdeja/CommonUtils.vala:545
+msgid "Home"
+msgstr "Hjem"
+
+#. Translators: this is the trash folder
+#: libdeja/CommonUtils.vala:550
+msgid "Trash"
+msgstr "Papirkurv"
+
+#: libdeja/CommonUtils.vala:612
+msgid "Backup encryption password"
+msgstr "Krypteringspassord"
+
+#: libdeja/InstallEnvFlatpak.vala:111
+msgid ""
+"Make sure Backups has permission to run in the background in your desktop "
+"session’s settings and try again."
 msgstr ""
+"Pass på at Déjà Dup har tillatelse til å utføre bakgrunnsaktivitet i "
+"Innstillinger, og prøv igjen."
 
-#: deja-dup/AssistantOperation.vala:578
-msgid "Summary"
-msgstr "Sammendrag"
+#. no portal support :(
+#: libdeja/InstallEnvFlatpak.vala:176
+msgid ""
+"Your desktop session does not support automatically starting Flatpak apps."
+msgstr "Systemet støtter ikke automatisk oppstart av Flatpak-apper."
 
-#: deja-dup/AssistantOperation.vala:600
-msgid "Restore Test"
-msgstr "Gjenopprettingstest"
+#: libdeja/Operation.vala:47
+msgid "Backing up…"
+msgstr "Sikkerhetskopierer…"
 
-#: deja-dup/AssistantOperation.vala:608
-msgid "Grant Access"
+#: libdeja/Operation.vala:51
+msgid "Checking for backups…"
+msgstr "Ser etter sikkerhetskopier…"
+
+#: libdeja/Operation.vala:53
+msgid "Listing files…"
+msgstr "Laster inn filer…"
+
+#: libdeja/Operation.vala:55 libdeja/Operation.vala:85
+#: libdeja/duplicity/DuplicityJob.vala:314
+#: libdeja/duplicity/DuplicityJob.vala:325
+#: libdeja/duplicity/DuplicityJob.vala:361
+msgid "Preparing…"
+msgstr "Gjør klart…"
+
+#: libdeja/Operation.vala:96
+msgid "Custom tool setup failed."
+msgstr "Oppsett av eget verktøy mislyktes."
+
+#: libdeja/OperationBackup.vala:27
+msgid ""
+"Could not back up the following files.  Please make sure you are able to "
+"open them."
 msgstr ""
+"Sikkerhetskopiering av disse filene mislyktes. Pass på at de kan åpnes."
+
+#: libdeja/OperationBackup.vala:44 libdeja/OperationVerify.vala:39
+msgid "Verifying backup…"
+msgstr "Verifiserer sikkerhetskopi…"
+
+#: libdeja/OperationRestore.vala:35
+msgid "Restoring files…"
+msgstr "Gjenoppretter filer…"
+
+#: libdeja/OperationRestore.vala:54
+msgid ""
+"Could not restore the following files.  Please make sure you are able to "
+"write to them."
+msgstr "Gjenoppretting av disse filene mislyktes. Pass på at de kan endres."
+
+#: libdeja/duplicity/DuplicityJob.vala:75
+#: libdeja/duplicity/DuplicityJob.vala:137
+msgid "Paused (no network)"
+msgstr "Satt på pause (ikke på nett)"
+
+#. Is the disk not even big enough to possibly hold what we need?
+#. Don't bother checking whether this is first or later backup.
+#. If the user adds folders to their backup and the target is just too small, let them know.
+#. Tiny backup location.  Suggest they get a larger one.
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:339
+msgid "Backup location is too small."
+msgstr "Plasseringen er for liten."
+
+#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:340
+#, c-format
+msgid "Try using a location with at least %s."
+msgstr "Prøv å bruke en plassering med minst %s."
+
+#: libdeja/duplicity/DuplicityJob.vala:492
+msgid "(Space for two full backups is required.)"
+msgstr "(Det er nødvendig med plass til to grunnkopier.)"
+
+#. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
+#: libdeja/duplicity/DuplicityJob.vala:513
+#, c-format
+msgid ""
+"Backup location does not have enough free space. Please free up at least %s."
+msgstr "Plasseringen har ikke nok ledig plass. Frigjør minst %s."
+
+#: libdeja/duplicity/DuplicityJob.vala:515
+#, c-format
+msgid ""
+"Backup location does not have enough free space. Try using a location with "
+"at least %s free."
+msgstr ""
+"Plasseringen har ikke nok ledig plass. Prøv å bruke en plassering med minst "
+"%s ledig."
+
+#: libdeja/duplicity/DuplicityJob.vala:535
+#: libdeja/duplicity/DuplicityJob.vala:549
+msgid "Cleaning up…"
+msgstr "Rydder opp…"
 
 #. For most, don't do anything special.  Show generic 'unknown error'
 #. message, but provide the exception text for better bug reports.
@@ -779,1040 +1601,169 @@ msgstr ""
 #. But first, try to restart without a cache, since that seems to quite
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
-#: deja-dup/AssistantOperation.vala:690
-#: libdeja/tools/duplicity/DuplicityJob.vala:707
-#: libdeja/tools/duplicity/DuplicityJob.vala:1090
+#. Should emit some sort of error...
+#: libdeja/duplicity/DuplicityJob.vala:641
+#: libdeja/duplicity/DuplicityJob.vala:1036 libdeja/libtool/ToolJoblet.vala:115
 msgid "Failed with an unknown error."
-msgstr "Mislyktes med ukjent feilmelding."
-
-#: deja-dup/AssistantOperation.vala:863
-msgid "Require Password?"
-msgstr "Krev passord?"
-
-#: deja-dup/AssistantOperation.vala:865
-msgid "Encryption Password Needed"
-msgstr "Trenger et krypteringspassord"
-
-#: deja-dup/AssistantOperation.vala:989
-msgctxt "verb"
-msgid "_Install"
-msgstr ""
-
-#: deja-dup/AssistantRestore.vala:97
-msgid "_Backup location"
-msgstr "_Plassering av sikkerhetskopi"
-
-#: deja-dup/AssistantRestore.vala:118
-msgid "Restore From Where?"
-msgstr "Hvor vil du gjenopprette fra?"
-
-#: deja-dup/AssistantRestore.vala:185
-msgid "Restore files to _original locations"
-msgstr "Gjenopprett filer til _opprinnelig plassering"
-
-#: deja-dup/AssistantRestore.vala:195
-msgid "Restore to _specific folder"
-msgstr "Gjenopprett til en _spesiell mappe"
-
-#: deja-dup/AssistantRestore.vala:207
-msgid "Choose destination for restored files"
-msgstr "Velg hvor gjenopprettede filer skal legges"
-
-#: deja-dup/AssistantRestore.vala:215
-msgid "Restore _folder"
-msgstr "Gjenopprett _mappe"
-
-#: deja-dup/AssistantRestore.vala:228
-msgid "Backups does not have permission to restore the following files:"
-msgstr ""
-
-#: deja-dup/AssistantRestore.vala:292
-msgid "Backup location"
-msgstr "Plassering av sikkerhetskopi"
-
-#: deja-dup/AssistantRestore.vala:307
-msgid "Restore date"
-msgstr "Gjenopprettingsdato"
-
-#: deja-dup/AssistantRestore.vala:315
-msgid "Restore folder"
-msgstr "Gjenopprett mappe"
-
-#: deja-dup/AssistantRestore.vala:341
-msgid "Checking for Backups…"
-msgstr "Ser etter sikkerhetskopier…"
-
-#: deja-dup/AssistantRestore.vala:349
-msgid "Restore From When?"
-msgstr "Når vil du gjenopprette fra?"
-
-#: deja-dup/AssistantRestore.vala:360
-msgid "Restore to Where?"
-msgstr "Hvor vil du gjenopprette til?"
-
-#. Translators:  This is the word 'Restoring' in the phrase
-#. "Restoring '%s'".  %s is a filename.
-#: deja-dup/AssistantRestore.vala:395
-msgid "Restoring:"
-msgstr "Gjenoppretter"
-
-#. If we didn't see any dates...  Must not be any backups on the backend
-#: deja-dup/AssistantRestore.vala:405
-msgid "No backups to restore"
-msgstr "Ingen sikkerhetskopier å gjenopprette"
-
-#: deja-dup/AssistantRestore.vala:514
-msgid "Original location"
-msgstr "Opprinnelig plassering"
-
-#: deja-dup/AssistantRestore.vala:525
-msgid "File to restore"
-msgid_plural "Files to restore"
-msgstr[0] "Fil å gjenopprette"
-msgstr[1] "Filer å gjenopprette"
-
-#: deja-dup/AssistantRestore.vala:546
-msgid "Restore Failed"
-msgstr "Det oppstod en feil under gjenoppretting"
-
-#: deja-dup/AssistantRestore.vala:548
-msgid "Restore Finished"
-msgstr "Gjenoppretting er ferdig"
-
-#. if it *is* visible, a header will be set already
-#: deja-dup/AssistantRestore.vala:551
-msgid "Your files were successfully restored."
-msgstr "Filene er gjenopprettet."
-
-#: deja-dup/AssistantRestore.vala:554
-msgid "Your file was successfully restored."
-msgid_plural "Your files were successfully restored."
-msgstr[0] "Fila ble gjenopprettet uten problemer."
-msgstr[1] "Filene ble gjenopprettet uten problemer."
-
-#: deja-dup/AssistantRestore.vala:561 libdeja/Operation.vala:45
-msgid "Restoring…"
-msgstr "Gjenoppretter …"
-
-#: deja-dup/Browser.vala:201
-msgid "Click on items to select them"
-msgstr ""
-
-#: deja-dup/Browser.vala:203
-#, c-format
-msgid "%u selected"
-msgid_plural "%u selected"
-msgstr[0] ""
-msgstr[1] ""
-
-#: deja-dup/Browser.vala:380
-msgid "Authentication needed"
-msgstr ""
-
-#: deja-dup/ConfigDelete.vala:16
-msgid "At least six months"
-msgstr "Minst seks måneder"
-
-#: deja-dup/ConfigDelete.vala:17
-msgid "At least a year"
-msgstr "Minst ett år"
-
-#: deja-dup/ConfigDelete.vala:18
-msgid "Forever"
-msgstr "For alltid"
-
-#: deja-dup/ConfigDelete.vala:27
-#, c-format
-msgid "At least %d day"
-msgid_plural "At least %d days"
-msgstr[0] "Minst %d dag"
-msgstr[1] "Minst %d dager"
-
-#: deja-dup/ConfigFolderList.vala:51
-msgid "Remove"
-msgstr "Fjern"
-
-#: deja-dup/ConfigFolderList.vala:69
-msgid "Add"
-msgstr "Legg til"
-
-#: deja-dup/ConfigFolderList.vala:79
-msgid "Choose folders"
-msgstr "Velg mapper"
-
-#: deja-dup/ConfigFolderList.vala:81
-msgid "_Add"
-msgstr "_Legg til"
-
-#. *** Basic entries ***
-#: deja-dup/ConfigLocationCombo.vala:72 deja-dup/ConfigLocationCombo.vala:266
-#: libdeja/BackendGoogle.vala:86
-msgid "Google Drive"
-msgstr "Google Disk"
-
-#: deja-dup/ConfigLocationCombo.vala:73
-msgid "Local Folder"
-msgstr "Lokal mappe"
-
-#: deja-dup/ConfigLocationCombo.vala:74
-msgid "Network Server"
-msgstr ""
-
-#: deja-dup/ConfigLocationCombo.vala:264
-msgid "Google Cloud Storage"
-msgstr "Google skylagring"
-
-#: deja-dup/ConfigLocationCombo.vala:268
-msgid "OpenStack Swift"
-msgstr "OpenStack Swift"
-
-#: deja-dup/ConfigLocationCombo.vala:270
-msgid "Rackspace Cloud Files"
-msgstr "Rackspace skyfiler"
-
-#: deja-dup/ConfigLocationCombo.vala:272
-msgid "Amazon S3"
-msgstr "Amazon S3"
-
-#: deja-dup/ConfigLocationGrid.vala:109
-msgid "Choose Folder"
-msgstr "Velg mappe"
-
-#: deja-dup/ConfigLocationGrid.vala:112
-msgid "_OK"
-msgstr "_OK"
-
-#: deja-dup/ConfigPeriod.vala:24
-msgid "Daily"
-msgstr "Daglig"
-
-#: deja-dup/ConfigPeriod.vala:25
-msgid "Weekly"
-msgstr "Ukentlig"
-
-#: deja-dup/ConfigPeriod.vala:34
-#, c-format
-msgid "Every %d day"
-msgid_plural "Every %d days"
-msgstr[0] "Hver %d. dag"
-msgstr[1] "Hver %d. dag"
-
-#. Check for some really simple/common friendly names
-#: deja-dup/ConfigStatusLabel.vala:46
-msgid "Next backup is today."
-msgstr "Neste sikkerhetskopi blir tatt i dag."
-
-#: deja-dup/ConfigStatusLabel.vala:48
-msgid "Next backup is tomorrow."
-msgstr "Neste sikkerhetskopi blir tatt i morgen."
-
-#: deja-dup/ConfigStatusLabel.vala:56
-#, c-format
-msgid "Next backup is %d day from now."
-msgid_plural "Next backup is %d days from now."
-msgstr[0] "Neste sikkerhetskopi blir tatt om %d dag."
-msgstr[1] "Neste sikkerhetskopi blir tatt om %d dager."
-
-#. Check for some really simple/common friendly names
-#: deja-dup/ConfigStatusLabel.vala:73
-msgid "Last backup was today."
-msgstr "Forrige sikkerhetskopi ble tatt i dag."
-
-#: deja-dup/ConfigStatusLabel.vala:75
-msgid "Last backup was yesterday."
-msgstr "Forrige sikkerhetskopi ble tatt i går."
-
-#: deja-dup/ConfigStatusLabel.vala:83
-#, c-format
-msgid "Last backup was %d day ago."
-msgid_plural "Last backup was %d days ago."
-msgstr[0] "Forrige sikkerhetskopi ble tatt for %d dag siden."
-msgstr[1] "Forrige sikkerhetskopi ble tatt for %d dager siden."
-
-#: deja-dup/ConfigStatusLabel.vala:96
-msgid "No recent backups."
-msgstr "Ingen nylige sikkerhetskopier."
-
-#: deja-dup/ConfigStatusLabel.vala:102
-msgid "No backup scheduled."
-msgstr "Ingen planlagt sikkerhetskopi."
-
-#: deja-dup/MountOperationAssistant.vala:23
-msgid "Connect to Server"
-msgstr "Koble til tjener"
-
-#: deja-dup/MountOperationAssistant.vala:24
-msgid "_Username"
-msgstr "Br_ukernavn"
-
-#: deja-dup/MountOperationAssistant.vala:25
-msgid "_Password"
-msgstr "_Passord"
-
-#: deja-dup/MountOperationAssistant.vala:26
-msgid "S_how password"
-msgstr "V_is passord"
-
-#: deja-dup/MountOperationAssistant.vala:66
-msgid "Location not available"
-msgstr "Plasseringen er ikke tilgjengelig"
-
-#: deja-dup/MountOperationAssistant.vala:148
-msgid "Connect _anonymously"
-msgstr "Koble til _anonymt"
-
-#: deja-dup/MountOperationAssistant.vala:152
-msgid "Connect as u_ser"
-msgstr "Koble til som br_uker"
-
-#. Translators: this is a Windows networking domain
-#: deja-dup/MountOperationAssistant.vala:195
-msgid "_Domain"
-msgstr "_Domene"
-
-#: deja-dup/Prompt.vala:18
-msgid "Keep your files safe by backing up regularly"
-msgstr "Hold filene dine trygge ved å sikkerhetskopiere jevnlig"
-
-#: deja-dup/Prompt.vala:23
-msgid ""
-"Important documents, data, and settings can be protected by storing them in "
-"a backup. In the case of a disaster, you would be able to recover them from "
-"that backup."
-msgstr ""
-"Du kan beskytte viktige dokumenter, innstillinger og andre data ved å "
-"sikkerhetskopiere dem. Ved datatap vil du ha mulighet til å gjenopprette dem "
-"fra en sikkerhetskopi."
-
-#: deja-dup/Prompt.vala:30
-msgid "_Don't Show Again"
-msgstr "Ikke vi_s igjen"
-
-#: deja-dup/Prompt.vala:38
-msgid "_Open Backup Settings"
-msgstr "_Innstillinger for sikkerhetskopiering"
-
-#: deja-dup/StatusIcon.vala:45
-msgid "Backup completed"
-msgstr "Sikkerhetskopiering fullført"
-
-#: deja-dup/StatusIcon.vala:50
-msgid "Backup finished"
-msgstr "Sikkerhetskopiering fullført"
-
-#: deja-dup/StatusIcon.vala:51
-msgid ""
-"Not all files were successfully backed up.  See dialog for more details."
-msgstr ""
-"Ikke alle filene ble sikkerhetskopiert uten problemer. Se dialogen for flere "
-"detaljer."
-
-#: deja-dup/StatusIcon.vala:81
-msgid "Starting scheduled backup"
-msgstr "Starter planlagt sikkerhetskopiering"
-
-#. Translators: %x is the current date, %X is the current time.
-#. This will be in a list with other strings that just have %x (the
-#. current date).  So make sure if you change this, it still makes
-#. sense in that context.
-#: deja-dup/TimeCombo.vala:85
-#, c-format
-msgid "%x %X"
-msgstr "%x %X"
-
-#: deja-dup/WidgetUtils.vala:22
-#, c-format
-msgid "Could not display %s"
-msgstr "Klarte ikke å vise %s"
-
-#: deja-dup/main.vala:20 monitor/monitor.vala:24
-msgid "Show version"
-msgstr "Vis versjon"
-
-#: deja-dup/main.vala:21
-msgid "Restore given files"
-msgstr "Gjenopprett valgte filer"
-
-#: deja-dup/main.vala:22
-msgid "Immediately start a backup"
-msgstr "Start en sikkerhetskopi med én gang"
-
-#: deja-dup/main.vala:81 deja-dup/main.vala:96
-msgid "An operation is already in progress"
-msgstr ""
-
-#: deja-dup/main.vala:213
-msgid "Scheduled backup delayed"
-msgstr "Planlagt sikkerhetskopiering utsatt"
-
-#: deja-dup/main.vala:244
-msgid "translator-credits"
-msgstr ""
-"Launchpad Contributions:\n"
-"  A https://launchpad.net/~amland\n"
-"  Hans Joachim Desserud https://launchpad.net/~hjd\n"
-"  Håvard Gulldahl https://launchpad.net/~havard\n"
-"  Jarl Arntzen https://launchpad.net/~jarl-arntzen\n"
-"  Jonas G. Drange https://launchpad.net/~jonas-drange\n"
-"  Kenneth Jenssen https://launchpad.net/~kennethjenssen-b\n"
-"  Kåre Birger Lapstuen https://launchpad.net/~lapstue\n"
-"  Mathias Bynke https://launchpad.net/~mabynke\n"
-"  Michael Terry https://launchpad.net/~mterry\n"
-"  Roy S https://launchpad.net/~clean-carrier-deactivatedaccount\n"
-"  Simen https://launchpad.net/~simen-burud\n"
-"  Tor Syversen https://launchpad.net/~sol-moe\n"
-"  Torstein Bø https://launchpad.net/~haarek\n"
-"  aleksander https://launchpad.net/~alehel\n"
-"  Åka Sikrom https://launchpad.net/~akrosikam"
-
-#. Translators: %2$s is the name of a removable drive, %1$s is a folder
-#. on that removable drive.
-#: libdeja/BackendDrive.vala:78 libdeja/CommonUtils.vala:484
-#, c-format
-msgid "%1$s on %2$s"
-msgstr "%1$s på %2$s"
-
-#: libdeja/BackendDrive.vala:85
-#, c-format
-msgid "Backup will begin when %s is connected."
-msgstr ""
-
-#: libdeja/BackendDrive.vala:174 libdeja/BackendRemote.vala:141
-msgid "Storage location not available"
-msgstr ""
-
-#: libdeja/BackendDrive.vala:174
-#, c-format
-msgid "Waiting for ‘%s’ to become connected…"
-msgstr "Venter på at ‘%s’ blir koblet til…"
-
-#: libdeja/BackendGoogle.vala:70 libdeja/BackendRemote.vala:116
-#: monitor/monitor.vala:72
-msgid "Backup will begin when a network connection becomes available."
-msgstr "Sikkerhetskopiering starter når systemet får nettverksforbindelse."
-
-#. Translators: %s is a folder.
-#: libdeja/BackendGoogle.vala:89
-#, c-format
-msgid "%s on Google Drive"
-msgstr ""
-
-#: libdeja/BackendGoogle.vala:132
-msgid "Could not log into Google servers."
-msgstr ""
-
-#: libdeja/BackendGoogle.vala:220
-msgid "Google credentials for Déjà Dup"
-msgstr ""
-
-#: libdeja/BackendGoogle.vala:321
-msgid "You first need to allow Backups to access your Google account."
-msgstr ""
-
-#: libdeja/BackendRemote.vala:98
-msgid "The network server is not available"
-msgstr "Nettverkstjeneren er ikke tilgjengelig"
-
-#: libdeja/BackendRemote.vala:142
-msgid "Waiting for a network connection…"
-msgstr "Venter på en nettverkstilkobling …"
-
-#: libdeja/BackendRemote.vala:155
-msgid "Could not mount storage location."
-msgstr ""
-
-#. Special sanity check for some edge cases like smb:// where if the user
-#. just puts in smb://server/ as the root, GIO thinks it's a valid root,
-#. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:161
-msgid ""
-"Samba network locations must include both a hostname and a share name."
-msgstr "Samba-adresser må inneholde både vertsnavn og delingsmappenavn."
-
-#: libdeja/CommonUtils.vala:457
-msgid "Access Granted"
-msgstr ""
-
-#: libdeja/CommonUtils.vala:458
-msgid "Backups will now continue. You can close this page."
-msgstr ""
-
-#. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:535
-#, c-format
-msgid "Home (%s)"
-msgstr "Hjemmemappe (%s)"
-
-#. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:540
-msgid "Home"
-msgstr "Hjemmemappe"
-
-#. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:545
-msgid "Trash"
-msgstr "Søppel"
-
-#: libdeja/CommonUtils.vala:607
-msgid "Backup encryption password"
-msgstr "Krypteringspassord for sikkerhetskopiering"
-
-#: libdeja/Operation.vala:43
-msgid "Backing up…"
-msgstr "Sikkerhetskopierer …"
-
-#: libdeja/Operation.vala:47
-msgid "Checking for backups…"
-msgstr "Ser etter sikkerhetskopier…"
-
-#: libdeja/Operation.vala:49
-msgid "Listing files…"
-msgstr "Lister filer…"
-
-#: libdeja/Operation.vala:51 libdeja/Operation.vala:81
-#: libdeja/tools/duplicity/DuplicityJob.vala:381
-#: libdeja/tools/duplicity/DuplicityJob.vala:392
-#: libdeja/tools/duplicity/DuplicityJob.vala:428
-msgid "Preparing…"
-msgstr "Forbereder …"
-
-#: libdeja/OperationBackup.vala:27 libdeja/OperationVerify.vala:41
-msgid "Verifying backup…"
-msgstr "Kontrollerer sikkerhetskopi …"
-
-#: libdeja/OperationRestore.vala:35
-msgid "Restoring files…"
-msgstr "Gjenoppretter filer …"
-
-#: libdeja/OperationVerify.vala:78
-msgid ""
-"Your backup appears to be corrupted.  You should delete the backup and try "
-"again."
-msgstr ""
-"Sikkerhetskopien din ser ut til å være korrupt. Du burde slette den og prøve "
-"igjen."
-
-#: libdeja/tools/duplicity/DuplicityJob.vala:79
-#: libdeja/tools/duplicity/DuplicityJob.vala:162
-msgid "Paused (no network)"
-msgstr "Pauset (ingen nettverkstilkobling)"
-
-#. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/tools/duplicity/DuplicityJob.vala:538
-#, c-format
-msgid "Backup location is too small. Try using one with at least %s."
-msgstr ""
-
-#: libdeja/tools/duplicity/DuplicityJob.vala:563
-#, c-format
-msgid ""
-"Backup location does not have enough free space. Try using one with at least "
-"%s."
-msgstr ""
-
-#: libdeja/tools/duplicity/DuplicityJob.vala:584
-#: libdeja/tools/duplicity/DuplicityJob.vala:598
-msgid "Cleaning up…"
-msgstr "Rydder opp …"
-
-#. OK, we succeeded yay!  But some files didn't make it into the backup
-#. because we couldn't read them.  So tell the user so they don't think
-#. everything is hunky dory.
-#: libdeja/tools/duplicity/DuplicityJob.vala:671
-msgid ""
-"Could not back up the following files.  Please make sure you are able to "
-"open them."
-msgstr ""
-"Klarte ikke å sikkerhetskopiere de følgende filene. Sørg for at du kan åpne "
-"dem."
-
-#. OK, we succeeded yay!  But some files didn't actually restore
-#. because we couldn't write to them.  So tell the user so they
-#. don't think everything is hunky dory.
-#: libdeja/tools/duplicity/DuplicityJob.vala:687
-msgid ""
-"Could not restore the following files.  Please make sure you are able to "
-"write to them."
-msgstr ""
-"Klarte ikke å gjenopprette de følgende filene. Sørg for at du kan skrive til "
-"dem."
+msgstr "Noe gikk galt."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/tools/duplicity/DuplicityJob.vala:909
+#: libdeja/duplicity/DuplicityJob.vala:851
 msgid "Bad encryption password."
 msgstr "Feil krypteringspassord."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/tools/duplicity/DuplicityJob.vala:954
+#: libdeja/duplicity/DuplicityJob.vala:900
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
-msgstr "Klarte ikke å gjenopprette «%s». Fila finnes ikke i sikkerhetskopien"
+msgstr "Gjenoppretting av «%s» mislyktes: fant ikke filen i sikkerhetskopien"
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:965
+#: libdeja/duplicity/DuplicityJob.vala:911
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
 "name is %s.  If this is unexpected, you should back up to a different "
 "location."
 msgstr ""
-"Den eksisterende sikkerhetskopien tilhører en datamaskin som heter %s, men "
-"navnet til denne datamaskinen er %s.  Hvis dette er uventet, bør du gå "
-"tilbake og velge en annen plassering."
+"Den gjeldende sikkerhetskopien er av «%s», men navnet på denne enheten er "
+"«%s». Hvis dette er uventet, bør nye sikkerhetskopier lagres på en annen "
+"plassering."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:968
+#: libdeja/duplicity/DuplicityJob.vala:914
 msgid "Computer name changed"
-msgstr "Datamaskinnavn er endret"
+msgstr "Enhetsnavn endret"
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1003
+#: libdeja/duplicity/DuplicityJob.vala:949
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
-msgstr "Forsøkte å lage ‘%s’, men ble nektet tilgang."
+msgstr "Oppretting av «%s» avvist."
 
 #. assume error is on backend side
-#: libdeja/tools/duplicity/DuplicityJob.vala:1007
-#: libdeja/tools/duplicity/DuplicityJob.vala:1011
+#: libdeja/duplicity/DuplicityJob.vala:953
+#: libdeja/duplicity/DuplicityJob.vala:957
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
-msgstr "Forsøkte å lese ‘%s’, men ble nektet tilgang."
+msgstr "Åpning av «%s» avvist."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1015
+#: libdeja/duplicity/DuplicityJob.vala:961
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
-msgstr "Forsøkte å slette ‘%s’, men ble nektet tilgang."
+msgstr "Sletting av «%s» avvist."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1022
+#: libdeja/duplicity/DuplicityJob.vala:968
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
-msgstr "Plasseringen ‘%s’ finnes ikke."
+msgstr "Plasseringen «%s» finnes ikke."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1028
-#: libdeja/tools/duplicity/DuplicityJob.vala:1061
+#: libdeja/duplicity/DuplicityJob.vala:974
+#: libdeja/duplicity/DuplicityJob.vala:1007
 msgid "No space left."
-msgstr "Tom for lagringsplass."
+msgstr "Tomt for lagringsplass."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1050
+#: libdeja/duplicity/DuplicityJob.vala:996
 #, c-format
 msgid "Error reading file ‘%s’."
-msgstr "Klarte ikke å lese fila «%s»."
+msgstr "Åpning av «%s» mislyktes."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1052
+#: libdeja/duplicity/DuplicityJob.vala:998
 #, c-format
 msgid "Error writing file ‘%s’."
-msgstr "Klarte ikke å skrive fila «%s»."
+msgstr "Lagring av «%s» mislyktes."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1063
+#: libdeja/duplicity/DuplicityJob.vala:1009
 #, c-format
 msgid "No space left in ‘%s’."
-msgstr "‘%s’ er tom for lagringsplass."
+msgstr "Tomt for lagringsplass på «%s»."
 
-#: libdeja/tools/duplicity/DuplicityJob.vala:1071
-msgid "No backup files found"
-msgstr "Fant ingen sikkerhetskopi"
-
-#: libdeja/tools/duplicity/DuplicityJob.vala:1121
+#: libdeja/duplicity/DuplicityJob.vala:1067
 msgid "Uploading…"
 msgstr "Laster opp…"
 
-#: libdeja/tools/duplicity/DuplicityPlugin.vala:33
-msgid "Could not understand duplicity version."
-msgstr "Duplikatversjon kan ikke tolkes."
+#: libdeja/duplicity/DuplicityJob.vala:1528
+msgid "could not restore test file"
+msgstr "gjenoppretting av testfil mislyktes"
 
-#: libdeja/tools/duplicity/DuplicityPlugin.vala:43
+#: libdeja/duplicity/DuplicityPlugin.vala:36
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
-msgstr "Forstår ikke duplikatversjonen «%s»."
+msgstr "Lesing av Duplicity-versjon «%s» mislyktes."
 
-#: libdeja/tools/duplicity/DuplicityPlugin.vala:46
+#: libdeja/duplicity/DuplicityPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
 "version %d.%d.%.2d"
 msgstr ""
+"Déjà Dup krever minst versjon %d.%d.%.2d av Duplicity, men fant bare versjon "
+"%d.%d.%.2d"
 
-#: monitor/monitor.vala:75
+#: libdeja/duplicity/DuplicityPlugin.vala:71
+msgid "Could not understand duplicity version."
+msgstr "Lesing av Duplicity-versjon mislyktes."
+
+#: libdeja/duplicity/DuplicityPlugin.vala:106
+msgid ""
+"This storage location is no longer supported. You can still use duplicity "
+"directly to back up or restore your files."
+msgstr ""
+"Denne plasseringen støttes ikke lenger. Den kan fortsatt brukes til "
+"sikkerhetskopier ved å benytte Duplicity direkte."
+
+#: libdeja/libtool/ToolJoblet.vala:125
+#, c-format
+msgid "An error occurred while validating your backup: ‘%s’."
+msgstr "Noe gikk galt ved testing av sikkerhetskopien: «%s»."
+
+#: libdeja/libtool/ToolJoblet.vala:127
+msgid "The backup might be corrupted."
+msgstr "Sikkerhetskopien kan være skadet."
+
+#: libdeja/libtool/ToolJoblet.vala:129
+msgid "Please investigate the problem or start a new, separate backup."
+msgstr "Undersøk feilen eller ta en ny, separat sikkerhetskopi."
+
+#: libdeja/restic/ResticJob.vala:177
+#, c-format
+msgid "Could not find storage location ‘%s’."
+msgstr "Fant ikke lagringsplasseringen «%s»."
+
+#. Translators: "external" here means a backup that Deja Dup didn't make
+#: libdeja/restic/ResticJob.vala:593
+msgctxt "non-Deja-Dup backup"
+msgid "external"
+msgstr "ekstern"
+
+#: libdeja/restic/ResticPlugin.vala:36
+#, c-format
+msgid "Could not understand restic version ‘%s’."
+msgstr "Lesing av Restic-versjon «%s» mislyktes."
+
+#: libdeja/restic/ResticPlugin.vala:39
+#, c-format
+msgid ""
+"Backups requires at least version %d.%d.%d of restic, but only found version "
+"%d.%d.%d"
+msgstr ""
+"Déjà Dup krever minst versjon %d.%d.%d av Restic, men fant bare versjon %d."
+"%d.%d"
+
+#: libdeja/restic/ResticPlugin.vala:86
+msgid "Could not understand restic version."
+msgstr "Lesing av Restic-versjon mislyktes."
+
+#: libdeja/restic/ResticPlugin.vala:121
+msgid "This storage location is not yet supported."
+msgstr "Denne lagringsplasseringen støttes ikke ennå."
+
+#: monitor/ReadyWatcher.vala:151
+msgid "Backup will begin when power saver mode is no longer active."
+msgstr "Sikkerhetskopieringen vil starte når strømsparing er av."
+
+#: monitor/ReadyWatcher.vala:165
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr ""
-
-#~ msgid "Folder"
-#~ msgstr "Mappe"
-
-#~ msgid "File"
-#~ msgstr "Fil"
-
-#~ msgid "Categories"
-#~ msgstr "Kategorier"
-
-#~ msgid "You must provide a directory, not a file"
-#~ msgstr "Du må oppgi en mappe, ikke en fil"
-
-#~ msgctxt "verb"
-#~ msgid "_Keep"
-#~ msgstr "_Behold"
-
-#~ msgid ""
-#~ "Old backups will be deleted earlier if the storage location is low on space."
-#~ msgstr ""
-#~ "Gamle sikkerhetskopier blir - hvis nødvendig - slettet raskere for å "
-#~ "frigjøre lagringsplass."
-
-#~ msgid "Scheduling"
-#~ msgstr "Planlegging"
-
-#~ msgid "Ubuntu One"
-#~ msgstr "Ubuntu One"
-
-#~ msgid "Day"
-#~ msgstr "Dag"
-
-#, c-format
-#~ msgid "Could not restore ‘%s’: Not a valid file location"
-#~ msgstr ""
-#~ "Klarte ikke å gjenopprette «%s». Valgt plassering er en ugyldig filbane"
-
-#~ msgid "Backup location is too small.  Try using one with more space."
-#~ msgstr ""
-#~ "Plasseringen for sikkerhetskopien er for liten. Prøv å bruke en med mer "
-#~ "lagringsplass."
-
-#~ msgid "Backup location does not have enough free space."
-#~ msgstr "Plasseringen for sikkerhetskopien har ikke nok ledig lagringsplass."
-
-#~ msgid "Déjà Dup Backup Tool"
-#~ msgstr "Déjà Dup verktøy for sikkerhetskopiering"
-
-#~ msgid "Whether to request the root password"
-#~ msgstr "Om det skal spørres etter root (administrator)-passordet"
-
-#~ msgid ""
-#~ "Whether to request the root password when backing up from or restoring to "
-#~ "system folders."
-#~ msgstr ""
-#~ "Om det skal spørres om root (administrator)-passordet ved "
-#~ "sikkerhetskopiering fra eller gjenoppretting til systemmapper."
-
-#~ msgid "Amazon S3 Access Key ID"
-#~ msgstr "Amazon S3 Tillgangsnøkkel ID"
-
-#~ msgid "Your Amazon S3 Access Key Identifier. This acts as your S3 username."
-#~ msgstr ""
-#~ "Amazon S3-tilgangsnøkkel-identifikator. Denne fungerer som S3-brukernavn."
-
-#~ msgid "The Amazon S3 bucket name to use"
-#~ msgstr "Navn på Amazon S3-«bucket»"
-
-#~ msgid ""
-#~ "Which Amazon S3 bucket to store files in. This does not need to exist "
-#~ "already. Only legal hostname strings are valid."
-#~ msgstr ""
-#~ "Hvilken Amazon S3-«bucket» sikkerhetskopiene skal lagres i. Denne behøver "
-#~ "ikke å eksistere fra før av. Amazon tillater bare gyldige vertsnavn."
-
-#~ msgid "The Amazon S3 folder"
-#~ msgstr "Amazon S3-mappe"
-
-#~ msgid ""
-#~ "An optional folder name to store files in. This folder will be created in "
-#~ "the chosen bucket."
-#~ msgstr ""
-#~ "Valgfritt mappenavn for lagring av sikkerhetskopierte filer. Mappa blir "
-#~ "opprettet i valgt «bucket»."
-
-#~ msgid "Google Cloud Storage Access Key ID"
-#~ msgstr "Google Cloud Storage-tilgangsnøkkel-ID"
-
-#~ msgid ""
-#~ "Your Google Cloud Storage Access Key Identifier. This acts as your Google "
-#~ "Cloud Storage username."
-#~ msgstr ""
-#~ "ID-en for Google Cloud Storage-tilgangsnøkkelen som skal brukes. Dette "
-#~ "brukes som Google Cloud Storage-brukernavn."
-
-#~ msgid "The Google Cloud Storage bucket name to use"
-#~ msgstr "Google Cloud Storage-bøttenavn som skal brukes"
-
-#~ msgid ""
-#~ "Which Google Cloud Storage bucket to store files in. This does not need to "
-#~ "exist already. Only legal hostname strings are valid."
-#~ msgstr ""
-#~ "Hvilken Google Cloud Storage-bøtte filer skal lagres i. Du behøver ikke å "
-#~ "opprette bøtta på forhånd. Du kan bare bruke tegn som er gyldige i vertsnavn."
-
-#~ msgid "The Google Cloud Storage folder"
-#~ msgstr "Google Cloud Storage-mappe"
-
-#~ msgid "The Rackspace Cloud Files container"
-#~ msgstr "Rackspace Cloud Files-beholderen"
-
-#~ msgid ""
-#~ "Which Rackspace Cloud Files container to store files in. This does not need "
-#~ "to exist already. Only legal hostname strings are valid."
-#~ msgstr ""
-#~ "Hvilken «container» sikkerhetskopiene skal oppbevares i hos Rackspace. Denne "
-#~ "behøver ikke å eksistere fra før av. Rackspace tillater bare gyldige "
-#~ "vertsnavn."
-
-#~ msgid "Your Rackspace username"
-#~ msgstr "Brukernavnet ditt hos Rackspace"
-
-#~ msgid "This is your username for the Rackspace Cloud Files service."
-#~ msgstr "Dette er brukernavnet ditt for tjenesten Rackspace skyfiler."
-
-#~ msgid "The OpenStack Swift container"
-#~ msgstr "OpenStack Swift-beholder"
-
-#~ msgid ""
-#~ "Which OpenStack Swift container to store files in. This does not need to "
-#~ "exist already. Only legal hostname strings are valid."
-#~ msgstr ""
-#~ "Hvilken OpenStack Swift-beholder filer skal lagres i. Du behøver ikke å "
-#~ "opprette beholderen på forhånd. Du kan bare bruke tegn som er gyldige i "
-#~ "vertsnavn."
-
-#~ msgid "Your OpenStack username"
-#~ msgstr "OpenStack-brukernavn"
-
-#~ msgid "This is your username for the OpenStack Swift service."
-#~ msgstr "Brukernavn for OpenStack Swift-tjeneste."
-
-#~ msgid "Your OpenStack tenant"
-#~ msgstr "OpenStack-leietaker"
-
-#~ msgid "This is your tenant for the OpenStack Swift service."
-#~ msgstr "Dette er leietakeren for OpenStack Swift-tjenesten."
-
-#~ msgid "Authentication URL"
-#~ msgstr "Nettadresse for autentisering"
-
-#~ msgid ""
-#~ "This is the Authentication URL, or keystone URL for the OpenStack service"
-#~ msgstr ""
-#~ "Dette er nettadressen for autentisering, eller hjørnesteinsadressen til "
-#~ "OpenStack-tjenesten"
-
-#~ msgid "Restore Missing Files…"
-#~ msgstr "Gjenopprett manglende filer …"
-
-#~ msgid "Restore deleted files from backup"
-#~ msgstr "Gjenopprett slettede filer fra en sikkerhetskopi"
-
-#~ msgid "Revert to Previous Version…"
-#~ msgid_plural "Revert to Previous Versions…"
-#~ msgstr[0] "Tilbakestill til tidligere versjon …"
-#~ msgstr[1] "Tilbakestill til tidligere versjoner …"
-
-#~ msgid "Restore file from backup"
-#~ msgid_plural "Restore files from backup"
-#~ msgstr[0] "Gjenopprett fil fra sikkerhetskopi"
-#~ msgstr[1] "Gjenopprett filer fra sikkerhetskopi"
-
-#~ msgid "Last seen"
-#~ msgstr "Sist sett"
-
-#~ msgid "Restore which Files?"
-#~ msgstr "Hvilke filer skal gjenopprettes?"
-
-#~ msgid "Scanning for files from up to a day ago…"
-#~ msgstr "Søker etter filer som er opp til én dag gamle …"
-
-#~ msgid "Scanning for files from up to a week ago…"
-#~ msgstr "Søker etter filer som er opp til én uke gamle …"
-
-#~ msgid "Scanning for files from up to a month ago…"
-#~ msgstr "Søker etter filer som er opptil én måned gamle …"
-
-#, c-format
-#~ msgid "Scanning for files from about a month ago…"
-#~ msgid_plural "Scanning for files from about %d months ago…"
-#~ msgstr[0] "Søker etter filer som er opp til én måned gamle …"
-#~ msgstr[1] "Søker etter filer som er opp til %d måneder gamle…"
-
-#, c-format
-#~ msgid "Scanning for files from about a year ago…"
-#~ msgid_plural "Scanning for files from about %d years ago…"
-#~ msgstr[0] "Søker etter filer som er omtrent ett år gamle …"
-#~ msgstr[1] "Søker etter filer som er omtrent %d år gamle …"
-
-#~ msgid "Scanning finished"
-#~ msgstr "Søket er ferdig"
-
-#~ msgid "Restore deleted files"
-#~ msgstr "Gjenopprett slettede filer"
-
-#~ msgid "No directory provided"
-#~ msgstr "Ingen mappe ble oppgitt"
-
-#~ msgid "Only one directory can be shown at once"
-#~ msgstr "Bare en mappe kan vises av gangen"
-
-#~ msgid "Directory does not exist"
-#~ msgstr "Mappa finnes ikke"
-
-#~ msgid "_Restore…"
-#~ msgstr "_Gjenopprett …"
-
-#~ msgid "_Back Up Now…"
-#~ msgstr "_Ta sikkerhetskopi nå …"
-
-#~ msgid "_Storage location"
-#~ msgstr "_Lagringssted"
-
-#~ msgid "Storage location"
-#~ msgstr "Lagringssted"
-
-#~ msgid "_Automatic backup"
-#~ msgstr "_Automatisk sikkerhetskopi"
-
-#~ msgid "_Every"
-#~ msgstr "_Hver"
-
-#~ msgid "Restore…"
-#~ msgstr "Gjenopprett …"
-
-#, c-format
-#~ msgid "You may use the %s button to browse for existing backups."
-#~ msgstr ""
-#~ "Du kan bruke %s-knappen for å se gjennom eksisterende sikkerhetskopier."
-
-#~ msgid "Back Up Now…"
-#~ msgstr "Ta sikkerhetskopi nå …"
-
-#, c-format
-#~ msgid ""
-#~ "You should <a href=''>enable</a> automatic backups or use the %s button to "
-#~ "start one now."
-#~ msgstr ""
-#~ "Du bør <a href=''>slå på</a> automatisk sikkerhetskopiering, eller bruke %s-"
-#~ "knappen for å ta en kopi nå."
-
-#~ msgid "A backup automatically starts every day."
-#~ msgstr "Sikkerhetskopiering blir tatt automatisk hver dag."
-
-#~ msgid "A backup automatically starts every week."
-#~ msgstr "Sikkerhetskopiering blir tatt automatisk hver uke."
-
-#, c-format
-#~ msgid "A backup automatically starts every %d day."
-#~ msgid_plural "A backup automatically starts every %d days."
-#~ msgstr[0] "Sikkerhetskopiering blir tatt automatisk hver %d. dag."
-#~ msgstr[1] "Sikkerhetskopiering blir tatt automatisk hver %d. dag."
-
-#~ msgid "_Remove"
-#~ msgstr "_Fjern"
-
-#~ msgid "_Container"
-#~ msgstr "_Beholder"
-
-#~ msgid "S3 Access Key I_D"
-#~ msgstr "S3 tilgangsnøkkel-ID"
-
-#~ msgid "Ubuntu One has shut down.  Please choose another storage location."
-#~ msgstr "Ubuntu One-tjenesten er nedlagt. Velg et annet lagringssted."
-
-#~ msgid "Week"
-#~ msgstr "Uke"
-
-#, c-format
-#~ msgid "%d day"
-#~ msgid_plural "%d days"
-#~ msgstr[0] "%d dag"
-#~ msgstr[1] "%d dager"
-
-#, c-format
-#~ msgid "%s on Rackspace Cloud Files"
-#~ msgstr "%s i Rackspace skyfiler"
-
-#~ msgid "Permission denied"
-#~ msgstr "Ikke tilgang"
-
-#, c-format
-#~ msgid ""
-#~ "You can sign up for a Rackspace Cloud Files account <a "
-#~ "href=\"%s\">online</a>."
-#~ msgstr ""
-#~ "Du kan registrere en Rackspace skyfil-konto <a href=\"%s\">på nett</a>."
-
-#~ msgid "Connect to Rackspace Cloud Files"
-#~ msgstr "Koble til Rackspace skyfiler"
-
-#~ msgid "_API access key"
-#~ msgstr "_API-tilgangsnøkkel"
-
-#~ msgid "S_how API access key"
-#~ msgstr "V_is API-tilgangsnøkkel"
-
-#~ msgid "_Remember API access key"
-#~ msgstr "_Husk API-tilgangsnøkkel"
-
-#, c-format
-#~ msgid "%s on Amazon S3"
-#~ msgstr "%s på Amazon S3"
-
-#, c-format
-#~ msgid "You can sign up for an Amazon S3 account <a href=\"%s\">online</a>."
-#~ msgstr "Du kan registrere en Amazon S3-konto <a href=\"%s\">på nett</a>."
-
-#~ msgid "Connect to Amazon S3"
-#~ msgstr "Koble til Amazon S3"
-
-#~ msgid "_Access key ID"
-#~ msgstr "_ID for tilgangsnøkkel"
-
-#~ msgid "_Secret access key"
-#~ msgstr "_Hemmelig tilgangsnøkkel"
-
-#~ msgid "S_how secret access key"
-#~ msgstr "V_is hemmelig tilgangsnøkkel"
-
-#~ msgid "_Remember secret access key"
-#~ msgstr "_Husk hemmelig tilgangsnøkkel"
-
-#, c-format
-#~ msgid "Could not find backup tool in %s.  Your installation is incomplete."
-#~ msgstr ""
-#~ "Fant ikke sikkerhetskopieringsverktøy i %s. Du bruker en ufullstendig "
-#~ "installasjon."
-
-#~ msgid "Could not load backup tool.  Your installation is incomplete."
-#~ msgstr ""
-#~ "Klarer ikke å laste inn sikkerhetskopieringsverktøy. Du bruker en "
-#~ "ufullstendig installasjon."
-
-#~ msgid "Backup tool is broken.  Your installation is incomplete."
-#~ msgstr ""
-#~ "Sikkerhetskopieringsverktøyet er ødelagt. Du bruker en ufullstendig "
-#~ "installasjon."
-
-#~ msgid "Could not start backup tool"
-#~ msgstr "Klarer ikke å starte sikkerhetskoperingsverktøyet"
-
-#~ msgid "Invalid ID."
-#~ msgstr "Feil ID."
-
-#~ msgid "Invalid secret key."
-#~ msgstr "Feil hemmelig nøkkel."
-
-#~ msgid "Your Amazon Web Services account is not signed up for the S3 service."
-#~ msgstr ""
-#~ "Kontoen din hos Amazon Web Services er ikke registrert for bruk av S3-"
-#~ "tjenesten."
-
-#~ msgid "S3 bucket name is not available."
-#~ msgstr "S3-«bucket»-navn er ikke tilgjengelig"
-
-#, c-format
-#~ msgid ""
-#~ "Déjà Dup Backup Tool requires at least version %d.%d.%.2d of duplicity, but "
-#~ "only found version %d.%d.%.2d"
-#~ msgstr ""
-#~ "Déjà Dup Verktøy for sikkerhetskopiering trenger versjon %d.%d.%.2d eller "
-#~ "nyere av duplicity, men fant bare versjon %d.%d.%.2d"
-
-#~ msgid ""
-#~ "Support for local, remote, or cloud backup locations such as Google Drive "
-#~ "and Nextcloud"
-#~ msgstr ""
-#~ "Støtte for lokal eller ekstern lagring av sikkerhetskopi, inkl. Google Drive "
-#~ "og Nextcloud"
+"Sikkerhetskopieringen vil starte når en umålt nettverkstilkobling blir "
+"tilgjengelig."
