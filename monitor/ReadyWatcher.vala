@@ -92,6 +92,7 @@ class ReadyWatcher : Object
   GenericSet<string> unready_reasons = null;
   GameMode gamemode = null;
   PowerProfileMonitor power_monitor = null;
+  Settings settings;
 
   construct
   {
@@ -108,6 +109,9 @@ class ReadyWatcher : Object
 
     power_monitor = PowerProfileMonitor.dup_default();
     power_monitor.notify["power-saver-enabled"].connect(power_saver_changed);
+
+    settings = DejaDup.get_settings();
+    settings.changed[DejaDup.ALLOW_POWER_SAVER_KEY].connect(power_saver_changed);
   }
 
   ~ReadyWatcher()
@@ -135,7 +139,7 @@ class ReadyWatcher : Object
       return false;
     }
 
-    if (power_monitor.power_saver_enabled) {
+    if (is_power_saver_enabled()) {
       // Don't message about this immediately - battery status will fix itself
       // in time, and is almost certainly more important to the user than a new
       // backup. We don't need to nag them about changing power saver status
@@ -169,6 +173,12 @@ class ReadyWatcher : Object
     return yield backend.is_ready(out reason, out message);
   }
 
+  bool is_power_saver_enabled()
+  {
+    var allow_power_saver = settings.get_boolean(DejaDup.ALLOW_POWER_SAVER_KEY);
+    return power_monitor.power_saver_enabled && !allow_power_saver;
+  }
+
   void volume_added()
   {
     maybe_ready("volume added");
@@ -183,7 +193,7 @@ class ReadyWatcher : Object
 
   void power_saver_changed()
   {
-    if (power_monitor.power_saver_enabled)
+    if (is_power_saver_enabled())
       stop_auto();
     maybe_ready("power saver changed");
   }

@@ -28,6 +28,7 @@ public const string PERIODIC_PERIOD_KEY = "periodic-period";
 public const string DELETE_AFTER_KEY = "delete-after";
 public const string FULL_BACKUP_PERIOD_KEY = "full-backup-period";
 public const string ALLOW_METERED_KEY = "allow-metered";
+public const string ALLOW_POWER_SAVER_KEY = "allow-power-saver";
 public const string TOOL_KEY = "tool";
 public const string CUSTOM_TOOL_SETUP_KEY = "custom-tool-setup";
 public const string CUSTOM_TOOL_TEARDOWN_KEY = "custom-tool-teardown";

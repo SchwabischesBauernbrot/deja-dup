@@ -32,13 +32,17 @@ public class Network : Object
     }
   }
 
+  Settings settings;
+
   construct {
     var mon = NetworkMonitor.get_default();
+    settings = DejaDup.get_settings();
 
     mon.notify["connectivity"].connect(update_connected);
     update_connected();
 
     mon.notify["network-metered"].connect(update_metered);
+    settings.changed[DejaDup.ALLOW_METERED_KEY].connect(update_metered);
     update_metered();
   }
 
