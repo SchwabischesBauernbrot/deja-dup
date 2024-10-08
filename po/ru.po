@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-08-14 22:26+0000\n"
-"PO-Revision-Date: 2024-08-15 09:44+0300\n"
+"POT-Creation-Date: 2024-10-07 01:19+0000\n"
+"PO-Revision-Date: 2024-10-07 15:23+0300\n"
 "Last-Translator: Artur So <arturios2005@mail.ru>\n"
 "Language-Team: Russian <ru@li.org>\n"
 "Language: ru\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.5\n"
 
 #: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
 msgid "Co_ntinue"
@@ -669,7 +669,7 @@ msgstr "Пожалуйста, перечислите файлы для восс�
 msgid "An operation is already in progress"
 msgstr "Операция уже выполняется"
 
-#: app/main.vala:402
+#: app/main.vala:379
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -704,7 +704,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:507 data/app.metainfo.xml.in:11
+#: app/main.vala:484 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Резервные копии Déjà Dup"
 
@@ -893,11 +893,23 @@ msgstr ""
 "копирования по тарифицируемым сетевым соединениям (например, 4G)."
 
 #: data/app.gschema.xml.in:85
+msgid "Whether to ignore Power Saver mode"
+msgstr "Игнорировать ли режим энергосбережения"
+
+#: data/app.gschema.xml.in:86
+msgid ""
+"If false, Déjà Dup will refuse to run scheduled backups during Power Saver "
+"mode."
+msgstr ""
+"Если выключено, Déjà Dup не будет запускать запланированные резервные "
+"копирования в режиме энергосбережения."
+
+#: data/app.gschema.xml.in:90
 msgid "Command to run before the backup tool"
 msgstr ""
 "Команда для запуска перед началом работы инструмента резервного копирования"
 
-#: data/app.gschema.xml.in:86
+#: data/app.gschema.xml.in:91
 msgid ""
 "Useful if you need to manually mount a folder, for example. If this command "
 "fails, the backup won't start."
@@ -905,13 +917,13 @@ msgstr ""
 "Полезно, например, если вам нужно вручную смонтировать папку. Если эта "
 "команда не выполнится, резервное копирование не начнется."
 
-#: data/app.gschema.xml.in:90
+#: data/app.gschema.xml.in:95
 msgid "Command to run after the backup tool"
 msgstr ""
 "Команда для запуска после завершения работы инструмента резервного "
 "копирования"
 
-#: data/app.gschema.xml.in:91
+#: data/app.gschema.xml.in:96
 msgid ""
 "Useful if you need to clean up after your setup command. Failures are "
 "ignored."
@@ -919,11 +931,11 @@ msgstr ""
 "Полезно, если вам нужно очистить данные после команды setup. Сбои "
 "игнорируются."
 
-#: data/app.gschema.xml.in:95
+#: data/app.gschema.xml.in:100
 msgid "Command to run around the backup tool"
 msgstr "Команда для запуска вокруг работы инструмента резервного копирования"
 
-#: data/app.gschema.xml.in:96
+#: data/app.gschema.xml.in:101
 msgid ""
 "Useful if you need to limit resources or otherwise wrap the execution of the "
 "tool command. An example value might be 'trickle -u 500' which would result "
@@ -933,11 +945,11 @@ msgstr ""
 "выполнение команды инструмента. Примером значения может быть 'trickle -u "
 "500', в результате чего deja-dup выполнит 'trickle -u 500 duplicity ...'."
 
-#: data/app.gschema.xml.in:124
+#: data/app.gschema.xml.in:129
 msgid "Type of location to store backup"
 msgstr "Тип места хранения копий"
 
-#: data/app.gschema.xml.in:125
+#: data/app.gschema.xml.in:130
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
@@ -945,13 +957,13 @@ msgstr ""
 "Тип расположения резервной копии. Если ‘auto’, будет использоваться "
 "доступное расположение по умолчанию."
 
-#: data/app.gschema.xml.in:137 data/app.gschema.xml.in:160
-#: data/app.gschema.xml.in:173 data/app.gschema.xml.in:181
-#: data/app.gschema.xml.in:188
+#: data/app.gschema.xml.in:142 data/app.gschema.xml.in:165
+#: data/app.gschema.xml.in:178 data/app.gschema.xml.in:186
+#: data/app.gschema.xml.in:193
 msgid "The folder where backups are stored"
 msgstr "Папка содержащая резервные копии"
 
-#: data/app.gschema.xml.in:138
+#: data/app.gschema.xml.in:143
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
@@ -959,11 +971,11 @@ msgstr ""
 "Иерархия папок, в которых сохраняются резервные копии. Расположения могут "
 "быть абсолютными или относительными к домашней папке."
 
-#: data/app.gschema.xml.in:145
+#: data/app.gschema.xml.in:150
 msgid "UUID"
 msgstr "UUID"
 
-#: data/app.gschema.xml.in:146
+#: data/app.gschema.xml.in:151
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
@@ -971,23 +983,23 @@ msgstr ""
 "Уникальный идентификатор накопителя, который используется для опознавания "
 "накопителя при его подключении."
 
-#: data/app.gschema.xml.in:150 data/ui/Browser.ui:313
+#: data/app.gschema.xml.in:155 data/ui/Browser.ui:313
 msgid "Name"
 msgstr "Имя"
 
-#: data/app.gschema.xml.in:151
+#: data/app.gschema.xml.in:156
 msgid "The name of the external drive."
 msgstr "Имя внешнего накопителя."
 
-#: data/app.gschema.xml.in:155
+#: data/app.gschema.xml.in:160
 msgid "Icon"
 msgstr "Значок"
 
-#: data/app.gschema.xml.in:156
+#: data/app.gschema.xml.in:161
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "Значок внешнего диска в виде сериализованного GIcon."
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:166
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
@@ -995,15 +1007,15 @@ msgstr ""
 "Иерархия папок, в которых сохраняются резервные копии. Расположения могут "
 "быть относительными к диску."
 
-#: data/app.gschema.xml.in:168
+#: data/app.gschema.xml.in:173
 msgid "The server address"
 msgstr "Адрес сервера"
 
-#: data/app.gschema.xml.in:169
+#: data/app.gschema.xml.in:174
 msgid "The URI of the remote server location."
 msgstr "URI расположения на удаленном сервере."
 
-#: data/app.gschema.xml.in:174
+#: data/app.gschema.xml.in:179
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
@@ -1158,7 +1170,7 @@ msgstr "Папки, которые следует игнорировать"
 msgid "These folders are always ignored:"
 msgstr "Эти папки всегда игнорируются:"
 
-#: data/ui/ConfigFolderPage.ui:72
+#: data/ui/ConfigFolderPage.ui:73
 msgid "Re_set All Folders…"
 msgstr "Сбро_сить все папки…"
 
@@ -1399,7 +1411,7 @@ msgstr "Выделить все"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:487
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:488
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s на %2$s"
@@ -1419,7 +1431,7 @@ msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Ожидание подключения  ‘%s’…"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:160
+#: monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr "Резервное копирование будет начато при подключении к сети."
 
@@ -1531,22 +1543,22 @@ msgid "Samba network locations must include both a hostname and a share name."
 msgstr "Сетевые расположения Samba должны включать имя узла и общего ресурса."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:540
+#: libdeja/CommonUtils.vala:541
 #, c-format
 msgid "Home (%s)"
 msgstr "Домашняя папка (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:545
+#: libdeja/CommonUtils.vala:546
 msgid "Home"
 msgstr "Домашняя папка"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:550
+#: libdeja/CommonUtils.vala:551
 msgid "Trash"
 msgstr "Корзина"
 
-#: libdeja/CommonUtils.vala:612
+#: libdeja/CommonUtils.vala:613
 msgid "Backup encryption password"
 msgstr "Сделать резервную копию пароля шифрования"
 
@@ -1665,8 +1677,15 @@ msgstr "Очистка…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
+#. Sometimes Restic doesn't emit an exit_error message like it should.
+#. But we only care if we can detect/process the code.
+#. It also returns an error without an actual message in cases like
+#. restoring where there are some per-file errors, which we don't want
+#. to handle as an error. So we only process this if the code is above 1.
+#. Generic ToolInstance handling will handle the 1 case.
 #: libdeja/duplicity/DuplicityJob.vala:641
 #: libdeja/duplicity/DuplicityJob.vala:1036 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/restic/ResticInstance.vala:130
 msgid "Failed with an unknown error."
 msgstr "Не удалось (неизвестная ошибка)"
 
@@ -1823,13 +1842,13 @@ msgstr "Не удалось понять версию restic."
 msgid "This storage location is not yet supported."
 msgstr "Это место хранения пока не поддерживается."
 
-#: monitor/ReadyWatcher.vala:151
+#: monitor/ReadyWatcher.vala:155
 msgid "Backup will begin when power saver mode is no longer active."
 msgstr ""
 "Резервное копирование начнется, когда режим энергосбережения перестанет быть "
 "активным."
 
-#: monitor/ReadyWatcher.vala:165
+#: monitor/ReadyWatcher.vala:169
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr ""
