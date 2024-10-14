@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-09-22 21:27+0000\n"
-"PO-Revision-Date: 2024-09-30 21:19+0200\n"
+"POT-Creation-Date: 2024-10-07 01:19+0000\n"
+"PO-Revision-Date: 2024-10-14 13:29+0200\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: nb\n"
@@ -852,10 +852,22 @@ msgstr ""
 "forbruksmålte tilkoblinger, som mobildata."
 
 #: data/app.gschema.xml.in:85
+msgid "Whether to ignore Power Saver mode"
+msgstr "Ignorer strømsparing"
+
+#: data/app.gschema.xml.in:86
+msgid ""
+"If false, Déjà Dup will refuse to run scheduled backups during Power Saver "
+"mode."
+msgstr ""
+"Hvis denne innstillingen er av, vil Déjà Dup hindre sikkerhetskopiering når "
+"strømsparing er på."
+
+#: data/app.gschema.xml.in:90
 msgid "Command to run before the backup tool"
 msgstr "Kommando før sikkerhetskopiering"
 
-#: data/app.gschema.xml.in:86
+#: data/app.gschema.xml.in:91
 msgid ""
 "Useful if you need to manually mount a folder, for example. If this command "
 "fails, the backup won't start."
@@ -864,11 +876,11 @@ msgstr ""
 "eksempel kan brukes til å montere en mappe manuelt. Hvis kommandoen "
 "mislykkes, vil ikke sikkerhetskopieringen starte."
 
-#: data/app.gschema.xml.in:90
+#: data/app.gschema.xml.in:95
 msgid "Command to run after the backup tool"
 msgstr "Kommando etter sikkerhetskopiering"
 
-#: data/app.gschema.xml.in:91
+#: data/app.gschema.xml.in:96
 msgid ""
 "Useful if you need to clean up after your setup command. Failures are "
 "ignored."
@@ -877,11 +889,11 @@ msgstr ""
 "og for eksempel kan brukes til å rydde opp etter kommandoen som ble kjørt "
 "før. Hvis kommandoen mislykkes, vil ikke Déjà Dup gjøre noe med det."
 
-#: data/app.gschema.xml.in:95
+#: data/app.gschema.xml.in:100
 msgid "Command to run around the backup tool"
 msgstr "Kommando rundt sikkerhetskopiering"
 
-#: data/app.gschema.xml.in:96
+#: data/app.gschema.xml.in:101
 msgid ""
 "Useful if you need to limit resources or otherwise wrap the execution of the "
 "tool command. An example value might be 'trickle -u 500' which would result "
@@ -890,11 +902,11 @@ msgstr ""
 "Kan brukes til å holde ressursbruken lav eller sette andre begrensninger på "
 "sikkerhetskopieringen."
 
-#: data/app.gschema.xml.in:124
+#: data/app.gschema.xml.in:129
 msgid "Type of location to store backup"
 msgstr "Plasseringstype til lagring av sikkerhetskopi"
 
-#: data/app.gschema.xml.in:125
+#: data/app.gschema.xml.in:130
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
@@ -902,13 +914,13 @@ msgstr ""
 "Typen plassering sikkerhetskopien skal lagres på. Hvis «auto» brukes, vil "
 "plasseringstypen bli avgjort ut fra hva som er tilgjengelig."
 
-#: data/app.gschema.xml.in:137 data/app.gschema.xml.in:160
-#: data/app.gschema.xml.in:173 data/app.gschema.xml.in:181
-#: data/app.gschema.xml.in:188
+#: data/app.gschema.xml.in:142 data/app.gschema.xml.in:165
+#: data/app.gschema.xml.in:178 data/app.gschema.xml.in:186
+#: data/app.gschema.xml.in:193
 msgid "The folder where backups are stored"
 msgstr "Mappe til lagring av sikkerhetskopi"
 
-#: data/app.gschema.xml.in:138
+#: data/app.gschema.xml.in:143
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
@@ -916,11 +928,11 @@ msgstr ""
 "Mappen sikkerhetskopien skal lagres i. Adressen kan angis i forhold til "
 "systemet eller hjemmemappen din."
 
-#: data/app.gschema.xml.in:145
+#: data/app.gschema.xml.in:150
 msgid "UUID"
 msgstr "ID til lagringsenhet"
 
-#: data/app.gschema.xml.in:146
+#: data/app.gschema.xml.in:151
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
@@ -928,23 +940,23 @@ msgstr ""
 "Den unike ID-en til den eksterne lagringsenheten, brukt til å gjenkjenne "
 "enheten når den kobles til."
 
-#: data/app.gschema.xml.in:150 data/ui/Browser.ui:313
+#: data/app.gschema.xml.in:155 data/ui/Browser.ui:313
 msgid "Name"
 msgstr "Navn"
 
-#: data/app.gschema.xml.in:151
+#: data/app.gschema.xml.in:156
 msgid "The name of the external drive."
 msgstr "Navnet på den eksterne lagringsenheten."
 
-#: data/app.gschema.xml.in:155
+#: data/app.gschema.xml.in:160
 msgid "Icon"
 msgstr "Ikon"
 
-#: data/app.gschema.xml.in:156
+#: data/app.gschema.xml.in:161
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "Ikonet til den eksterne lagringsenheten, som et GIcon."
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:166
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
@@ -952,15 +964,15 @@ msgstr ""
 "Mappen sikkerhetskopien lagres i. Adressen angis i forhold til "
 "lagringsenheten."
 
-#: data/app.gschema.xml.in:168
+#: data/app.gschema.xml.in:173
 msgid "The server address"
 msgstr "Tjeneradresse"
 
-#: data/app.gschema.xml.in:169
+#: data/app.gschema.xml.in:174
 msgid "The URI of the remote server location."
 msgstr "Adressen til den eksterne tjeneren."
 
-#: data/app.gschema.xml.in:174
+#: data/app.gschema.xml.in:179
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
@@ -1347,7 +1359,7 @@ msgstr "Velg alt"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:487
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:488
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s på %2$s"
@@ -1367,7 +1379,7 @@ msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Venter på tilkobling av «%s»…"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:160
+#: monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr "Sikkerhetskopieringen vil starte når enheten tilkobles nettet."
 
@@ -1476,22 +1488,22 @@ msgstr ""
 "Samba-nettverksplasseringer må bestå av både et tjenernavn og et delingsnavn."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:540
+#: libdeja/CommonUtils.vala:541
 #, c-format
 msgid "Home (%s)"
 msgstr "Hjem (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:545
+#: libdeja/CommonUtils.vala:546
 msgid "Home"
 msgstr "Hjem"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:550
+#: libdeja/CommonUtils.vala:551
 msgid "Trash"
 msgstr "Papirkurv"
 
-#: libdeja/CommonUtils.vala:612
+#: libdeja/CommonUtils.vala:613
 msgid "Backup encryption password"
 msgstr "Krypteringspassord"
 
@@ -1603,8 +1615,15 @@ msgstr "Rydder opp…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
+#. Sometimes Restic doesn't emit an exit_error message like it should.
+#. But we only care if we can detect/process the code.
+#. It also returns an error without an actual message in cases like
+#. restoring where there are some per-file errors, which we don't want
+#. to handle as an error. So we only process this if the code is above 1.
+#. Generic ToolInstance handling will handle the 1 case.
 #: libdeja/duplicity/DuplicityJob.vala:641
 #: libdeja/duplicity/DuplicityJob.vala:1036 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/restic/ResticInstance.vala:130
 msgid "Failed with an unknown error."
 msgstr "Noe gikk galt."
 
@@ -1758,11 +1777,11 @@ msgstr "Lesing av Restic-versjon mislyktes."
 msgid "This storage location is not yet supported."
 msgstr "Denne lagringsplasseringen støttes ikke ennå."
 
-#: monitor/ReadyWatcher.vala:151
+#: monitor/ReadyWatcher.vala:155
 msgid "Backup will begin when power saver mode is no longer active."
 msgstr "Sikkerhetskopieringen vil starte når strømsparing er av."
 
-#: monitor/ReadyWatcher.vala:165
+#: monitor/ReadyWatcher.vala:169
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr ""
