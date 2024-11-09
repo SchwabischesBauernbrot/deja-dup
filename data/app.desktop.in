@@ -18,7 +18,7 @@ X-GNOME-SingleWindow=true
 Type=Application
 
 # The MetaInfo file reads them from desktop file
-Categories=Utility;Archiving;X-GNOME-Utilities;
+Categories=Utility;Archiving;
 
 # Used for oauth flows (server redirects to this custom scheme and we catch it)
 MimeType=x-scheme-handler/@scheme_google@;x-scheme-handler/@scheme_microsoft@;
