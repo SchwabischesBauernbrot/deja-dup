@@ -713,8 +713,10 @@ internal class ResticRestoreJoblet : ResticJoblet
 
     argv.append("restore");
     argv.append("--sparse");
+    // By specifying a target dir, we avoid the full abs path being placed
     argv.append("%s:%s".printf(tag, remote_target_dir));
-    argv.append("--include=" + escape_path(remote_target_file));
+    // Anchor the include pattern with / so only match at toplevel
+    argv.append("--include=/" + escape_path(remote_target_file));
 
     if (local.get_parent() == null) // original location
       argv.append("--target=" + Path.get_dirname(local_target));

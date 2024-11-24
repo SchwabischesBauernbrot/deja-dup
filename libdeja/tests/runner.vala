@@ -934,7 +934,7 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
       args.append("restore");
       args.append("--sparse");
       args.append(snapshot + ":" + Path.get_dirname(target));
-      args.append("--include=" + restic_escape(Path.get_basename(target)));
+      args.append("--include=/" + restic_escape(Path.get_basename(target)));
       args.append("--target=" + Path.build_filename(test_home, "restore"));
       break;
 
