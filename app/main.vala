@@ -257,7 +257,7 @@ public class DejaDupApp : Adw.Application
       var gtksettings = Gtk.Settings.get_for_display(display);
 
       gtksettings.gtk_decoration_layout = ":close";
-      gtksettings.gtk_font_name = "Inter Variable 11";
+      gtksettings.gtk_font_name = "Adwaita Sans 11";
       gtksettings.gtk_icon_theme_name = "Adwaita";
       style_manager.color_scheme = Adw.ColorScheme.FORCE_LIGHT;
     }
