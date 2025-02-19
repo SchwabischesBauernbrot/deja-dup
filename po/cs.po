@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-08-14 22:26+0000\n"
-"PO-Revision-Date: 2024-09-10 20:06+0200\n"
+"POT-Creation-Date: 2025-02-10 19:33+0000\n"
+"PO-Revision-Date: 2025-02-19 21:50+0100\n"
 "Last-Translator: Daniel Rusek <mail@asciiwolf.com>\n"
 "Language-Team: Czech <gnome-cs-list@gnome.org>\n"
 "Language: cs\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:13+0000\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.5\n"
 
 #: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
 msgid "Co_ntinue"
@@ -662,7 +662,7 @@ msgstr "Prosím uveďte soubory, které se mají obnovit"
 msgid "An operation is already in progress"
 msgstr "Operace už probíhá"
 
-#: app/main.vala:402
+#: app/main.vala:379
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -691,7 +691,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:507 data/app.metainfo.xml.in:11
+#: app/main.vala:484 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Zálohy Déjà Dup"
 
@@ -880,10 +880,22 @@ msgstr ""
 "4G)."
 
 #: data/app.gschema.xml.in:85
+msgid "Whether to ignore Power Saver mode"
+msgstr "Zda ignorovat režim úspory energie"
+
+#: data/app.gschema.xml.in:86
+msgid ""
+"If false, Déjà Dup will refuse to run scheduled backups during Power Saver "
+"mode."
+msgstr ""
+"Pokud je vypnuto, Déjà Dup odmítne spustit naplánované zálohy během režimu "
+"úspory energie."
+
+#: data/app.gschema.xml.in:90
 msgid "Command to run before the backup tool"
 msgstr "Příkaz ke spuštění před zálohovacím nástrojem"
 
-#: data/app.gschema.xml.in:86
+#: data/app.gschema.xml.in:91
 msgid ""
 "Useful if you need to manually mount a folder, for example. If this command "
 "fails, the backup won't start."
@@ -891,11 +903,11 @@ msgstr ""
 "Užitečné, pokud například potřebujete ručně připojit složku. Pokud tento "
 "příkaz selže, zálohování se nespustí."
 
-#: data/app.gschema.xml.in:90
+#: data/app.gschema.xml.in:95
 msgid "Command to run after the backup tool"
 msgstr "Příkaz ke spuštění po zálohovacím nástroji"
 
-#: data/app.gschema.xml.in:91
+#: data/app.gschema.xml.in:96
 msgid ""
 "Useful if you need to clean up after your setup command. Failures are "
 "ignored."
@@ -903,11 +915,11 @@ msgstr ""
 "Užitečné, pokud potřebujete vyčistit po příkazu k nastavení. Selhání jsou "
 "ignorována."
 
-#: data/app.gschema.xml.in:95
+#: data/app.gschema.xml.in:100
 msgid "Command to run around the backup tool"
 msgstr "Příkaz pro běh spolu se zálohovacím nástrojem"
 
-#: data/app.gschema.xml.in:96
+#: data/app.gschema.xml.in:101
 msgid ""
 "Useful if you need to limit resources or otherwise wrap the execution of the "
 "tool command. An example value might be 'trickle -u 500' which would result "
@@ -917,11 +929,11 @@ msgstr ""
 "příkazu nástroje. Příkladem může být hodnota 'trickle -u 500', což by vedlo "
 "deja-dup ke spuštění 'trickle -u 500 duplicity …'."
 
-#: data/app.gschema.xml.in:124
+#: data/app.gschema.xml.in:129
 msgid "Type of location to store backup"
 msgstr "Typ umístění pro ukládání záloh"
 
-#: data/app.gschema.xml.in:125
+#: data/app.gschema.xml.in:130
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
@@ -929,13 +941,13 @@ msgstr ""
 "Typ umístění záloh. Pokud je nastaveno na „automaticky“, to výchozí bude "
 "zvoleno na základě toho, co je k dispozici."
 
-#: data/app.gschema.xml.in:137 data/app.gschema.xml.in:160
-#: data/app.gschema.xml.in:173 data/app.gschema.xml.in:181
-#: data/app.gschema.xml.in:188
+#: data/app.gschema.xml.in:142 data/app.gschema.xml.in:165
+#: data/app.gschema.xml.in:178 data/app.gschema.xml.in:186
+#: data/app.gschema.xml.in:193
 msgid "The folder where backups are stored"
 msgstr "Složka se zálohami"
 
-#: data/app.gschema.xml.in:138
+#: data/app.gschema.xml.in:143
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
@@ -943,11 +955,11 @@ msgstr ""
 "Hierarchie složek, kde jsou uloženy zálohy. Popisy umístění mohou být "
 "absolutní nebo vztažené k vaší domovské složce."
 
-#: data/app.gschema.xml.in:145
+#: data/app.gschema.xml.in:150
 msgid "UUID"
 msgstr "Nikde se neopakující identifikátor (UUID)"
 
-#: data/app.gschema.xml.in:146
+#: data/app.gschema.xml.in:151
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
@@ -955,23 +967,23 @@ msgstr ""
 "Neopakující se identifikátor souborového systému na jednotce – je použit pro "
 "její rozpoznání, když je připojena."
 
-#: data/app.gschema.xml.in:150 data/ui/Browser.ui:313
+#: data/app.gschema.xml.in:155 data/ui/Browser.ui:313
 msgid "Name"
 msgstr "Název"
 
-#: data/app.gschema.xml.in:151
+#: data/app.gschema.xml.in:156
 msgid "The name of the external drive."
 msgstr "Název vnější jednotky."
 
-#: data/app.gschema.xml.in:155
+#: data/app.gschema.xml.in:160
 msgid "Icon"
 msgstr "Ikona"
 
-#: data/app.gschema.xml.in:156
+#: data/app.gschema.xml.in:161
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "Ikona externí jednotky (jako serializované GIcon)."
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:166
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
@@ -979,15 +991,15 @@ msgstr ""
 "Hierarchie složek, kde jsou uloženy zálohy. Popisy umístění jsou vztažené k "
 "jednotce."
 
-#: data/app.gschema.xml.in:168
+#: data/app.gschema.xml.in:173
 msgid "The server address"
 msgstr "Adresa serveru"
 
-#: data/app.gschema.xml.in:169
+#: data/app.gschema.xml.in:174
 msgid "The URI of the remote server location."
 msgstr "URI identifikátor umístění na vzdáleném serveru."
 
-#: data/app.gschema.xml.in:174
+#: data/app.gschema.xml.in:179
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
@@ -1126,7 +1138,6 @@ msgid "Folders to Back Up"
 msgstr "Složky, které se mají zálohovat"
 
 #: data/ui/ConfigFolderPage.ui:21
-#| msgid "_Choose Folder…"
 msgid "Add I_gnored Folder…"
 msgstr "Přidat i_gnorovanou složku…"
 
@@ -1138,8 +1149,7 @@ msgstr "Složky, které se mají vynechat"
 msgid "These folders are always ignored:"
 msgstr "Tyto složky jsou vždy ignorovány:"
 
-#: data/ui/ConfigFolderPage.ui:72
-#| msgid "_Choose Folder…"
+#: data/ui/ConfigFolderPage.ui:73
 msgid "Re_set All Folders…"
 msgstr "Re_setovat všechny složky…"
 
@@ -1380,7 +1390,7 @@ msgstr "Vybrat vše"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:487
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:488
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s na %2$s"
@@ -1400,7 +1410,7 @@ msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Čeká se, až bude „%s“ připojeno…"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:160
+#: monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr "Zálohování začne, jakmile bude připojení k Internetu opět k dispozici."
 
@@ -1510,22 +1520,22 @@ msgstr ""
 "sdílení."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:540
+#: libdeja/CommonUtils.vala:541
 #, c-format
 msgid "Home (%s)"
 msgstr "Domovská složka (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:545
+#: libdeja/CommonUtils.vala:546
 msgid "Home"
 msgstr "Domovská složka"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:550
+#: libdeja/CommonUtils.vala:551
 msgid "Trash"
 msgstr "Koš"
 
-#: libdeja/CommonUtils.vala:612
+#: libdeja/CommonUtils.vala:613
 msgid "Backup encryption password"
 msgstr "Heslo pro šifrování zálohy"
 
@@ -1643,8 +1653,15 @@ msgstr "Vyčišťuje se…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
+#. Sometimes Restic doesn't emit an exit_error message like it should.
+#. But we only care if we can detect/process the code.
+#. It also returns an error without an actual message in cases like
+#. restoring where there are some per-file errors, which we don't want
+#. to handle as an error. So we only process this if the code is above 1.
+#. Generic ToolInstance handling will handle the 1 case.
 #: libdeja/duplicity/DuplicityJob.vala:641
 #: libdeja/duplicity/DuplicityJob.vala:1036 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/restic/ResticInstance.vala:130
 msgid "Failed with an unknown error."
 msgstr "Ukončeno s neznámou chybou."
 
@@ -1797,11 +1814,11 @@ msgstr "Nepodařilo se zjistit verzi Resticu."
 msgid "This storage location is not yet supported."
 msgstr "Toto umístění zálohy ještě není podporováno."
 
-#: monitor/ReadyWatcher.vala:151
+#: monitor/ReadyWatcher.vala:155
 msgid "Backup will begin when power saver mode is no longer active."
 msgstr "Zálohování začne, jakmile přestane být aktivní režim úspory energie."
 
-#: monitor/ReadyWatcher.vala:165
+#: monitor/ReadyWatcher.vala:169
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr ""
