@@ -47,8 +47,7 @@ public bool in_testing_mode()
 
 public bool in_demo_mode()
 {
-  var demo_str = Environment.get_variable("DEJA_DUP_DEMO");
-  return (demo_str != null && int.parse(demo_str) > 0);
+  return Config.PROFILE == "Screenshot";
 }
 
 string current_time_as_iso8601()
@@ -537,8 +536,11 @@ public async string get_nickname (File f)
     try {
       var info = yield f.query_info_async(FileAttribute.STANDARD_DISPLAY_NAME,
                                           FileQueryInfoFlags.NOFOLLOW_SYMLINKS);
+      var username = info.get_display_name();
+      if (in_demo_mode())
+        username = "user";
       // Translators: this is the home folder and %s is the user's username
-      s = _("Home (%s)").printf(info.get_display_name());
+      s = _("Home (%s)").printf(username);
     }
     catch (Error e) {
       warning("%s\n", e.message);

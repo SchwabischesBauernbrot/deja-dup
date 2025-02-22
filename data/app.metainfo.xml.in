@@ -62,7 +62,7 @@ SPDX-FileCopyrightText: Michael Terry
 
   <branding>
     <!--
-     See https://gitlab.gnome.org/GNOME/gnome-software/-/wikis/Software-metadata
+     See https://gnome.pages.gitlab.gnome.org/gnome-software/help/C/software-metadata.html
      for tips on defining these and ensuring good contrast.
 
      Ideal goals:
@@ -85,7 +85,7 @@ SPDX-FileCopyrightText: Michael Terry
     <value key="GnomeSoftware::key-colors">[(48, 77, 100), (123, 201, 255)]</value>
   </custom>
 
-  <!-- Run ./demo.sh to recreate these screenshots -->
+  <!-- Run the org.gnome.DejaDupScreenshot flatpak to recreate these screenshots -->
   <!-- I use commit hashes instead of tags here because with tags,
        I found that testing a flathub build before creating the tag would fail as a result,
        and that test is a useful pre-release check. So just make sure that you update the

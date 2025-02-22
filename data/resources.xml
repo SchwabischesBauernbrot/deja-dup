@@ -42,4 +42,8 @@ SPDX-FileCopyrightText: Michael Terry
     <file preprocess="xml-stripblanks" alias="icons/scalable/apps/@icon@.svg">icons/@icon@.svg</file>
     <file preprocess="xml-stripblanks" alias="icons/scalable/apps/@icon@-symbolic.svg">icons/org.gnome.DejaDup-symbolic.svg</file>
   </gresource>
+
+  <gresource prefix="/org/gnome/DejaDupScreenshot">
+    <file alias="style.css">screenshot.css</file>
+  </gresource>
 </gresources>
