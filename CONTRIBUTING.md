@@ -34,14 +34,15 @@ This is recommended if you intend to contribute back a patch.
 ## Using GNOME Builder
 
 This is the easiest option.
-Read the [online instructions](https://welcome.gnome.org/app/DejaDup//#working-on-the-code)
+Read the [online instructions](https://welcome.gnome.org/app/DejaDup/#working-on-the-code)
 for setting up Builder.
 
 Builder will install dependencies, build, and run Déjà Dup for you.
 
-Note: you should probably also separately install the nightly flatpak build
-for Déjà Dup, since that will provide some better system integration for when
-you run the app inside Builder: `flatpak install org.gnome.DejaDupDevel`
+Note: you should probably also separately
+[install the nightly flatpak build for Déjà Dup](https://welcome.gnome.org/app/DejaDup/#installing-a-nightly-build),
+since that will provide some better system integration for when
+you run the app inside Builder.
 
 ## Using Meson
 

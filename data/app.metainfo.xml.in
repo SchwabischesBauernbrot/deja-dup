@@ -62,7 +62,7 @@ SPDX-FileCopyrightText: Michael Terry
 
   <branding>
     <!--
-     See https://gitlab.gnome.org/GNOME/gnome-software/-/wikis/Software-metadata
+     See https://gnome.pages.gitlab.gnome.org/gnome-software/help/C/software-metadata.html
      for tips on defining these and ensuring good contrast.
 
      Ideal goals:
@@ -85,26 +85,26 @@ SPDX-FileCopyrightText: Michael Terry
     <value key="GnomeSoftware::key-colors">[(48, 77, 100), (123, 201, 255)]</value>
   </custom>
 
-  <!-- Run ./demo.sh to recreate these screenshots -->
+  <!-- Run the org.gnome.DejaDupScreenshot flatpak to recreate these screenshots -->
   <!-- I use commit hashes instead of tags here because with tags,
        I found that testing a flathub build before creating the tag would fail as a result,
        and that test is a useful pre-release check. So just make sure that you update the
        screenshots first, then edit the link in a second commit once you know the hash. -->
   <screenshots>
     <screenshot type="default" environment="gnome">
-      <image type="source" width="772" height="582">https://gitlab.gnome.org/World/deja-dup/raw/a20cb127d41acbcd60552c8178d4d5cb3aed5097/data/screenshots/1-main.png</image>
+      <image type="source" width="772" height="582">https://gitlab.gnome.org/World/deja-dup/raw/9be0f0702dd3b9f842a3a952d56d5e6a3861f663/data/screenshots/1-main.png</image>
       <caption>Back up your files automatically — set it and forget it</caption>
     </screenshot>
     <screenshot environment="gnome">
-      <image type="source" width="772" height="582">https://gitlab.gnome.org/World/deja-dup/raw/a20cb127d41acbcd60552c8178d4d5cb3aed5097/data/screenshots/2-restore.png</image>
+      <image type="source" width="772" height="582">https://gitlab.gnome.org/World/deja-dup/raw/9be0f0702dd3b9f842a3a952d56d5e6a3861f663/data/screenshots/2-restore.png</image>
       <caption>Restoring is a breeze — browse your files and select which to restore</caption>
     </screenshot>
     <screenshot environment="gnome">
-      <image type="source" width="772" height="582">https://gitlab.gnome.org/World/deja-dup/raw/a20cb127d41acbcd60552c8178d4d5cb3aed5097/data/screenshots/3-preferences.png</image>
+      <image type="source" width="772" height="582">https://gitlab.gnome.org/World/deja-dup/raw/9be0f0702dd3b9f842a3a952d56d5e6a3861f663/data/screenshots/3-preferences.png</image>
       <caption>Back up to the cloud, a network server, or a local drive</caption>
     </screenshot>
     <screenshot environment="gnome">
-      <image type="source" width="772" height="582">https://gitlab.gnome.org/World/deja-dup/raw/a20cb127d41acbcd60552c8178d4d5cb3aed5097/data/screenshots/4-folders.png</image>
+      <image type="source" width="772" height="582">https://gitlab.gnome.org/World/deja-dup/raw/9be0f0702dd3b9f842a3a952d56d5e6a3861f663/data/screenshots/4-folders.png</image>
       <caption>Take control of your backup by choosing exactly which folders to include</caption>
     </screenshot>
   </screenshots>
