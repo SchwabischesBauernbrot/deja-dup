@@ -91,7 +91,6 @@ public class DejaDupApp : Adw.Application
         return 1;
       }
 
-      close_excess_modals();
       if (get_operation() != null) {
         command_line.printerr("%s\n", _("An operation is already in progress"));
         return 1;
@@ -104,7 +103,6 @@ public class DejaDupApp : Adw.Application
       restore_files(file_list);
     }
     else if (options.contains("backup")) {
-      close_excess_modals();
       if (get_operation() != null) {
         command_line.printerr("%s\n", _("An operation is already in progress"));
         return 1;
@@ -434,10 +432,10 @@ public class DejaDupApp : Adw.Application
 
   public void restore_files(List<File> file_list, string? when = null, DejaDup.FileTree? tree = null)
   {
-    close_excess_modals();
     if (get_operation() != null) {
       activate();
     } else {
+      close_excess_modals();
       assign_op(new AssistantRestore.with_files(file_list, when, tree), false);
     }
   }
