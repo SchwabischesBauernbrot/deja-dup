@@ -6,6 +6,17 @@
 
 using GLib;
 
+// There are three notification IDs we send out:
+// 1. "prompt": this is used to encourage using Deja Dup in first place.
+//    Only sent once, if user hasn't ever opened Deja Dup.
+// 2. "backup-status": this is used to update the user about an ongoing
+//    backup - "it's started" or "there was a problem" or "attention needed".
+//    Note that we do use this ID even for restores.
+// 3. null: this is used for messages we don't intend to withdraw - only
+//    currently used for "backup finished" messages, which should pile up as
+//    needed and be a bit of a log for the user, if they really never clean
+//    up. This also makes it harder to accidentally withdraw the final
+//    "finished" message, which we have done in the past, whoops.
 public class Notifications : Object
 {
   public static void automatic_backup_started()
@@ -35,7 +46,13 @@ public class Notifications : Object
         body = _("This snap release is deprecated and might not receive updates.");
       }
 
-      send_status(title, body, priority);
+      // A "backup finished" notification shouldn't be withdrawn or replaced.
+      // It is not the same as an in-progress report and we don't want to
+      // withdraw it when the operation stops.
+      // So first, withdraw the status one, and add a new notification with
+      // a null ID so it's not withdrawable.
+      withdraw_status();
+      send_status(title, body, priority, null);
     }
     else if (!window_is_active(parent) && !success && !cancelled) {
       send_status(_("Backup failed"));
@@ -88,10 +105,9 @@ public class Notifications : Object
     Application.get_default().send_notification("prompt", note);
   }
 
-  public static void close_all()
+  public static void operation_closed()
   {
     withdraw_status();
-    Application.get_default().withdraw_notification("prompt");
   }
 
   static Notification make_note(string title, string? body)
@@ -116,11 +132,12 @@ public class Notifications : Object
   }
 
   static void send_status(string title, string? body = null,
-    NotificationPriority priority = NotificationPriority.NORMAL)
+    NotificationPriority priority = NotificationPriority.NORMAL,
+    string? id = "backup-status")
   {
     var note = make_note(title, body);
     note.set_priority(priority);
-    Application.get_default().send_notification("backup-status", note);
+    Application.get_default().send_notification(id, note);
   }
 
   static void withdraw_status()

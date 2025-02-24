@@ -691,7 +691,7 @@ public abstract class AssistantOperation : Assistant
   public void hide_everything()
   {
     force_close();
-    Notifications.close_all();
+    Notifications.operation_closed();
   }
 
   // Stop operation, does not need to be graceful - used to quickly stop as
