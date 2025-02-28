@@ -1,15 +1,15 @@
 # Hungarian translation for deja-dup.
-# Copyright (c) 2014, 2021, 2022, 2023, 2024 Free Software Foundation, Inc.
+# Copyright (c) 2014, 2021, 2022, 2023, 2024, 2025 Free Software Foundation, Inc.
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Balázs Meskó <mesko.balazs at fsf dot hu>, 2021, 2022, 2024.
-# Balázs Úr <ur.balazs at fsf dot hu>, 2021, 2022, 2023, 2024.
+# Balázs Úr <ur.balazs at fsf dot hu>, 2021, 2022, 2023, 2024, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-08-14 22:26+0000\n"
-"PO-Revision-Date: 2024-08-17 22:22+0200\n"
+"POT-Creation-Date: 2025-02-24 02:25+0000\n"
+"PO-Revision-Date: 2025-02-28 17:57+0100\n"
 "Last-Translator: Balázs Úr <ur.balazs at fsf dot hu>\n"
 "Language-Team: Hungarian <openscope at fsf dot hu>\n"
 "Language: hu\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Lokalize 23.08.4\n"
+"X-Generator: Lokalize 23.08.5\n"
 
 #: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
 msgid "Co_ntinue"
@@ -139,7 +139,6 @@ msgid "In order to continue, the following packages need to be installed:"
 msgstr "A folytatáshoz telepíteni kell az alábbi csomagokat:"
 
 #: app/AssistantOperation.vala:350
-#| msgid "Bad encryption password."
 msgid "Wrong encryption password. Try again."
 msgstr "Rossz titkosítási jelszó. Próbálja újra."
 
@@ -495,43 +494,43 @@ msgstr "Válasszon mappát"
 msgid "Location not available"
 msgstr "Érvénytelen hely"
 
-#: app/Notifications.vala:13
+#: app/Notifications.vala:24
 msgid "Starting scheduled backup"
 msgstr "Ütemezett biztonsági mentés elkezdése"
 
-#: app/Notifications.vala:18
+#: app/Notifications.vala:29
 msgid "Scheduled backup delayed"
 msgstr "Ütemezett biztonsági mentés késleltetve"
 
-#: app/Notifications.vala:25
+#: app/Notifications.vala:36
 msgid "Backup completed"
 msgstr "A biztonsági mentés befejeződött"
 
-#: app/Notifications.vala:30
+#: app/Notifications.vala:41
 msgid "Backup finished"
 msgstr "Biztonsági mentés kész"
 
-#: app/Notifications.vala:31
+#: app/Notifications.vala:42
 msgid "But not all files were successfully backed up."
 msgstr "De nem minden fájl lett sikeresen mentve."
 
-#: app/Notifications.vala:35 data/ui/SnapBanner.ui:12
+#: app/Notifications.vala:46 data/ui/SnapBanner.ui:12
 msgid "This snap release is deprecated and might not receive updates."
 msgstr "Ez a snap kiadás elavult, és lehet, hogy nem kap frissítéseket."
 
-#: app/Notifications.vala:41
+#: app/Notifications.vala:58
 msgid "Backup failed"
 msgstr "Biztonsági mentés sikertelen"
 
-#: app/Notifications.vala:53
+#: app/Notifications.vala:70
 msgid "Restore failed"
 msgstr "Helyreállítás sikertelen"
 
-#: app/Notifications.vala:79
+#: app/Notifications.vala:96
 msgid "Keep your files safe by backing up regularly"
 msgstr "Tartsa fájljait biztonságban rendszeres biztonsági mentéssel"
 
-#: app/Notifications.vala:80
+#: app/Notifications.vala:97
 msgid ""
 "Important documents, data, and settings can be protected by storing them in "
 "a backup. In the case of a disaster, you would be able to recover them from "
@@ -540,11 +539,11 @@ msgstr ""
 "A fontos dokumentumok, adatok és beállítások megóvhatók, ha biztonsági "
 "mentést készít róluk. Így bármilyen esetben helyreállíthatja azokat."
 
-#: app/Notifications.vala:85
+#: app/Notifications.vala:102
 msgid "Don’t Show Again"
 msgstr "Ne jelenjen meg újra"
 
-#: app/Notifications.vala:86
+#: app/Notifications.vala:103
 msgid "Open Backups"
 msgstr "Biztonsági mentések megnyitása"
 
@@ -658,11 +657,11 @@ msgstr "Biztonsági mentés azonnali indítása"
 msgid "Please list files to restore"
 msgstr "Sorolja fel a helyreállítandó fájlokat"
 
-#: app/main.vala:96 app/main.vala:109
+#: app/main.vala:95 app/main.vala:107
 msgid "An operation is already in progress"
 msgstr "Már folyamatban van egy művelet"
 
-#: app/main.vala:402
+#: app/main.vala:377
 msgid "translator-credits"
 msgstr ""
 "Meskó Balázs <mesko dot balazs at fsf dot hu>\n"
@@ -691,7 +690,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:507 data/app.metainfo.xml.in:11
+#: app/main.vala:482 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Biztonsági mentések"
 
@@ -882,10 +881,25 @@ msgstr ""
 "hálózati kapcsolatokon (pl. 4G)."
 
 #: data/app.gschema.xml.in:85
+msgid "Whether to ignore Power Saver mode"
+msgstr "Hagyja-e figyelmen kívül az energiatakarékos módot"
+
+#: data/app.gschema.xml.in:86
+#| msgid ""
+#| "If false, Déjà Dup will refuse to run scheduled backups over metered "
+#| "network connections (like 4G)."
+msgid ""
+"If false, Déjà Dup will refuse to run scheduled backups during Power Saver "
+"mode."
+msgstr ""
+"Ha hamis, akkor a Déjà Dup megtagadja az ütemezett biztonsági mentések"
+" futtatását energiatakarékos mód alatt."
+
+#: data/app.gschema.xml.in:90
 msgid "Command to run before the backup tool"
 msgstr "A biztonsági mentési eszköz előtt futtatandó parancs"
 
-#: data/app.gschema.xml.in:86
+#: data/app.gschema.xml.in:91
 msgid ""
 "Useful if you need to manually mount a folder, for example. If this command "
 "fails, the backup won't start."
@@ -893,11 +907,11 @@ msgstr ""
 "Hasznos, ha például kézzel kell csatolnia egy mappát. Ha ez a parancs "
 "sikertelen, akkor a biztonsági mentés nem fog elindulni."
 
-#: data/app.gschema.xml.in:90
+#: data/app.gschema.xml.in:95
 msgid "Command to run after the backup tool"
 msgstr "A biztonsági mentési eszköz után futtatandó parancs"
 
-#: data/app.gschema.xml.in:91
+#: data/app.gschema.xml.in:96
 msgid ""
 "Useful if you need to clean up after your setup command. Failures are "
 "ignored."
@@ -905,11 +919,11 @@ msgstr ""
 "Hasznos, ha takarítani kell a beállítási parancs után. A hibák figyelmen "
 "kívül lesznek hagyva."
 
-#: data/app.gschema.xml.in:95
+#: data/app.gschema.xml.in:100
 msgid "Command to run around the backup tool"
 msgstr "A biztonsági mentési eszköz körül futtatandó parancs"
 
-#: data/app.gschema.xml.in:96
+#: data/app.gschema.xml.in:101
 msgid ""
 "Useful if you need to limit resources or otherwise wrap the execution of the "
 "tool command. An example value might be 'trickle -u 500' which would result "
@@ -920,11 +934,11 @@ msgstr ""
 "u 500”, amely azt eredményezné, hogy így futna a deja-dup: „trickle -u 500 "
 "duplicity …”."
 
-#: data/app.gschema.xml.in:124
+#: data/app.gschema.xml.in:129
 msgid "Type of location to store backup"
 msgstr "A hely típusa, a biztonsági mentések tárolásához"
 
-#: data/app.gschema.xml.in:125
+#: data/app.gschema.xml.in:130
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
@@ -932,13 +946,13 @@ msgstr ""
 "A mentés helyének típusa. Automatikus választás esetén az elérhetőkből "
 "kiválasztja az alapértelmezettet."
 
-#: data/app.gschema.xml.in:137 data/app.gschema.xml.in:160
-#: data/app.gschema.xml.in:173 data/app.gschema.xml.in:181
-#: data/app.gschema.xml.in:188
+#: data/app.gschema.xml.in:142 data/app.gschema.xml.in:165
+#: data/app.gschema.xml.in:178 data/app.gschema.xml.in:186
+#: data/app.gschema.xml.in:193
 msgid "The folder where backups are stored"
 msgstr "A mappa, ahol a biztonsági mentések tárolódnak"
 
-#: data/app.gschema.xml.in:138
+#: data/app.gschema.xml.in:143
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
@@ -946,11 +960,11 @@ msgstr ""
 "A biztonsági mentéseket tároló könyvtárstruktúra. Az útvonalak lehetnek "
 "abszolút elérési utak, vagy relatívak a home könyvtárhoz képest."
 
-#: data/app.gschema.xml.in:145
+#: data/app.gschema.xml.in:150
 msgid "UUID"
 msgstr "UUID"
 
-#: data/app.gschema.xml.in:146
+#: data/app.gschema.xml.in:151
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
@@ -958,23 +972,23 @@ msgstr ""
 "A meghajtó egyedi fájlrendszer azonosítója. A meghajtó csatlakoztatásakor ez "
 "alapján lehet beazonosítani."
 
-#: data/app.gschema.xml.in:150 data/ui/Browser.ui:313
+#: data/app.gschema.xml.in:155 data/ui/Browser.ui:313
 msgid "Name"
 msgstr "Név"
 
-#: data/app.gschema.xml.in:151
+#: data/app.gschema.xml.in:156
 msgid "The name of the external drive."
 msgstr "Külső meghajtó neve."
 
-#: data/app.gschema.xml.in:155
+#: data/app.gschema.xml.in:160
 msgid "Icon"
 msgstr "Ikon"
 
-#: data/app.gschema.xml.in:156
+#: data/app.gschema.xml.in:161
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "A külső meghajtó ikonja, mint szerializált GIcon."
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:166
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
@@ -982,15 +996,15 @@ msgstr ""
 "A biztonsági mentéseket tároló könyvtárstruktúra. Az útvonalak a meghajtón "
 "belül relatívak."
 
-#: data/app.gschema.xml.in:168
+#: data/app.gschema.xml.in:173
 msgid "The server address"
 msgstr "A szerver címe"
 
-#: data/app.gschema.xml.in:169
+#: data/app.gschema.xml.in:174
 msgid "The URI of the remote server location."
 msgstr "A távoli szerver URI címe."
 
-#: data/app.gschema.xml.in:174
+#: data/app.gschema.xml.in:179
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
@@ -1146,7 +1160,7 @@ msgstr "Mellőzendő mappák"
 msgid "These folders are always ignored:"
 msgstr "Ezek a mappák mindig mellőzve lesznek:"
 
-#: data/ui/ConfigFolderPage.ui:72
+#: data/ui/ConfigFolderPage.ui:73
 msgid "Re_set All Folders…"
 msgstr "Összes mappa vi_sszaállítása…"
 
@@ -1407,7 +1421,7 @@ msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Várakozás %s kapcsolódására…"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:160
+#: monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr ""
 "A biztonsági mentés megkezdődik, amikor a hálózati kapcsolat elérhetővé "
@@ -1522,22 +1536,22 @@ msgstr ""
 "A Samba hálózati helyeknek gépnevet és megosztásnevet is tartalmaznia kell."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:540
+#: libdeja/CommonUtils.vala:543
 #, c-format
 msgid "Home (%s)"
 msgstr "Saját mappa (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:545
+#: libdeja/CommonUtils.vala:548
 msgid "Home"
 msgstr "Saját mappa"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:550
+#: libdeja/CommonUtils.vala:553
 msgid "Trash"
 msgstr "Kuka"
 
-#: libdeja/CommonUtils.vala:612
+#: libdeja/CommonUtils.vala:615
 msgid "Backup encryption password"
 msgstr "Biztonsági mentést titkosító jelszó"
 
@@ -1586,8 +1600,8 @@ msgid ""
 "Could not back up the following files.  Please make sure you are able to "
 "open them."
 msgstr ""
-"Nem sikerült biztonsági mentést készíteni a következő fájlokról. Győződjön"
-" meg arról, hogy meg tudja-e ezeket nyitni."
+"Nem sikerült biztonsági mentést készíteni a következő fájlokról. Győződjön "
+"meg arról, hogy meg tudja-e ezeket nyitni."
 
 #: libdeja/OperationBackup.vala:44 libdeja/OperationVerify.vala:39
 msgid "Verifying backup…"
@@ -1602,8 +1616,8 @@ msgid ""
 "Could not restore the following files.  Please make sure you are able to "
 "write to them."
 msgstr ""
-"Nem sikerült helyreállítani a következő fájlokat. Győződjön meg arról, hogy"
-" van-e írási joga rájuk."
+"Nem sikerült helyreállítani a következő fájlokat. Győződjön meg arról, hogy "
+"van-e írási joga rájuk."
 
 #: libdeja/duplicity/DuplicityJob.vala:75
 #: libdeja/duplicity/DuplicityJob.vala:137
@@ -1657,8 +1671,15 @@ msgstr "Tisztítás…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
+#. Sometimes Restic doesn't emit an exit_error message like it should.
+#. But we only care if we can detect/process the code.
+#. It also returns an error without an actual message in cases like
+#. restoring where there are some per-file errors, which we don't want
+#. to handle as an error. So we only process this if the code is above 1.
+#. Generic ToolInstance handling will handle the 1 case.
 #: libdeja/duplicity/DuplicityJob.vala:641
 #: libdeja/duplicity/DuplicityJob.vala:1036 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/restic/ResticInstance.vala:130
 msgid "Failed with an unknown error."
 msgstr "Ismeretlen hiba lépett fel."
 
@@ -1783,7 +1804,6 @@ msgstr ""
 
 #: libdeja/restic/ResticJob.vala:177
 #, c-format
-#| msgid "Could not mount storage location."
 msgid "Could not find storage location ‘%s’."
 msgstr "Nem sikerült megtalálni a(z) „%s” tárolóhelyet."
 
@@ -1815,13 +1835,14 @@ msgstr "Nem sikerült értelmezni a restic verzióját."
 msgid "This storage location is not yet supported."
 msgstr "Ez a tárolóhely még nem támogatott."
 
-#: monitor/ReadyWatcher.vala:151
+#: monitor/ReadyWatcher.vala:155
 msgid "Backup will begin when power saver mode is no longer active."
 msgstr "A biztonsági mentés elindul, ha az energiatakarékos mód már nem aktív."
 
-#: monitor/ReadyWatcher.vala:165
+#: monitor/ReadyWatcher.vala:169
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr ""
 "A biztonsági mentés elindul, amint elérhető lesz egy nem fizetős hálózati "
 "kapcsolat."
+
