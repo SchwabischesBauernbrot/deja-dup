@@ -20,8 +20,10 @@ internal class BorgInstance : ToolInstance
     // FIXME message({"ERROR", "1"}, null, e.message);
   }
 
-  protected override bool _process_line(string stanza, string line) throws Error
+  protected override bool _process_line(string stanza, string line, out bool loggable) throws Error
   {
+    loggable = true;
+
     var stanza_done = line == "}" || (line.has_prefix("{") && line.length > 1);
     if (!stanza_done)
       return false;

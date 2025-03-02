@@ -75,8 +75,8 @@ internal abstract class ToolInstance : Object
 
   protected abstract void _send_error(Error e);
 
-  // true if we finished the stanza
-  protected abstract bool _process_line(string stanza, string line) throws Error;
+  // true if we finished the stanza, loggable indicates if the line should be saved in the debug logs
+  protected abstract bool _process_line(string stanza, string line, out bool loggable) throws Error;
 
   // true if environment variable is allowed.
   // By and large we want variables by default (think things like HTTP_PROXY),
@@ -160,10 +160,14 @@ internal abstract class ToolInstance : Object
                                    },
                                    out child_pid, null, out stdout, out stderr);
 
+    var cmd_msg = "Running the following tool (%i) command: %s".printf(
+      (int)child_pid, user_cmd
+    );
     if (verbose)
-      print("Running the following tool (%i) command: %s\n", (int)child_pid, user_cmd);
+      print("%s\n", cmd_msg);
     else
-      debug("Running the following tool (%i) command: %s\n", (int)child_pid, user_cmd);
+      debug("%s\n", cmd_msg);
+    add_stanza_to_tail(cmd_msg);
 
     watch_id = ChildWatch.add(child_pid, spawn_finished);
 
@@ -206,8 +210,10 @@ internal abstract class ToolInstance : Object
         stanza += line;
 
         try {
-          if (_process_line(stanza, line)) {
-            add_stanza_to_tail(stanza);
+          bool loggable = true;
+          if (_process_line(stanza, line, out loggable)) {
+            if (loggable)
+              add_stanza_to_tail(stanza);
             stanza = "";
           }
         }

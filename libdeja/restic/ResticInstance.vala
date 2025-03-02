@@ -46,8 +46,10 @@ internal class ResticInstance : ToolInstance
     return !name.has_prefix("RESTIC_");
   }
 
-  protected override bool _process_line(string stanza, string line) throws Error
+  protected override bool _process_line(string stanza, string line, out bool loggable) throws Error
   {
+    loggable = true;
+
     // Most messages are dictionaries, but the snapshots command gives an array
     var is_stanza = (line.has_prefix("{") && line.has_suffix("}")) ||
                     (line.has_prefix("[") && line.has_suffix("]"));
@@ -64,6 +66,9 @@ internal class ResticInstance : ToolInstance
     if (reader.read_member("message_type"))
       msgid = reader.get_string_value();
     reader.end_member();
+
+    if (msgid == "status")
+      loggable = false; // status is too noisy when debugging
 
     // Handle exit errors separately, because older versions may not yet
     // have a proper code for some errors, and we have to inspect the error
