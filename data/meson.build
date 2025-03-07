@@ -61,7 +61,7 @@ gschema = configure_file(
   output: f'@application_id@.gschema.xml',
 )
 
-custom_target(
+gschema_compiled = custom_target(
   'gschema',
   build_by_default: true,
   command: [glib_compile_schemas, meson.current_build_dir()],

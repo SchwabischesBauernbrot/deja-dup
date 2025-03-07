@@ -48,10 +48,10 @@ You'll want to depend on the following runtime dependencies for your distro:
 
 ### Restic
 
-Restic is an alternative backup tool (instead of Duplicity) for which Déjà Dup
-has experimental support. It is not enabled by default.
+Restic is an alternative backup tool (instead of Duplicity) that Déjà Dup
+supports. It is not yet enabled by default.
 
-Eventually, we may use it for some advanced features that Duplicity can't
+Eventually, we may switch to it for some advanced features that Duplicity can't
 provide, like changing the encryption password or more fine-tuned storage
 management.
 
@@ -64,6 +64,10 @@ Here's how you enable it as an opt-in feature for users:
 
 - Set `-Denable_restic=true` when building
 - Depend on `restic` 0.17.1
+
+To go even further and enable it by default (i.e. without an opt-in, only
+using Duplicity for existing backups):
+- Also set `-Drestic_by_default=true`
 
 ### PackageKit
 

@@ -73,6 +73,7 @@ public abstract class Operation : Object
     set_passphrase(state.passphrase);
   }
 
+  internal ToolPlugin tool;
   internal ToolJob job;
   protected string passphrase;
   bool finished = false;
@@ -84,8 +85,17 @@ public abstract class Operation : Object
   {
     action_desc_changed(_("Preparing…"));
 
-    yield check_dependencies();
+    yield check_backend_dependencies();
     if (finished) // might have been cancelled during check above
+      return;
+
+    if (!yield make_tool())
+      return;
+    if (finished)
+      return;
+
+    yield check_tool_dependencies();
+    if (finished)
       return;
 
     string stdout, stderr;
@@ -118,14 +128,14 @@ public abstract class Operation : Object
     }
 
     string support_explanation;
-    if (!DejaDup.get_tool().supports_backend(backend.kind, out support_explanation)) {
+    if (!tool.supports_backend(backend.kind, out support_explanation)) {
       raise_error(support_explanation, null);
       send_done(false, false);
       return;
     }
 
     try {
-      job = DejaDup.get_tool().create_job();
+      job = tool.create_job();
     }
     catch (Error e) {
       raise_error(e.message, null);
@@ -371,13 +381,9 @@ public abstract class Operation : Object
   }
 #endif
 
-  // Returns true if we're all set, false if we should wait for install
-  async void check_dependencies()
+  async void check_dependencies(string[] deps)
   {
 #if HAS_PACKAGEKIT
-    var deps = backend.get_dependencies();
-    foreach (string dep in DejaDup.get_tool().get_dependencies())
-      deps += dep;
     if (deps.length == 0)
       return;
 
@@ -426,6 +432,30 @@ public abstract class Operation : Object
     if (package_names.length > 0)
       install(package_names, package_ids); // will block
 #endif
+  }
+
+  async void check_backend_dependencies()
+  {
+    yield check_dependencies(backend.get_dependencies());
+  }
+
+  async void check_tool_dependencies()
+  {
+    yield check_dependencies(tool.get_dependencies());
+  }
+
+  async bool make_tool()
+  {
+    try {
+      yield backend.prepare();
+      tool = yield DejaDup.get_tool_for_backend(backend);
+      return true;
+    }
+    catch (Error e) {
+      raise_error(e.message, null);
+      send_done(false, false);
+      return false;
+    }
   }
 }
 

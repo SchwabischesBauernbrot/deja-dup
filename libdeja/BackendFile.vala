@@ -67,6 +67,27 @@ public abstract class DejaDup.BackendFile : Backend
     }
   }
 
+  public override async List<string> peek_at_files()
+  {
+    var filenames = new List<string>();
+    var gfile = get_file_from_settings();
+    try {
+      var enumerator = yield gfile.enumerate_children_async(
+                         FileAttribute.STANDARD_NAME,
+                         FileQueryInfoFlags.NONE,
+                         Priority.LOW, null);
+      var infos = yield enumerator.next_files_async(20, Priority.LOW, null);
+      foreach (var info in infos) {
+        filenames.append(info.get_name());
+      }
+      return filenames;
+    }
+    catch (Error e) {
+      // ignore, just return no files
+      return filenames;
+    }
+  }
+
   public override async void prepare() throws Error
   {
     will_unmount = (yield mount()) || will_unmount;

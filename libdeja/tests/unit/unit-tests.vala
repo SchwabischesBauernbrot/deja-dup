@@ -145,6 +145,96 @@ void prompt()
   assert(DejaDup.make_prompt_check() == true);
 }
 
+void tool_migration()
+{
+  DejaDup.get_settings().set_string("tool", "restic");
+  DejaDup.get_settings("Google").set_string("folder", "/root/");
+  DejaDup.get_settings("Local").set_string("folder", "");
+
+  DejaDup.initialize();
+
+  assert(DejaDup.get_settings().get_string("tool") == "migrated");
+  assert(DejaDup.get_settings().get_string("tool-when-new") == "restic");
+  assert(DejaDup.get_settings("Drive").get_string("folder") == "$HOSTNAME/restic");
+  assert(DejaDup.get_settings("Google").get_string("folder") == "/root/restic");
+  assert(DejaDup.get_settings("Local").get_string("folder") == "restic");
+  assert(DejaDup.get_settings("Microsoft").get_string("folder") == "$HOSTNAME/restic");
+  assert(DejaDup.get_settings("Remote").get_string("folder") == "$HOSTNAME/restic");
+}
+
+async void tool_detect() throws Error
+{
+  var root = DirUtils.make_tmp("deja-XXXXXX");
+  DejaDup.get_settings("Local").set_string("folder", root);
+
+  var backend = new DejaDup.BackendLocal(null);
+  yield backend.prepare();
+
+  DejaDup.ToolPlugin plugin;
+
+  // check that the default tool on an empty folder is correct
+  plugin = yield DejaDup.get_tool_for_backend(backend);
+#if ENABLE_RESTIC && RESTIC_BY_DEFAULT
+  assert(plugin.name == "restic");
+#else
+  assert(plugin.name == "duplicity");
+#endif
+
+  // can adjust the tool for empty folders
+  DejaDup.get_settings().set_string("tool-when-new", "restic");
+  plugin = yield DejaDup.get_tool_for_backend(backend);
+  assert(plugin.name == "restic");
+
+  DejaDup.get_settings().set_string("tool-when-new", "duplicity");
+  plugin = yield DejaDup.get_tool_for_backend(backend);
+  assert(plugin.name == "duplicity");
+
+  // can detect duplicity files
+  DejaDup.get_settings("Local").set_string("folder", root + "/dup");
+  yield backend.prepare();
+  FileUtils.set_contents(root + "/dup/duplicity-longname.vol1.gpg", "");
+  DirUtils.create(root + "/dup/restic", 0700); // confirm this doesn't confuse us
+  plugin = yield DejaDup.get_tool_for_backend(backend);
+  assert(plugin.name == "duplicity");
+
+  // can detect restic files
+  DejaDup.get_settings("Local").set_string("folder", root + "/rest");
+  yield backend.prepare();
+  FileUtils.set_contents(root + "/rest/config", "");
+  DirUtils.create(root + "/rest/data", 0700);
+  DirUtils.create(root + "/rest/index", 0700);
+  DirUtils.create(root + "/rest/keys", 0700);
+  DirUtils.create(root + "/rest/locks", 0700);
+  DirUtils.create(root + "/rest/snapshots", 0700);
+  plugin = yield DejaDup.get_tool_for_backend(backend);
+  assert(plugin.name == "restic");
+
+  // errors out with unknown files
+  DejaDup.get_settings("Local").set_string("folder", root + "/bogus");
+  yield backend.prepare();
+  FileUtils.set_contents(root + "/bogus/hello.txt", "");
+  try {
+    yield DejaDup.get_tool_for_backend(backend);
+    assert(false);
+  } catch (OptionError.FAILED err) {
+    assert(err.message == "Unrecognized files in storage location. Choose an empty folder instead.");
+  }
+}
+void wrap_tool_detect()
+{
+  var loop = new MainLoop();
+  tool_detect.begin((obj, res) => {
+    try {
+      tool_detect.end(res);
+    } catch (Error err) {
+      warning("%s", err.message);
+      assert(false);
+    }
+    loop.quit();
+  });
+  loop.run();
+}
+
 string get_srcdir()
 {
   var srcdir = Environment.get_variable("srcdir");
@@ -188,6 +278,8 @@ int main(string[] args)
   unit.add(new TestCase("parse-dir", setup, parse_dir, teardown));
   unit.add(new TestCase("parse-version", setup, parse_version, teardown));
   unit.add(new TestCase("prompt", setup, prompt, teardown));
+  unit.add(new TestCase("tool-migration", setup, tool_migration, teardown));
+  unit.add(new TestCase("tool-detect", setup, wrap_tool_detect, teardown));
   TestSuite.get_root().add_suite((owned)unit);
 
   return Test.run();

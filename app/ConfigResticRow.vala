@@ -9,10 +9,10 @@ using GLib;
 public class ConfigResticRow: SwitchRow
 {
   construct {
-    title = _("Use _Restic instead of Duplicity");
+    title = _("Use _Restic for new backups");
 
     var settings = DejaDup.get_settings();
-    settings.bind_with_mapping(DejaDup.TOOL_KEY,
+    settings.bind_with_mapping(DejaDup.TOOL_WHEN_NEW_KEY,
                                this, "active",
                                SettingsBindFlags.DEFAULT,
                                get_mapping, set_mapping,
@@ -28,7 +28,7 @@ public class ConfigResticRow: SwitchRow
 
   static Variant set_mapping(Value val, VariantType expected_type, void *data)
   {
-    var tool_name = val.get_boolean() ? "restic" : "duplicity";
+    var tool_name = val.get_boolean() ? "restic" : "auto";
     return new Variant.string(tool_name);
   }
 }

@@ -37,7 +37,6 @@ internal abstract class DejaDup.ToolJoblet : DejaDup.ToolJob
     List<string> envp = null;
 
     try {
-      yield backend.prepare();
       yield prepare();
       prepare_args(ref argv, ref envp); // let subclasses add what they want
     }

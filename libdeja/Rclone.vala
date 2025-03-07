@@ -49,4 +49,51 @@ internal class Rclone : Object
     else
       return Config.RCLONE_COMMAND;
   }
+
+  public static async List<string> list_files(DejaDup.Backend backend, int max)
+  {
+    var envp = new List<string>();
+    var target = Rclone.fill_envp_from_backend(backend, ref envp);
+
+    var launcher = new SubprocessLauncher(
+      SubprocessFlags.STDOUT_PIPE | SubprocessFlags.STDERR_SILENCE
+    );
+
+    // Set environment
+    foreach (var env in envp) {
+      var parts = env.split("=", 2);
+      launcher.setenv(parts[0], parts[1], true);
+    }
+
+    // Launch it!
+    Subprocess rclone;
+    try {
+      rclone = launcher.spawn(Rclone.rclone_command(), "lsf", target);
+    } catch (Error err) {
+      warning("Could not launch Rclone to list files: %s", err.message);
+      return new List<string>();
+    }
+
+    // Grab stdout
+    var stdout_raw = rclone.get_stdout_pipe();
+    var stdout = new DataInputStream(stdout_raw);
+
+    // And gather up the first `max` lines
+    var files = new List<string>();
+    for (int i = 0; i < max; i++) {
+      try {
+        var line = yield stdout.read_line_utf8_async(Priority.LOW);
+        if (line == null)
+          break;
+        if (line.data[line.length - 1] == '/')
+          line.data[line.length - 1] = 0;
+        files.append(line);
+      } catch (Error err) {
+        warning("Could not parse Rclone output: %s", err.message);
+        break;
+      }
+    }
+
+    return files;
+  }
 }

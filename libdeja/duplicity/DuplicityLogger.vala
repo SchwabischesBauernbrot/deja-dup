@@ -127,21 +127,21 @@ public class DejaDup.DuplicityLogger : Object
     return contents;
   }
 
-  // ******************
-
-  Queue<Stanza> tail; // last X stanzas of log output
-
-  construct {
-    tail = new Queue<Stanza>();
-  }
-
-  static string? get_cachefile()
+  public static string? get_cachefile()
   {
     var cachedir = Environment.get_user_cache_dir();
     if (cachedir == null)
       return null;
 
     return Path.build_filename(cachedir, Config.PACKAGE, "duplicity.log");
+  }
+
+  // ******************
+
+  Queue<Stanza> tail; // last X stanzas of log output
+
+  construct {
+    tail = new Queue<Stanza>();
   }
 
   void add_to_tail(Stanza stanza)

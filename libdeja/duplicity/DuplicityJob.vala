@@ -103,7 +103,6 @@ internal class DuplicityJob : DejaDup.ToolJob
 
     /* Get custom environment from backend, if needed */
     try {
-      yield backend.prepare();
       fill_envp_from_backend();
     }
     catch (Error e) {

@@ -25,15 +25,37 @@ public class DebugInfo
     if (dup_logger != null) {
       dup_logger.read_sync();
       var log = dup_logger.get_obscured_tail(obscurer);
-      text += "\nLatest Duplicity Log:\n%s".printf(log);
+      text += "\nLatest Duplicity Log:";
+
+      var timestamp = _get_file_timestamp(DejaDup.DuplicityLogger.get_cachefile());
+      if (timestamp != null)
+        text += " (%s)".printf(timestamp);
+
+      text += "\n" + log;
     }
 
     var restic_log = DejaDup.ResticLogger.from_cache_log(obscurer);
     if (restic_log != null) {
-      text += "\nLatest Restic Log:\n%s".printf(restic_log);
+      text += "\nLatest Restic Log:";
+
+      var timestamp = _get_file_timestamp(DejaDup.ResticLogger.get_cachefile());
+      if (timestamp != null)
+        text += " (%s)".printf(timestamp);
+
+      text += "\n" + restic_log;
     }
 
     return "```\n%s\n```".printf(text.chomp());
+  }
+
+  static string? _get_file_timestamp(string? filename)
+  {
+    if (filename == null)
+      return null;
+
+    var statbuf = Stat(filename);
+    var time = Time.local(statbuf.st_mtime);
+    return time.to_string();
   }
 
   static string get_system_info(DejaDup.LogObscurer obscurer)
@@ -43,15 +65,16 @@ public class DebugInfo
     if (install_env_name != null)
       version += " (%s)".printf(install_env_name);
 
+    var tool = DejaDup.get_default_tool();
     var text = "";
     text += "OS=%s\n".printf(Environment.get_os_info(OsInfoKey.PRETTY_NAME));
     text += "Desktop=%s\n".printf(Environment.get_variable("XDG_SESSION_DESKTOP"));
     text += "Locale=%s\n".printf(Intl.setlocale(LocaleCategory.MESSAGES, null));
     text += "Home=%s\n".printf(obscurer.replace_path(Environment.get_home_dir()));
     text += "Version=%s\n".printf(version);
-    text += "Tool Name=%s\n".printf(DejaDup.get_tool().name);
+    text += "Tool Name=%s\n".printf(tool.name);
     try {
-      text += "Tool Version=%s\n".printf(DejaDup.get_tool().get_version());
+      text += "Tool Version=%s\n".printf(tool.get_version());
     } catch (Error e) {
       text += "Tool Version=(unknown)\n";
     }

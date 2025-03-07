@@ -291,9 +291,15 @@ class BackupRunner : Object
 
     DejaDup.initialize();
 
-    if (op == null)
-      return;
+    if (op != null)
+      run_operation();
 
+    if (final_script != null)
+      run_script(final_script);
+  }
+
+  void run_operation()
+  {
     var loop = new MainLoop(null);
     op.done.connect((op, s, c, d) => {
       Test.message("Done: %d, %d, %s", (int)s, (int)c, d);
@@ -373,9 +379,6 @@ class BackupRunner : Object
 
     if (passphrases > 0)
       warning("Passphrases expected, but not seen");
-
-    if (final_script != null)
-      run_script(final_script);
   }
 }
 
@@ -682,7 +685,7 @@ void process_duplicity_block(KeyFile keyfile, string group, BackupRunner br) thr
 void duplicity_run()
 {
   var settings = DejaDup.get_settings();
-  settings.set_string(DejaDup.TOOL_KEY, "duplicity");
+  settings.set_string(DejaDup.TOOL_WHEN_NEW_KEY, "duplicity");
 
   try {
     var keyfile = load_script();
@@ -823,7 +826,6 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
 
   var local_settings = DejaDup.get_settings(DejaDup.LOCAL_ROOT);
   var backupdir = local_settings.get_string(DejaDup.LOCAL_FOLDER_KEY);
-  backupdir = Path.build_filename(backupdir, "restic");
 
   List<string> args = null;
 
@@ -1078,7 +1080,7 @@ void process_restic_block(KeyFile keyfile, string group, BackupRunner br) throws
 void restic_run()
 {
   var settings = DejaDup.get_settings();
-  settings.set_string(DejaDup.TOOL_KEY, "restic");
+  settings.set_string(DejaDup.TOOL_WHEN_NEW_KEY, "restic");
 
   try {
     var keyfile = load_script();
@@ -1088,7 +1090,7 @@ void restic_run()
     foreach (var group in groups) {
       if (group == "Operation")
         process_operation_block(keyfile, group, br);
-      else if (group == "Restic")
+      else if (group == "Restic" && br.op != null)
         process_restic_block(keyfile, group, br);
     }
 

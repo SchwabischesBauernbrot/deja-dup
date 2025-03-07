@@ -94,7 +94,7 @@ public class ConfigLocationRow : Adw.ComboRow
   {
     // If this backend is unsupported, only add it to the combo if it's currently selected
     var backend_key = DejaDup.Backend.get_key_name(settings);
-    if (backend_key != id && !DejaDup.get_tool().supports_backend(kind, null))
+    if (backend_key != id && !DejaDup.get_default_tool().supports_backend(kind, null))
       return;
 
     add_entry_full(id, icon == null ? null : new ThemedIcon(icon), label, group, null, kind);

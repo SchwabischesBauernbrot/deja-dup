@@ -73,6 +73,7 @@ if dbus_run_session.found()
       'script-' + t,
       dbus_run_session,
       args: [test_runner, join_paths(meson.current_source_dir(), 'scripts', t + '.test')],
+      depends: [gschema_compiled],
       env: ['srcdir=' + meson.current_source_dir()],
     )
   endforeach

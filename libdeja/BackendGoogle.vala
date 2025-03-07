@@ -103,6 +103,11 @@ public class BackendGoogle : BackendOAuth
 
     return free ? limit - usage : limit;
   }
+
+  public override async List<string> peek_at_files()
+  {
+    return yield Rclone.list_files(this, 20);
+  }
 }
 
 } // end namespace
