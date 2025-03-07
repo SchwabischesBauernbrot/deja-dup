@@ -6,7 +6,6 @@ SPDX-FileCopyrightText: Michael Terry
 
 <interface>
   <template class="PreferencesDialog" parent="AdwPreferencesDialog">
-    <property name="follows-content-size">true</property>
     <child>
       <object class="AdwPreferencesPage">
         <property name="icon_name">emblem-system-symbolic</property>
