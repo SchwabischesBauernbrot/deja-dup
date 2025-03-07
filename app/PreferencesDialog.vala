@@ -12,7 +12,7 @@ public class PreferencesDialog : Adw.PreferencesDialog
   [GtkChild]
   unowned Adw.PreferencesPage labs_page;
 
-#if ENABLE_RESTIC
+#if ENABLE_RESTIC && !RESTIC_BY_DEFAULT
   [GtkChild]
   unowned Adw.PreferencesGroup restic_group;
   [GtkChild]
@@ -21,7 +21,7 @@ public class PreferencesDialog : Adw.PreferencesDialog
 
   construct
   {
-#if ENABLE_RESTIC
+#if ENABLE_RESTIC && !RESTIC_BY_DEFAULT
     labs_page.visible = true;
     restic_group.visible = true;
     restic_description.set_markup(

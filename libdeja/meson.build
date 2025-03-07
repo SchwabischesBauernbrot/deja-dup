@@ -37,6 +37,7 @@ libdeja = shared_library(
   'RecursiveOp.vala',
   'ToolJob.vala',
   'ToolPlugin.vala',
+  'ToolSupport.vala',
   'borg/BorgInstance.vala',
   'borg/BorgJob.vala',
   'borg/BorgPlugin.vala',

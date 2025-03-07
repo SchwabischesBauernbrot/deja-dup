@@ -29,7 +29,8 @@ public const string DELETE_AFTER_KEY = "delete-after";
 public const string FULL_BACKUP_PERIOD_KEY = "full-backup-period";
 public const string ALLOW_METERED_KEY = "allow-metered";
 public const string ALLOW_POWER_SAVER_KEY = "allow-power-saver";
-public const string TOOL_KEY = "tool";
+public const string _TOOL_KEY = "tool"; // deprecated
+public const string TOOL_WHEN_NEW_KEY = "tool-when-new";
 public const string CUSTOM_TOOL_SETUP_KEY = "custom-tool-setup";
 public const string CUSTOM_TOOL_TEARDOWN_KEY = "custom-tool-teardown";
 public const string CUSTOM_TOOL_WRAPPER_KEY = "custom-tool-wrapper";
@@ -403,38 +404,10 @@ public FilteredSettings get_settings(string? subdir = null)
   return new FilteredSettings(subdir);
 }
 
-ToolPlugin tool = null;
-public ToolPlugin get_tool()
-{
-  var settings = get_settings();
-  var tool_name = settings.get_string(TOOL_KEY);
-
-  // Do we already have a tool ready to go?
-  if (tool != null && tool.name == tool_name)
-    return tool;
-
-  switch(tool_name)
-  {
-#if ENABLE_BORG
-    case "borg":
-      tool = new BorgPlugin();
-      break;
-#endif
-#if ENABLE_RESTIC
-    case "restic":
-      tool = new ResticPlugin();
-      break;
-#endif
-    default:
-      tool = new DuplicityPlugin();
-      break;
-  }
-
-  return tool;
-}
-
 public void initialize()
 {
+  migrate_tool_key();
+
   /* We do a little trick here.  BackendAuto -- which is the default
      backend on a fresh install of deja-dup -- will do some work to
      automatically suss out which backend should be used instead of it.
@@ -447,6 +420,41 @@ public void initialize()
 
   // And cleanup from any previous runs
   clean_tempdirs.begin();
+}
+
+// We used to have a gsettings key that meant "put Restic files in a subdir
+// called `restic/` instead of the target storage location". But to keep things
+// more predictable and detectable, we transitioned to a gsettings key that
+// meant "use Restic when making a fresh backup in the target storage location".
+// So we need to migrate and adjust the target location if that key is set
+// and from now on, we can actually trust that the location is the location.
+void migrate_tool_key()
+{
+  var settings = get_settings();
+  if (settings.get_string(_TOOL_KEY) != "restic")
+    return;
+
+  // OK the user opted into using Restic over Duplicity.
+  // Let's tweak all their folder values.
+
+  settings.set_string(_TOOL_KEY, "migrated");
+  settings.set_string(TOOL_WHEN_NEW_KEY, "restic");
+
+  migrate_tool_folder_key_helper(DRIVE_ROOT, DRIVE_FOLDER_KEY);
+  migrate_tool_folder_key_helper(GOOGLE_ROOT, GOOGLE_FOLDER_KEY);
+  migrate_tool_folder_key_helper(LOCAL_ROOT, LOCAL_FOLDER_KEY);
+  migrate_tool_folder_key_helper(MICROSOFT_ROOT, MICROSOFT_FOLDER_KEY);
+  migrate_tool_folder_key_helper(REMOTE_ROOT, REMOTE_FOLDER_KEY);
+}
+
+void migrate_tool_folder_key_helper(string root, string key)
+{
+  var settings = get_settings(root);
+  var folder = settings.get_string(key);
+  if (folder != "" && !folder.has_suffix("/"))
+    folder += "/";
+  folder += "restic";
+  settings.set_string(key, folder);
 }
 
 public void i18n_setup()

@@ -32,17 +32,20 @@ public class DejaDup.ResticLogger : Object
     return result;
   }
 
-  static string? read_cachefile()
+  public static string? get_cachefile()
   {
     var cachedir = Environment.get_user_cache_dir();
     if (cachedir == null)
       return null;
 
-    var cachefile = Path.build_filename(cachedir, Config.PACKAGE, "restic.log");
+    return Path.build_filename(cachedir, Config.PACKAGE, "restic.log");
+  }
 
+  static string? read_cachefile()
+  {
     try {
       string contents;
-      FileUtils.get_contents(cachefile, out contents);
+      FileUtils.get_contents(get_cachefile(), out contents);
       return contents;
     }
     catch (Error e) {

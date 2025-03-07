@@ -115,7 +115,7 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
 
     var page = item.page;
     string support_explanation = null;
-    if (!DejaDup.get_tool().supports_backend(item.backend_kind, out support_explanation))
+    if (!DejaDup.get_default_tool().supports_backend(item.backend_kind, out support_explanation))
       page = "unsupported";
 
     if (page == "unsupported")

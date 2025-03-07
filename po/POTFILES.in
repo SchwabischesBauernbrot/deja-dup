@@ -105,6 +105,7 @@ libdeja/RecursiveMove.vala
 libdeja/RecursiveOp.vala
 libdeja/ToolJob.vala
 libdeja/ToolPlugin.vala
+libdeja/ToolSupport.vala
 libdeja/borg/BorgInstance.vala
 libdeja/borg/BorgJob.vala
 libdeja/borg/BorgPlugin.vala

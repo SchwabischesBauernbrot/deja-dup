@@ -175,10 +175,6 @@ internal class ResticJoblet : DejaDup.ToolJoblet
 
     if (repo == null)
       throw new IOError.NOT_FOUND(_("Could not find storage location ‘%s’.").printf(location_pretty));
-    else if (repo.has_suffix("/"))
-      repo += "restic";
-    else
-      repo += "/restic";
 
     return "--repo=" + repo;
   }

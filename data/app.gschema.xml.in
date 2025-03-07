@@ -101,8 +101,19 @@ SPDX-FileCopyrightText: Michael Terry
       <description>Useful if you need to limit resources or otherwise wrap the execution of the tool command. An example value might be 'trickle -u 500' which would result in deja-dup running 'trickle -u 500 duplicity …'.</description>
     </key>
     <key name="tool" type="s">
-      <default>'duplicity'</default>
+      <default>'unset'</default>
       <choices>
+        <choice value='borg'/>
+        <choice value='duplicity'/>
+        <choice value='restic'/>
+        <choice value='migrated'/>
+        <choice value='unset'/>
+      </choices>
+    </key>
+    <key name="tool-when-new" type="s">
+      <default>'auto'</default>
+      <choices>
+        <choice value='auto'/>
         <choice value='borg'/>
         <choice value='duplicity'/>
         <choice value='restic'/>

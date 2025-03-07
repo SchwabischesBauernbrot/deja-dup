@@ -104,6 +104,11 @@ public class BackendMicrosoft : BackendOAuth
     return free ? remaining : total;
   }
 
+  public override async List<string> peek_at_files()
+  {
+    return yield Rclone.list_files(this, 20);
+  }
+
   protected override async void got_credentials() throws Error
   {
     if (get_folder() == "") {

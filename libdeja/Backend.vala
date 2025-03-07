@@ -61,6 +61,10 @@ public abstract class DejaDup.Backend : Object
 
   public virtual async void cleanup() {}
 
+  // Must be prepared already. Returns at most 20 files (used for detecting
+  // what time of tool repository is present, if any).
+  public virtual async List<string> peek_at_files() {return new List<string>();}
+
   // Only called during backup
   public const uint64 INFINITE_SPACE = uint64.MAX;
   public virtual async uint64 get_space(bool free = true) {return INFINITE_SPACE;}
