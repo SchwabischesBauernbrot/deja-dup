@@ -1,5 +1,5 @@
 # Brazilian Portuguese translation for deja-dup
-# Copyright (c) 2024 Rosetta Contributors and Canonical Ltd 2020
+# Copyright (c) 2025 Rosetta Contributors and Canonical Ltd 2020
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Launchpad Contributions:
@@ -43,22 +43,23 @@
 # Leônidas Araújo <leorusvellt@hotmail.com>, 2022-2023.
 # Juliano de Souza Camargo <julianosc@pm.me>, 2024.
 # Rafael Fontenelle <rafaelff@gnome.org>, 2020-2024.
+# Álvaro Burns, 2025.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-10-07 01:19+0000\n"
-"PO-Revision-Date: 2024-10-08 15:51-0300\n"
-"Last-Translator: Rafael Fontenelle <rafaelff@gnome.org>\n"
+"POT-Creation-Date: 2025-03-08 14:54+0000\n"
+"PO-Revision-Date: 2025-03-08 09:22-0300\n"
+"Last-Translator: Álvaro Burns\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n > 1)\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:15+0000\n"
-"X-Generator: Gtranslator 47.0\n"
+"X-Generator: Gtranslator 47.1\n"
 "X-DL-Team: pt_BR\n"
 "X-DL-Module: deja-dup\n"
 "X-DL-Branch: main\n"
@@ -372,7 +373,7 @@ msgstr "Não foi possível fazer backup automaticamente"
 msgid "Authentication needed"
 msgstr "Autenticação necessária"
 
-#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1017
+#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1016
 msgid "No backup files found"
 msgstr "Nenhum arquivo de backup encontrado"
 
@@ -513,8 +514,8 @@ msgstr[0] "A cada %d dia"
 msgstr[1] "A cada %d dias"
 
 #: app/ConfigResticRow.vala:12
-msgid "Use _Restic instead of Duplicity"
-msgstr "Usar _Restic em vez de Duplicity"
+msgid "Use _Restic for new backups"
+msgstr "Usar _Restic para novos backups"
 
 #: app/FileStore.vala:196
 msgid "File"
@@ -536,43 +537,43 @@ msgstr "Escolher pasta"
 msgid "Location not available"
 msgstr "Local não disponível"
 
-#: app/Notifications.vala:13
+#: app/Notifications.vala:24
 msgid "Starting scheduled backup"
 msgstr "Iniciando backup agendado"
 
-#: app/Notifications.vala:18
+#: app/Notifications.vala:29
 msgid "Scheduled backup delayed"
 msgstr "Backup agendado atrasado"
 
-#: app/Notifications.vala:25
+#: app/Notifications.vala:36
 msgid "Backup completed"
 msgstr "O backup foi concluído"
 
-#: app/Notifications.vala:30
+#: app/Notifications.vala:41
 msgid "Backup finished"
 msgstr "O backup foi concluído"
 
-#: app/Notifications.vala:31
+#: app/Notifications.vala:42
 msgid "But not all files were successfully backed up."
 msgstr "Mas nem todos os arquivos foram adicionados ao backup com sucesso."
 
-#: app/Notifications.vala:35 data/ui/SnapBanner.ui:12
+#: app/Notifications.vala:46 data/ui/SnapBanner.ui:12
 msgid "This snap release is deprecated and might not receive updates."
 msgstr "Esta versão snap está obsoleta e pode não receber atualizações."
 
-#: app/Notifications.vala:41
+#: app/Notifications.vala:58
 msgid "Backup failed"
 msgstr "Backup falhou"
 
-#: app/Notifications.vala:53
+#: app/Notifications.vala:70
 msgid "Restore failed"
 msgstr "Restauração falhou"
 
-#: app/Notifications.vala:79
+#: app/Notifications.vala:96
 msgid "Keep your files safe by backing up regularly"
 msgstr "Mantenha os seus arquivos seguros, fazendo backups regularmente"
 
-#: app/Notifications.vala:80
+#: app/Notifications.vala:97
 msgid ""
 "Important documents, data, and settings can be protected by storing them in "
 "a backup. In the case of a disaster, you would be able to recover them from "
@@ -582,11 +583,11 @@ msgstr ""
 "meio do seu armazenamento em um backup. No caso de um infortúnio, você será "
 "capaz de recuperá-las a partir do backup."
 
-#: app/Notifications.vala:85
+#: app/Notifications.vala:102
 msgid "Don’t Show Again"
 msgstr "Não mostrar novamente"
 
-#: app/Notifications.vala:86
+#: app/Notifications.vala:103
 msgid "Open Backups"
 msgstr "Abrir backups"
 
@@ -703,11 +704,11 @@ msgstr "Inicia um backup imediatamente"
 msgid "Please list files to restore"
 msgstr "Liste os arquivos para restaurar"
 
-#: app/main.vala:96 app/main.vala:109
+#: app/main.vala:95 app/main.vala:107
 msgid "An operation is already in progress"
 msgstr "Uma operação já está em andamento"
 
-#: app/main.vala:379
+#: app/main.vala:377
 msgid "translator-credits"
 msgstr ""
 "Contribuições do GNOME:\n"
@@ -757,7 +758,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:484 data/app.metainfo.xml.in:11
+#: app/main.vala:482 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Backups"
 
@@ -995,12 +996,12 @@ msgstr ""
 "da ferramenta. Um valor de exemplo pode ser 'trickle -u 500' que resultaria "
 "em o deja-dup executar 'trickle -u 500 duplicity …'."
 
-#: data/app.gschema.xml.in:129
+#: data/app.gschema.xml.in:140
 msgid "Type of location to store backup"
 msgstr "Tipo do local para armazenar o backup"
 
 # "auto" é um valor não traduzível do gschema -- Rafael
-#: data/app.gschema.xml.in:130
+#: data/app.gschema.xml.in:141
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
@@ -1008,13 +1009,13 @@ msgstr ""
 "O tipo de backup local. Se “auto” estiver selecionado, um local será "
 "escolhido de acordo com o que estiver disponível."
 
-#: data/app.gschema.xml.in:142 data/app.gschema.xml.in:165
-#: data/app.gschema.xml.in:178 data/app.gschema.xml.in:186
-#: data/app.gschema.xml.in:193
+#: data/app.gschema.xml.in:153 data/app.gschema.xml.in:176
+#: data/app.gschema.xml.in:189 data/app.gschema.xml.in:197
+#: data/app.gschema.xml.in:204
 msgid "The folder where backups are stored"
 msgstr "A pasta onde os backups são armazenados"
 
-#: data/app.gschema.xml.in:143
+#: data/app.gschema.xml.in:154
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
@@ -1022,11 +1023,11 @@ msgstr ""
 "A hierarquia de pastas em que os backups são armazenados. Os caminhos podem "
 "ser absolutos ou relativos ao seu diretório pessoal."
 
-#: data/app.gschema.xml.in:150
+#: data/app.gschema.xml.in:161
 msgid "UUID"
 msgstr "UUID"
 
-#: data/app.gschema.xml.in:151
+#: data/app.gschema.xml.in:162
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
@@ -1034,23 +1035,23 @@ msgstr ""
 "O identificador exclusivo do sistema de arquivos da unidade, usado para "
 "reconhecer a unidade quando está conectada."
 
-#: data/app.gschema.xml.in:155 data/ui/Browser.ui:313
+#: data/app.gschema.xml.in:166 data/ui/Browser.ui:313
 msgid "Name"
 msgstr "Nome"
 
-#: data/app.gschema.xml.in:156
+#: data/app.gschema.xml.in:167
 msgid "The name of the external drive."
 msgstr "O nome da unidade externa."
 
-#: data/app.gschema.xml.in:160
+#: data/app.gschema.xml.in:171
 msgid "Icon"
 msgstr "Ícone"
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:172
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "O ícone da unidade externa, como um GIcon serializado."
 
-#: data/app.gschema.xml.in:166
+#: data/app.gschema.xml.in:177
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
@@ -1058,15 +1059,15 @@ msgstr ""
 "A hierarquia de pastas em que os backups são armazenados. Os caminhos são "
 "relativos à unidade."
 
-#: data/app.gschema.xml.in:173
+#: data/app.gschema.xml.in:184
 msgid "The server address"
 msgstr "O endereço do servidor"
 
-#: data/app.gschema.xml.in:174
+#: data/app.gschema.xml.in:185
 msgid "The URI of the remote server location."
 msgstr "A URI do local do servidor remoto."
 
-#: data/app.gschema.xml.in:179
+#: data/app.gschema.xml.in:190
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
@@ -1077,12 +1078,12 @@ msgstr ""
 #: data/app.metainfo.xml.in:14
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses duplicity as the "
-"backend."
+"Right Way (encrypted, off-site, and regular) and uses Restic &amp; Duplicity "
+"behind the scenes."
 msgstr ""
 "Déjà Dup é uma ferramenta de backup simples. Ela oculta a complexidade de "
 "fazer um backup da maneira correta (criptografada, fora do local e regular) "
-"e usa o duplicity como retaguarda."
+"e usa Restic &amp; Duplicity por trás das cenas."
 
 #: data/app.metainfo.xml.in:16
 msgid ""
@@ -1262,23 +1263,23 @@ msgstr "Fazer _backup agora"
 msgid "Con_tinue"
 msgstr "Con_tinuar"
 
-#: data/ui/PreferencesDialog.ui:13
+#: data/ui/PreferencesDialog.ui:12
 msgid "General"
 msgstr "Geral"
 
-#: data/ui/PreferencesDialog.ui:19
+#: data/ui/PreferencesDialog.ui:18
 msgid "Schedule"
 msgstr "Agendar"
 
-#: data/ui/PreferencesDialog.ui:25
+#: data/ui/PreferencesDialog.ui:24
 msgid "Automatic Backup _Frequency"
 msgstr "_Frequência do backup automático"
 
-#: data/ui/PreferencesDialog.ui:31
+#: data/ui/PreferencesDialog.ui:30
 msgid "_Keep Backups"
 msgstr "_Manter backups"
 
-#: data/ui/PreferencesDialog.ui:38
+#: data/ui/PreferencesDialog.ui:37
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
@@ -1287,11 +1288,11 @@ msgstr ""
 "estiver com pouco espaço ou mantidos por até mais três meses para evitar a "
 "exclusão de backups relacionados."
 
-#: data/ui/PreferencesDialog.ui:61
+#: data/ui/PreferencesDialog.ui:60
 msgid "Labs"
 msgstr "Labs"
 
-#: data/ui/PreferencesDialog.ui:65
+#: data/ui/PreferencesDialog.ui:64
 msgid "Restic"
 msgstr "Restic"
 
@@ -1459,7 +1460,7 @@ msgstr "Seleciona tudo"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:488
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:495
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s em %2$s"
@@ -1504,7 +1505,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s no Microsoft OneDrive"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:111
+#: libdeja/BackendMicrosoft.vala:116
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "Você deve fornecer uma pasta do Microsoft OneDrive."
 
@@ -1593,22 +1594,22 @@ msgstr ""
 "compartilhamento."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:541
+#: libdeja/CommonUtils.vala:551
 #, c-format
 msgid "Home (%s)"
 msgstr "Pasta pessoal (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:546
+#: libdeja/CommonUtils.vala:556
 msgid "Home"
 msgstr "Pasta pessoal"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:551
+#: libdeja/CommonUtils.vala:561
 msgid "Trash"
 msgstr "Lixeira"
 
-#: libdeja/CommonUtils.vala:613
+#: libdeja/CommonUtils.vala:623
 msgid "Backup encryption password"
 msgstr "Senha de criptografia do backup"
 
@@ -1639,14 +1640,14 @@ msgstr "Verificando por backups…"
 msgid "Listing files…"
 msgstr "Listando arquivos…"
 
-#: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:314
-#: libdeja/duplicity/DuplicityJob.vala:325
-#: libdeja/duplicity/DuplicityJob.vala:361
+#: libdeja/Operation.vala:55 libdeja/Operation.vala:86
+#: libdeja/duplicity/DuplicityJob.vala:313
+#: libdeja/duplicity/DuplicityJob.vala:324
+#: libdeja/duplicity/DuplicityJob.vala:360
 msgid "Preparing…"
 msgstr "Preparando…"
 
-#: libdeja/Operation.vala:96
+#: libdeja/Operation.vala:106
 msgid "Custom tool setup failed."
 msgstr "Configuração da ferramenta personalizada falhou."
 
@@ -1674,8 +1675,24 @@ msgstr ""
 "Não foi possível restaurar os seguintes arquivos. Por favor, certifique-se "
 "de que você possa escrever neles."
 
+#. Translators: '%s' is a backup tool name like Restic or Borg
+#: libdeja/ToolSupport.vala:17
+#, c-format
+msgid ""
+"%s backups are not supported in this release. Try using another storage "
+"location."
+msgstr ""
+"Backups com %s não são suportados nesta versão. Tente usar outro local de "
+"armazenamento."
+
+#. Error case (unrecognized files)
+#: libdeja/ToolSupport.vala:127
+msgid "Unrecognized files in storage location. Choose an empty folder instead."
+msgstr ""
+"Arquivos não reconhecidos no armazenamento local. Escolha uma pasta vazia."
+
 #: libdeja/duplicity/DuplicityJob.vala:75
-#: libdeja/duplicity/DuplicityJob.vala:137
+#: libdeja/duplicity/DuplicityJob.vala:136
 msgid "Paused (no network)"
 msgstr "Pausado (sem conexão)"
 
@@ -1683,21 +1700,21 @@ msgstr "Pausado (sem conexão)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:339
+#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:335
 msgid "Backup location is too small."
 msgstr "O local de backup é muito pequeno."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:340
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:336
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Tente usar um local com pelo menos %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:492
+#: libdeja/duplicity/DuplicityJob.vala:491
 msgid "(Space for two full backups is required.)"
 msgstr "(É necessário espaço para dois backups completos.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:513
+#: libdeja/duplicity/DuplicityJob.vala:512
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
@@ -1705,7 +1722,7 @@ msgstr ""
 "O local de backup não tem espaço livre suficiente. Por favor, libere pelo "
 "menos %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:515
+#: libdeja/duplicity/DuplicityJob.vala:514
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1714,8 +1731,8 @@ msgstr ""
 "O local de backup não tem espaço livre suficiente. Tente usar um local com "
 "pelo menos %s livre."
 
-#: libdeja/duplicity/DuplicityJob.vala:535
-#: libdeja/duplicity/DuplicityJob.vala:549
+#: libdeja/duplicity/DuplicityJob.vala:534
+#: libdeja/duplicity/DuplicityJob.vala:548
 msgid "Cleaning up…"
 msgstr "Limpando…"
 
@@ -1732,26 +1749,26 @@ msgstr "Limpando…"
 #. restoring where there are some per-file errors, which we don't want
 #. to handle as an error. So we only process this if the code is above 1.
 #. Generic ToolInstance handling will handle the 1 case.
-#: libdeja/duplicity/DuplicityJob.vala:641
-#: libdeja/duplicity/DuplicityJob.vala:1036 libdeja/libtool/ToolJoblet.vala:115
-#: libdeja/restic/ResticInstance.vala:130
+#: libdeja/duplicity/DuplicityJob.vala:640
+#: libdeja/duplicity/DuplicityJob.vala:1035 libdeja/libtool/ToolJoblet.vala:114
+#: libdeja/restic/ResticInstance.vala:135
 msgid "Failed with an unknown error."
 msgstr "Falhou devido a um erro desconhecido."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:851
+#: libdeja/duplicity/DuplicityJob.vala:850
 msgid "Bad encryption password."
 msgstr "Senha de criptografia errada."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:900
+#: libdeja/duplicity/DuplicityJob.vala:899
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Não foi possível restaurar “%s”: Arquivo não encontrado no backup"
 
-#: libdeja/duplicity/DuplicityJob.vala:911
+#: libdeja/duplicity/DuplicityJob.vala:910
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1762,57 +1779,57 @@ msgstr ""
 "atual é %s. Se isso não era esperado, você deveria fazer o backup em um "
 "local diferente."
 
-#: libdeja/duplicity/DuplicityJob.vala:914
+#: libdeja/duplicity/DuplicityJob.vala:913
 msgid "Computer name changed"
 msgstr "O nome do computador mudou"
 
-#: libdeja/duplicity/DuplicityJob.vala:949
+#: libdeja/duplicity/DuplicityJob.vala:948
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Permissão negada ao tentar criar “%s”."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:953
-#: libdeja/duplicity/DuplicityJob.vala:957
+#: libdeja/duplicity/DuplicityJob.vala:952
+#: libdeja/duplicity/DuplicityJob.vala:956
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Permissão negada ao tentar ler “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:961
+#: libdeja/duplicity/DuplicityJob.vala:960
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Permissão negada ao tentar excluir “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:968
+#: libdeja/duplicity/DuplicityJob.vala:967
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "O local de backup “%s” não existe."
 
-#: libdeja/duplicity/DuplicityJob.vala:974
-#: libdeja/duplicity/DuplicityJob.vala:1007
+#: libdeja/duplicity/DuplicityJob.vala:973
+#: libdeja/duplicity/DuplicityJob.vala:1006
 msgid "No space left."
 msgstr "Não há espaço restante."
 
-#: libdeja/duplicity/DuplicityJob.vala:996
+#: libdeja/duplicity/DuplicityJob.vala:995
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Erro ao ler o arquivo “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:998
+#: libdeja/duplicity/DuplicityJob.vala:997
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Erro ao gravar o arquivo “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1009
+#: libdeja/duplicity/DuplicityJob.vala:1008
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Não há espaço restante em “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1067
+#: libdeja/duplicity/DuplicityJob.vala:1066
 msgid "Uploading…"
 msgstr "Enviando…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1528
+#: libdeja/duplicity/DuplicityJob.vala:1527
 msgid "could not restore test file"
 msgstr "não foi possível restaurar o arquivo de teste"
 
@@ -1844,16 +1861,16 @@ msgstr ""
 "Este local de armazenamento não é mais suportado. Você ainda pode usar o "
 "duplicity diretamente para fazer backup ou restaurar seus arquivos."
 
-#: libdeja/libtool/ToolJoblet.vala:125
+#: libdeja/libtool/ToolJoblet.vala:124
 #, c-format
 msgid "An error occurred while validating your backup: ‘%s’."
 msgstr "Ocorreu um erro ao validar seu backup: ‘%s’."
 
-#: libdeja/libtool/ToolJoblet.vala:127
+#: libdeja/libtool/ToolJoblet.vala:126
 msgid "The backup might be corrupted."
 msgstr "O backup pode estar corrompido."
 
-#: libdeja/libtool/ToolJoblet.vala:129
+#: libdeja/libtool/ToolJoblet.vala:128
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "Investigue o problema ou inicie um novo backup separado."
 
@@ -1863,7 +1880,7 @@ msgid "Could not find storage location ‘%s’."
 msgstr "Impossível encontrar o local de armazenamento ‘%s’."
 
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:593
+#: libdeja/restic/ResticJob.vala:589
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "externo"
@@ -1903,6 +1920,9 @@ msgid ""
 msgstr ""
 "O backup será iniciado quando uma conexão de rede não limitada ficar "
 "disponível."
+
+#~ msgid "Use _Restic instead of Duplicity"
+#~ msgstr "Usar _Restic em vez de Duplicity"
 
 #~ msgid "Set Encryption Password"
 #~ msgstr "Definir senha de criptografia"
