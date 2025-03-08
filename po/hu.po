@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-02-24 02:25+0000\n"
-"PO-Revision-Date: 2025-02-28 17:57+0100\n"
+"POT-Creation-Date: 2025-03-07 20:49+0000\n"
+"PO-Revision-Date: 2025-03-08 09:55+0100\n"
 "Last-Translator: Balázs Úr <ur.balazs at fsf dot hu>\n"
 "Language-Team: Hungarian <openscope at fsf dot hu>\n"
 "Language: hu\n"
@@ -330,7 +330,7 @@ msgstr "A biztonsági mentés nem készíthető el automatikusan"
 msgid "Authentication needed"
 msgstr "Hitelesítés szükséges"
 
-#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1017
+#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1016
 msgid "No backup files found"
 msgstr "Nem találhatóak biztonsági mentési fájlok"
 
@@ -471,8 +471,8 @@ msgstr[0] "Minden %d nap"
 msgstr[1] "Minden %d nap"
 
 #: app/ConfigResticRow.vala:12
-msgid "Use _Restic instead of Duplicity"
-msgstr "A _Restic használata a Duplicity helyett"
+msgid "Use _Restic for new backups"
+msgstr "_Restic használata az új biztonsági mentésekhez"
 
 #: app/FileStore.vala:196
 msgid "File"
@@ -885,15 +885,12 @@ msgid "Whether to ignore Power Saver mode"
 msgstr "Hagyja-e figyelmen kívül az energiatakarékos módot"
 
 #: data/app.gschema.xml.in:86
-#| msgid ""
-#| "If false, Déjà Dup will refuse to run scheduled backups over metered "
-#| "network connections (like 4G)."
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups during Power Saver "
 "mode."
 msgstr ""
-"Ha hamis, akkor a Déjà Dup megtagadja az ütemezett biztonsági mentések"
-" futtatását energiatakarékos mód alatt."
+"Ha hamis, akkor a Déjà Dup megtagadja az ütemezett biztonsági mentések "
+"futtatását energiatakarékos mód alatt."
 
 #: data/app.gschema.xml.in:90
 msgid "Command to run before the backup tool"
@@ -934,11 +931,11 @@ msgstr ""
 "u 500”, amely azt eredményezné, hogy így futna a deja-dup: „trickle -u 500 "
 "duplicity …”."
 
-#: data/app.gschema.xml.in:129
+#: data/app.gschema.xml.in:140
 msgid "Type of location to store backup"
 msgstr "A hely típusa, a biztonsági mentések tárolásához"
 
-#: data/app.gschema.xml.in:130
+#: data/app.gschema.xml.in:141
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
@@ -946,13 +943,13 @@ msgstr ""
 "A mentés helyének típusa. Automatikus választás esetén az elérhetőkből "
 "kiválasztja az alapértelmezettet."
 
-#: data/app.gschema.xml.in:142 data/app.gschema.xml.in:165
-#: data/app.gschema.xml.in:178 data/app.gschema.xml.in:186
-#: data/app.gschema.xml.in:193
+#: data/app.gschema.xml.in:153 data/app.gschema.xml.in:176
+#: data/app.gschema.xml.in:189 data/app.gschema.xml.in:197
+#: data/app.gschema.xml.in:204
 msgid "The folder where backups are stored"
 msgstr "A mappa, ahol a biztonsági mentések tárolódnak"
 
-#: data/app.gschema.xml.in:143
+#: data/app.gschema.xml.in:154
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
@@ -960,11 +957,11 @@ msgstr ""
 "A biztonsági mentéseket tároló könyvtárstruktúra. Az útvonalak lehetnek "
 "abszolút elérési utak, vagy relatívak a home könyvtárhoz képest."
 
-#: data/app.gschema.xml.in:150
+#: data/app.gschema.xml.in:161
 msgid "UUID"
 msgstr "UUID"
 
-#: data/app.gschema.xml.in:151
+#: data/app.gschema.xml.in:162
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
@@ -972,23 +969,23 @@ msgstr ""
 "A meghajtó egyedi fájlrendszer azonosítója. A meghajtó csatlakoztatásakor ez "
 "alapján lehet beazonosítani."
 
-#: data/app.gschema.xml.in:155 data/ui/Browser.ui:313
+#: data/app.gschema.xml.in:166 data/ui/Browser.ui:313
 msgid "Name"
 msgstr "Név"
 
-#: data/app.gschema.xml.in:156
+#: data/app.gschema.xml.in:167
 msgid "The name of the external drive."
 msgstr "Külső meghajtó neve."
 
-#: data/app.gschema.xml.in:160
+#: data/app.gschema.xml.in:171
 msgid "Icon"
 msgstr "Ikon"
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:172
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "A külső meghajtó ikonja, mint szerializált GIcon."
 
-#: data/app.gschema.xml.in:166
+#: data/app.gschema.xml.in:177
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
@@ -996,15 +993,15 @@ msgstr ""
 "A biztonsági mentéseket tároló könyvtárstruktúra. Az útvonalak a meghajtón "
 "belül relatívak."
 
-#: data/app.gschema.xml.in:173
+#: data/app.gschema.xml.in:184
 msgid "The server address"
 msgstr "A szerver címe"
 
-#: data/app.gschema.xml.in:174
+#: data/app.gschema.xml.in:185
 msgid "The URI of the remote server location."
 msgstr "A távoli szerver URI címe."
 
-#: data/app.gschema.xml.in:179
+#: data/app.gschema.xml.in:190
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
@@ -1013,14 +1010,19 @@ msgstr ""
 "belül lehetnek abszolút vagy relatív hivatkozások."
 
 #: data/app.metainfo.xml.in:14
+#| msgid ""
+#| "Déjà Dup is a simple backup tool. It hides the complexity of backing up "
+#| "the Right Way (encrypted, off-site, and regular) and uses duplicity as "
+#| "the backend."
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses duplicity as the "
-"backend."
+"Right Way (encrypted, off-site, and regular) and uses Restic &amp; Duplicity "
+"behind the scenes."
 msgstr ""
-"A Déjà Dup egy egyszerű biztonsági mentést készítő eszköz. Elrejti a "
-"biztonsági mentések Helyes Módjának (titkosított, külön helyű és rendszeres) "
-"összetettségét, és háttérprogramként a duplicity-t használja."
+"A Déjà Dup egy egyszerű biztonsági mentést készítő eszköz. Elrejti a"
+" biztonsági mentések helyes módjának (titkosított, külön helyen lévő és"
+" rendszeres) összetettségét. A Restic és a Duplicity programokat használja a"
+" színfalak mögött."
 
 #: data/app.metainfo.xml.in:16
 msgid ""
@@ -1204,23 +1206,23 @@ msgstr "_Biztonsági mentés most"
 msgid "Con_tinue"
 msgstr "_Folytatás"
 
-#: data/ui/PreferencesDialog.ui:13
+#: data/ui/PreferencesDialog.ui:12
 msgid "General"
 msgstr "Általános"
 
-#: data/ui/PreferencesDialog.ui:19
+#: data/ui/PreferencesDialog.ui:18
 msgid "Schedule"
 msgstr "Ütemező"
 
-#: data/ui/PreferencesDialog.ui:25
+#: data/ui/PreferencesDialog.ui:24
 msgid "Automatic Backup _Frequency"
 msgstr "Automatikus biztonsági mentés _gyakorisága"
 
-#: data/ui/PreferencesDialog.ui:31
+#: data/ui/PreferencesDialog.ui:30
 msgid "_Keep Backups"
 msgstr "Biztonsági mentések meg_tartása"
 
-#: data/ui/PreferencesDialog.ui:38
+#: data/ui/PreferencesDialog.ui:37
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
@@ -1229,11 +1231,11 @@ msgstr ""
 "helyen kevés a tárhely, vagy három hónappal tovább lesznek megtartva, hogy "
 "elkerülje a kapcsolódó biztonsági mentések törlését."
 
-#: data/ui/PreferencesDialog.ui:61
+#: data/ui/PreferencesDialog.ui:60
 msgid "Labs"
 msgstr "Labor"
 
-#: data/ui/PreferencesDialog.ui:65
+#: data/ui/PreferencesDialog.ui:64
 msgid "Restic"
 msgstr "Restic"
 
@@ -1401,7 +1403,7 @@ msgstr "Összes kijelölése"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:487
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:495
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s ezen: %2$s"
@@ -1438,8 +1440,8 @@ msgid ""
 "This folder cannot be used as a storage location because Backups does not "
 "have access to it."
 msgstr ""
-"Ez a mappa nem használható tárolóhelyként, mert a Biztonsági mentéseknek "
-"nincs hozzáférése."
+"Ez a mappa nem használható tárolási helyként, mert a Biztonsági mentéseknek"
+" nincs hozzáférése."
 
 #. Translators: %s is a folder.
 #: libdeja/BackendMicrosoft.vala:73
@@ -1448,7 +1450,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s a Microsoft OneDrive-on"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:111
+#: libdeja/BackendMicrosoft.vala:116
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "Meg kell adnia egy Microsoft OneDrive mappát."
 
@@ -1494,14 +1496,14 @@ msgstr "Várakozás hálózati kapcsolatra…"
 
 #: libdeja/BackendRemote.vala:177
 msgid "Could not mount storage location."
-msgstr "Nem sikerült csatolni a tárolóhelyet."
+msgstr "Nem sikerült csatolni a tárolási helyet."
 
 #: libdeja/BackendRemote.vala:181
 msgid ""
 "The server’s network location needs to be specified in the storage location "
 "preferences."
 msgstr ""
-"A kiszolgáló hálózati helyét meg kell adni a tároló helyének beállításaiban."
+"A kiszolgáló hálózati helyét meg kell adni a tárolási hely beállításaiban."
 
 #: libdeja/BackendRemote.vala:186
 #, c-format
@@ -1536,22 +1538,22 @@ msgstr ""
 "A Samba hálózati helyeknek gépnevet és megosztásnevet is tartalmaznia kell."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:543
+#: libdeja/CommonUtils.vala:551
 #, c-format
 msgid "Home (%s)"
 msgstr "Saját mappa (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:548
+#: libdeja/CommonUtils.vala:556
 msgid "Home"
 msgstr "Saját mappa"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:553
+#: libdeja/CommonUtils.vala:561
 msgid "Trash"
 msgstr "Kuka"
 
-#: libdeja/CommonUtils.vala:615
+#: libdeja/CommonUtils.vala:623
 msgid "Backup encryption password"
 msgstr "Biztonsági mentést titkosító jelszó"
 
@@ -1584,14 +1586,14 @@ msgstr "Biztonsági mentések ellenőrzése…"
 msgid "Listing files…"
 msgstr "Fájlok listázása…"
 
-#: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:314
-#: libdeja/duplicity/DuplicityJob.vala:325
-#: libdeja/duplicity/DuplicityJob.vala:361
+#: libdeja/Operation.vala:55 libdeja/Operation.vala:86
+#: libdeja/duplicity/DuplicityJob.vala:313
+#: libdeja/duplicity/DuplicityJob.vala:324
+#: libdeja/duplicity/DuplicityJob.vala:360
 msgid "Preparing…"
 msgstr "Előkészítés…"
 
-#: libdeja/Operation.vala:96
+#: libdeja/Operation.vala:106
 msgid "Custom tool setup failed."
 msgstr "Az egyéni eszköz beállítása sikertelen."
 
@@ -1619,8 +1621,25 @@ msgstr ""
 "Nem sikerült helyreállítani a következő fájlokat. Győződjön meg arról, hogy "
 "van-e írási joga rájuk."
 
+#. Translators: '%s' is a backup tool name like Restic or Borg
+#: libdeja/ToolSupport.vala:17
+#, c-format
+msgid ""
+"%s backups are not supported in this release. Try using another storage "
+"location."
+msgstr ""
+"A(z) %s biztonsági mentések nem támogatottak ebben a kiadásban. Próbáljon"
+" másik tárolóhelyet használni."
+
+#. Error case (unrecognized files)
+#: libdeja/ToolSupport.vala:127
+msgid "Unrecognized files in storage location. Choose an empty folder instead."
+msgstr ""
+"Felismerhetetlen fájlok vannak a tárolási helyen. Válasszon inkább egy üres"
+" mappát."
+
 #: libdeja/duplicity/DuplicityJob.vala:75
-#: libdeja/duplicity/DuplicityJob.vala:137
+#: libdeja/duplicity/DuplicityJob.vala:136
 msgid "Paused (no network)"
 msgstr "Szüneteltetve (nincs hálózat)"
 
@@ -1628,21 +1647,21 @@ msgstr "Szüneteltetve (nincs hálózat)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:339
+#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:335
 msgid "Backup location is too small."
 msgstr "A biztonsági mentés helye túl kicsi."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:340
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:336
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Próbálkozzon egy legalább %s szabad területtel rendelkező hellyel."
 
-#: libdeja/duplicity/DuplicityJob.vala:492
+#: libdeja/duplicity/DuplicityJob.vala:491
 msgid "(Space for two full backups is required.)"
 msgstr "(Két teljes biztonsági mentésnek elegendő hely szükséges.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:513
+#: libdeja/duplicity/DuplicityJob.vala:512
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
@@ -1650,7 +1669,7 @@ msgstr ""
 "A biztonsági mentésre kiválasztott helyen nincs elég szabad kapacitás. "
 "Legalább %s felszabadítása szükséges."
 
-#: libdeja/duplicity/DuplicityJob.vala:515
+#: libdeja/duplicity/DuplicityJob.vala:514
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1659,8 +1678,8 @@ msgstr ""
 "A biztonsági mentésre kiválasztott helyen nincs elég szabad kapacitás. "
 "Próbálkozzon egy legalább %s szabad területtel rendelkező hellyel."
 
-#: libdeja/duplicity/DuplicityJob.vala:535
-#: libdeja/duplicity/DuplicityJob.vala:549
+#: libdeja/duplicity/DuplicityJob.vala:534
+#: libdeja/duplicity/DuplicityJob.vala:548
 msgid "Cleaning up…"
 msgstr "Tisztítás…"
 
@@ -1677,27 +1696,27 @@ msgstr "Tisztítás…"
 #. restoring where there are some per-file errors, which we don't want
 #. to handle as an error. So we only process this if the code is above 1.
 #. Generic ToolInstance handling will handle the 1 case.
-#: libdeja/duplicity/DuplicityJob.vala:641
-#: libdeja/duplicity/DuplicityJob.vala:1036 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:640
+#: libdeja/duplicity/DuplicityJob.vala:1035 libdeja/libtool/ToolJoblet.vala:114
 #: libdeja/restic/ResticInstance.vala:130
 msgid "Failed with an unknown error."
 msgstr "Ismeretlen hiba lépett fel."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:851
+#: libdeja/duplicity/DuplicityJob.vala:850
 msgid "Bad encryption password."
 msgstr "Rossz titkosítási jelszó."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:900
+#: libdeja/duplicity/DuplicityJob.vala:899
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr ""
 "Nem állítható helyre: „%s”. A fájl nem található meg a biztonsági mentésben"
 
-#: libdeja/duplicity/DuplicityJob.vala:911
+#: libdeja/duplicity/DuplicityJob.vala:910
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1707,57 +1726,57 @@ msgstr ""
 "A meglévő biztonsági mentés neve %s, de a jelenlegi gépnév %s. Ha ez nem "
 "várt fejlemény, inkább készítsen biztonsági mentést egy másik helyre."
 
-#: libdeja/duplicity/DuplicityJob.vala:914
+#: libdeja/duplicity/DuplicityJob.vala:913
 msgid "Computer name changed"
 msgstr "A számítógép neve megváltozott"
 
-#: libdeja/duplicity/DuplicityJob.vala:949
+#: libdeja/duplicity/DuplicityJob.vala:948
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Hozzáférés megtagadva a következő készítése közben: „%s”."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:953
-#: libdeja/duplicity/DuplicityJob.vala:957
+#: libdeja/duplicity/DuplicityJob.vala:952
+#: libdeja/duplicity/DuplicityJob.vala:956
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Hozzáférés megtagadva a következő olvasása közben: „%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:961
+#: libdeja/duplicity/DuplicityJob.vala:960
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Hozzáférés megtagadva a következő törlése közben: „%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:968
+#: libdeja/duplicity/DuplicityJob.vala:967
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "A biztonsági mentés helye nem létezik: „%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:974
-#: libdeja/duplicity/DuplicityJob.vala:1007
+#: libdeja/duplicity/DuplicityJob.vala:973
+#: libdeja/duplicity/DuplicityJob.vala:1006
 msgid "No space left."
 msgstr "Nincs több hely."
 
-#: libdeja/duplicity/DuplicityJob.vala:996
+#: libdeja/duplicity/DuplicityJob.vala:995
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Hiba a(z) „%s” fájl olvasásakor."
 
-#: libdeja/duplicity/DuplicityJob.vala:998
+#: libdeja/duplicity/DuplicityJob.vala:997
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Hiba a(z) „%s” fájl írásakor."
 
-#: libdeja/duplicity/DuplicityJob.vala:1009
+#: libdeja/duplicity/DuplicityJob.vala:1008
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Nem maradt több hely itt: „%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1067
+#: libdeja/duplicity/DuplicityJob.vala:1066
 msgid "Uploading…"
 msgstr "Feltöltés…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1528
+#: libdeja/duplicity/DuplicityJob.vala:1527
 msgid "could not restore test file"
 msgstr "nem sikerült helyreállítani a tesztfájlt"
 
@@ -1772,8 +1791,8 @@ msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
 "version %d.%d.%.2d"
 msgstr ""
-"A biztonsági mentéshez legalább %d.%d.%.2d verziójú duplicityre van szükség, "
-"de csak %d.%d.%.2d található."
+"A biztonsági mentéshez legalább %d.%d.%.2d verziójú duplicity programra van"
+" szükség, de csak %d.%d.%.2d található."
 
 #: libdeja/duplicity/DuplicityPlugin.vala:71
 msgid "Could not understand duplicity version."
@@ -1784,19 +1803,19 @@ msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
 msgstr ""
-"Ez a tárolási hely már nem támogatott. Továbbra is használhatja közvetlenül "
-"a duplicityt, hogy mentse és helyreállítsa a fájljait."
+"Ez a tárolási hely már nem támogatott. Továbbra is használhatja közvetlenül a"
+" duplicity programot, hogy mentse és helyreállítsa a fájljait."
 
-#: libdeja/libtool/ToolJoblet.vala:125
+#: libdeja/libtool/ToolJoblet.vala:124
 #, c-format
 msgid "An error occurred while validating your backup: ‘%s’."
 msgstr "Hiba történt a biztonsági mentés ellenőrzése során: „%s”."
 
-#: libdeja/libtool/ToolJoblet.vala:127
+#: libdeja/libtool/ToolJoblet.vala:126
 msgid "The backup might be corrupted."
 msgstr "A biztonsági mentés sérült lehet."
 
-#: libdeja/libtool/ToolJoblet.vala:129
+#: libdeja/libtool/ToolJoblet.vala:128
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr ""
 "Vizsgálja meg a problémát, vagy indítson egy új, különálló biztonsági "
@@ -1805,10 +1824,10 @@ msgstr ""
 #: libdeja/restic/ResticJob.vala:177
 #, c-format
 msgid "Could not find storage location ‘%s’."
-msgstr "Nem sikerült megtalálni a(z) „%s” tárolóhelyet."
+msgstr "Nem sikerült megtalálni a(z) „%s” tárolási helyet."
 
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:593
+#: libdeja/restic/ResticJob.vala:589
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "külső"
@@ -1833,7 +1852,7 @@ msgstr "Nem sikerült értelmezni a restic verzióját."
 
 #: libdeja/restic/ResticPlugin.vala:121
 msgid "This storage location is not yet supported."
-msgstr "Ez a tárolóhely még nem támogatott."
+msgstr "Ez a tárolási hely még nem támogatott."
 
 #: monitor/ReadyWatcher.vala:155
 msgid "Backup will begin when power saver mode is no longer active."
@@ -1845,4 +1864,3 @@ msgid ""
 msgstr ""
 "A biztonsági mentés elindul, amint elérhető lesz egy nem fizetős hálózati "
 "kapcsolat."
-
