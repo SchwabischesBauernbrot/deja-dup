@@ -30,6 +30,7 @@ public class ConfigLocationRow : Adw.ComboRow
 
   enum Group {
     CLOUD,
+    CLOUD_ADVANCED,
     REMOTE,
     VOLUMES,
     LOCAL,
@@ -53,6 +54,8 @@ public class ConfigLocationRow : Adw.ComboRow
               DejaDup.Backend.Kind.GOOGLE);
     add_entry("microsoft", "deja-dup-microsoft-onedrive", _("Microsoft OneDrive"), Group.CLOUD,
               DejaDup.Backend.Kind.MICROSOFT);
+    add_entry("rclone", "deja-dup-rclone", _("Rclone"), Group.CLOUD_ADVANCED,
+              DejaDup.Backend.Kind.RCLONE);
     add_entry("local", "folder", _("Local Folder"), Group.LOCAL,
               DejaDup.Backend.Kind.LOCAL);
     add_entry("remote", "network-server", _("Network Server"), Group.REMOTE,

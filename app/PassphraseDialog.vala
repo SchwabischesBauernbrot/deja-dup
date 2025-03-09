@@ -9,27 +9,16 @@ using GLib;
 [GtkTemplate (ui = "/org/gnome/DejaDup/PassphraseDialog.ui")]
 class PassphraseDialog : Adw.AlertDialog
 {
-  public signal void got_passphrase(string passphrase);
+  public string label {get; set;}
+  public string passphrase {get; protected set;}
+  public bool remember {get; protected set;}
 
   [GtkChild]
   unowned Adw.PasswordEntryRow entry;
-  [GtkChild]
-  unowned SwitchRow remember;
 
   ~PassphraseDialog()
   {
     debug("Finalizing PassphraseDialog\n");
-  }
-
-  public async string? prompt_user(Gtk.Widget parent)
-  {
-    var response = yield choose(parent, null);
-    if (response != "continue" || entry.text == "")
-      return null;
-
-    var passphrase = DejaDup.process_passphrase(entry.text);
-    yield DejaDup.store_passphrase(passphrase, remember.active);
-    return passphrase;
   }
 
   [GtkCallback]

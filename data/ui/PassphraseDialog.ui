@@ -10,18 +10,22 @@ SPDX-FileCopyrightText: Michael Terry
          but unless we explicitly set it, the dialog resizes on us -->
     <property name="follows-content-size">false</property>
     <property name="default-response">continue</property>
+
+    <property name="passphrase" bind-source="entry" bind-property="text" bind-flags="sync-create"/>
+    <property name="remember" bind-source="remember_switch" bind-property="active" bind-flags="sync-create"/>
+
     <property name="extra-child">
       <object class="AdwPreferencesGroup">
         <child>
           <object class="AdwPasswordEntryRow" id="entry">
             <property name="activates-default">true</property>
-            <property name="title" translatable="yes">E_ncryption password</property>
+            <property name="title" bind-source="PassphraseDialog" bind-property="label" bind-flags="sync-create"/>
             <property name="use-underline">true</property>
             <signal name="changed" handler="entry_changed_cb"/>
           </object>
         </child>
         <child>
-          <object class="SavePasswordRow" id="remember"/>
+          <object class="SavePasswordRow" id="remember_switch"/>
         </child>
       </object>
     </property>

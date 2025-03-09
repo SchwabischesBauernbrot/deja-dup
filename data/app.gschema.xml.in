@@ -127,6 +127,7 @@ SPDX-FileCopyrightText: Michael Terry
         <choice value='drive'/>
         <choice value='google'/>
         <choice value='microsoft'/>
+        <choice value='rclone'/>
         <!-- deprecated -->
         <choice value='file'/>
         <choice value='gcs'/>
@@ -145,6 +146,7 @@ SPDX-FileCopyrightText: Michael Terry
     <child name='remote' schema="@appid@.Remote"/>
     <child name='local' schema="@appid@.Local"/>
     <child name='drive' schema="@appid@.Drive"/>
+    <child name='rclone' schema="@appid@.Rclone"/>
   </schema>
 
   <schema id="@appid@.Local" path="/org/gnome/@gsettingspath@/local/">
@@ -202,6 +204,19 @@ SPDX-FileCopyrightText: Michael Terry
     <key name="folder" type="s">
       <default>'$HOSTNAME'</default>
       <summary>The folder where backups are stored</summary>
+    </key>
+  </schema>
+
+  <schema id="@appid@.Rclone" path="/org/gnome/@gsettingspath@/rclone/">
+    <key name="remote" type="s">
+      <default>''</default>
+      <summary>The Rclone remote</summary>
+      <description>The name of a pre-configured Rclone remote. See Rclone documentation for how to configure one.</description>
+    </key>
+    <key name="folder" type="s">
+      <default>'$HOSTNAME'</default>
+      <summary>The folder where backups are stored</summary>
+      <description>The folder hierarchy where backups are stored. Paths can be absolute or relative to the host.</description>
     </key>
   </schema>
 

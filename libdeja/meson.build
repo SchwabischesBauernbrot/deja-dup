@@ -13,6 +13,7 @@ libdeja = shared_library(
   'BackendLocal.vala',
   'BackendMicrosoft.vala',
   'BackendOAuth.vala',
+  'BackendRclone.vala',
   'BackendRemote.vala',
   'BackendUnsupported.vala',
   'BackendWatcher.vala',

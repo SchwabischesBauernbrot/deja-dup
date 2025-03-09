@@ -50,6 +50,12 @@ public abstract class AssistantOperation : Assistant
   string consent_url;
   protected Gtk.Grid consent_page {get; private set;}
 
+  Adw.PasswordEntryRow backend_password_entry;
+  Adw.PreferencesGroup backend_password_group;
+  Gtk.Label backend_password_error;
+  SwitchRow backend_password_remember;
+  protected Gtk.Widget backend_password_page {get; private set;}
+
   Gtk.Label question_label;
   protected Gtk.Widget question_page {get; private set;}
 
@@ -92,6 +98,7 @@ public abstract class AssistantOperation : Assistant
       add_password_page();
       add_nag_page();
       add_consent_page();
+      add_backend_password_page();
       add_question_page();
       add_progress_page();
       add_summary_page();
@@ -455,6 +462,43 @@ public abstract class AssistantOperation : Assistant
     return page;
   }
 
+  void check_backend_password_validity()
+  {
+    if (backend_password_entry.text == "")
+      allow_forward(false);
+    else
+      allow_forward(true);
+  }
+
+  protected Gtk.Widget make_backend_password_page()
+  {
+    var page = new Adw.Clamp();
+    DejaDup.set_margins(page, 12);
+
+    var box = new Gtk.Box(Gtk.Orientation.VERTICAL, 12);
+    page.child = box;
+
+    backend_password_error = new Gtk.Label(null);
+    backend_password_error.add_css_class("error");
+    backend_password_error.wrap = true;
+    backend_password_error.xalign = 0;
+    box.append(backend_password_error);
+
+    backend_password_group = new Adw.PreferencesGroup();
+    box.append(backend_password_group);
+
+    backend_password_entry = new Adw.PasswordEntryRow();
+    backend_password_entry.activates_default = true;
+    backend_password_entry.use_underline = true;
+    backend_password_entry.changed.connect(check_backend_password_validity);
+    backend_password_group.add(backend_password_entry);
+
+    backend_password_remember = new SavePasswordRow();
+    backend_password_group.add(backend_password_remember);
+
+    return page;
+  }
+
   protected Gtk.Widget make_question_page()
   {
     int rows = 0;
@@ -556,6 +600,13 @@ public abstract class AssistantOperation : Assistant
     set_page_title(consent_page, _("Grant Access"));
   }
 
+  void add_backend_password_page()
+  {
+    backend_password_page = make_backend_password_page();
+    append_page(backend_password_page, Type.INTERRUPT);
+    set_page_title(backend_password_page, _("Encryption Password Needed"));
+  }
+
   void add_question_page()
   {
     var page = make_question_page();
@@ -593,6 +644,19 @@ public abstract class AssistantOperation : Assistant
 
       go_to_page(summary_page);
     }
+  }
+
+  protected void show_backend_password_page(string desc, string label, string? error)
+  {
+    backend_password_error.label = error;
+    backend_password_error.visible = error != null;
+    backend_password_group.description = desc;
+    backend_password_entry.title = label;
+
+    notify_for_password();
+    interrupt(backend_password_page);
+    check_backend_password_validity();
+    backend_password_entry.grab_focus();
   }
 
   protected void show_oauth_consent_page(string? message, string? url)
@@ -647,6 +711,7 @@ public abstract class AssistantOperation : Assistant
 #endif
     operation.backend.mount_op = new MountOperationAssistant(this);
     operation.backend.pause_op.connect(pause_op);
+    operation.backend.show_backend_password_page.connect(show_backend_password_page);
     operation.backend.show_oauth_consent_page.connect(show_oauth_consent_page);
   }
 
@@ -681,6 +746,12 @@ public abstract class AssistantOperation : Assistant
       if (op != null && op.needs_password) {
         // Operation is waiting for password
         provide_password.begin();
+      }
+      else if (op != null && op.backend.needs_backend_password) {
+        op.backend.provide_backend_password.begin(
+          DejaDup.process_passphrase(backend_password_entry.text),
+          backend_password_remember.active
+        );
       }
       else if (op == null)
         do_apply.begin();
@@ -819,6 +890,13 @@ public abstract class AssistantOperation : Assistant
     closing.disconnect(stop_password_loop);
   }
 
+  void notify_for_password()
+  {
+    Notifications.attention_needed(
+      this, _("Backups needs your encryption password to continue")
+    );
+  }
+
   protected void ask_passphrase(bool first = false)
   {
     op.needs_password = true;
@@ -832,7 +910,7 @@ public abstract class AssistantOperation : Assistant
       configure_nag_page();
       nagged = true;
     }
-    Notifications.attention_needed(this, _("Backups needs your encryption password to continue"));
+    notify_for_password();
     // pause until we can provide password by entering new main loop
     password_ask_loop = new MainLoop(null);
     closing.connect(stop_password_loop);

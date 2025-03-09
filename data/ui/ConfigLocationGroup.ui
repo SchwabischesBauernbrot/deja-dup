@@ -140,6 +140,36 @@ SPDX-FileCopyrightText: Michael Terry
       </object>
     </child>
 
+    <!-- Rclone -->
+    <child type="rclone">
+      <object class="AdwEntryRow" id="rclone_remote">
+        <property name="input-hints">no-spellcheck</property>
+        <property name="title" translatable="yes">_Remote</property>
+        <property name="use-underline">true</property>
+        <child type="suffix">
+          <object class="HelpButton">
+            <property name="valign">center</property>
+            <child>
+              <object class="GtkLabel" id="rclone_remote_help">
+                <property name="max-width-chars">35</property>
+                <property name="use-markup">true</property>
+                <property name="wrap">true</property>
+                <property name="xalign">0</property>
+                <property name="label" translatable="yes">Rclone is an advanced cloud storage tool. Read &lt;a href="https://rclone.org/"&gt;its documentation&lt;/a&gt; for how to configure a remote.</property>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </child>
+    <child type="rclone">
+      <object class="AdwEntryRow" id="rclone_folder">
+        <property name="input-hints">no-spellcheck</property>
+        <property name="title" translatable="yes">_Folder</property>
+        <property name="use-underline">true</property>
+      </object>
+    </child>
+
     <!-- Unsupported -->
     <child type="unsupported">
       <object class="GtkLabel" id="unsupported_label">

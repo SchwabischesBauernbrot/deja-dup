@@ -8,33 +8,19 @@ using GLib;
 
 internal class Rclone : Object
 {
-  static string fill_envp_from_google(DejaDup.BackendGoogle google_backend, ref List<string> envp)
-  {
-    envp.append("RCLONE_DRIVE_CLIENT_ID=" + Config.GOOGLE_CLIENT_ID);
-    envp.append("RCLONE_DRIVE_TOKEN=" + google_backend.full_token);
-    envp.append("RCLONE_DRIVE_SCOPE=drive.file");
-    envp.append("RCLONE_DRIVE_USE_TRASH=false");
-    return ":drive:" + google_backend.get_folder();
-  }
-
-  static string fill_envp_from_microsoft(DejaDup.BackendMicrosoft microsoft_backend, ref List<string> envp)
-  {
-    envp.append("RCLONE_ONEDRIVE_CLIENT_ID=" + Config.MICROSOFT_CLIENT_ID);
-    envp.append("RCLONE_ONEDRIVE_TOKEN=" + microsoft_backend.full_token);
-    envp.append("RCLONE_ONEDRIVE_DRIVE_ID=" + microsoft_backend.drive_id);
-    envp.append("RCLONE_ONEDRIVE_DRIVE_TYPE=personal");
-    return ":onedrive:" + microsoft_backend.get_folder();
-  }
-
   public static string? fill_envp_from_backend(DejaDup.Backend backend, ref List<string> envp)
   {
     var google_backend = backend as DejaDup.BackendGoogle;
     if (google_backend != null)
-      return fill_envp_from_google(google_backend, ref envp);
+      return google_backend.fill_envp(ref envp);
 
     var microsoft_backend = backend as DejaDup.BackendMicrosoft;
     if (microsoft_backend != null)
-      return fill_envp_from_microsoft(microsoft_backend, ref envp);
+      return microsoft_backend.fill_envp(ref envp);
+
+    var rclone_backend = backend as DejaDup.BackendRclone;
+    if (rclone_backend != null)
+      return rclone_backend.fill_envp(ref envp);
 
     return null;
   }
@@ -48,7 +34,7 @@ internal class Rclone : Object
       return Config.RCLONE_COMMAND;
   }
 
-  static async Subprocess? run(DejaDup.Backend backend, string[] argv)
+  public static async Subprocess? run(DejaDup.Backend backend, string[] argv, bool add_target = true)
   {
     var envp = new List<string>();
     var target = Rclone.fill_envp_from_backend(backend, ref envp);
@@ -61,8 +47,10 @@ internal class Rclone : Object
     // Gather args
     var args = new StrvBuilder();
     args.add(Rclone.rclone_command());
+    args.add("--ask-password=false");
     args.addv(argv);
-    args.add(target);
+    if (add_target)
+      args.add(target);
 
     // Launch it!
     try {
@@ -93,6 +81,8 @@ internal class Rclone : Object
     } finally {
       rclone.force_exit();
     }
+    if (parser.get_root() == null)
+      return; // remote probably doesn't support 'about'
 
     var reader = new Json.Reader(parser.get_root());
 

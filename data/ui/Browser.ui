@@ -217,6 +217,43 @@ SPDX-FileCopyrightText: Michael Terry
                     </child>
                     <child>
                       <object class="GtkStackPage">
+                        <property name="name">backend-password</property>
+                        <property name="child">
+                          <object class="GtkGrid">
+                            <property name="halign">center</property>
+                            <property name="valign">center</property>
+                            <property name="row_spacing">12</property>
+                            <child>
+                              <object class="GtkLabel" id="backend_password_desc">
+                                <property name="margin-end">16</property>
+                                <property name="margin-start">16</property>
+                                <property name="max-width-chars">50</property>
+                                <property name="wrap">true</property>
+                                <layout>
+                                  <property name="column">0</property>
+                                  <property name="row">0</property>
+                                </layout>
+                              </object>
+                            </child>
+                            <child>
+                              <object class="GtkButton">
+                                <property name="halign">center</property>
+                                <property name="label" translatable="yes">_Enter Password</property>
+                                <property name="receives-default">true</property>
+                                <property name="use-underline">true</property>
+                                <signal name="clicked" handler="grab_backend_password"/>
+                                <layout>
+                                  <property name="column">0</property>
+                                  <property name="row">1</property>
+                                </layout>
+                              </object>
+                            </child>
+                          </object>
+                        </property>
+                      </object>
+                    </child>
+                    <child>
+                      <object class="GtkStackPage">
                         <property name="name">packagekit</property>
                         <property name="child">
                           <object class="GtkGrid">

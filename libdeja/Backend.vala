@@ -14,12 +14,17 @@ public abstract class DejaDup.Backend : Object
     GVFS,
     GOOGLE,
     MICROSOFT,
+    RCLONE,
   }
   public Kind kind {get; construct; default=Kind.UNKNOWN;}
 
   public Settings settings {get; construct;}
 
   public signal void pause_op(string? header, string? msg);
+
+  public signal void show_backend_password_page(string desc, string label, string? error);
+  public bool needs_backend_password {get; protected set;}
+  public virtual async void provide_backend_password(string password, bool save) {}
 
   public signal void show_oauth_consent_page(string? message, string? url);
 
@@ -88,6 +93,8 @@ public abstract class DejaDup.Backend : Object
       return new BackendRemote(settings);
     else if (key == "local")
       return new BackendLocal(settings);
+    else if (key == "rclone")
+      return new BackendRclone(settings);
     else
       return new BackendUnsupported(key);
   }

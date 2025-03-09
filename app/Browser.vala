@@ -33,6 +33,8 @@ class Browser : Gtk.Grid
   unowned Gtk.GridView icon_view;
   [GtkChild]
   unowned Gtk.ColumnView list_view;
+  [GtkChild]
+  unowned Gtk.Label backend_password_desc;
 
 #if HAS_PACKAGEKIT
   [GtkChild]
@@ -50,6 +52,7 @@ class Browser : Gtk.Grid
   unowned MainWindow app_window;
   unowned TimeCombo timecombo;
   bool operation_blocked = false;
+  string backend_password_label;
 
   construct
   {
@@ -187,11 +190,41 @@ class Browser : Gtk.Grid
   async void grap_passphrase_async()
   {
     var dialog = new PassphraseDialog();
-    var passphrase = yield dialog.prompt_user(app_window);
+    dialog.label = _("E_ncryption password");
+
+    var response = yield dialog.choose(app_window, null);
+    if (response != "continue" || dialog.passphrase == "")
+      return;
+
+    var passphrase = DejaDup.process_passphrase(dialog.passphrase);
+    yield DejaDup.store_passphrase(passphrase, dialog.remember);
 
     if (operation != null && passphrase != null) {
       operation.set_passphrase(passphrase);
       switch_overlay_to_spinner(); // quits loop too
+    }
+  }
+
+  [GtkCallback]
+  void grab_backend_password()
+  {
+    grab_backend_password_async.begin();
+  }
+
+  async void grab_backend_password_async()
+  {
+    var dialog = new PassphraseDialog();
+    dialog.label = backend_password_label;
+
+    var response = yield dialog.choose(app_window, null);
+    if (response != "continue" || dialog.passphrase == "")
+      return;
+
+    var passphrase = DejaDup.process_passphrase(dialog.passphrase);
+
+    if (operation != null && passphrase != null) {
+      yield operation.backend.provide_backend_password(passphrase, dialog.remember);
+      switch_overlay_to_spinner();
     }
   }
 
@@ -240,6 +273,17 @@ class Browser : Gtk.Grid
     // Now this signal (passphrase_required) has unfortunate semantics. We need
     // to keep a main loop open until we get the operation its passphrase.
     passphrase_loop.run();
+  }
+
+  void switch_overlay_to_backend_password(string desc, string label, string? error) {
+    backend_password_desc.label = error != null ? error : desc;
+    if (error == null) {
+      backend_password_desc.remove_css_class("error");
+    } else {
+      backend_password_desc.add_css_class("error");
+    }
+    backend_password_label = label;
+    switch_overlay_to("backend-password");
   }
 
   [GtkCallback]
@@ -342,6 +386,8 @@ class Browser : Gtk.Grid
         switch_overlay_to_pause(msg); // header isn't necessary
       }
     });
+
+    operation.backend.show_backend_password_page.connect(switch_overlay_to_backend_password);
 
     operation.backend.show_oauth_consent_page.connect((msg, url) => {
       // msg && url being null means unpause

@@ -43,6 +43,14 @@ internal class ResticInstance : ToolInstance
   {
     loggable = true;
 
+    // Catch stray fatal error messages, which still sometimes come through
+    // even with --json (see for example backing up with an unknown rclone
+    // remote)
+    if (line.has_prefix("Fatal: ")) {
+      process_exit_error(1, line);
+      return false;
+    }
+
     // Most messages are dictionaries, but the snapshots command gives an array
     var is_stanza = (line.has_prefix("{") && line.has_suffix("}")) ||
                     (line.has_prefix("[") && line.has_suffix("]"));
@@ -94,6 +102,7 @@ internal class ResticInstance : ToolInstance
     if (user_message.has_prefix("Fatal: "))
       user_message = user_message.substring(7);
 
+    had_exit_error = true;
     fatal_error(code, user_message);
   }
 
@@ -109,7 +118,6 @@ internal class ResticInstance : ToolInstance
       message = "";
     reader.end_member();
 
-    had_exit_error = true;
     process_exit_error(code, message);
   }
 

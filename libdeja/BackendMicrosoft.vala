@@ -104,6 +104,15 @@ public class BackendMicrosoft : BackendOAuth
     drive_id = reader.get_string_value();
     reader.end_member();
   }
+
+  public string fill_envp(ref List<string> envp)
+  {
+    envp.append("RCLONE_ONEDRIVE_CLIENT_ID=" + client_id);
+    envp.append("RCLONE_ONEDRIVE_TOKEN=" + full_token);
+    envp.append("RCLONE_ONEDRIVE_DRIVE_ID=" + drive_id);
+    envp.append("RCLONE_ONEDRIVE_DRIVE_TYPE=personal");
+    return ":onedrive:" + get_folder();
+  }
 }
 
 } // end namespace

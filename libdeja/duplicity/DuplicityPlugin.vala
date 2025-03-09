@@ -99,6 +99,7 @@ public class DuplicityPlugin : DejaDup.ToolPlugin
       case DejaDup.Backend.Kind.GVFS:
       case DejaDup.Backend.Kind.GOOGLE:
       case DejaDup.Backend.Kind.MICROSOFT:
+      case DejaDup.Backend.Kind.RCLONE:
         return true;
 
       default:

@@ -100,11 +100,11 @@ public async ToolPlugin get_tool_for_backend(Backend backend) throws OptionError
   if (filenames.data.has_prefix("duplicity-"))
     return make_tool("duplicity");
 
-  // Restic repos have six entries:
-  //   config data/ index/ keys/ locks/ snapshots/
+  // Restic repos have these entries:
+  //   config data/ index/ keys/ snapshots/ (and sometimes locks/)
   // Let's check for those, but allow other files, to try to be a little
   // future proof in case Restic expands its file format on us.
-  string[] expected = {"config", "data", "index", "keys", "locks", "snapshots"};
+  string[] expected = {"config", "data", "index", "keys", "snapshots"};
   foreach (var filename in filenames) {
     for (int i = 0; i < expected.length; i++) {
       if (filename == expected[i]) {

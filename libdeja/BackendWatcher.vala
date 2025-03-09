@@ -40,6 +40,7 @@ public class DejaDup.BackendWatcher : Object
       DejaDup.LOCAL_ROOT,
       DejaDup.MICROSOFT_ROOT,
       DejaDup.REMOTE_ROOT,
+      DejaDup.RCLONE_ROOT,
     };
     foreach (var root in roots) {
       settings = DejaDup.get_settings(root);

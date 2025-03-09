@@ -86,6 +86,15 @@ public class BackendGoogle : BackendOAuth
   {
     return yield Rclone.list_files(this, 20);
   }
+
+  public string fill_envp(ref List<string> envp)
+  {
+    envp.append("RCLONE_DRIVE_CLIENT_ID=" + client_id);
+    envp.append("RCLONE_DRIVE_TOKEN=" + full_token);
+    envp.append("RCLONE_DRIVE_SCOPE=drive.file");
+    envp.append("RCLONE_DRIVE_USE_TRASH=false");
+    return ":drive:" + get_folder();
+  }
 }
 
 } // end namespace

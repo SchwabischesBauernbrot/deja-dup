@@ -65,6 +65,11 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
   unowned FolderChooserButton local_browse;
 
   [GtkChild]
+  unowned Adw.EntryRow rclone_remote;
+  [GtkChild]
+  unowned Adw.EntryRow rclone_folder;
+
+  [GtkChild]
   unowned Gtk.Label unsupported_label;
 
   DejaDup.FilteredSettings settings;
@@ -73,6 +78,7 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
   DejaDup.FilteredSettings microsoft_settings;
   DejaDup.FilteredSettings local_settings;
   DejaDup.FilteredSettings remote_settings;
+  DejaDup.FilteredSettings rclone_settings;
   construct {
     settings = new DejaDup.FilteredSettings(null, read_only);
 
@@ -101,6 +107,12 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
     bind_folder(local_settings, DejaDup.LOCAL_FOLDER_KEY, local_folder, true);
     local_settings.changed[DejaDup.LOCAL_FOLDER_KEY].connect(local_folder_changed);
     local_folder_changed();
+
+    // Rclone
+    rclone_settings = new DejaDup.FilteredSettings(DejaDup.RCLONE_ROOT, read_only);
+    rclone_settings.bind(DejaDup.RCLONE_REMOTE_KEY, rclone_remote,
+                         "text", SettingsBindFlags.DEFAULT);
+    bind_folder(rclone_settings, DejaDup.RCLONE_FOLDER_KEY, rclone_folder, true);
 
     combo.setup(settings, drive_settings);
     combo.notify["selected-item"].connect(update_stack);
