@@ -10,22 +10,20 @@ internal class Rclone : Object
 {
   static string fill_envp_from_google(DejaDup.BackendGoogle google_backend, ref List<string> envp)
   {
-    envp.append("RCLONE_CONFIG_DEJADUPDRIVE_TYPE=drive");
-    envp.append("RCLONE_CONFIG_DEJADUPDRIVE_CLIENT_ID=" + Config.GOOGLE_CLIENT_ID);
-    envp.append("RCLONE_CONFIG_DEJADUPDRIVE_TOKEN=" + google_backend.full_token);
-    envp.append("RCLONE_CONFIG_DEJADUPDRIVE_SCOPE=drive.file");
-    envp.append("RCLONE_CONFIG_DEJADUPDRIVE_USE_TRASH=false");
-    return "dejadupdrive:" + google_backend.get_folder();
+    envp.append("RCLONE_DRIVE_CLIENT_ID=" + Config.GOOGLE_CLIENT_ID);
+    envp.append("RCLONE_DRIVE_TOKEN=" + google_backend.full_token);
+    envp.append("RCLONE_DRIVE_SCOPE=drive.file");
+    envp.append("RCLONE_DRIVE_USE_TRASH=false");
+    return ":drive:" + google_backend.get_folder();
   }
 
   static string fill_envp_from_microsoft(DejaDup.BackendMicrosoft microsoft_backend, ref List<string> envp)
   {
-    envp.append("RCLONE_CONFIG_DEJADUPONEDRIVE_TYPE=onedrive");
-    envp.append("RCLONE_CONFIG_DEJADUPONEDRIVE_CLIENT_ID=" + Config.MICROSOFT_CLIENT_ID);
-    envp.append("RCLONE_CONFIG_DEJADUPONEDRIVE_TOKEN=" + microsoft_backend.full_token);
-    envp.append("RCLONE_CONFIG_DEJADUPONEDRIVE_DRIVE_ID=" + microsoft_backend.drive_id);
-    envp.append("RCLONE_CONFIG_DEJADUPONEDRIVE_DRIVE_TYPE=personal");
-    return "dejaduponedrive:" + microsoft_backend.get_folder();
+    envp.append("RCLONE_ONEDRIVE_CLIENT_ID=" + Config.MICROSOFT_CLIENT_ID);
+    envp.append("RCLONE_ONEDRIVE_TOKEN=" + microsoft_backend.full_token);
+    envp.append("RCLONE_ONEDRIVE_DRIVE_ID=" + microsoft_backend.drive_id);
+    envp.append("RCLONE_ONEDRIVE_DRIVE_TYPE=personal");
+    return ":onedrive:" + microsoft_backend.get_folder();
   }
 
   public static string? fill_envp_from_backend(DejaDup.Backend backend, ref List<string> envp)
@@ -58,12 +56,7 @@ internal class Rclone : Object
     var launcher = new SubprocessLauncher(
       SubprocessFlags.STDOUT_PIPE | SubprocessFlags.STDERR_SILENCE
     );
-
-    // Set environment
-    foreach (var env in envp) {
-      var parts = env.split("=", 2);
-      launcher.setenv(parts[0], parts[1], true);
-    }
+    launcher.set_environ(DejaDup.copy_env(envp));
 
     // Launch it!
     Subprocess rclone;

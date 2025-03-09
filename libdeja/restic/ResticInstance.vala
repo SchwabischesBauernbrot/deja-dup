@@ -39,13 +39,6 @@ internal class ResticInstance : ToolInstance
     fatal_error(ERROR_GENERIC, e.message);
   }
 
-  protected override bool _filter_env(string name)
-  {
-    // Just in case the user uses restic outside of deja-dup and
-    // sets env vars for it - which has been reported by users.
-    return !name.has_prefix("RESTIC_");
-  }
-
   protected override bool _process_line(string stanza, string line, out bool loggable) throws Error
   {
     loggable = true;

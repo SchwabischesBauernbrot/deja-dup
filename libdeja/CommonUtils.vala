@@ -785,6 +785,38 @@ public string try_realpath(string input)
   return resolved == null ? input : resolved;
 }
 
+// Returns a copy of the environment variables stripped of some outside
+// variables that can conflict with our own configuration.
+public string[] copy_env(List<string>? overrides)
+{
+  var builder = new StrvBuilder();
+
+  // First, add all override and track their names
+  var override_names = new GenericSet<string>(str_hash, str_equal);
+  foreach (unowned var keyvar in overrides) {
+    var parts = keyvar.split("=", 2);
+    override_names.add(parts[0]);
+    builder.add(keyvar);
+  }
+
+  // Now add all original environment variables we want to keep
+  var orig_env_names = Environment.list_variables();
+  for (int i = 0; orig_env_names[i] != null; i++) {
+    unowned var name = orig_env_names[i];
+    // Just in case the user uses restic outside of deja-dup and
+    // sets env vars for it - which has been reported by users.
+    // Same for rclone.
+    if (!name.has_prefix("RCLONE_") &&
+        !name.has_prefix("RESTIC_") &&
+        !override_names.contains(name)) {
+      var keyvar = "%s=%s".printf(name, Environment.get_variable(name));
+      builder.add(keyvar);
+    }
+  }
+
+  return builder.end();
+}
+
 // Keep a constant live reference to a single monitor. We have problems when
 // we let glib manage its references, as it might kill it on us, even if we
 // have open signals to it.

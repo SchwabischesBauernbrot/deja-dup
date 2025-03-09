@@ -39,20 +39,7 @@ internal class DuplicityInstance : Object
 
   async bool start_internal(List<string> argv_in, List<string>? envp_in) throws Error
   {
-    // Copy current environment, add custom variables
-    var myenv = Environment.list_variables();
-    int myenv_len = 0;
-    while (myenv[myenv_len] != null)
-      ++myenv_len;
-
-    var env_len = myenv_len + envp_in.length();
-    string[] real_envp = new string[env_len + 1];
-    int i = 0;
-    for (; i < myenv_len; ++i)
-      real_envp[i] = "%s=%s".printf(myenv[i], Environment.get_variable(myenv[i]));
-    foreach (string env in envp_in)
-      real_envp[i++] = env;
-    real_envp[i] = null;
+    var real_envp = DejaDup.copy_env(envp_in);
 
     List<string> argv = new List<string>();
     foreach (string arg in argv_in)
@@ -106,7 +93,7 @@ internal class DuplicityInstance : Object
     argv.append("--log-fd=%d".printf(pipes[1]));
 
     string[] real_argv = new string[argv.length()];
-    i = 0;
+    int i = 0;
     foreach(string a in argv)
       real_argv[i++] = a;
 

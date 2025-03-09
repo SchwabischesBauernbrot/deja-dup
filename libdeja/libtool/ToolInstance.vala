@@ -78,11 +78,6 @@ internal abstract class ToolInstance : Object
   // true if we finished the stanza, loggable indicates if the line should be saved in the debug logs
   protected abstract bool _process_line(string stanza, string line, out bool loggable) throws Error;
 
-  // true if environment variable is allowed.
-  // By and large we want variables by default (think things like HTTP_PROXY),
-  // but maybe a backend wants to avoid outside influence.
-  protected virtual bool _filter_env(string name) {return true;}
-
   uint watch_id;
   Pid child_pid;
   bool process_done;
@@ -108,24 +103,7 @@ internal abstract class ToolInstance : Object
     if (verbose_str != null && int.parse(verbose_str) > 0)
       verbose = true;
 
-    // Copy current environment, add custom variables
-    var myenv = Environment.list_variables();
-    int myenv_len = 0;
-    while (myenv[myenv_len] != null)
-      ++myenv_len;
-
-    var env_len = myenv_len + envp_in.length();
-    string[] real_envp = new string[env_len + 1];
-    int i = 0;
-    for (int my_i = 0; my_i < myenv_len; ++my_i) {
-      if (_filter_env(myenv[my_i])) {
-        var env = "%s=%s".printf(myenv[my_i], Environment.get_variable(myenv[my_i]));
-        real_envp[i++] = env;
-      }
-    }
-    foreach (string env in envp_in)
-      real_envp[i++] = env;
-    real_envp[i] = null;
+    var real_envp = DejaDup.copy_env(envp_in);
 
     List<string> argv = new List<string>();
     foreach (string arg in argv_in)
@@ -145,7 +123,7 @@ internal abstract class ToolInstance : Object
     }
 
     string[] real_argv = new string[argv.length()];
-    i = 0;
+    int i = 0;
     foreach(string a in argv)
       real_argv[i++] = a;
 
