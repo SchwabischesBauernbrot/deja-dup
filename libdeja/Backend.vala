@@ -67,7 +67,10 @@ public abstract class DejaDup.Backend : Object
 
   // Only called during backup
   public const uint64 INFINITE_SPACE = uint64.MAX;
-  public virtual async uint64 get_space(bool free = true) {return INFINITE_SPACE;}
+  public virtual async void get_space(out uint64 free, out uint64 total) {
+    free = INFINITE_SPACE;
+    total = INFINITE_SPACE;
+  }
 
   public virtual void add_excludes(ref List<File> excludes) {}
 

@@ -167,35 +167,51 @@ public abstract class DejaDup.BackendFile : Backend
     return message.replace(path, uri);
   }
 
-  public override async uint64 get_space(bool free = true)
+  public override async void get_space(out uint64 free, out uint64 total)
   {
-    var attr = free ? FileAttribute.FILESYSTEM_FREE : FileAttribute.FILESYSTEM_SIZE;
+    yield base.get_space(out free, out total);
+
+    var file = get_file_from_settings();
+    if (file == null)
+      return;
+
+    FileInfo info;
     try {
-      var file = get_file_from_settings();
-      if (file == null)
-        return INFINITE_SPACE;
-      var info = yield file.query_filesystem_info_async(attr, Priority.DEFAULT, null);
-      if (!info.has_attribute(attr))
-        return INFINITE_SPACE;
-      var space = info.get_attribute_uint64(attr);
-      if (in_testing_mode() && free &&
-          Environment.get_variable("DEJA_DUP_TEST_SPACE_FREE") != null) {
-          var free_str = Environment.get_variable("DEJA_DUP_TEST_SPACE_FREE");
-          var free_list = free_str.split(";");
-          space = uint64.parse(free_list[0]);
-          if (free_list[1] != null) {
-            var space_free = string.joinv(";", free_list[1:free_list.length]);
-            Environment.set_variable("DEJA_DUP_TEST_SPACE_FREE", space_free, true);
-          }
+      info = yield file.query_filesystem_info_async(
+        FileAttribute.FILESYSTEM_FREE + "," + FileAttribute.FILESYSTEM_SIZE,
+        Priority.LOW, null
+      );
+    } catch (Error e) {
+      warning("Could not query GVfs space: %s\n", e.message);
+      return;
+    }
+
+    if (in_testing_mode() &&
+        Environment.get_variable("DEJA_DUP_TEST_SPACE_FREE") != null)
+    {
+      var free_str = Environment.get_variable("DEJA_DUP_TEST_SPACE_FREE");
+      var free_list = free_str.split(";");
+      free = uint64.parse(free_list[0]);
+      if (free_list[1] != null) {
+        var space_free = string.joinv(";", free_list[1:free_list.length]);
+        Environment.set_variable("DEJA_DUP_TEST_SPACE_FREE", space_free, true);
       }
-      if (space == INFINITE_SPACE)
-        return space - 1; // avoid accidentally reporting infinite
-      else
-        return space;
     }
-    catch (Error e) {
-      warning("%s\n", e.message);
-      return INFINITE_SPACE;
+    else if (info.has_attribute(FileAttribute.FILESYSTEM_FREE)) {
+      free = info.get_attribute_uint64(FileAttribute.FILESYSTEM_FREE);
+      if (free == INFINITE_SPACE)
+        free -= 1; // avoid accidentally reporting infinite
     }
+
+    if (info.has_attribute(FileAttribute.FILESYSTEM_SIZE)) {
+      total = info.get_attribute_uint64(FileAttribute.FILESYSTEM_SIZE);
+      if (total == INFINITE_SPACE)
+        total -= 1; // avoid accidentally reporting infinite
+    }
+
+    // Sanity check total here, plus this can actually happen if an overflow
+    // occurs (GNOME bug 786177).
+    if (free != INFINITE_SPACE && free > total)
+      total = free;
   }
 }

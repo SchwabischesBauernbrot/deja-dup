@@ -77,31 +77,9 @@ public class BackendGoogle : BackendOAuth
       return _("%s on Google Drive").printf(folder);
   }
 
-  public override async uint64 get_space(bool free = true)
+  public override async void get_space(out uint64 free, out uint64 total)
   {
-    var message = new Soup.Message(
-      "GET", "https://www.googleapis.com/drive/v3/about?fields=storageQuota"
-    );
-    Json.Reader reader;
-
-    try {
-      reader = yield send_message(message);
-    }
-    catch (Error e) {
-      return INFINITE_SPACE;
-    }
-
-    // Parse metadata
-    reader.read_member("storageQuota");
-    if (!reader.read_member("limit"))
-      return INFINITE_SPACE; // no limit present means an unlimited quota
-    var limit = uint64.parse(reader.get_string_value());
-    reader.end_member();
-    reader.read_member("usage");
-    var usage = uint64.parse(reader.get_string_value());
-    reader.end_member();
-
-    return free ? limit - usage : limit;
+    yield Rclone.get_space(this, out free, out total);
   }
 
   public override async List<string> peek_at_files()

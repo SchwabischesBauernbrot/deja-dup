@@ -287,13 +287,7 @@ internal class ResticBackupJoblet : ResticJoblet
     yield base.prepare();
 
     // grab backend space info - we will compare against size of sources
-    free_space = yield backend.get_space();
-    total_space = yield backend.get_space(false);
-
-    // Sanity check total here, plus this can actually happen if an overflow
-    // occurs (GNOME bug 786177).
-    if (free_space != DejaDup.Backend.INFINITE_SPACE && free_space > total_space)
-      total_space = free_space;
+    yield backend.get_space(out free_space, out total_space);
   }
 
   protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error

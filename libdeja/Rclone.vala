@@ -48,7 +48,7 @@ internal class Rclone : Object
       return Config.RCLONE_COMMAND;
   }
 
-  public static async List<string> list_files(DejaDup.Backend backend, int max)
+  static async Subprocess? run(DejaDup.Backend backend, string[] argv)
   {
     var envp = new List<string>();
     var target = Rclone.fill_envp_from_backend(backend, ref envp);
@@ -58,14 +58,64 @@ internal class Rclone : Object
     );
     launcher.set_environ(DejaDup.copy_env(envp));
 
+    // Gather args
+    var args = new StrvBuilder();
+    args.add(Rclone.rclone_command());
+    args.addv(argv);
+    args.add(target);
+
     // Launch it!
-    Subprocess rclone;
     try {
-      rclone = launcher.spawn(Rclone.rclone_command(), "lsf", target);
+      return launcher.spawnv(args.end());
     } catch (Error err) {
-      warning("Could not launch Rclone to list files: %s", err.message);
-      return new List<string>();
+      warning("Could not launch Rclone: %s", err.message);
+      return null;
     }
+  }
+
+  public static async void get_space(DejaDup.Backend backend, out uint64 free, out uint64 total)
+  {
+    free = DejaDup.Backend.INFINITE_SPACE;
+    total = DejaDup.Backend.INFINITE_SPACE;
+
+    var rclone = yield Rclone.run(backend, {"about", "--json"});
+    if (rclone == null)
+      return;
+
+    // Parse stdout
+    var stdout_raw = rclone.get_stdout_pipe();
+    var parser = new Json.Parser();
+    try {
+      yield parser.load_from_stream_async(stdout_raw);
+    } catch (Error err) {
+      warning("Could not parse rclone about: %s", err.message);
+      return;
+    } finally {
+      rclone.force_exit();
+    }
+
+    var reader = new Json.Reader(parser.get_root());
+
+    if (reader.read_member("free")) {
+      var parsed = reader.get_int_value();
+      if (parsed > 0)
+        free = parsed;
+      reader.end_member();
+    }
+
+    if (reader.read_member("total")) {
+      var parsed = reader.get_int_value();
+      if (parsed > 0)
+        total = parsed;
+      reader.end_member();
+    }
+  }
+
+  public static async List<string> list_files(DejaDup.Backend backend, int max)
+  {
+    var rclone = yield Rclone.run(backend, {"lsf"});
+    if (rclone == null)
+      return new List<string>();
 
     // Grab stdout
     var stdout_raw = rclone.get_stdout_pipe();
@@ -87,6 +137,7 @@ internal class Rclone : Object
       }
     }
 
+    rclone.force_exit();
     return files;
   }
 }

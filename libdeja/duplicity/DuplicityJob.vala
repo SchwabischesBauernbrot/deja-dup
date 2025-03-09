@@ -473,12 +473,8 @@ internal class DuplicityJob : DejaDup.ToolJob
     var initial_required_space = progress_total * 2;
 
     // How much space is on the disk?
-    var free = yield backend.get_space();
-    var total = yield backend.get_space(false);
-    // Sanity check total here, plus this can actually happen if an overflow
-    // occurs (GNOME bug 786177).
-    if (free != DejaDup.Backend.INFINITE_SPACE && free > total)
-      total = free;
+    uint64 free, total;
+    yield backend.get_space(out free, out total);
 
     // Is the disk not even big enough to possibly hold what we need?
     // Don't bother checking whether this is first or later backup.
