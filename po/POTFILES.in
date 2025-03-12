@@ -81,6 +81,7 @@ libdeja/BackendGoogle.vala
 libdeja/BackendLocal.vala
 libdeja/BackendMicrosoft.vala
 libdeja/BackendOAuth.vala
+libdeja/BackendRclone.vala
 libdeja/BackendRemote.vala
 libdeja/BackendUnsupported.vala
 libdeja/BackendWatcher.vala
