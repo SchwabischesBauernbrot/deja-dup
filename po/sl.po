@@ -9,18 +9,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-07 18:09+0000\n"
-"PO-Revision-Date: 2025-03-07 21:17+0100\n"
+"POT-Creation-Date: 2025-03-12 11:43+0000\n"
+"PO-Revision-Date: 2025-03-12 16:22+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <sl@li.org>\n"
 "Language: sl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
-"%100==4 ? 3 : 0);\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
+"n%100==4 ? 3 : 0);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Poedit 2.2.1\n"
+"X-Generator: Poedit 3.4.2\n"
 
 #: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
 msgid "Co_ntinue"
@@ -44,7 +44,7 @@ msgid "_Close"
 msgstr "_Zapri"
 
 #: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
-#: data/ui/PassphraseDialog.ui:29
+#: data/ui/PassphraseDialog.ui:33
 msgid "_Cancel"
 msgstr "_Prekliči"
 
@@ -109,7 +109,7 @@ msgstr "Ustvarjanje varnostne kopije …"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:945
 msgid "Backups needs your input to continue"
 msgstr "Program zahteva odziv pred nadaljevanjem"
 
@@ -125,48 +125,48 @@ msgstr "Od kod želite obnoviti varnostno kopijo?"
 msgid "_Search"
 msgstr "_Poišči"
 
-#: app/AssistantOperation.vala:166
+#: app/AssistantOperation.vala:173
 msgid "Scanning:"
 msgstr "Preiskovanje:"
 
-#: app/AssistantOperation.vala:167
+#: app/AssistantOperation.vala:174
 msgid "Scanning…"
 msgstr "Poteka preiskovanje …"
 
-#: app/AssistantOperation.vala:271
+#: app/AssistantOperation.vala:278
 msgid "_Details"
 msgstr "_Podrobnosti"
 
-#: app/AssistantOperation.vala:318 app/Browser.vala:276
+#: app/AssistantOperation.vala:325 app/Browser.vala:320
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "Za nadaljevanje je treba namestiti navedene pakete:"
 
-#: app/AssistantOperation.vala:350
+#: app/AssistantOperation.vala:357
 msgid "Wrong encryption password. Try again."
 msgstr "Napačno geslo za šifriranje. Poskusite znova."
 
 #. always default to encrypted
-#: app/AssistantOperation.vala:361
+#: app/AssistantOperation.vala:368
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
 msgstr ""
 "Za obnovitev datotek je zahtevano geslo. Geslo si zapišite na varno mesto."
 
-#: app/AssistantOperation.vala:362
+#: app/AssistantOperation.vala:369
 msgid "_Password-protect your backup"
 msgstr "Zaščita varnostne kopije z _geslom"
 
-#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
-#: data/ui/PassphraseDialog.ui:18
+#: app/AssistantOperation.vala:376 app/AssistantOperation.vala:419
+#: app/Browser.vala:193
 msgid "E_ncryption password"
 msgstr "_Šifrirno geslo"
 
-#: app/AssistantOperation.vala:378
+#: app/AssistantOperation.vala:385
 msgid "Confir_m password"
 msgstr "Potrdi _geslo"
 
-#: app/AssistantOperation.vala:400
+#: app/AssistantOperation.vala:407
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
@@ -176,48 +176,48 @@ msgstr ""
 "v nujnih primerih tudi pridobili, ponovno vnesite geslo za šifriranje ter "
 "opravite kratek preizkus obnavljanja."
 
-#: app/AssistantOperation.vala:419
+#: app/AssistantOperation.vala:426
 msgid "Test every two _months"
 msgstr "Preizkusi vsake dva _meseca"
 
-#: app/AssistantOperation.vala:446
+#: app/AssistantOperation.vala:453
 msgid "_Grant Access"
 msgstr "_Dovoli dostop"
 
-#: app/AssistantOperation.vala:511
+#: app/AssistantOperation.vala:555
 msgid "Install Packages"
 msgstr "Namesti pakete"
 
-#: app/AssistantOperation.vala:526
+#: app/AssistantOperation.vala:570
 msgid "Summary"
 msgstr "Povzetek"
 
-#: app/AssistantOperation.vala:548
+#: app/AssistantOperation.vala:592
 msgid "Restore Test"
 msgstr "Preizkus obnavljanja"
 
-#: app/AssistantOperation.vala:556
+#: app/AssistantOperation.vala:600
 msgid "Grant Access"
 msgstr "Dovoli dostop"
 
-#: app/AssistantOperation.vala:786
-msgid "Require Password?"
-msgstr "Ali naj bo geslo zahtevano?"
-
-#: app/AssistantOperation.vala:788
+#: app/AssistantOperation.vala:607 app/AssistantOperation.vala:859
 msgid "Encryption Password Needed"
 msgstr "Zahtevano je šifrirno geslo"
 
-#: app/AssistantOperation.vala:835
+#: app/AssistantOperation.vala:857
+msgid "Require Password?"
+msgstr "Ali naj bo geslo zahtevano?"
+
+#: app/AssistantOperation.vala:896
 msgid "Backups needs your encryption password to continue"
 msgstr "Varnostna kopija zahteva šifrirno geslo pred nadaljevanjem"
 
-#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:987 data/ui/Browser.ui:277
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Namesti"
 
-#: app/AssistantOperation.vala:914 app/Browser.vala:278
+#: app/AssistantOperation.vala:992 app/Browser.vala:322
 msgid "Backups needs to install packages to continue"
 msgstr "Pred nadaljevanjem je treba namestiti dodatne pakete"
 
@@ -240,6 +240,7 @@ msgstr "Obnovi v _določeno mapo"
 #: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
 #: data/ui/ConfigLocationGroup.ui:50 data/ui/ConfigLocationGroup.ui:97
 #: data/ui/ConfigLocationGroup.ui:106 data/ui/ConfigLocationGroup.ui:115
+#: data/ui/ConfigLocationGroup.ui:168
 msgid "_Folder"
 msgstr "_Mapa"
 
@@ -328,11 +329,11 @@ msgstr "Trenutno poteka obnavljanje varnostne kopije"
 msgid "Cannot back up automatically"
 msgstr "Samodejno ustvarjanje varnostne kopije ni mogoče"
 
-#: app/Browser.vala:217
+#: app/Browser.vala:250
 msgid "Authentication needed"
 msgstr "Zahtevana je overitev"
 
-#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1016
+#: app/Browser.vala:430 libdeja/duplicity/DuplicityJob.vala:1012
 msgid "No backup files found"
 msgstr "Datotek varnostnih kopij ni mogoče najti"
 
@@ -430,36 +431,40 @@ msgstr ""
 "Mape ni mogoče varnostno kopirati, ker s programom dostop do nje ni dovoljen."
 
 #. *** Basic entries ***
-#: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
+#: app/ConfigLocationRow.vala:53 libdeja/BackendGoogle.vala:74
 msgid "Google Drive"
 msgstr "Google Drive"
 
-#: app/ConfigLocationRow.vala:54 libdeja/BackendMicrosoft.vala:70
+#: app/ConfigLocationRow.vala:55 libdeja/BackendMicrosoft.vala:70
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:56
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:62
+msgid "Rclone"
+msgstr "Rclone"
+
+#: app/ConfigLocationRow.vala:59
 msgid "Local Folder"
 msgstr "Krajevna mapa"
 
-#: app/ConfigLocationRow.vala:58
+#: app/ConfigLocationRow.vala:61
 msgid "Network Server"
 msgstr "Omrežni strežnik"
 
 #. *** Old deprecated cloud entries, kept just for a kinder migration ***
-#: app/ConfigLocationRow.vala:63
+#: app/ConfigLocationRow.vala:66
 msgid "Google Cloud Storage"
 msgstr "Google Cloud Storage"
 
-#: app/ConfigLocationRow.vala:65
+#: app/ConfigLocationRow.vala:68
 msgid "OpenStack Swift"
 msgstr "OpenStack Swift"
 
-#: app/ConfigLocationRow.vala:67
+#: app/ConfigLocationRow.vala:70
 msgid "Rackspace Cloud Files"
 msgstr "Datoteke v oblaku Rackspace"
 
-#: app/ConfigLocationRow.vala:69
+#: app/ConfigLocationRow.vala:72
 msgid "Amazon S3"
 msgstr "Amazon S3"
 
@@ -936,11 +941,11 @@ msgstr ""
 "orodja. Primer vrednosti je lahko »trickle -u 500« kar bi povzročilo "
 "izvajanje deja-dup s »trickle -u 500 duplicity …«."
 
-#: data/app.gschema.xml.in:140
+#: data/app.gschema.xml.in:141
 msgid "Type of location to store backup"
 msgstr "Vrsta mesta za shranjevanje varnostnih kopij"
 
-#: data/app.gschema.xml.in:141
+#: data/app.gschema.xml.in:142
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
@@ -948,13 +953,13 @@ msgstr ""
 "Vrsta mesta za ustvarjanja varnostnih kopij. Možnost »samodejno« določa "
 "privzeto mesto med razpoložljivimi možnostmi."
 
-#: data/app.gschema.xml.in:153 data/app.gschema.xml.in:176
-#: data/app.gschema.xml.in:189 data/app.gschema.xml.in:197
-#: data/app.gschema.xml.in:204
+#: data/app.gschema.xml.in:155 data/app.gschema.xml.in:178
+#: data/app.gschema.xml.in:191 data/app.gschema.xml.in:199
+#: data/app.gschema.xml.in:206 data/app.gschema.xml.in:218
 msgid "The folder where backups are stored"
 msgstr "Mapa, kjer so shranjene varnostne kopije"
 
-#: data/app.gschema.xml.in:154
+#: data/app.gschema.xml.in:156
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
@@ -962,11 +967,11 @@ msgstr ""
 "Določena je hierarhija map, kjer so shranjene varnostne kopije. Poti so "
 "lahko določene absolutno ali relativno na osebno mapo."
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:163
 msgid "UUID"
 msgstr "UUID"
 
-#: data/app.gschema.xml.in:162
+#: data/app.gschema.xml.in:164
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
@@ -974,23 +979,23 @@ msgstr ""
 "Enolično določilo datotečnega sistema za pogon, ki se uporablja za "
 "prepoznavanje pogona, ko je ta priklopljen."
 
-#: data/app.gschema.xml.in:166 data/ui/Browser.ui:313
+#: data/app.gschema.xml.in:168 data/ui/Browser.ui:350
 msgid "Name"
 msgstr "Ime"
 
-#: data/app.gschema.xml.in:167
+#: data/app.gschema.xml.in:169
 msgid "The name of the external drive."
 msgstr "Ime zunanje naprave."
 
-#: data/app.gschema.xml.in:171
+#: data/app.gschema.xml.in:173
 msgid "Icon"
 msgstr "Ikona"
 
-#: data/app.gschema.xml.in:172
+#: data/app.gschema.xml.in:174
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "Ikona zunanjega pogona, povzeta po GIcon."
 
-#: data/app.gschema.xml.in:177
+#: data/app.gschema.xml.in:179
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
@@ -998,21 +1003,33 @@ msgstr ""
 "Hierarhija map, kjer so shranjene varnostne kopije. Poti so relativne na "
 "pogon."
 
-#: data/app.gschema.xml.in:184
+#: data/app.gschema.xml.in:186
 msgid "The server address"
 msgstr "Naslov strežnika"
 
-#: data/app.gschema.xml.in:185
+#: data/app.gschema.xml.in:187
 msgid "The URI of the remote server location."
 msgstr "URI za mesto oddaljenega strežnika."
 
-#: data/app.gschema.xml.in:190
+#: data/app.gschema.xml.in:192 data/app.gschema.xml.in:219
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
 msgstr ""
 "Hierarhija map, kjer so shranjene varnostne kopije. Poti so lahko absolutne "
 "ali relativne na naslov gostitelja."
+
+#: data/app.gschema.xml.in:213
+msgid "The Rclone remote"
+msgstr "Oddaljeni Rclone"
+
+#: data/app.gschema.xml.in:214
+msgid ""
+"The name of a pre-configured Rclone remote. See Rclone documentation for how "
+"to configure one."
+msgstr ""
+"Ime vnaprej nastavljenega oddaljenega Rclone. Glejte dokumentacijo Rclone, "
+"kako ga nastaviti."
 
 #: data/app.metainfo.xml.in:14
 msgid ""
@@ -1093,7 +1110,7 @@ msgstr "Nadzornik varnostnih kopij"
 msgid "Schedules backups at regular intervals"
 msgstr "Določanje urnika ustvarjanja varnostnih kopij"
 
-#: data/ui/Browser.ui:27 data/ui/Browser.ui:306
+#: data/ui/Browser.ui:27 data/ui/Browser.ui:343
 msgid "Files"
 msgstr "Datoteke"
 
@@ -1104,7 +1121,7 @@ msgstr "Poteka preiskovanje datotek varnostne kopije …"
 
 #: data/ui/Browser.ui:89
 msgid "Folder is Empty"
-msgstr "Mapa je prazna."
+msgstr "Mapa je prazna"
 
 #: data/ui/Browser.ui:100
 msgid "No Results Found"
@@ -1126,15 +1143,15 @@ msgstr "_Vzpostavi povezavo"
 msgid "Encryption password needed"
 msgstr "Zahtevano je šifrirno geslo"
 
-#: data/ui/Browser.ui:204
+#: data/ui/Browser.ui:204 data/ui/Browser.ui:241
 msgid "_Enter Password"
 msgstr "_Vpis gesla"
 
-#: data/ui/Browser.ui:277
+#: data/ui/Browser.ui:314
 msgid "Installing packages…"
 msgstr "Nameščanje paketov ..."
 
-#: data/ui/Browser.ui:392
+#: data/ui/Browser.ui:429
 msgid "Location"
 msgstr "Mesto"
 
@@ -1182,6 +1199,19 @@ msgstr "_Ponastavi dostop do računa"
 msgid "Ser_ver Address"
 msgstr "Naslo_v strežnika"
 
+#: data/ui/ConfigLocationGroup.ui:147
+msgid "_Remote"
+msgstr "_Oddaljeni"
+
+#: data/ui/ConfigLocationGroup.ui:158
+msgid ""
+"Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
+"\">its documentation</a> for how to configure a remote."
+msgstr ""
+"Rclone je napredno orodje za shranjevanje v oblaku. Preberite <a "
+"href=\"https://rclone.org/\">dokumentacijo</a> o tem, kako prilagoditi "
+"oddaljeni sistem."
+
 #: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
 msgstr "_Mesto"
@@ -1202,27 +1232,27 @@ msgstr "Mesto shranjevanja"
 msgid "_Back Up Now"
 msgstr "Ustvari _varnostno kopijo"
 
-#: data/ui/PassphraseDialog.ui:30
+#: data/ui/PassphraseDialog.ui:34
 msgid "Con_tinue"
 msgstr "_Nadaljuj"
 
-#: data/ui/PreferencesDialog.ui:13
+#: data/ui/PreferencesDialog.ui:12
 msgid "General"
 msgstr "Splošno"
 
-#: data/ui/PreferencesDialog.ui:19
+#: data/ui/PreferencesDialog.ui:18
 msgid "Schedule"
 msgstr "Urnik"
 
-#: data/ui/PreferencesDialog.ui:25
+#: data/ui/PreferencesDialog.ui:24
 msgid "Automatic Backup _Frequency"
 msgstr "Pogostost samodejnega ustvarjanja varnostnih kopij"
 
-#: data/ui/PreferencesDialog.ui:31
+#: data/ui/PreferencesDialog.ui:30
 msgid "_Keep Backups"
 msgstr "_Varnostne kopije ohrani"
 
-#: data/ui/PreferencesDialog.ui:38
+#: data/ui/PreferencesDialog.ui:37
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
@@ -1231,11 +1261,11 @@ msgstr ""
 "mestu ni dovolj prostora oziroma shranjene do tri mesece dlje, če obstaja "
 "problem brisanja povezanih varnostnih kopij."
 
-#: data/ui/PreferencesDialog.ui:61
+#: data/ui/PreferencesDialog.ui:60
 msgid "Labs"
 msgstr "Laboratorij"
 
-#: data/ui/PreferencesDialog.ui:65
+#: data/ui/PreferencesDialog.ui:64
 msgid "Restic"
 msgstr "Restic"
 
@@ -1423,7 +1453,7 @@ msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Poteka čakanje na vzpostavitev povezave z »%s« …"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:164
+#: libdeja/BackendRclone.vala:43 monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr "Ustvarjanje varnostnih kopij bo izvedeno ob vzpostavitvi povezave."
 
@@ -1448,7 +1478,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s na Microsoft OneDrive"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:116
+#: libdeja/BackendMicrosoft.vala:95
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "Navesti je treba mapo Microsoft One Drive."
 
@@ -1472,6 +1502,32 @@ msgstr "Poverila %s za Déjà Dup"
 #, c-format
 msgid "You first need to allow Backups to access your %s account."
 msgstr "Najprej je treba dovoliti programu dostop do računa %s."
+
+#. Translators: %s is a folder.
+#: libdeja/BackendRclone.vala:65
+#, c-format
+msgid "%s with Rclone"
+msgstr "%s z Rclone"
+
+#: libdeja/BackendRclone.vala:73
+msgid "An Rclone remote needs to be set."
+msgstr "Nastaviti je treba oddaljeni Rclone."
+
+#: libdeja/BackendRclone.vala:141
+msgid "Rclone config encryption password"
+msgstr "Geslo za šifriranje prilagoditve Rclone"
+
+#: libdeja/BackendRclone.vala:159
+msgid "Your Rclone config file is encrypted. Please provide its password."
+msgstr "Prilagoditvena datoteka Rclone je šifrirana. Navedite geslo."
+
+#: libdeja/BackendRclone.vala:160
+msgid "Rclone Config Encryption _Password"
+msgstr "_Šifrirno geslo prilagoditve Rclone"
+
+#: libdeja/BackendRclone.vala:161
+msgid "Wrong Rclone config encryption password. Try again."
+msgstr "Napačno geslo za šifriranje prilagoditev Rclone. Poskusite znova."
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
@@ -1640,27 +1696,27 @@ msgstr "Premor (ni omrežne povezave)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:335
+#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:329
 msgid "Backup location is too small."
 msgstr "Mesto varnostnega kopiranja je premajhno."
 
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:336
+#: libdeja/duplicity/DuplicityJob.vala:486 libdeja/restic/ResticJob.vala:330
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Poskusite uporabiti mesto z vsaj %s prostora."
 
-#: libdeja/duplicity/DuplicityJob.vala:491
+#: libdeja/duplicity/DuplicityJob.vala:487
 msgid "(Space for two full backups is required.)"
 msgstr "(Potreben je prostor za dve popolni varnostni kopiji.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:512
+#: libdeja/duplicity/DuplicityJob.vala:508
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr "Na mestu za varnostno kopiranje ni dovolj prostora. Sprostite vsaj %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:514
+#: libdeja/duplicity/DuplicityJob.vala:510
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1669,8 +1725,8 @@ msgstr ""
 "Na mestu za shranjevanje ni dovolj prostora. Nastaviti je treba mesto s "
 "prostimi vsaj %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:534
-#: libdeja/duplicity/DuplicityJob.vala:548
+#: libdeja/duplicity/DuplicityJob.vala:530
+#: libdeja/duplicity/DuplicityJob.vala:544
 msgid "Cleaning up…"
 msgstr "Poteka čiščenje datotek …"
 
@@ -1687,28 +1743,28 @@ msgstr "Poteka čiščenje datotek …"
 #. restoring where there are some per-file errors, which we don't want
 #. to handle as an error. So we only process this if the code is above 1.
 #. Generic ToolInstance handling will handle the 1 case.
-#: libdeja/duplicity/DuplicityJob.vala:640
-#: libdeja/duplicity/DuplicityJob.vala:1035 libdeja/libtool/ToolJoblet.vala:114
-#: libdeja/restic/ResticInstance.vala:130
+#: libdeja/duplicity/DuplicityJob.vala:636
+#: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:114
+#: libdeja/restic/ResticInstance.vala:136
 msgid "Failed with an unknown error."
 msgstr "Opravilo je spodletelo z neznano napako."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:850
+#: libdeja/duplicity/DuplicityJob.vala:846
 msgid "Bad encryption password."
 msgstr "Neustrezno šifrirno geslo."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:899
+#: libdeja/duplicity/DuplicityJob.vala:895
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr ""
 "Datoteke »%s« ni mogoče obnoviti: datoteke v varnostni kopiji ni mogoče "
 "najti."
 
-#: libdeja/duplicity/DuplicityJob.vala:910
+#: libdeja/duplicity/DuplicityJob.vala:906
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1719,57 +1775,57 @@ msgstr ""
 "je %s. Če to ni pričakovano, je priporočljivo narediti varnostno kopijo na "
 "drugo mesto."
 
-#: libdeja/duplicity/DuplicityJob.vala:913
+#: libdeja/duplicity/DuplicityJob.vala:909
 msgid "Computer name changed"
 msgstr "Ime računalnika je spremenjeno"
 
-#: libdeja/duplicity/DuplicityJob.vala:948
+#: libdeja/duplicity/DuplicityJob.vala:944
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Ni ustreznih dovoljenj za ustvarjanje »%s«."
 
 #. assume error is on backend side
+#: libdeja/duplicity/DuplicityJob.vala:948
 #: libdeja/duplicity/DuplicityJob.vala:952
-#: libdeja/duplicity/DuplicityJob.vala:956
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Ni ustreznih dovoljenj za branje »%s«."
 
-#: libdeja/duplicity/DuplicityJob.vala:960
+#: libdeja/duplicity/DuplicityJob.vala:956
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Ni ustreznih dovoljenj za brisanje »%s«."
 
-#: libdeja/duplicity/DuplicityJob.vala:967
+#: libdeja/duplicity/DuplicityJob.vala:963
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "Mesto varnostne kopije »%s« ne obstaja."
 
-#: libdeja/duplicity/DuplicityJob.vala:973
-#: libdeja/duplicity/DuplicityJob.vala:1006
+#: libdeja/duplicity/DuplicityJob.vala:969
+#: libdeja/duplicity/DuplicityJob.vala:1002
 msgid "No space left."
 msgstr "Ni več razpoložljivega prostora."
 
-#: libdeja/duplicity/DuplicityJob.vala:995
+#: libdeja/duplicity/DuplicityJob.vala:991
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Napaka branja datoteke »%s«."
 
-#: libdeja/duplicity/DuplicityJob.vala:997
+#: libdeja/duplicity/DuplicityJob.vala:993
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Napaka pisanja datoteke »%s«."
 
-#: libdeja/duplicity/DuplicityJob.vala:1008
+#: libdeja/duplicity/DuplicityJob.vala:1004
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Na »%s« ni dovolj razpoložljivega prostora."
 
-#: libdeja/duplicity/DuplicityJob.vala:1066
+#: libdeja/duplicity/DuplicityJob.vala:1062
 msgid "Uploading…"
 msgstr "Poteka pošiljanje …"
 
-#: libdeja/duplicity/DuplicityJob.vala:1527
+#: libdeja/duplicity/DuplicityJob.vala:1523
 msgid "could not restore test file"
 msgstr "preskusne datoteke ni bilo mogoče obnoviti"
 
@@ -1791,7 +1847,7 @@ msgstr ""
 msgid "Could not understand duplicity version."
 msgstr "Podvojenosti različic ni mogoče ustrezno tolmačiti."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:106
+#: libdeja/duplicity/DuplicityPlugin.vala:107
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
@@ -1819,7 +1875,7 @@ msgid "Could not find storage location ‘%s’."
 msgstr "Ni mogoče najti mesta za shranjevanje »%s«."
 
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:589
+#: libdeja/restic/ResticJob.vala:583
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "zunanji"
@@ -1842,7 +1898,7 @@ msgstr ""
 msgid "Could not understand restic version."
 msgstr "Ni mogoče raztolmačiti različice restic."
 
-#: libdeja/restic/ResticPlugin.vala:121
+#: libdeja/restic/ResticPlugin.vala:122
 msgid "This storage location is not yet supported."
 msgstr "To mesto shranjevanja še ni podprto."
 
