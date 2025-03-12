@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-04-24 00:19+0000\n"
-"PO-Revision-Date: 2024-05-17 19:36+0200\n"
+"POT-Creation-Date: 2025-03-10 11:39+0000\n"
+"PO-Revision-Date: 2025-03-11 18:27+0100\n"
 "Last-Translator: Ícar N. S. <icar.nin@protonmail.com>\n"
 "Language-Team: Catalan <ca@li.org>\n"
 "Language: ca\n"
@@ -16,35 +16,36 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: Poedit 3.2.2\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:13+0000\n"
 
-#: app/Assistant.vala:285 app/MountOperationAssistant.vala:162
+#: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
 msgid "Co_ntinue"
 msgstr "Co_ntinua"
 
-#: app/Assistant.vala:291
+#: app/Assistant.vala:293
 msgctxt "verb"
 msgid "_Test"
 msgstr "_Comprova"
 
-#: app/Assistant.vala:327
+#: app/Assistant.vala:329
 msgid "_Pause"
 msgstr "_Pausa"
 
-#: app/Assistant.vala:330
+#: app/Assistant.vala:332
 msgid "_Back"
 msgstr "_Enrere"
 
-#: app/Assistant.vala:332
+#: app/Assistant.vala:334
 msgid "_Close"
 msgstr "_Tanca"
 
-#: app/Assistant.vala:338 data/ui/PassphraseDialog.ui:29
+#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
+#: data/ui/PassphraseDialog.ui:29
 msgid "_Cancel"
 msgstr "_Cancel·la"
 
-#: app/Assistant.vala:348
+#: app/Assistant.vala:350
 msgid "_Forward"
 msgstr "_Endavant"
 
@@ -60,20 +61,21 @@ msgstr "_Fes una còpia de seguretat"
 
 #: app/AssistantBackup.vala:67
 msgid ""
-"The following folders cannot be backed up because Backups does not have access "
-"to them:"
+"The following folders cannot be backed up because Backups does not have "
+"access to them:"
 msgstr ""
 "Les carpetes següents no es poden incloure a la còpia de seguretat perquè el "
 "Còpies de seguretat no hi té accés:"
 
 #: app/AssistantBackup.vala:83
 msgid "Creating the first backup.  This may take a while."
-msgstr "S'està creant la primera còpia de seguretat. Això pot trigar una estona."
+msgstr ""
+"S'està creant la primera còpia de seguretat. Això pot trigar una estona."
 
 #: app/AssistantBackup.vala:84
 msgid ""
-"Creating a fresh backup to protect against backup corruption.  This will take "
-"longer than normal."
+"Creating a fresh backup to protect against backup corruption.  This will "
+"take longer than normal."
 msgstr ""
 "Si creeu una còpia de seguretat nova, tindreu protecció addicional contra "
 "còpies de seguretat errònies. Aquesta acció trigarà més del que és habitual."
@@ -106,7 +108,7 @@ msgstr "S'està fent la còpia de seguretat…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:860
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
 msgid "Backups needs your input to continue"
 msgstr "El programa necessita la vostra entrada per a continuar"
 
@@ -134,88 +136,88 @@ msgstr "S'està escanejant…"
 msgid "_Details"
 msgstr "_Detalls"
 
-#: app/AssistantOperation.vala:318 app/Browser.vala:277
+#: app/AssistantOperation.vala:318 app/Browser.vala:276
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "Per a continuar, cal instal·lar els paquets següents:"
 
+#: app/AssistantOperation.vala:350
+msgid "Wrong encryption password. Try again."
+msgstr "La contrasenya de xifratge no és correcta. Torneu-ho a provar."
+
 #. always default to encrypted
-#: app/AssistantOperation.vala:352
+#: app/AssistantOperation.vala:361
 msgid ""
-"You will need your password to restore your files. You might want to write it "
-"down."
+"You will need your password to restore your files. You might want to write "
+"it down."
 msgstr ""
 "Us caldrà la contrasenya per a restaurar els fitxers. Us recomanem que la "
 "deseu en un lloc segur."
 
-#: app/AssistantOperation.vala:353
+#: app/AssistantOperation.vala:362
 msgid "_Password-protect your backup"
 msgstr "Protegeix la còpia de seguretat amb una _contrasenya"
 
-#: app/AssistantOperation.vala:360 app/AssistantOperation.vala:403
+#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
 #: data/ui/PassphraseDialog.ui:18
 msgid "E_ncryption password"
 msgstr "_Contrasenya de xifratge"
 
-#: app/AssistantOperation.vala:369
+#: app/AssistantOperation.vala:378
 msgid "Confir_m password"
 msgstr "_Confirmeu la contrasenya"
 
-#: app/AssistantOperation.vala:391
+#: app/AssistantOperation.vala:400
 msgid ""
-"In order to check that you will be able to retrieve your files in the case of "
-"an emergency, please enter your encryption password again to perform a brief "
-"restore test."
+"In order to check that you will be able to retrieve your files in the case "
+"of an emergency, please enter your encryption password again to perform a "
+"brief restore test."
 msgstr ""
 "Per a comprovar que podeu recuperar els fitxers en cas d'una emergència, "
 "torneu a introduir la contrasenya de xifratge per a realitzar una petita "
 "comprovació de recuperació."
 
-#: app/AssistantOperation.vala:410
+#: app/AssistantOperation.vala:419
 msgid "Test every two _months"
 msgstr "Comprova cada dos _mesos"
 
-#: app/AssistantOperation.vala:437
+#: app/AssistantOperation.vala:446
 msgid "_Grant Access"
 msgstr "_Concedeix l'accés"
 
-#: app/AssistantOperation.vala:502
+#: app/AssistantOperation.vala:511
 msgid "Install Packages"
 msgstr "Instal·la els paquets"
 
-#: app/AssistantOperation.vala:517
+#: app/AssistantOperation.vala:526
 msgid "Summary"
 msgstr "Resum"
 
-#: app/AssistantOperation.vala:539
+#: app/AssistantOperation.vala:548
 msgid "Restore Test"
 msgstr "Comprovació de restauració"
 
-#: app/AssistantOperation.vala:547
+#: app/AssistantOperation.vala:556
 msgid "Grant Access"
 msgstr "Concedeix l'accés"
 
-#: app/AssistantOperation.vala:777
-msgid "Set Encryption Password"
-msgstr "Estableix la contrasenya de xifratge"
-
-#: app/AssistantOperation.vala:779
+#: app/AssistantOperation.vala:786
 msgid "Require Password?"
 msgstr "Voleu utilitzar una contrasenya?"
 
-#: app/AssistantOperation.vala:781
+#: app/AssistantOperation.vala:788
 msgid "Encryption Password Needed"
 msgstr "Cal una clau de xifratge"
 
-#: app/AssistantOperation.vala:828
+#: app/AssistantOperation.vala:835
 msgid "Backups needs your encryption password to continue"
 msgstr "El programa necessita una contrasenya per a continuar"
 
-#: app/AssistantOperation.vala:902 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Instal·la"
 
-#: app/AssistantOperation.vala:907 app/Browser.vala:279
+#: app/AssistantOperation.vala:914 app/Browser.vala:278
 msgid "Backups needs to install packages to continue"
 msgstr "El programa necessita instal·lar paquets per a continuar"
 
@@ -223,7 +225,7 @@ msgstr "El programa necessita instal·lar paquets per a continuar"
 msgid "Restore"
 msgstr "Restaura"
 
-#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:35
+#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:43
 msgid "_Restore"
 msgstr "_Restaura"
 
@@ -236,8 +238,8 @@ msgid "Restore to _specific folder"
 msgstr "Restaura-ho a una carpeta _específica"
 
 #: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
-#: data/ui/ConfigLocationGroup.ui:42 data/ui/ConfigLocationGroup.ui:81
-#: data/ui/ConfigLocationGroup.ui:90 data/ui/ConfigLocationGroup.ui:99
+#: data/ui/ConfigLocationGroup.ui:50 data/ui/ConfigLocationGroup.ui:97
+#: data/ui/ConfigLocationGroup.ui:106 data/ui/ConfigLocationGroup.ui:115
 msgid "_Folder"
 msgstr "_Carpeta"
 
@@ -322,11 +324,11 @@ msgstr "Restauració en progrés"
 msgid "Cannot back up automatically"
 msgstr "No es pot fer la còpia de seguretat automàticament"
 
-#: app/Browser.vala:218
+#: app/Browser.vala:217
 msgid "Authentication needed"
 msgstr "Cal autenticació"
 
-#: app/Browser.vala:387 libdeja/duplicity/DuplicityJob.vala:996
+#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1016
 msgid "No backup files found"
 msgstr "No s'ha trobat cap fitxer de còpia de seguretat"
 
@@ -393,6 +395,34 @@ msgid_plural "At least %d days"
 msgstr[0] "Almenys %d dia"
 msgstr[1] "Almenys %d dies"
 
+#: app/ConfigFolderPage.vala:23
+msgid "Reset All Folders?"
+msgstr "Voleu restablir totes les carpetes?"
+
+#: app/ConfigFolderPage.vala:24
+msgid "All changes to backed up and ignored folders will be lost."
+msgstr ""
+"Es perdran tots els canvis a les carpetes amb còpia de seguretat i ignorades."
+
+#: app/ConfigFolderPage.vala:27
+msgid "Rese_t"
+msgstr "Res_tableix"
+
+#. Keep this list of rules in sync with OperationBackup's
+#. filter on include/excludes.
+#: app/ConfigFolderRow.vala:39
+msgid "This folder cannot be backed up because it is a network folder."
+msgstr ""
+"No es pot fer una còpia de seguretat d'aquesta carpeta perquè és una carpeta "
+"de xarxa."
+
+#: app/ConfigFolderRow.vala:42
+msgid ""
+"This folder cannot be backed up because Backups does not have access to it."
+msgstr ""
+"Aquesta carpeta no es pot fer còpia de seguretat perquè el programa no té "
+"accés a ella."
+
 #. *** Basic entries ***
 #: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
 msgid "Google Drive"
@@ -443,8 +473,8 @@ msgstr[0] "Cada %d dia"
 msgstr[1] "Cada %d dies"
 
 #: app/ConfigResticRow.vala:12
-msgid "Use _Restic instead of Duplicity"
-msgstr "Usa _Restic en lloc de Duplicity"
+msgid "Use _Restic for new backups"
+msgstr "Utilitza _Restic per a les noves còpies de seguretat"
 
 #: app/FileStore.vala:196
 msgid "File"
@@ -462,57 +492,64 @@ msgstr "Carpeta"
 msgid "Choose Folder"
 msgstr "Trieu una carpeta"
 
-#: app/MountOperationAssistant.vala:69
+#: app/MountOperationAssistant.vala:68
 msgid "Location not available"
 msgstr "Ubicació no disponible"
 
-#: app/Notifications.vala:13
+#: app/Notifications.vala:24
 msgid "Starting scheduled backup"
 msgstr "S'està iniciant una còpia de seguretat planificada"
 
-#: app/Notifications.vala:18
+#: app/Notifications.vala:29
 msgid "Scheduled backup delayed"
 msgstr "S'ha posposat la còpia de seguretat planificada"
 
-#: app/Notifications.vala:25
+#: app/Notifications.vala:36
 msgid "Backup completed"
 msgstr "S'ha creat la còpia de seguretat correctament"
 
-#: app/Notifications.vala:30
+#: app/Notifications.vala:41
 msgid "Backup finished"
 msgstr "Ha finalitzat la còpia de seguretat"
 
-#: app/Notifications.vala:31
+#: app/Notifications.vala:42
 msgid "But not all files were successfully backed up."
 msgstr "Però no s'ha pogut fer còpies de seguretat amb èxit tots els fitxers."
 
-#: app/Notifications.vala:38
+#: app/Notifications.vala:46 data/ui/SnapBanner.ui:12
+msgid "This snap release is deprecated and might not receive updates."
+msgstr ""
+"Aquesta versió de paquet snap està obsoleta i pot ser que no rebi "
+"actualitzacions."
+
+#: app/Notifications.vala:58
 msgid "Backup failed"
 msgstr "Ha fallat la còpia de seguretat"
 
-#: app/Notifications.vala:50
+#: app/Notifications.vala:70
 msgid "Restore failed"
 msgstr "Ha fallat la restauració"
 
-#: app/Notifications.vala:76
+#: app/Notifications.vala:96
 msgid "Keep your files safe by backing up regularly"
-msgstr "Protegiu la vostra informació creant una còpia de seguretat regularment"
+msgstr ""
+"Protegiu la vostra informació creant una còpia de seguretat regularment"
 
-#: app/Notifications.vala:77
+#: app/Notifications.vala:97
 msgid ""
-"Important documents, data, and settings can be protected by storing them in a "
-"backup. In the case of a disaster, you would be able to recover them from that "
-"backup."
+"Important documents, data, and settings can be protected by storing them in "
+"a backup. In the case of a disaster, you would be able to recover them from "
+"that backup."
 msgstr ""
 "Els documents, les dades i els paràmetres importants poden estar protegits "
 "mitjançant una còpia de seguretat. En cas d'accident, podreu recuperar-ho de "
 "la còpia de seguretat."
 
-#: app/Notifications.vala:82
+#: app/Notifications.vala:102
 msgid "Don’t Show Again"
 msgstr "No ho tornis a _mostrar"
 
-#: app/Notifications.vala:83
+#: app/Notifications.vala:103
 msgid "Open Backups"
 msgstr "Obre còpies de seguretat"
 
@@ -521,8 +558,8 @@ msgid ""
 "Restic is a another backup tool that can be used under the hood instead of "
 "Duplicity."
 msgstr ""
-"Restic és una altra eina de còpia de seguretat que es pot utilitzar en comptes "
-"de Duplicity."
+"Restic és una altra eina de còpia de seguretat que es pot utilitzar en "
+"comptes de Duplicity."
 
 #: app/PreferencesDialog.vala:29
 msgid ""
@@ -596,7 +633,7 @@ msgstr "La vostra sessió d'escriptori no permet desar les contrasenyes."
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
 #. sense in that context.
-#: app/TimeCombo.vala:82
+#: app/TimeCombo.vala:94
 #, c-format
 msgid "%x %X"
 msgstr "%x %X"
@@ -629,11 +666,11 @@ msgstr "Inicia la còpia de seguretat immediatament"
 msgid "Please list files to restore"
 msgstr "Llisteu els fitxers a restaurar"
 
-#: app/main.vala:96 app/main.vala:109
+#: app/main.vala:95 app/main.vala:107
 msgid "An operation is already in progress"
 msgstr "Ja hi ha una operació en curs"
 
-#: app/main.vala:375
+#: app/main.vala:377
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -656,14 +693,15 @@ msgstr ""
 "  Jordi Mas <jmas@softcatala.org>\n"
 "  Miquel-Àngel Burgos i Fradeja <miquel.angel.burgos@gmail.com>\n"
 "  Maite Guix <maite.guix@me.com>, 2022\n"
-"Ícar N. S. <dejadup@icarns.xyz>"
+"  Ícar N. S. <dejadup@icarns.xyz>\n"
+"  Victor Dargallo <victordargallo@disroot.org>"
 
 #. Translators: The name is a play on the French phrase "déjà vu" meaning
 #. "already seen", but with the "vu" replaced with "dup".  "Dup" in this
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:480 data/app.metainfo.xml.in:11
+#: app/main.vala:482 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Còpies de seguretat Déjà Dup"
 
@@ -675,12 +713,12 @@ msgstr "Còpies de seguretat"
 msgid "Protect yourself from data loss"
 msgstr "Protegiu-vos de la pèrdua de dades"
 
-#. Translators: Add whatever keywords you want in your language, separated by
-#. semicolons
 #. These keywords are used when searching for applications in dashes, etc.
+#. Keep the English keywords and add your own keywords in your language, separated by semicolons.
 #: data/app.desktop.in:29
-msgid "déjà;deja;dup;"
-msgstr "déjà;deja;dup;"
+msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
+msgstr ""
+"déjà;deja;dup;arxiu;arxivar;còpia de seguretat;còpies de seguretat;copiar;"
 
 #: data/app.desktop.in:37
 msgid "Back Up"
@@ -694,10 +732,10 @@ msgstr "Carpetes que cal desar"
 msgid ""
 "This list of directories will be backed up. Reserved values $HOME, $DESKTOP, "
 "$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, "
-"and $VIDEOS are recognized as the user’s special directories and can be at the "
-"start of a longer path ($HOME/subdir). Reserved value $USER is replaced by the "
-"user’s username and can be anywhere in the path. Relative entries are relative "
-"to the user’s home directory."
+"and $VIDEOS are recognized as the user’s special directories and can be at "
+"the start of a longer path ($HOME/subdir). Reserved value $USER is replaced "
+"by the user’s username and can be anywhere in the path. Relative entries are "
+"relative to the user’s home directory."
 msgstr ""
 "Es farà una còpia de seguretat d'aquesta llista de carpetes. Els valors "
 "reservats $HOME, $DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, "
@@ -714,11 +752,11 @@ msgstr "Carpetes que cal ignorar"
 #: data/app.gschema.xml.in:31
 msgid ""
 "This list of directories will not be backed up. Reserved values $HOME, "
-"$DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, "
-"$TRASH, and $VIDEOS are recognized as the user’s special directories and can "
-"be at the start of a longer path ($HOME/subdir). Reserved value $USER is "
-"replaced by the user’s username and can be anywhere in the path. Relative "
-"entries are relative to the user’s home directory."
+"$DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, "
+"$TEMPLATES, $TRASH, and $VIDEOS are recognized as the user’s special "
+"directories and can be at the start of a longer path ($HOME/subdir). "
+"Reserved value $USER is replaced by the user’s username and can be anywhere "
+"in the path. Relative entries are relative to the user’s home directory."
 msgstr ""
 "Es farà una còpia de seguretat d'aquesta llista de carpetes. Els valors "
 "reservats $HOME, $DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, "
@@ -746,8 +784,8 @@ msgstr "La darrera vegada que el Déjà Dup feu una còpia de seguretat"
 
 #: data/app.gschema.xml.in:41
 msgid ""
-"The last time Déjà Dup successfully completed a backup. This time should be in "
-"ISO 8601 format."
+"The last time Déjà Dup successfully completed a backup. This time should be "
+"in ISO 8601 format."
 msgstr ""
 "La darrera vegada que el Déjà Dup va completar una còpia de seguretat amb "
 "èxit. L'hora s'ha d'especificar en el format ISO 8601."
@@ -782,10 +820,11 @@ msgid "The number of days between backups."
 msgstr "El nombre de dies entre còpies de seguretat."
 
 #: data/app.gschema.xml.in:60
-msgid "The last time Déjà Dup checked whether it should prompt about backing up"
+msgid ""
+"The last time Déjà Dup checked whether it should prompt about backing up"
 msgstr ""
-"L'últim cop que el Déjà Dup va comprovar si hauria de preguntar sobre fer una "
-"còpia de seguretat"
+"L'últim cop que el Déjà Dup va comprovar si hauria de preguntar sobre fer "
+"una còpia de seguretat"
 
 #: data/app.gschema.xml.in:61
 msgid ""
@@ -794,10 +833,10 @@ msgid ""
 "don’t know about backups. This time should be either ‘disabled’ to turn off "
 "this check or in ISO 8601 format."
 msgstr ""
-"Quan un usuari entra al sistema, el Déjà Dup comprova si s'ha ofert crear una "
-"còpia de seguretat. Això permet descobrir l'eina a usuaris que no la coneixen. "
-"El valor especificat pot ser «disabled» (inhabilitat) per a cancel·lar aquesta "
-"característica o una data en format ISO 8601."
+"Quan un usuari entra al sistema, el Déjà Dup comprova si s'ha ofert crear "
+"una còpia de seguretat. Això permet descobrir l'eina a usuaris que no la "
+"coneixen. El valor especificat pot ser «disabled» (inhabilitat) per a "
+"cancel·lar aquesta característica o una data en format ISO 8601."
 
 #: data/app.gschema.xml.in:65
 msgid ""
@@ -814,8 +853,8 @@ msgid ""
 msgstr ""
 "Per a evitar que oblideu les contrasenyes, ocasionalment el Déjà Dup us "
 "sol·licitarà que confirmeu la contrasenya. Aquest temps hauria de ser "
-"«disabled» (inhabilitat) per a inhabilitar aquesta comprovació o en format ISO "
-"8601."
+"«disabled» (inhabilitat) per a inhabilitar aquesta comprovació o en format "
+"ISO 8601."
 
 #: data/app.gschema.xml.in:70
 msgid "How long to keep backup files"
@@ -824,11 +863,13 @@ msgstr "Quant de temps s'han de mantenir els fitxers de còpia de seguretat"
 #: data/app.gschema.xml.in:71
 msgid ""
 "The number of days to keep backup files on the backup location. A value of 0 "
-"means forever. This is a minimum number of days; the files may be kept longer."
+"means forever. This is a minimum number of days; the files may be kept "
+"longer."
 msgstr ""
-"El nombre de dies que s'han de mantenir els fitxers de còpia de seguretat a la "
-"ubicació on es troba la còpia de seguretat. El valor 0 significa per sempre. "
-"Aquest és el nombre mínim de dies; els fitxers es poden mantenir més temps."
+"El nombre de dies que s'han de mantenir els fitxers de còpia de seguretat a "
+"la ubicació on es troba la còpia de seguretat. El valor 0 significa per "
+"sempre. Aquest és el nombre mínim de dies; els fitxers es poden mantenir més "
+"temps."
 
 #: data/app.gschema.xml.in:75
 msgid "How long to wait between full backups"
@@ -836,8 +877,8 @@ msgstr "Quant de temps s'ha d'esperar entre còpies de seguretat completes"
 
 #: data/app.gschema.xml.in:76
 msgid ""
-"Déjà Dup needs to occasionally make fresh full backups. This is the number of "
-"days to wait between full backups."
+"Déjà Dup needs to occasionally make fresh full backups. This is the number "
+"of days to wait between full backups."
 msgstr ""
 "Ocasionalment cal que el Déjà Dup  faci còpies de seguretat completes noves. "
 "Aquest és el nombre de dies que han de passar entre aquestes còpies."
@@ -855,10 +896,22 @@ msgstr ""
 "programades a través de connexions de xarxa amb control de consum (com 4G)."
 
 #: data/app.gschema.xml.in:85
+msgid "Whether to ignore Power Saver mode"
+msgstr "Si s'ignora el mode d'estalvi d'energia"
+
+#: data/app.gschema.xml.in:86
+msgid ""
+"If false, Déjà Dup will refuse to run scheduled backups during Power Saver "
+"mode."
+msgstr ""
+"Si és fals, el Déjà Dup refusarà l'execució de les còpies de seguretat "
+"programades durant el mode d'estalvi d'energia."
+
+#: data/app.gschema.xml.in:90
 msgid "Command to run before the backup tool"
 msgstr "Ordre a executar abans de l'eina de còpia de seguretat"
 
-#: data/app.gschema.xml.in:86
+#: data/app.gschema.xml.in:91
 msgid ""
 "Useful if you need to manually mount a folder, for example. If this command "
 "fails, the backup won't start."
@@ -866,119 +919,124 @@ msgstr ""
 "Útil si necessiteu muntar manualment una carpeta, per exemple. Si aquesta "
 "ordre falla, la còpia de seguretat no començarà."
 
-#: data/app.gschema.xml.in:90
+#: data/app.gschema.xml.in:95
 msgid "Command to run after the backup tool"
 msgstr "Ordre a executar després de l'eina de còpia de seguretat"
 
-#: data/app.gschema.xml.in:91
+#: data/app.gschema.xml.in:96
 msgid ""
-"Useful if you need to clean up after your setup command. Failures are ignored."
+"Useful if you need to clean up after your setup command. Failures are "
+"ignored."
 msgstr ""
 "Útil si necessiteu netejar després de la vostra ordre de configuració. "
 "S'ignoren els errors."
 
-#: data/app.gschema.xml.in:95
+#: data/app.gschema.xml.in:100
 msgid "Command to run around the backup tool"
 msgstr "Ordre a executar al voltant de l'eina de còpia de seguretat"
 
-#: data/app.gschema.xml.in:96
+#: data/app.gschema.xml.in:101
 msgid ""
 "Useful if you need to limit resources or otherwise wrap the execution of the "
-"tool command. An example value might be 'trickle -u 500' which would result in "
-"deja-dup running 'trickle -u 500 duplicity …'."
+"tool command. An example value might be 'trickle -u 500' which would result "
+"in deja-dup running 'trickle -u 500 duplicity …'."
 msgstr ""
 "Útil si necessiteu limitar els recursos o en cas contrari embolcalleu "
 "l'execució de l'ordre eina. Un valor d'exemple podria ser «trickle -u 500», "
 "que faria que el deja-dup executi «trickle -u 500 duplicity …»."
 
-#: data/app.gschema.xml.in:124
+#: data/app.gschema.xml.in:140
 msgid "Type of location to store backup"
 msgstr "Tipus d'ubicació on emmagatzemar la còpia de seguretat"
 
-#: data/app.gschema.xml.in:125
+#: data/app.gschema.xml.in:141
 msgid ""
-"The type of backup location. If ‘auto’, a default will be chosen based on what "
-"is available."
+"The type of backup location. If ‘auto’, a default will be chosen based on "
+"what is available."
 msgstr ""
-"El tipus d'ubicació de la còpia de seguretat. Si és «auto», es triarà un valor "
-"predeterminat en funció d'allò que hi hagi disponible."
+"El tipus d'ubicació de la còpia de seguretat. Si és «auto», es triarà un "
+"valor predeterminat en funció d'allò que hi hagi disponible."
 
-#: data/app.gschema.xml.in:137 data/app.gschema.xml.in:160
-#: data/app.gschema.xml.in:173 data/app.gschema.xml.in:181
-#: data/app.gschema.xml.in:188
+#: data/app.gschema.xml.in:153 data/app.gschema.xml.in:176
+#: data/app.gschema.xml.in:189 data/app.gschema.xml.in:197
+#: data/app.gschema.xml.in:204
 msgid "The folder where backups are stored"
 msgstr "La carpeta on s'emmagatzemen les còpies de seguretat"
 
-#: data/app.gschema.xml.in:138
+#: data/app.gschema.xml.in:154
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
 msgstr ""
-"La jerarquia de carpetes on s'emmagatzemen les còpies de seguretat. Els camins "
-"poden ser absoluts o relatius al vostre directori d'usuari."
+"La jerarquia de carpetes on s'emmagatzemen les còpies de seguretat. Els "
+"camins poden ser absoluts o relatius al vostre directori d'usuari."
 
-#: data/app.gschema.xml.in:145
+#: data/app.gschema.xml.in:161
 msgid "UUID"
 msgstr "UUID"
 
-#: data/app.gschema.xml.in:146
+#: data/app.gschema.xml.in:162
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
 msgstr ""
-"L'identificador del sistema de fitxers únic per a la unitat, s'utilitza per a "
-"reconèixer la unitat quan està connectada."
+"L'identificador del sistema de fitxers únic per a la unitat, s'utilitza per "
+"a reconèixer la unitat quan està connectada."
 
-#: data/app.gschema.xml.in:150 data/ui/Browser.ui:313
+#: data/app.gschema.xml.in:166 data/ui/Browser.ui:313
 msgid "Name"
 msgstr "Nom"
 
-#: data/app.gschema.xml.in:151
+#: data/app.gschema.xml.in:167
 msgid "The name of the external drive."
 msgstr "El nom de la unitat externa."
 
-#: data/app.gschema.xml.in:155
+#: data/app.gschema.xml.in:171
 msgid "Icon"
 msgstr "Icona"
 
-#: data/app.gschema.xml.in:156
+#: data/app.gschema.xml.in:172
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "La icona de la unitat externa, com una GIcon amb sèrie."
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:177
 msgid ""
-"The folder hierarchy where backups are stored. Paths are relative to the drive."
+"The folder hierarchy where backups are stored. Paths are relative to the "
+"drive."
 msgstr ""
-"La jerarquia de carpetes on s'emmagatzemen les còpies de seguretat. Els camins "
-"són relatius a la unitat."
+"La jerarquia de carpetes on s'emmagatzemen les còpies de seguretat. Els "
+"camins són relatius a la unitat."
 
-#: data/app.gschema.xml.in:168
+#: data/app.gschema.xml.in:184
 msgid "The server address"
 msgstr "L'adreça del servidor"
 
-#: data/app.gschema.xml.in:169
+#: data/app.gschema.xml.in:185
 msgid "The URI of the remote server location."
 msgstr "L'URI de la ubicació del servidor remot."
 
-#: data/app.gschema.xml.in:174
+#: data/app.gschema.xml.in:190
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
 msgstr ""
-"La jerarquia de carpetes on s'emmagatzemen les còpies de seguretat. Els camins "
-"poden ser absoluts o relatius a l'amfitrió."
+"La jerarquia de carpetes on s'emmagatzemen les còpies de seguretat. Els "
+"camins poden ser absoluts o relatius a l'amfitrió."
 
 #: data/app.metainfo.xml.in:14
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses duplicity as the backend."
+"Right Way (encrypted, off-site, and regular) and uses Restic &amp; Duplicity "
+"behind the scenes."
 msgstr ""
-"El Déjà Dup és una eina simple de còpies de seguretat. Amaga la complexitat de "
-"fer còpies de seguretat de la manera correcta (amb xifratge, mantenint les "
-"còpies a un lloc remot i de forma regular) i usa Duplicity com a rerefons."
+"El Déjà Dup és una eina simple de còpies de seguretat. Amaga la complexitat "
+"de fer còpies de seguretat de la manera correcta (amb xifratge, mantenint "
+"les còpies a un lloc remot i de forma regular) i usa Restic i Duplicity com "
+"a rerefons."
 
 #: data/app.metainfo.xml.in:16
-msgid "Support for local, remote, or cloud backup locations such as Google Drive"
+msgid ""
+"Support for local, remote, or cloud backup locations such as Google Drive"
 msgstr ""
 "Suport per a ubicacions locals, remotes o al núvol de còpia de seguretat com "
 "ara Google Drive"
@@ -990,8 +1048,8 @@ msgstr "Xifra i comprimeix les vostres dades amb seguretat"
 #: data/app.metainfo.xml.in:18
 msgid "Incrementally backs up, letting you restore from any particular backup"
 msgstr ""
-"Fa còpies de seguretat incrementalment, deixant-vos restaurar des de qualsevol "
-"còpia de seguretat particular"
+"Fa còpies de seguretat incrementalment, deixant-vos restaurar des de "
+"qualsevol còpia de seguretat particular"
 
 #: data/app.metainfo.xml.in:19
 msgid "Schedules regular backups"
@@ -1003,14 +1061,14 @@ msgstr "S'integra bé amb l'escriptori de GNOME"
 
 #: data/app.metainfo.xml.in:22
 msgid ""
-"Déjà Dup focuses on ease of use and recovering from personal, accidental data "
-"loss. If you need a full system backup or an archival program, you may prefer "
-"other backup apps."
+"Déjà Dup focuses on ease of use and recovering from personal, accidental "
+"data loss. If you need a full system backup or an archival program, you may "
+"prefer other backup apps."
 msgstr ""
 "Déjà Dup se centra en la facilitat d'ús i recuperació de la pèrdua de dades "
 "personals de forma accidental. Si necessiteu una còpia de seguretat completa "
-"del sistema o un programa d'arxiu, és possible que preferiu altres aplicacions "
-"de còpia de seguretat."
+"del sistema o un programa d'arxiu, és possible que preferiu altres "
+"aplicacions de còpia de seguretat."
 
 #: data/app.metainfo.xml.in:96
 msgid "Back up your files automatically — set it and forget it"
@@ -1021,8 +1079,8 @@ msgstr ""
 #: data/app.metainfo.xml.in:100
 msgid "Restoring is a breeze — browse your files and select which to restore"
 msgstr ""
-"La restauració és ràpida — navegueu pels vostres fitxers i seleccioneu el que "
-"voleu restaurar"
+"La restauració és ràpida — navegueu pels vostres fitxers i seleccioneu el "
+"que voleu restaurar"
 
 #: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
@@ -1031,7 +1089,8 @@ msgstr ""
 "local"
 
 #: data/app.metainfo.xml.in:108
-msgid "Take control of your backup by choosing exactly which folders to include"
+msgid ""
+"Take control of your backup by choosing exactly which folders to include"
 msgstr ""
 "Preneu el control de les còpies de seguretat escollint exactament quines "
 "carpetes incloure"
@@ -1051,8 +1110,7 @@ msgstr "Còpies de seguretat programades a intervals regulars"
 msgid "Files"
 msgstr "Fitxers"
 
-#. Translators: this means scanning the storage location data files, not the
-#. source folders
+#. Translators: this means scanning the storage location data files, not the source folders
 #: data/ui/Browser.ui:72
 msgid "Scanning backup files…"
 msgstr "S'estan escanejant els fitxers de còpia de seguretat…"
@@ -1093,34 +1151,35 @@ msgstr "Instal·lant els paquets…"
 msgid "Location"
 msgstr "Ubicació"
 
-#: data/ui/ConfigFolderGroup.ui:22
-msgid "Add"
-msgstr "Afegeix"
-
 #: data/ui/ConfigFolderPage.ui:10
 msgid "Folders"
 msgstr "Carpetes"
 
 #: data/ui/ConfigFolderPage.ui:13
+msgid "Add Backed _Up Folder…"
+msgstr "Afegeix _una carpeta de còpia de seguretat…"
+
+#: data/ui/ConfigFolderPage.ui:16
 msgid "Folders to Back Up"
 msgstr "Carpetes a incloure en la còpia de seguretat"
 
-#: data/ui/ConfigFolderPage.ui:24
-msgid "These folders are always ignored:"
-msgstr "Aquestes carpetes s'ignoraran:"
+#: data/ui/ConfigFolderPage.ui:21
+msgid "Add I_gnored Folder…"
+msgstr "Afe_geix una carpeta ignorada…"
 
-#: data/ui/ConfigFolderPage.ui:56
+#: data/ui/ConfigFolderPage.ui:23
 msgid "Folders to Ignore"
 msgstr "Carpetes a ignorar"
 
-#: data/ui/ConfigFolderRow.ui:15
-msgid ""
-"This folder cannot be backed up because Backups does not have access to it."
-msgstr ""
-"Aquesta carpeta no es pot fer còpia de seguretat perquè el programa no té "
-"accés a ella."
+#: data/ui/ConfigFolderPage.ui:28
+msgid "These folders are always ignored:"
+msgstr "Aquestes carpetes s'ignoraran:"
 
-#: data/ui/ConfigFolderRow.ui:30
+#: data/ui/ConfigFolderPage.ui:73
+msgid "Re_set All Folders…"
+msgstr "Re_stableix totes les carpetes…"
+
+#: data/ui/ConfigFolderRow.ui:37
 msgid "Remove"
 msgstr "Suprimeix"
 
@@ -1128,11 +1187,11 @@ msgstr "Suprimeix"
 msgid "Storage"
 msgstr "Emmagatzematge"
 
-#: data/ui/ConfigLocationGroup.ui:29 data/ui/ConfigLocationGroup.ui:52
+#: data/ui/ConfigLocationGroup.ui:31 data/ui/ConfigLocationGroup.ui:62
 msgid "_Reset Account Access"
 msgstr "_Restableix l'accés al compte"
 
-#: data/ui/ConfigLocationGroup.ui:66
+#: data/ui/ConfigLocationGroup.ui:82
 msgid "Ser_ver Address"
 msgstr "Adre_ça del servidor"
 
@@ -1148,11 +1207,11 @@ msgstr "Ajuda"
 msgid "Overview"
 msgstr "Resum"
 
-#: data/ui/OverviewPage.ui:32
+#: data/ui/OverviewPage.ui:37
 msgid "Storage Location"
 msgstr "Ubicació de l'emmagatzematge"
 
-#: data/ui/OverviewPage.ui:44
+#: data/ui/OverviewPage.ui:64
 msgid "_Back Up Now"
 msgstr "_Fes la còpia de seguretat ara"
 
@@ -1160,36 +1219,36 @@ msgstr "_Fes la còpia de seguretat ara"
 msgid "Con_tinue"
 msgstr "_Continua"
 
-#: data/ui/PreferencesDialog.ui:13
+#: data/ui/PreferencesDialog.ui:12
 msgid "General"
 msgstr "General"
 
-#: data/ui/PreferencesDialog.ui:19
+#: data/ui/PreferencesDialog.ui:18
 msgid "Schedule"
 msgstr "Planificació"
 
-#: data/ui/PreferencesDialog.ui:25
+#: data/ui/PreferencesDialog.ui:24
 msgid "Automatic Backup _Frequency"
 msgstr "_Freqüència de la còpia de seguretat automàtica"
 
-#: data/ui/PreferencesDialog.ui:31
+#: data/ui/PreferencesDialog.ui:30
 msgid "_Keep Backups"
 msgstr "_Conserva les còpies de seguretat"
 
-#: data/ui/PreferencesDialog.ui:38
+#: data/ui/PreferencesDialog.ui:37
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
 msgstr ""
-"Les còpies de seguretat més antigues se suprimiran abans si la ubicació té poc "
-"espai en disc o es conservaran fins a tres mesos més per a evitar suprimir "
-"còpies de seguretat relacionades."
+"Les còpies de seguretat més antigues se suprimiran abans si la ubicació té "
+"poc espai en disc o es conservaran fins a tres mesos més per a evitar "
+"suprimir còpies de seguretat relacionades."
 
-#: data/ui/PreferencesDialog.ui:59
+#: data/ui/PreferencesDialog.ui:60
 msgid "Labs"
 msgstr "Laboratori"
 
-#: data/ui/PreferencesDialog.ui:63
+#: data/ui/PreferencesDialog.ui:64
 msgid "Restic"
 msgstr "Restic"
 
@@ -1225,15 +1284,14 @@ msgstr "Còpia de seguretat més recent"
 msgid "Server Addresses"
 msgstr "Adreça del servidor"
 
-#. Translators: This is followed by a list of valid adresses
-#. (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
+#. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
 #: data/ui/ServerAddressHelp.ui:27
 msgid ""
-"Server addresses are made up of a protocol prefix, an address, and sometimes a "
-"path depending on the protocol. Examples:"
+"Server addresses are made up of a protocol prefix, an address, and sometimes "
+"a path depending on the protocol. Examples:"
 msgstr ""
-"Les adreces del servidor es componen d'un prefix de protocol, una adreça i, de "
-"vegades, un camí en funció del protocol. Exemples:"
+"Les adreces del servidor es componen d'un prefix de protocol, una adreça i, "
+"de vegades, un camí en funció del protocol. Exemples:"
 
 #: data/ui/ServerAddressHelp.ui:53
 msgid "Available Protocols"
@@ -1286,19 +1344,23 @@ msgstr "sftp:// o ssh://"
 msgid "dav:// or davs://"
 msgstr "dav:// o davs://"
 
+#: data/ui/SnapBanner.ui:11
+msgid "_Learn More"
+msgstr "_Més informació"
+
 #: data/ui/TimeCombo.ui:15
 msgid "_Date"
 msgstr "_Data"
 
-#: data/ui/WelcomePage.ui:12
+#: data/ui/WelcomePage.ui:17
 msgid "Welcome to Backups"
 msgstr "Us donem a la benvinguda al Còpies de seguretat"
 
-#: data/ui/WelcomePage.ui:36
+#: data/ui/WelcomePage.ui:40
 msgid "Create Your First _Backup"
 msgstr "_Crea la primera còpia de seguretat"
 
-#: data/ui/WelcomePage.ui:57
+#: data/ui/WelcomePage.ui:61
 msgid "_Restore From a Previous Backup"
 msgstr "_Restaura des d'una còpia de seguretat anterior"
 
@@ -1354,7 +1416,7 @@ msgstr "Selecciona-ho tot"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:487
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:495
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s a %2$s"
@@ -1364,7 +1426,7 @@ msgstr "%1$s a %2$s"
 msgid "Backup will begin when %s is connected."
 msgstr "La còpia de seguretat començarà quan %s estigui connectat."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:153
+#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
 msgstr "La ubicació d'emmagatzematge no està disponible"
 
@@ -1374,16 +1436,25 @@ msgid "Waiting for ‘%s’ to become connected…"
 msgstr "S'està esperant que «%s» es connecti…"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:160
+#: monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr ""
-"La còpia de seguretat s'iniciarà quan estigui disponible una connexió de xarxa."
+"La còpia de seguretat s'iniciarà quan estigui disponible una connexió de "
+"xarxa."
 
 #. Translators: %s is a folder.
 #: libdeja/BackendGoogle.vala:77
 #, c-format
 msgid "%s on Google Drive"
 msgstr "%s a Google Drive"
+
+#: libdeja/BackendLocal.vala:69
+msgid ""
+"This folder cannot be used as a storage location because Backups does not "
+"have access to it."
+msgstr ""
+"Aquesta carpeta no es pot utilitzar com a ubicació d'emmagatzematge perquè "
+"les còpies de seguretat no hi tenen accés."
 
 #. Translators: %s is a folder.
 #: libdeja/BackendMicrosoft.vala:73
@@ -1392,7 +1463,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s a Microsoft OneDrive"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:111
+#: libdeja/BackendMicrosoft.vala:116
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "Heu de proporcionar una carpeta de Microsoft OneDrive."
 
@@ -1403,7 +1474,7 @@ msgid "Could not log into %s servers."
 msgstr "No s'ha pogut iniciar la sessió als servidors de %s."
 
 #. Translators: %s is a brand name like Google or Microsoft
-#: libdeja/BackendOAuth.vala:169
+#: libdeja/BackendOAuth.vala:201
 #, c-format
 msgid "%s credentials for Déjà Dup"
 msgstr "Credencials de %s per a Déjà Dup"
@@ -1412,26 +1483,35 @@ msgstr "Credencials de %s per a Déjà Dup"
 #. to get random strings, but they are only 37 chars long. So just add two.
 #. And show the oauth consent page finally
 #. Translators: %s is a brand name like Google or Microsoft
-#: libdeja/BackendOAuth.vala:228
+#: libdeja/BackendOAuth.vala:260
 #, c-format
 msgid "You first need to allow Backups to access your %s account."
 msgstr ""
-"Primer heu de permetre que les còpies de seguretat accedeixin al vostre compte "
-"%s."
+"Primer heu de permetre que les còpies de seguretat accedeixin al vostre "
+"compte %s."
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
 msgstr "El servidor de xarxa no està disponible"
 
 #: libdeja/BackendRemote.vala:154
+msgid ""
+"You must first install FUSE support for GVfs, likely provided by the gvfs-"
+"fuse package. Then log out, log back in, and try again."
+msgstr ""
+"Primer heu d'instal·lar el suport FUSE per a GVfs, probablement proporcionat "
+"pel paquet «gvfs-fuse». Després sortiu, torneu a iniciar la sessió i torneu-"
+"ho a provar."
+
+#: libdeja/BackendRemote.vala:165
 msgid "Waiting for a network connection…"
 msgstr "S'està esperant una connexió de xarxa…"
 
-#: libdeja/BackendRemote.vala:166
+#: libdeja/BackendRemote.vala:177
 msgid "Could not mount storage location."
 msgstr "No s'ha pogut muntar la ubicació de l'emmagatzematge."
 
-#: libdeja/BackendRemote.vala:170
+#: libdeja/BackendRemote.vala:181
 msgid ""
 "The server’s network location needs to be specified in the storage location "
 "preferences."
@@ -1439,13 +1519,14 @@ msgstr ""
 "Cal especificar la ubicació de xarxa del servidor a les preferències "
 "d'ubicació d'emmagatzematge."
 
-#: libdeja/BackendRemote.vala:175
+#: libdeja/BackendRemote.vala:186
 #, c-format
-msgid "The server’s network location ‘%s’ does not look like a network location."
+msgid ""
+"The server’s network location ‘%s’ does not look like a network location."
 msgstr ""
 "La ubicació de xarxa del servidor «%s» no sembla ser una ubicació de xarxa."
 
-#: libdeja/BackendRemote.vala:186
+#: libdeja/BackendRemote.vala:197
 #, c-format
 msgid "‘%s’ does not appear to be a network location."
 msgstr "«%s» no sembla ser una ubicació de xarxa."
@@ -1454,41 +1535,41 @@ msgstr "«%s» no sembla ser una ubicació de xarxa."
 #. specific backend we need isn't installed - for whatever reason, the
 #. real scheme isn't being used and a path like the following is being
 #. used instead: file:///home/xxx/ftp:/example.com/
-#: libdeja/BackendRemote.vala:195
+#: libdeja/BackendRemote.vala:206
 #, c-format
 msgid ""
 "You must first install a gvfs backend that can connect to ‘%s’ network "
 "locations."
 msgstr ""
-"Primer heu d'instal·lar un motor del gvfs que es pugui connectar a ubicacions "
-"de xarxa «%s»."
+"Primer heu d'instal·lar un motor del gvfs que es pugui connectar a "
+"ubicacions de xarxa «%s»."
 
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:203
+#: libdeja/BackendRemote.vala:214
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr ""
-"Les ubicacions de xarxa Samba han d'incloure tant un nom d'amfitrió com un nom "
-"de compartició."
+"Les ubicacions de xarxa Samba han d'incloure tant un nom d'amfitrió com un "
+"nom de compartició."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:540
+#: libdeja/CommonUtils.vala:551
 #, c-format
 msgid "Home (%s)"
 msgstr "Carpeta d'usuari (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:545
+#: libdeja/CommonUtils.vala:556
 msgid "Home"
 msgstr "Carpeta d'usuari"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:550
+#: libdeja/CommonUtils.vala:561
 msgid "Trash"
 msgstr "Paperera"
 
-#: libdeja/CommonUtils.vala:612
+#: libdeja/CommonUtils.vala:623
 msgid "Backup encryption password"
 msgstr "Contrasenya de xifratge de la còpia de seguretat"
 
@@ -1520,26 +1601,26 @@ msgstr "S'està comprovant si hi ha còpies de seguretat…"
 msgid "Listing files…"
 msgstr "S'està fent una llista dels fitxers…"
 
-#: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:309
-#: libdeja/duplicity/DuplicityJob.vala:320
-#: libdeja/duplicity/DuplicityJob.vala:356
+#: libdeja/Operation.vala:55 libdeja/Operation.vala:86
+#: libdeja/duplicity/DuplicityJob.vala:313
+#: libdeja/duplicity/DuplicityJob.vala:324
+#: libdeja/duplicity/DuplicityJob.vala:360
 msgid "Preparing…"
 msgstr "S'està preparant…"
 
-#: libdeja/Operation.vala:96
+#: libdeja/Operation.vala:106
 msgid "Custom tool setup failed."
 msgstr "Ha fallat la configuració de l'eina personalitzada."
 
-#: libdeja/OperationBackup.vala:29
+#: libdeja/OperationBackup.vala:27
 msgid ""
-"Could not back up the following files.  Please make sure you are able to open "
-"them."
+"Could not back up the following files.  Please make sure you are able to "
+"open them."
 msgstr ""
 "No ha estat possible fer la còpia de seguretat dels següents fitxers. "
 "Comproveu que els podeu obrir."
 
-#: libdeja/OperationBackup.vala:55 libdeja/OperationVerify.vala:42
+#: libdeja/OperationBackup.vala:44 libdeja/OperationVerify.vala:39
 msgid "Verifying backup…"
 msgstr "S'està verificant la còpia de seguretat…"
 
@@ -1549,45 +1630,53 @@ msgstr "S'estan restaurant els fitxers…"
 
 #: libdeja/OperationRestore.vala:54
 msgid ""
-"Could not restore the following files.  Please make sure you are able to write "
-"to them."
+"Could not restore the following files.  Please make sure you are able to "
+"write to them."
 msgstr ""
 "No s'han pogut restaurar els fitxers següents. Assegureu-vos que teniu "
 "permisos per a escriure'ls."
 
-#: libdeja/OperationVerify.vala:81
+#. Translators: '%s' is a backup tool name like Restic or Borg
+#: libdeja/ToolSupport.vala:17
+#, c-format
 msgid ""
-"Your backup appears to be corrupted.  You should delete the backup and try "
-"again."
+"%s backups are not supported in this release. Try using another storage "
+"location."
 msgstr ""
-"Sembla que la còpia de seguretat està malmesa. Hauríeu de suprimir-la i tornar-"
-"ho a provar."
+"Les còpies de seguretat %s no estan admeses en aquesta versió. Proveu "
+"d'utilitzar una altra ubicació d'emmagatzematge."
 
-#: libdeja/duplicity/DuplicityJob.vala:69 libdeja/duplicity/DuplicityJob.vala:130
+#. Error case (unrecognized files)
+#: libdeja/ToolSupport.vala:127
+msgid "Unrecognized files in storage location. Choose an empty folder instead."
+msgstr ""
+"Fitxers no reconeguts a la ubicació d'emmagatzematge. Escolliu una carpeta "
+"buida."
+
+#: libdeja/duplicity/DuplicityJob.vala:75
+#: libdeja/duplicity/DuplicityJob.vala:136
 msgid "Paused (no network)"
 msgstr "En pausa (sense xarxa)"
 
 #. Is the disk not even big enough to possibly hold what we need?
 #. Don't bother checking whether this is first or later backup.
-#. If the user adds folders to their backup and the target is just too small,
-#. let them know.
+#. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:484 libdeja/restic/ResticJob.vala:318
+#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:335
 msgid "Backup location is too small."
 msgstr "La ubicació de les còpies de seguretat és massa petita."
 
-#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:336
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Proveu d'utilitzar-ne una amb almenys %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:486
+#: libdeja/duplicity/DuplicityJob.vala:491
 msgid "(Space for two full backups is required.)"
 msgstr "(Es requereix espai per a dues còpies de seguretat completes.)"
 
-#. Can't delete any more backup chains ourselves. Tell the user, so they can
-#. clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:507
+#. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
+#: libdeja/duplicity/DuplicityJob.vala:512
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
@@ -1595,17 +1684,17 @@ msgstr ""
 "La ubicació de la còpia de seguretat no té prou espai lliure. Si us plau, "
 "buideu-ne almenys %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:509
+#: libdeja/duplicity/DuplicityJob.vala:514
 #, c-format
 msgid ""
-"Backup location does not have enough free space. Try using a location with at "
-"least %s free."
+"Backup location does not have enough free space. Try using a location with "
+"at least %s free."
 msgstr ""
 "La ubicació de la còpia de seguretat no té prou espai lliure. Proveu "
 "d'utilitzar-ne una amb almenys %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:529
-#: libdeja/duplicity/DuplicityJob.vala:543
+#: libdeja/duplicity/DuplicityJob.vala:534
+#: libdeja/duplicity/DuplicityJob.vala:548
 msgid "Cleaning up…"
 msgstr "S'està netejant…"
 
@@ -1616,84 +1705,96 @@ msgstr "S'està netejant…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:627
-#: libdeja/duplicity/DuplicityJob.vala:1015 libdeja/libtool/ToolJoblet.vala:115
+#. Sometimes Restic doesn't emit an exit_error message like it should.
+#. But we only care if we can detect/process the code.
+#. It also returns an error without an actual message in cases like
+#. restoring where there are some per-file errors, which we don't want
+#. to handle as an error. So we only process this if the code is above 1.
+#. Generic ToolInstance handling will handle the 1 case.
+#: libdeja/duplicity/DuplicityJob.vala:640
+#: libdeja/duplicity/DuplicityJob.vala:1035 libdeja/libtool/ToolJoblet.vala:114
+#: libdeja/restic/ResticInstance.vala:135
 msgid "Failed with an unknown error."
 msgstr "Ha fallat amb un error desconegut."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:830
+#: libdeja/duplicity/DuplicityJob.vala:850
 msgid "Bad encryption password."
 msgstr "La contrasenya de xifratge no és correcta."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:879
+#: libdeja/duplicity/DuplicityJob.vala:899
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr ""
 "No es pot restaurar «%s»: no s'ha trobat el fitxer a la còpia de seguretat"
 
-#: libdeja/duplicity/DuplicityJob.vala:890
+#: libdeja/duplicity/DuplicityJob.vala:910
 #, c-format
 msgid ""
-"The existing backup is of a computer named %s, but the current computer’s name "
-"is %s.  If this is unexpected, you should back up to a different location."
+"The existing backup is of a computer named %s, but the current computer’s "
+"name is %s.  If this is unexpected, you should back up to a different "
+"location."
 msgstr ""
 "La còpia de seguretat existent pertany a l'ordinador «%s», però el nom de "
 "l'ordinador actual és «%s». Si és un error, realitzeu la còpia en una altra "
 "ubicació diferent."
 
-#: libdeja/duplicity/DuplicityJob.vala:893
+#: libdeja/duplicity/DuplicityJob.vala:913
 msgid "Computer name changed"
 msgstr "El nom de l'ordinador ha canviat"
 
-#: libdeja/duplicity/DuplicityJob.vala:928
+#: libdeja/duplicity/DuplicityJob.vala:948
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "S'ha denegat el permís en crear «%s»."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:932
-#: libdeja/duplicity/DuplicityJob.vala:936
+#: libdeja/duplicity/DuplicityJob.vala:952
+#: libdeja/duplicity/DuplicityJob.vala:956
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "S'ha denegat el permís en llegir «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:940
+#: libdeja/duplicity/DuplicityJob.vala:960
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "S'ha denegat el permís en suprimir «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:947
+#: libdeja/duplicity/DuplicityJob.vala:967
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "No s'ha trobat la ubicació «%s» de la còpia de seguretat."
 
-#: libdeja/duplicity/DuplicityJob.vala:953
-#: libdeja/duplicity/DuplicityJob.vala:986
+#: libdeja/duplicity/DuplicityJob.vala:973
+#: libdeja/duplicity/DuplicityJob.vala:1006
 msgid "No space left."
 msgstr "No hi ha prou espai."
 
-#: libdeja/duplicity/DuplicityJob.vala:975
+#: libdeja/duplicity/DuplicityJob.vala:995
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "S'ha produït un error en llegir el fitxer «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:977
+#: libdeja/duplicity/DuplicityJob.vala:997
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "S'ha produït un error en escriure al fitxer «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:988
+#: libdeja/duplicity/DuplicityJob.vala:1008
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "No hi ha prou espai a «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:1046
+#: libdeja/duplicity/DuplicityJob.vala:1066
 msgid "Uploading…"
 msgstr "S'està pujant…"
+
+#: libdeja/duplicity/DuplicityJob.vala:1527
+msgid "could not restore test file"
+msgstr "no s'ha pogut restaurar el fitxer de prova"
 
 #: libdeja/duplicity/DuplicityPlugin.vala:36
 #, c-format
@@ -1718,19 +1819,41 @@ msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
 msgstr ""
-"Aquesta ubicació d'emmagatzematge ja no és compatible. Encara podeu utilitzar "
-"Duplicity directament per a fer una còpia de seguretat o restaurar els fitxers."
+"Aquesta ubicació d'emmagatzematge ja no és compatible. Encara podeu "
+"utilitzar Duplicity directament per a fer una còpia de seguretat o restaurar "
+"els fitxers."
 
-#: libdeja/restic/ResticPlugin.vala:42
-msgid "Could not understand restic version."
-msgstr "No s'ha pogut processar la versió del restic."
+#: libdeja/libtool/ToolJoblet.vala:124
+#, c-format
+msgid "An error occurred while validating your backup: ‘%s’."
+msgstr "S'ha produït un error en validar la còpia de seguretat: «%s»."
 
-#: libdeja/restic/ResticPlugin.vala:49
+#: libdeja/libtool/ToolJoblet.vala:126
+msgid "The backup might be corrupted."
+msgstr "És possible que la còpia de seguretat estigui malmesa."
+
+#: libdeja/libtool/ToolJoblet.vala:128
+msgid "Please investigate the problem or start a new, separate backup."
+msgstr ""
+"Investigueu el problema o inicieu una còpia de seguretat nova i separada."
+
+#: libdeja/restic/ResticJob.vala:177
+#, c-format
+msgid "Could not find storage location ‘%s’."
+msgstr "No s'ha pogut trobar la ubicació d'emmagatzematge «%s»."
+
+#. Translators: "external" here means a backup that Deja Dup didn't make
+#: libdeja/restic/ResticJob.vala:589
+msgctxt "non-Deja-Dup backup"
+msgid "external"
+msgstr "externa"
+
+#: libdeja/restic/ResticPlugin.vala:36
 #, c-format
 msgid "Could not understand restic version ‘%s’."
 msgstr "No s'ha pogut processar la versió «%s» del restic."
 
-#: libdeja/restic/ResticPlugin.vala:52
+#: libdeja/restic/ResticPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%d of restic, but only found version "
@@ -1739,33 +1862,51 @@ msgstr ""
 "El programa requereix almenys la versió %d.%d.%d del restic, però només s'ha "
 "trobat la versió %d.%d.%d"
 
-#: libdeja/restic/ResticPlugin.vala:91
+#: libdeja/restic/ResticPlugin.vala:86
+msgid "Could not understand restic version."
+msgstr "No s'ha pogut processar la versió del restic."
+
+#: libdeja/restic/ResticPlugin.vala:121
 msgid "This storage location is not yet supported."
 msgstr "Aquesta ubicació d'emmagatzematge encara no és compatible."
 
-#: monitor/ReadyWatcher.vala:151
+#: monitor/ReadyWatcher.vala:155
 msgid "Backup will begin when power saver mode is no longer active."
 msgstr ""
-"La còpia de seguretat començarà quan el mode d'estalvi d'energia ja no estigui "
-"actiu."
+"La còpia de seguretat començarà quan el mode d'estalvi d'energia ja no "
+"estigui actiu."
 
-#: monitor/ReadyWatcher.vala:165
-msgid "Backup will begin when an unmetered network connection becomes available."
+#: monitor/ReadyWatcher.vala:169
+msgid ""
+"Backup will begin when an unmetered network connection becomes available."
 msgstr ""
 "La còpia de seguretat començarà quan hi hagi una connexió de xarxa sense "
 "control de consum."
+
+#~ msgid "Set Encryption Password"
+#~ msgstr "Estableix la contrasenya de xifratge"
+
+#~ msgid "Use _Restic instead of Duplicity"
+#~ msgstr "Usa _Restic en lloc de Duplicity"
+
+#~ msgid "déjà;deja;dup;"
+#~ msgstr "déjà;deja;dup;"
+
+#~ msgid "Add"
+#~ msgstr "Afegeix"
+
+#~ msgid ""
+#~ "Your backup appears to be corrupted.  You should delete the backup and "
+#~ "try again."
+#~ msgstr ""
+#~ "Sembla que la còpia de seguretat està malmesa. Hauríeu de suprimir-la i "
+#~ "tornar-ho a provar."
 
 #~ msgid "_Resume Later"
 #~ msgstr "_Reprèn més tard"
 
 #~ msgid "Restore to _specific folder:"
 #~ msgstr "Restaura-ho a una carpeta _específica:"
-
-#~ msgid "Choose Folders"
-#~ msgstr "Trieu carpetes"
-
-#~ msgid "_Choose Folder…"
-#~ msgstr "_Trieu una carpeta…"
 
 #~ msgid "_Username"
 #~ msgstr "Nom d'_usuari"
@@ -1833,11 +1974,11 @@ msgstr ""
 #~ msgstr "No hi ha còpies de seguretat planificades."
 
 #~ msgid ""
-#~ "The folder path where backups are stored. Paths can be absolute or relative "
-#~ "to the host."
+#~ "The folder path where backups are stored. Paths can be absolute or "
+#~ "relative to the host."
 #~ msgstr ""
-#~ "El camí de la carpeta on s'emmagatzemen les còpies de seguretat. Els camins "
-#~ "poden ser absoluts o relatius a l'amfitrió."
+#~ "El camí de la carpeta on s'emmagatzemen les còpies de seguretat. Els "
+#~ "camins poden ser absoluts o relatius a l'amfitrió."
 
 #~ msgid "Choose folders"
 #~ msgstr "Trieu les carpetes"
