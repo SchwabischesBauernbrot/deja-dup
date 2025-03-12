@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-12 02:42+0000\n"
-"PO-Revision-Date: 2025-03-12 11:30+0200\n"
+"POT-Creation-Date: 2025-03-12 11:43+0000\n"
+"PO-Revision-Date: 2025-03-12 18:47+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -434,7 +434,7 @@ msgstr "Диск Google"
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:57
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:62
 msgid "Rclone"
 msgstr "Rclone"
 
@@ -1029,8 +1029,8 @@ msgid ""
 "The name of a pre-configured Rclone remote. See Rclone documentation for how "
 "to configure one."
 msgstr ""
-"Назва віддаленого попередньо налаштованого Rclone. Щоб дізнатися більше про"
-" налаштовування, ознайомтеся із документацією до Rclone."
+"Назва віддаленого попередньо налаштованого Rclone. Щоб дізнатися більше про "
+"налаштовування, ознайомтеся із документацією до Rclone."
 
 #: data/app.metainfo.xml.in:14
 msgid ""
@@ -1204,7 +1204,6 @@ msgid "Ser_ver Address"
 msgstr "Адреса с_ервера"
 
 #: data/ui/ConfigLocationGroup.ui:147
-#| msgid "Remove"
 msgid "_Remote"
 msgstr "_Віддалене"
 
@@ -1213,10 +1212,9 @@ msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
 "\">its documentation</a> for how to configure a remote."
 msgstr ""
-"Rclone — інструмент для зберігання даних у хмарному сховищі із додатковими"
-" можливостями. Ознайомтеся із <a href=\"https://rclone.org/"
-"\">документацією до програми</a>, щоб дізнатися про те, як налаштувати"
-" віддалене сховище."
+"Rclone — інструмент для зберігання даних у хмарному сховищі із додатковими "
+"можливостями. Ознайомтеся із <a href=\"https://rclone.org/\">документацією "
+"до програми</a>, щоб дізнатися про те, як налаштувати віддалене сховище."
 
 #: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
@@ -1459,7 +1457,7 @@ msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Очікуємо на з'єднання із «%s» …"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:164
+#: libdeja/BackendRclone.vala:43 monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr "Резервування розпочнеться коли буде доступним мережеве з’єднання ."
 
@@ -1510,6 +1508,37 @@ msgid "You first need to allow Backups to access your %s account."
 msgstr ""
 "Спочатку вам слід дозволити «Резервним копіям» доступ до вашого облікового "
 "запису %s."
+
+#. Translators: %s is a folder.
+#: libdeja/BackendRclone.vala:65
+#, c-format
+#| msgid "Rclone"
+msgid "%s with Rclone"
+msgstr "%s з Rclone"
+
+#: libdeja/BackendRclone.vala:73
+msgid "An Rclone remote needs to be set."
+msgstr "Слід встановити віддалене сховище Rclone."
+
+#: libdeja/BackendRclone.vala:141
+#| msgid "Backup encryption password"
+msgid "Rclone config encryption password"
+msgstr "Пароль шифрування налаштувань Rclone"
+
+#: libdeja/BackendRclone.vala:159
+msgid "Your Rclone config file is encrypted. Please provide its password."
+msgstr ""
+"Ваш файл налаштувань Rclone зашифровано. Будь ласка, надайте пароль до нього."
+
+#: libdeja/BackendRclone.vala:160
+#| msgid "Set Encryption Password"
+msgid "Rclone Config Encryption _Password"
+msgstr "_Пароль шифрування налаштувань Rclone"
+
+#: libdeja/BackendRclone.vala:161
+#| msgid "Wrong encryption password. Try again."
+msgid "Wrong Rclone config encryption password. Try again."
+msgstr "Помилковий пароль шифрування налаштувань Rclone. Повторіть спробу."
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
@@ -1906,9 +1935,6 @@ msgstr ""
 
 #~ msgid "Use _Restic instead of Duplicity"
 #~ msgstr "Скористатися _Restic замість Duplicity"
-
-#~ msgid "Set Encryption Password"
-#~ msgstr "Встановити пароль шифрування"
 
 #~ msgid ""
 #~ "Your backup appears to be corrupted.  You should delete the backup and "
