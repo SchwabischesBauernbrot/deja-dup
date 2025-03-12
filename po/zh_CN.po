@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-07 20:49+0000\n"
-"PO-Revision-Date: 2025-03-08 10:46+0800\n"
+"POT-Creation-Date: 2025-03-12 02:42+0000\n"
+"PO-Revision-Date: 2025-03-12 18:22+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -43,7 +43,7 @@ msgid "_Close"
 msgstr "关闭(_C)"
 
 #: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
-#: data/ui/PassphraseDialog.ui:29
+#: data/ui/PassphraseDialog.ui:33
 msgid "_Cancel"
 msgstr "取消(_C)"
 
@@ -103,7 +103,7 @@ msgstr "正在备份…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:945
 msgid "Backups needs your input to continue"
 msgstr "备份需要您的输入才能继续"
 
@@ -119,47 +119,47 @@ msgstr "从何处恢复？"
 msgid "_Search"
 msgstr "搜索(_S)"
 
-#: app/AssistantOperation.vala:166
+#: app/AssistantOperation.vala:173
 msgid "Scanning:"
 msgstr "扫描："
 
-#: app/AssistantOperation.vala:167
+#: app/AssistantOperation.vala:174
 msgid "Scanning…"
 msgstr "正在扫描…"
 
-#: app/AssistantOperation.vala:271
+#: app/AssistantOperation.vala:278
 msgid "_Details"
 msgstr "详细信息(_D)"
 
-#: app/AssistantOperation.vala:318 app/Browser.vala:276
+#: app/AssistantOperation.vala:325 app/Browser.vala:320
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "要继续，需要安装下列软件包："
 
-#: app/AssistantOperation.vala:350
+#: app/AssistantOperation.vala:357
 msgid "Wrong encryption password. Try again."
 msgstr "加密密码错误。请重试。"
 
 #. always default to encrypted
-#: app/AssistantOperation.vala:361
+#: app/AssistantOperation.vala:368
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
 msgstr "您将需要您的密码才能恢复文件。您可以把密码抄写下来。"
 
-#: app/AssistantOperation.vala:362
+#: app/AssistantOperation.vala:369
 msgid "_Password-protect your backup"
 msgstr "用密码保护您的备份(_P)"
 
-#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
-#: data/ui/PassphraseDialog.ui:18
+#: app/AssistantOperation.vala:376 app/AssistantOperation.vala:419
+#: app/Browser.vala:193
 msgid "E_ncryption password"
 msgstr "加密密码(_N)"
 
-#: app/AssistantOperation.vala:378
+#: app/AssistantOperation.vala:385
 msgid "Confir_m password"
 msgstr "确认密码(_M)"
 
-#: app/AssistantOperation.vala:400
+#: app/AssistantOperation.vala:407
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
@@ -168,48 +168,48 @@ msgstr ""
 "为了检查您在紧急情况下能够取回文件，请再次输入您的加密密码来执行一次快速的恢"
 "复测试。"
 
-#: app/AssistantOperation.vala:419
+#: app/AssistantOperation.vala:426
 msgid "Test every two _months"
 msgstr "每两个月测试一次(_M)"
 
-#: app/AssistantOperation.vala:446
+#: app/AssistantOperation.vala:453
 msgid "_Grant Access"
 msgstr "授权访问(_G)"
 
-#: app/AssistantOperation.vala:511
+#: app/AssistantOperation.vala:555
 msgid "Install Packages"
 msgstr "安装软件包"
 
-#: app/AssistantOperation.vala:526
+#: app/AssistantOperation.vala:570
 msgid "Summary"
 msgstr "摘要"
 
-#: app/AssistantOperation.vala:548
+#: app/AssistantOperation.vala:592
 msgid "Restore Test"
 msgstr "恢复测试"
 
-#: app/AssistantOperation.vala:556
+#: app/AssistantOperation.vala:600
 msgid "Grant Access"
 msgstr "授权访问"
 
-#: app/AssistantOperation.vala:786
-msgid "Require Password?"
-msgstr "需要密码？"
-
-#: app/AssistantOperation.vala:788
+#: app/AssistantOperation.vala:607 app/AssistantOperation.vala:859
 msgid "Encryption Password Needed"
 msgstr "需要加密密码"
 
-#: app/AssistantOperation.vala:835
+#: app/AssistantOperation.vala:857
+msgid "Require Password?"
+msgstr "需要密码？"
+
+#: app/AssistantOperation.vala:896
 msgid "Backups needs your encryption password to continue"
 msgstr "备份需要您的加密密码才能继续"
 
-#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:987 data/ui/Browser.ui:277
 msgctxt "verb"
 msgid "_Install"
 msgstr "安装(_I)"
 
-#: app/AssistantOperation.vala:914 app/Browser.vala:278
+#: app/AssistantOperation.vala:992 app/Browser.vala:322
 msgid "Backups needs to install packages to continue"
 msgstr "备份需要安装软件包才能继续"
 
@@ -232,6 +232,7 @@ msgstr "恢复到指定文件夹(_S)"
 #: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
 #: data/ui/ConfigLocationGroup.ui:50 data/ui/ConfigLocationGroup.ui:97
 #: data/ui/ConfigLocationGroup.ui:106 data/ui/ConfigLocationGroup.ui:115
+#: data/ui/ConfigLocationGroup.ui:168
 msgid "_Folder"
 msgstr "文件夹(_F)"
 
@@ -314,11 +315,11 @@ msgstr "恢复正在进行"
 msgid "Cannot back up automatically"
 msgstr "无法自动备份"
 
-#: app/Browser.vala:217
+#: app/Browser.vala:250
 msgid "Authentication needed"
 msgstr "需要认证"
 
-#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1016
+#: app/Browser.vala:430 libdeja/duplicity/DuplicityJob.vala:1012
 msgid "No backup files found"
 msgstr "未找到备份文件"
 
@@ -406,36 +407,40 @@ msgid ""
 msgstr "无法备份该文件夹，因为应用程序没有访问它的权限。"
 
 #. *** Basic entries ***
-#: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
+#: app/ConfigLocationRow.vala:53 libdeja/BackendGoogle.vala:74
 msgid "Google Drive"
 msgstr "Google 云端硬盘"
 
-#: app/ConfigLocationRow.vala:54 libdeja/BackendMicrosoft.vala:70
+#: app/ConfigLocationRow.vala:55 libdeja/BackendMicrosoft.vala:70
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:56
+#: app/ConfigLocationRow.vala:57
+msgid "Rclone"
+msgstr "Rclone"
+
+#: app/ConfigLocationRow.vala:59
 msgid "Local Folder"
 msgstr "本地文件夹"
 
-#: app/ConfigLocationRow.vala:58
+#: app/ConfigLocationRow.vala:61
 msgid "Network Server"
 msgstr "网络服务器"
 
 #. *** Old deprecated cloud entries, kept just for a kinder migration ***
-#: app/ConfigLocationRow.vala:63
+#: app/ConfigLocationRow.vala:66
 msgid "Google Cloud Storage"
 msgstr "Google 云存储"
 
-#: app/ConfigLocationRow.vala:65
+#: app/ConfigLocationRow.vala:68
 msgid "OpenStack Swift"
 msgstr "OpenStack Swift"
 
-#: app/ConfigLocationRow.vala:67
+#: app/ConfigLocationRow.vala:70
 msgid "Rackspace Cloud Files"
 msgstr "Rackspace 云文件"
 
-#: app/ConfigLocationRow.vala:69
+#: app/ConfigLocationRow.vala:72
 msgid "Amazon S3"
 msgstr "Amazon S3"
 
@@ -880,73 +885,83 @@ msgstr ""
 "可以用于比如您需要限制资源或包裹工具命令的执行。例如使用设定值“trickle -u "
 "500”会导致 deja-dup 运行“trickle -u 500 duplicity …”。"
 
-#: data/app.gschema.xml.in:140
+#: data/app.gschema.xml.in:141
 msgid "Type of location to store backup"
 msgstr "存储备份的位置的类型"
 
-#: data/app.gschema.xml.in:141
+#: data/app.gschema.xml.in:142
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
 msgstr "备份位置的类型。如果为“auto”，将会基于可用的位置来选择默认值。"
 
-#: data/app.gschema.xml.in:153 data/app.gschema.xml.in:176
-#: data/app.gschema.xml.in:189 data/app.gschema.xml.in:197
-#: data/app.gschema.xml.in:204
+#: data/app.gschema.xml.in:155 data/app.gschema.xml.in:178
+#: data/app.gschema.xml.in:191 data/app.gschema.xml.in:199
+#: data/app.gschema.xml.in:206 data/app.gschema.xml.in:218
 msgid "The folder where backups are stored"
 msgstr "存储备份的文件夹"
 
-#: data/app.gschema.xml.in:154
+#: data/app.gschema.xml.in:156
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
 msgstr "存储备份的文件夹层次结构。路径可以为绝对路径或相对于您的主目录的路径。"
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:163
 msgid "UUID"
 msgstr "UUID"
 
-#: data/app.gschema.xml.in:162
+#: data/app.gschema.xml.in:164
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
 msgstr "该驱动器的唯一文件系统标识符，用于在插入该驱动器时进行识别。"
 
-#: data/app.gschema.xml.in:166 data/ui/Browser.ui:313
+#: data/app.gschema.xml.in:168 data/ui/Browser.ui:350
 msgid "Name"
 msgstr "名称"
 
-#: data/app.gschema.xml.in:167
+#: data/app.gschema.xml.in:169
 msgid "The name of the external drive."
 msgstr "外部驱动器的名称。"
 
-#: data/app.gschema.xml.in:171
+#: data/app.gschema.xml.in:173
 msgid "Icon"
 msgstr "图标"
 
-#: data/app.gschema.xml.in:172
+#: data/app.gschema.xml.in:174
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "外部驱动器的图标，是一个序列化的 GIcon。"
 
-#: data/app.gschema.xml.in:177
+#: data/app.gschema.xml.in:179
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
 msgstr "存储备份的文件夹层次结构。路径是相对于该驱动器的。"
 
-#: data/app.gschema.xml.in:184
+#: data/app.gschema.xml.in:186
 msgid "The server address"
 msgstr "服务器地址"
 
-#: data/app.gschema.xml.in:185
+#: data/app.gschema.xml.in:187
 msgid "The URI of the remote server location."
 msgstr "远程服务器位置的 URI。"
 
-#: data/app.gschema.xml.in:190
+#: data/app.gschema.xml.in:192 data/app.gschema.xml.in:219
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
 msgstr "存储备份的文件夹层次结构。路径可以为绝对路径或相对于该主机的路径。"
+
+#: data/app.gschema.xml.in:213
+msgid "The Rclone remote"
+msgstr "Rclone 远程备份"
+
+#: data/app.gschema.xml.in:214
+msgid ""
+"The name of a pre-configured Rclone remote. See Rclone documentation for how "
+"to configure one."
+msgstr "预先配置的 Rclone 远程备份名称。参阅 Rclone 文档了解如何配置。"
 
 #: data/app.metainfo.xml.in:14
 msgid ""
@@ -1015,7 +1030,7 @@ msgstr "备份监视器"
 msgid "Schedules backups at regular intervals"
 msgstr "计划定期备份"
 
-#: data/ui/Browser.ui:27 data/ui/Browser.ui:306
+#: data/ui/Browser.ui:27 data/ui/Browser.ui:343
 msgid "Files"
 msgstr "文件"
 
@@ -1048,15 +1063,15 @@ msgstr "连接(_C)"
 msgid "Encryption password needed"
 msgstr "需要加密密码"
 
-#: data/ui/Browser.ui:204
+#: data/ui/Browser.ui:204 data/ui/Browser.ui:241
 msgid "_Enter Password"
 msgstr "输入密码(_E)"
 
-#: data/ui/Browser.ui:277
+#: data/ui/Browser.ui:314
 msgid "Installing packages…"
 msgstr "正在安装软件包…"
 
-#: data/ui/Browser.ui:392
+#: data/ui/Browser.ui:429
 msgid "Location"
 msgstr "位置"
 
@@ -1104,6 +1119,18 @@ msgstr "重置帐户访问(_R)"
 msgid "Ser_ver Address"
 msgstr "服务器地址(_V)"
 
+#: data/ui/ConfigLocationGroup.ui:147
+msgid "_Remote"
+msgstr "远程(_R)"
+
+#: data/ui/ConfigLocationGroup.ui:158
+msgid ""
+"Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
+"\">its documentation</a> for how to configure a remote."
+msgstr ""
+"Rclone 是一个高级云存储工具。查阅<a href=\"https://rclone.org/\">文档</a>了解"
+"如何配置远程备份。"
+
 #: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
 msgstr "位置(_L)"
@@ -1124,7 +1151,7 @@ msgstr "存储位置"
 msgid "_Back Up Now"
 msgstr "立即备份(_B)"
 
-#: data/ui/PassphraseDialog.ui:30
+#: data/ui/PassphraseDialog.ui:34
 msgid "Con_tinue"
 msgstr "继续(_T)"
 
@@ -1365,7 +1392,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "Microsoft OneDrive 上的 %s"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:116
+#: libdeja/BackendMicrosoft.vala:95
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "您必须提供一个 Microsoft OneDrive 文件夹。"
 
@@ -1542,35 +1569,35 @@ msgstr "已暂停（无网络）"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:335
+#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:329
 msgid "Backup location is too small."
 msgstr "备份位置过小。"
 
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:336
+#: libdeja/duplicity/DuplicityJob.vala:486 libdeja/restic/ResticJob.vala:330
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "尝试使用一个至少有 %s 的备份位置。"
 
-#: libdeja/duplicity/DuplicityJob.vala:491
+#: libdeja/duplicity/DuplicityJob.vala:487
 msgid "(Space for two full backups is required.)"
 msgstr "（需要至少可存放两个完整备份的空间。）"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:512
+#: libdeja/duplicity/DuplicityJob.vala:508
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr "备份位置没有足够的可用空间。请清空至少 %s 的空间。"
 
-#: libdeja/duplicity/DuplicityJob.vala:514
+#: libdeja/duplicity/DuplicityJob.vala:510
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
 "at least %s free."
 msgstr "备份位置没有足够的可用空间。尝试使用一个至少有 %s 空间的备份位置。"
 
-#: libdeja/duplicity/DuplicityJob.vala:534
-#: libdeja/duplicity/DuplicityJob.vala:548
+#: libdeja/duplicity/DuplicityJob.vala:530
+#: libdeja/duplicity/DuplicityJob.vala:544
 msgid "Cleaning up…"
 msgstr "正在清理…"
 
@@ -1587,26 +1614,26 @@ msgstr "正在清理…"
 #. restoring where there are some per-file errors, which we don't want
 #. to handle as an error. So we only process this if the code is above 1.
 #. Generic ToolInstance handling will handle the 1 case.
-#: libdeja/duplicity/DuplicityJob.vala:640
-#: libdeja/duplicity/DuplicityJob.vala:1035 libdeja/libtool/ToolJoblet.vala:114
-#: libdeja/restic/ResticInstance.vala:130
+#: libdeja/duplicity/DuplicityJob.vala:636
+#: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:114
+#: libdeja/restic/ResticInstance.vala:136
 msgid "Failed with an unknown error."
 msgstr "因出现未知错误而失败。"
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:850
+#: libdeja/duplicity/DuplicityJob.vala:846
 msgid "Bad encryption password."
 msgstr "无效的加密密码。"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:899
+#: libdeja/duplicity/DuplicityJob.vala:895
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "无法恢复“%s”：在备份中未找到该文件"
 
-#: libdeja/duplicity/DuplicityJob.vala:910
+#: libdeja/duplicity/DuplicityJob.vala:906
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1616,57 +1643,57 @@ msgstr ""
 "现有备份属于名为 %s 的计算机，但当前计算机的名称却是 %s。如果这在意料之外，则"
 "您应该备份到其他位置。"
 
-#: libdeja/duplicity/DuplicityJob.vala:913
+#: libdeja/duplicity/DuplicityJob.vala:909
 msgid "Computer name changed"
 msgstr "计算机名已更改"
 
-#: libdeja/duplicity/DuplicityJob.vala:948
+#: libdeja/duplicity/DuplicityJob.vala:944
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "尝试创建“%s”时权限不足。"
 
 #. assume error is on backend side
+#: libdeja/duplicity/DuplicityJob.vala:948
 #: libdeja/duplicity/DuplicityJob.vala:952
-#: libdeja/duplicity/DuplicityJob.vala:956
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "尝试读取“%s”时权限不足。"
 
-#: libdeja/duplicity/DuplicityJob.vala:960
+#: libdeja/duplicity/DuplicityJob.vala:956
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "尝试删除“%s”时权限不足。"
 
-#: libdeja/duplicity/DuplicityJob.vala:967
+#: libdeja/duplicity/DuplicityJob.vala:963
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "备份位置“%s”不存在。"
 
-#: libdeja/duplicity/DuplicityJob.vala:973
-#: libdeja/duplicity/DuplicityJob.vala:1006
+#: libdeja/duplicity/DuplicityJob.vala:969
+#: libdeja/duplicity/DuplicityJob.vala:1002
 msgid "No space left."
 msgstr "无剩余空间。"
 
-#: libdeja/duplicity/DuplicityJob.vala:995
+#: libdeja/duplicity/DuplicityJob.vala:991
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "读取文件“%s”时出错。"
 
-#: libdeja/duplicity/DuplicityJob.vala:997
+#: libdeja/duplicity/DuplicityJob.vala:993
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "写入文件“%s”时出错。"
 
-#: libdeja/duplicity/DuplicityJob.vala:1008
+#: libdeja/duplicity/DuplicityJob.vala:1004
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "“%s”中没有剩余空间。"
 
-#: libdeja/duplicity/DuplicityJob.vala:1066
+#: libdeja/duplicity/DuplicityJob.vala:1062
 msgid "Uploading…"
 msgstr "正在上传…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1527
+#: libdeja/duplicity/DuplicityJob.vala:1523
 msgid "could not restore test file"
 msgstr "无法恢复测试文件"
 
@@ -1686,7 +1713,7 @@ msgstr "备份需要至少 %d.%d.%.2d 版本的 duplicity，但只找到了 %d.%
 msgid "Could not understand duplicity version."
 msgstr "无法确定 duplicity 的版本。"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:106
+#: libdeja/duplicity/DuplicityPlugin.vala:107
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
@@ -1712,7 +1739,7 @@ msgid "Could not find storage location ‘%s’."
 msgstr "无法找到存储位置“%s”。"
 
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:589
+#: libdeja/restic/ResticJob.vala:583
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "外部备份"
@@ -1733,7 +1760,7 @@ msgstr "备份需要至少 %d.%d.%d 版本的 restic，但只找到了 %d.%d.%d 
 msgid "Could not understand restic version."
 msgstr "无法确定 restic 的版本。"
 
-#: libdeja/restic/ResticPlugin.vala:121
+#: libdeja/restic/ResticPlugin.vala:122
 msgid "This storage location is not yet supported."
 msgstr "尚不支持此存储位置。"
 
@@ -2115,9 +2142,6 @@ msgstr "备份将在不按流量计费的网络连接可用时开始。"
 #~ msgid "A backup automatically starts every %d day."
 #~ msgid_plural "A backup automatically starts every %d days."
 #~ msgstr[0] "每 %d 天自动进行一次备份。"
-
-#~ msgid "_Remove"
-#~ msgstr "删除(_R)"
 
 #~ msgid "_Container"
 #~ msgstr "容器(_C)"
