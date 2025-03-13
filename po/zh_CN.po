@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-12 02:42+0000\n"
-"PO-Revision-Date: 2025-03-12 18:22+0800\n"
+"POT-Creation-Date: 2025-03-12 11:43+0000\n"
+"PO-Revision-Date: 2025-03-13 18:36+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -415,7 +415,7 @@ msgstr "Google 云端硬盘"
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:57
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:62
 msgid "Rclone"
 msgstr "Rclone"
 
@@ -1369,7 +1369,7 @@ msgid "Waiting for ‘%s’ to become connected…"
 msgstr "正在等待“%s”建立连接…"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:164
+#: libdeja/BackendRclone.vala:43 monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr "备份将在网络连接可用时开始。"
 
@@ -1416,6 +1416,32 @@ msgstr "用于 Déjà Dup 的 %s 凭证"
 #, c-format
 msgid "You first need to allow Backups to access your %s account."
 msgstr "您首先需要允许备份访问您的 %s 帐户。"
+
+#. Translators: %s is a folder.
+#: libdeja/BackendRclone.vala:65
+#, c-format
+msgid "%s with Rclone"
+msgstr "带有 Rclone 的 %s"
+
+#: libdeja/BackendRclone.vala:73
+msgid "An Rclone remote needs to be set."
+msgstr "需要设定一个 Rclone 远程备份。"
+
+#: libdeja/BackendRclone.vala:141
+msgid "Rclone config encryption password"
+msgstr "Rclone 配置加密密码"
+
+#: libdeja/BackendRclone.vala:159
+msgid "Your Rclone config file is encrypted. Please provide its password."
+msgstr "您的 Rclone 配置文件已加密。请提供其密码。"
+
+#: libdeja/BackendRclone.vala:160
+msgid "Rclone Config Encryption _Password"
+msgstr "Rclone 配置加密密码(_P)"
+
+#: libdeja/BackendRclone.vala:161
+msgid "Wrong Rclone config encryption password. Try again."
+msgstr "Rclone 配置加密密码错误。请重试。"
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
@@ -1775,9 +1801,6 @@ msgstr "备份将在不按流量计费的网络连接可用时开始。"
 
 #~ msgid "Use _Restic instead of Duplicity"
 #~ msgstr "使用 _Restic 替代 Duplicity"
-
-#~ msgid "Set Encryption Password"
-#~ msgstr "设置加密密码"
 
 #~ msgid ""
 #~ "Your backup appears to be corrupted.  You should delete the backup and "
