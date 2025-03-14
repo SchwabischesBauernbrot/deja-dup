@@ -42,22 +42,22 @@
 # Enrico Nicoletto <hiko@duck.com>, 2020-2022.
 # Leônidas Araújo <leorusvellt@hotmail.com>, 2022-2023.
 # Juliano de Souza Camargo <julianosc@pm.me>, 2024.
-# Álvaro Burns, 2025.
 # Rafael Fontenelle <rafaelff@gnome.org>, 2020-2025.
+# Álvaro Burns, 2025.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-12 11:43+0000\n"
-"PO-Revision-Date: 2025-03-12 19:15-0300\n"
-"Last-Translator: Rafael Fontenelle <rafaelff@gnome.org>\n"
-"Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao>\n"
+"POT-Creation-Date: 2025-03-14 17:07+0000\n"
+"PO-Revision-Date: 2025-03-14 15:26-0300\n"
+"Last-Translator: Álvaro Burns\n"
+"Language-Team: Brazilian Portuguese\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n > 1)\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:15+0000\n"
 "X-Generator: Gtranslator 47.1\n"
 "X-DL-Team: pt_BR\n"
@@ -474,7 +474,7 @@ msgstr "Google Drive"
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:62
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:66
 msgid "Rclone"
 msgstr "Rclone"
 
@@ -1269,6 +1269,10 @@ msgstr ""
 "href=\"https://rclone.org/\">sua documentação</a> para saber como configurar "
 "um remoto."
 
+#: data/ui/ConfigLocationGroup.ui:180
+msgid "_Reset Config Encryption Password"
+msgstr "_Redefinir configuração de senha de criptografia"
+
 #: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
 msgstr "_Local"
@@ -1562,30 +1566,30 @@ msgid "You first need to allow Backups to access your %s account."
 msgstr "Primeiro, você precisa permitir que o Backups acesse sua conta %s."
 
 #. Translators: %s is a folder.
-#: libdeja/BackendRclone.vala:65
+#: libdeja/BackendRclone.vala:69
 #, c-format
 msgid "%s with Rclone"
 msgstr "%s com Rclone"
 
-#: libdeja/BackendRclone.vala:73
+#: libdeja/BackendRclone.vala:77
 msgid "An Rclone remote needs to be set."
 msgstr "Um remoto de Rclone precisa ser definido."
 
-#: libdeja/BackendRclone.vala:141
+#: libdeja/BackendRclone.vala:145
 msgid "Rclone config encryption password"
 msgstr "Senha de criptografia de configuração do Rclone"
 
-#: libdeja/BackendRclone.vala:159
+#: libdeja/BackendRclone.vala:176
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr ""
 "Seu arquivo de configuração do Rclone está criptografado. Por favor, forneça "
 "sua senha."
 
-#: libdeja/BackendRclone.vala:160
+#: libdeja/BackendRclone.vala:177
 msgid "Rclone Config Encryption _Password"
 msgstr "_Senha de criptografia de configuração do Rclone"
 
-#: libdeja/BackendRclone.vala:161
+#: libdeja/BackendRclone.vala:178
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr ""
 "Senha incorreta de criptografia de configuração do Rclone. Tente novamente."
@@ -1803,14 +1807,13 @@ msgstr "Limpando…"
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
 #. Sometimes Restic doesn't emit an exit_error message like it should.
-#. But we only care if we can detect/process the code.
-#. It also returns an error without an actual message in cases like
-#. restoring where there are some per-file errors, which we don't want
-#. to handle as an error. So we only process this if the code is above 1.
-#. Generic ToolInstance handling will handle the 1 case.
+#. So we insert an error message here. And sometimes we caught a stray
+#. "Fatal:" message being printed to the console (--json didn't kick in).
+#. A stray fatal can happen, for example, when calling "snapshots" on a
+#. non-existent folder.
 #: libdeja/duplicity/DuplicityJob.vala:636
 #: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:114
-#: libdeja/restic/ResticInstance.vala:136
+#: libdeja/restic/ResticInstance.vala:145
 msgid "Failed with an unknown error."
 msgstr "Falhou devido a um erro desconhecido."
 
