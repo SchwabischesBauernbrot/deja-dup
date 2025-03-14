@@ -22,6 +22,7 @@ public class DejaDup.LogObscurer : Object
     replacements.insert("metadata", "metadata");
     replacements.insert("README", "README");
     replacements.insert("tmp", "tmp");
+    replacements.insert("restic", "restic");
   }
 
   string random_str(string input)

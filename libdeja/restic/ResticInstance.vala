@@ -23,6 +23,8 @@ internal class ResticInstance : ToolInstance
   public const int ERROR_BAD_PASSWORD = 12;
   public const int ERROR_CANCELED = 130;
 
+  string stray_fatal_message = null;
+  bool had_per_item_errors = false;
   bool had_exit_error = false;
 
   construct {
@@ -47,7 +49,7 @@ internal class ResticInstance : ToolInstance
     // even with --json (see for example backing up with an unknown rclone
     // remote)
     if (line.has_prefix("Fatal: ")) {
-      process_exit_error(1, line);
+      stray_fatal_message = line;
       return false;
     }
 
@@ -70,6 +72,14 @@ internal class ResticInstance : ToolInstance
 
     if (msgid == "status")
       loggable = false; // status is too noisy when debugging
+
+    // Flag if we saw individual file errors during restore or backup.
+    // We do this because in those cases, there will be a stray fatal message
+    // at the end like "Fatal: There were 2 errors" with exit code 1 but we
+    // don't want to treat that as an actual stray unexplained fatal error
+    // that should be reported to the user.
+    if (msgid == "error")
+      had_per_item_errors = true;
 
     // Handle exit errors separately, because older versions may not yet
     // have a proper code for some errors, and we have to inspect the error
@@ -123,16 +133,17 @@ internal class ResticInstance : ToolInstance
 
   void handle_exit(int code)
   {
-    if (code == 0 || had_exit_error)
+    if (code == 0 || had_exit_error || had_per_item_errors)
       return;
 
     // Sometimes Restic doesn't emit an exit_error message like it should.
-    // But we only care if we can detect/process the code.
-    // It also returns an error without an actual message in cases like
-    // restoring where there are some per-file errors, which we don't want
-    // to handle as an error. So we only process this if the code is above 1.
-    // Generic ToolInstance handling will handle the 1 case.
-    if (code > 1)
+    // So we insert an error message here. And sometimes we caught a stray
+    // "Fatal:" message being printed to the console (--json didn't kick in).
+    // A stray fatal can happen, for example, when calling "snapshots" on a
+    // non-existent folder.
+    if (stray_fatal_message == null)
       process_exit_error(code, _("Failed with an unknown error."));
+    else
+      process_exit_error(code, stray_fatal_message);
   }
 }
