@@ -9,18 +9,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-12 11:43+0000\n"
-"PO-Revision-Date: 2025-03-12 16:22+0100\n"
+"POT-Creation-Date: 2025-03-14 14:01+0000\n"
+"PO-Revision-Date: 2025-03-14 21:30+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <sl@li.org>\n"
 "Language: sl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
-"n%100==4 ? 3 : 0);\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
+"%100==4 ? 3 : 0);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: Poedit 2.2.1\n"
 
 #: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
 msgid "Co_ntinue"
@@ -439,7 +439,7 @@ msgstr "Google Drive"
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:62
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:66
 msgid "Rclone"
 msgstr "Rclone"
 
@@ -1208,9 +1208,13 @@ msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
 "\">its documentation</a> for how to configure a remote."
 msgstr ""
-"Rclone je napredno orodje za shranjevanje v oblaku. Preberite <a "
-"href=\"https://rclone.org/\">dokumentacijo</a> o tem, kako prilagoditi "
-"oddaljeni sistem."
+"Rclone je napredno orodje za shranjevanje v oblaku. Preberite <a href="
+"\"https://rclone.org/\">dokumentacijo</a> o tem, kako prilagoditi oddaljeni "
+"sistem."
+
+#: data/ui/ConfigLocationGroup.ui:180
+msgid "_Reset Config Encryption Password"
+msgstr "_Ponastavi šifrirno geslo prilagoditve"
 
 #: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
@@ -1504,28 +1508,28 @@ msgid "You first need to allow Backups to access your %s account."
 msgstr "Najprej je treba dovoliti programu dostop do računa %s."
 
 #. Translators: %s is a folder.
-#: libdeja/BackendRclone.vala:65
+#: libdeja/BackendRclone.vala:69
 #, c-format
 msgid "%s with Rclone"
 msgstr "%s z Rclone"
 
-#: libdeja/BackendRclone.vala:73
+#: libdeja/BackendRclone.vala:77
 msgid "An Rclone remote needs to be set."
 msgstr "Nastaviti je treba oddaljeni Rclone."
 
-#: libdeja/BackendRclone.vala:141
+#: libdeja/BackendRclone.vala:145
 msgid "Rclone config encryption password"
 msgstr "Geslo za šifriranje prilagoditve Rclone"
 
-#: libdeja/BackendRclone.vala:159
+#: libdeja/BackendRclone.vala:176
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr "Prilagoditvena datoteka Rclone je šifrirana. Navedite geslo."
 
-#: libdeja/BackendRclone.vala:160
+#: libdeja/BackendRclone.vala:177
 msgid "Rclone Config Encryption _Password"
 msgstr "_Šifrirno geslo prilagoditve Rclone"
 
-#: libdeja/BackendRclone.vala:161
+#: libdeja/BackendRclone.vala:178
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "Napačno geslo za šifriranje prilagoditev Rclone. Poskusite znova."
 
@@ -1738,14 +1742,13 @@ msgstr "Poteka čiščenje datotek …"
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
 #. Sometimes Restic doesn't emit an exit_error message like it should.
-#. But we only care if we can detect/process the code.
-#. It also returns an error without an actual message in cases like
-#. restoring where there are some per-file errors, which we don't want
-#. to handle as an error. So we only process this if the code is above 1.
-#. Generic ToolInstance handling will handle the 1 case.
+#. So we insert an error message here. And sometimes we caught a stray
+#. "Fatal:" message being printed to the console (--json didn't kick in).
+#. A stray fatal can happen, for example, when calling "snapshots" on a
+#. non-existent folder.
 #: libdeja/duplicity/DuplicityJob.vala:636
 #: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:114
-#: libdeja/restic/ResticInstance.vala:136
+#: libdeja/restic/ResticInstance.vala:145
 msgid "Failed with an unknown error."
 msgstr "Opravilo je spodletelo z neznano napako."
 
