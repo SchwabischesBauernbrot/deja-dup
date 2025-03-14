@@ -11,6 +11,9 @@ Thank you so much for helping out! That's so nice.
 
 If you encounter a problems or just want to run an idea by us first before spending much time on it, please get in touch in our [chat room][chat].
 
+The Déjà Dup project follows the [GNOME Code of Conduct](https://conduct.gnome.org/).
+Please be respectful and considerate.
+
 [chat]: https://matrix.to/#/#deja-dup:gnome.org
 
 # Building from a Source Release
