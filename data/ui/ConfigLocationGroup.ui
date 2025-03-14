@@ -169,6 +169,28 @@ SPDX-FileCopyrightText: Michael Terry
         <property name="use-underline">true</property>
       </object>
     </child>
+    <child type="rclone">
+      <!-- Add a bin wrapper so visibility tracking for storage method and button don't conflict -->
+      <object class="AdwBin">
+        <child>
+          <object class="AdwPreferencesGroup" id="rclone_reset">
+            <property name="margin-top">12</property>
+            <child>
+              <object class="AdwButtonRow">
+                <property name="title" translatable="yes">_Reset Config Encryption Password</property>
+                <property name="use-underline">true</property>
+
+                <signal name="activated" handler="on_rclone_reset_clicked"/>
+
+                <style>
+                  <class name="destructive-action"/>
+                </style>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </child>
 
     <!-- Unsupported -->
     <child type="unsupported">

@@ -150,6 +150,19 @@ public class BackendRclone : Backend
     }
   }
 
+  public async void clear_config_password()
+  {
+    var schema = get_secret_schema();
+    try {
+      Secret.password_clear_sync(schema, null);
+      // any observers need to reset as if we have a new backend (because the
+      // user will need to re-authenticate)
+      BackendWatcher.get_instance().changed();
+    } catch (Error e) {
+      // Ignore
+    }
+  }
+
   public override async void prepare() throws Error
   {
     if (yield is_rclone_config_encrypted()) {

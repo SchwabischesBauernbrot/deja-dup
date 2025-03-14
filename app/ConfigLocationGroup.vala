@@ -68,6 +68,8 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
   unowned Adw.EntryRow rclone_remote;
   [GtkChild]
   unowned Adw.EntryRow rclone_folder;
+  [GtkChild]
+  unowned Adw.PreferencesGroup rclone_reset;
 
   [GtkChild]
   unowned Gtk.Label unsupported_label;
@@ -113,6 +115,7 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
     rclone_settings.bind(DejaDup.RCLONE_REMOTE_KEY, rclone_remote,
                          "text", SettingsBindFlags.DEFAULT);
     bind_folder(rclone_settings, DejaDup.RCLONE_FOLDER_KEY, rclone_folder, true);
+    set_up_rclone_reset.begin();
 
     combo.setup(settings, drive_settings);
     combo.notify["selected-item"].connect(update_stack);
@@ -212,5 +215,20 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
     var backend = new DejaDup.BackendMicrosoft(microsoft_settings);
     var token = yield backend.lookup_refresh_token();
     microsoft_reset.visible = token != null;
+  }
+
+  [GtkCallback]
+  void on_rclone_reset_clicked()
+  {
+    var backend = new DejaDup.BackendRclone(rclone_settings);
+    backend.clear_config_password.begin();
+    rclone_reset.sensitive = false;
+  }
+
+  async void set_up_rclone_reset()
+  {
+    var backend = new DejaDup.BackendRclone(rclone_settings);
+    var token = yield backend.lookup_config_password();
+    rclone_reset.visible = token != null;
   }
 }
