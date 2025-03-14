@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-12 11:43+0000\n"
-"PO-Revision-Date: 2025-03-12 18:47+0200\n"
+"POT-Creation-Date: 2025-03-14 14:01+0000\n"
+"PO-Revision-Date: 2025-03-14 22:32+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -434,7 +434,7 @@ msgstr "Диск Google"
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:62
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:66
 msgid "Rclone"
 msgstr "Rclone"
 
@@ -1216,6 +1216,11 @@ msgstr ""
 "можливостями. Ознайомтеся із <a href=\"https://rclone.org/\">документацією "
 "до програми</a>, щоб дізнатися про те, як налаштувати віддалене сховище."
 
+#: data/ui/ConfigLocationGroup.ui:180
+#| msgid "Rclone Config Encryption _Password"
+msgid "_Reset Config Encryption Password"
+msgstr "С_кинути пароль шифрування налаштувань"
+
 #: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
 msgstr "_Місце"
@@ -1510,33 +1515,29 @@ msgstr ""
 "запису %s."
 
 #. Translators: %s is a folder.
-#: libdeja/BackendRclone.vala:65
+#: libdeja/BackendRclone.vala:69
 #, c-format
-#| msgid "Rclone"
 msgid "%s with Rclone"
 msgstr "%s з Rclone"
 
-#: libdeja/BackendRclone.vala:73
+#: libdeja/BackendRclone.vala:77
 msgid "An Rclone remote needs to be set."
 msgstr "Слід встановити віддалене сховище Rclone."
 
-#: libdeja/BackendRclone.vala:141
-#| msgid "Backup encryption password"
+#: libdeja/BackendRclone.vala:145
 msgid "Rclone config encryption password"
 msgstr "Пароль шифрування налаштувань Rclone"
 
-#: libdeja/BackendRclone.vala:159
+#: libdeja/BackendRclone.vala:176
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr ""
 "Ваш файл налаштувань Rclone зашифровано. Будь ласка, надайте пароль до нього."
 
-#: libdeja/BackendRclone.vala:160
-#| msgid "Set Encryption Password"
+#: libdeja/BackendRclone.vala:177
 msgid "Rclone Config Encryption _Password"
 msgstr "_Пароль шифрування налаштувань Rclone"
 
-#: libdeja/BackendRclone.vala:161
-#| msgid "Wrong encryption password. Try again."
+#: libdeja/BackendRclone.vala:178
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "Помилковий пароль шифрування налаштувань Rclone. Повторіть спробу."
 
@@ -1756,14 +1757,13 @@ msgstr "Очищення..."
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
 #. Sometimes Restic doesn't emit an exit_error message like it should.
-#. But we only care if we can detect/process the code.
-#. It also returns an error without an actual message in cases like
-#. restoring where there are some per-file errors, which we don't want
-#. to handle as an error. So we only process this if the code is above 1.
-#. Generic ToolInstance handling will handle the 1 case.
+#. So we insert an error message here. And sometimes we caught a stray
+#. "Fatal:" message being printed to the console (--json didn't kick in).
+#. A stray fatal can happen, for example, when calling "snapshots" on a
+#. non-existent folder.
 #: libdeja/duplicity/DuplicityJob.vala:636
 #: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:114
-#: libdeja/restic/ResticInstance.vala:136
+#: libdeja/restic/ResticInstance.vala:145
 msgid "Failed with an unknown error."
 msgstr "Невдача з невідомою помилкою"
 
