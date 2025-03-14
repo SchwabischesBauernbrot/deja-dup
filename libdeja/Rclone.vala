@@ -10,6 +10,10 @@ internal class Rclone : Object
 {
   public static string? fill_envp_from_backend(DejaDup.Backend backend, ref List<string> envp)
   {
+    // In case we mess up and forget to set the config password, ask Rclone to
+    // never wait for user input and just bail right away.
+    envp.append("RCLONE_ASK_PASSWORD=false");
+
     var google_backend = backend as DejaDup.BackendGoogle;
     if (google_backend != null)
       return google_backend.fill_envp(ref envp);
@@ -47,7 +51,6 @@ internal class Rclone : Object
     // Gather args
     var args = new StrvBuilder();
     args.add(Rclone.rclone_command());
-    args.add("--ask-password=false");
     args.addv(argv);
     if (add_target)
       args.add(target);
