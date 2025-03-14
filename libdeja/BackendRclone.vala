@@ -46,7 +46,11 @@ public class BackendRclone : Backend
 
   string get_remote()
   {
-    return settings.get_string(RCLONE_REMOTE_KEY);
+    var remote = settings.get_string(RCLONE_REMOTE_KEY);
+    // some users have been unsure if colon should be included, so strip if so.
+    if (remote.has_suffix(":"))
+      return remote.substring(0, remote.length - 1);
+    return remote;
   }
 
   string get_folder()
