@@ -31,15 +31,9 @@ convenience:
 - libsecret 0.18.6
 - libsoup 3.0
 
-### Duplicity
+### Runtime Dependencies
 
-Duplicity 2.1.0 or greater is a required runtime dependency.
-Duplicity itself has a wide variety of possible Python dependencies based on
-its many supported backends, but we only use and require a few of them.
-
-You'll want to depend on the following runtime dependencies for your distro:
-
-- Duplicity itself
+- Duplicity (2.1.0 or greater)
 - GVfs, its FUSE layer, and its backends (it'd be nice to ensure the `afp`,
   `dav`, `ftp`, `nfs`, `sftp`, and `smb` backends at least are installed)
 - Rclone
