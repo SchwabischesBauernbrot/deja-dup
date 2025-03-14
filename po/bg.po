@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-12 03:54+0000\n"
-"PO-Revision-Date: 2025-03-12 11:14+0100\n"
+"POT-Creation-Date: 2025-03-14 01:40+0000\n"
+"PO-Revision-Date: 2025-03-14 10:47+0100\n"
 "Last-Translator: twlvnn kraftwerk <kraft_werk@tutanota.com>\n"
 "Language-Team: Bulgarian <dict-notifications@fsa-bg.org>\n"
 "Language: bg\n"
@@ -428,7 +428,7 @@ msgstr "Google Drive"
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:57
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:62
 msgid "Rclone"
 msgstr "Rclone"
 
@@ -1439,7 +1439,7 @@ msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Изчакване на „%s“ да се свърже…"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:164
+#: libdeja/BackendRclone.vala:43 monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr "Резервното копиране ще започне, когато има налична мрежова връзка."
 
@@ -1489,6 +1489,32 @@ msgstr "Данни за идентификация за „Déjà Dup“ за %s
 msgid "You first need to allow Backups to access your %s account."
 msgstr ""
 "Първо трябва да дадете достъп на „Резервни копия“ до регистрацията ви в %s."
+
+#. Translators: %s is a folder.
+#: libdeja/BackendRclone.vala:65
+#, c-format
+msgid "%s with Rclone"
+msgstr "„%s“ с Rclone"
+
+#: libdeja/BackendRclone.vala:73
+msgid "An Rclone remote needs to be set."
+msgstr "Трабва да зададете отдалечено хранилище на Rclone"
+
+#: libdeja/BackendRclone.vala:141
+msgid "Rclone config encryption password"
+msgstr "Парола за шифриране на настройките на Rclone"
+
+#: libdeja/BackendRclone.vala:159
+msgid "Your Rclone config file is encrypted. Please provide its password."
+msgstr "Файлът с настройки на Rclone е шифриран. Въведете парола да дешифриране."
+
+#: libdeja/BackendRclone.vala:160
+msgid "Rclone Config Encryption _Password"
+msgstr "Парола за _шифриране на настройките на Rclone"
+
+#: libdeja/BackendRclone.vala:161
+msgid "Wrong Rclone config encryption password. Try again."
+msgstr "Грешна парола за шифриране на настройките на Rclone. Пробвайте отново."
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
