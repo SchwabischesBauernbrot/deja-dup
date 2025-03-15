@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-12 11:43+0000\n"
-"PO-Revision-Date: 2025-03-13 02:33+0330\n"
+"POT-Creation-Date: 2025-03-14 14:01+0000\n"
+"PO-Revision-Date: 2025-03-15 03:53+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <fa@li.org>\n"
 "Language: fa\n"
@@ -413,7 +413,7 @@ msgstr "درایو گوگل"
 msgid "Microsoft OneDrive"
 msgstr "وان‌درایو مایکروسافت"
 
-#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:62
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:66
 msgid "Rclone"
 msgstr "آرکلون"
 
@@ -1102,6 +1102,10 @@ msgstr ""
 "آرکلون ابزار ذخیره‌سازی ابری است. خواندن <a href=\"https://rclone.org/\">مستنداتش</a> برای "
 "چگونگی پیکربندی دوردست."
 
+#: data/ui/ConfigLocationGroup.ui:180
+msgid "_Reset Config Encryption Password"
+msgstr "_بازنشانی گذرواژهٔ رمزگذاری پیکربندی"
+
 #: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
 msgstr "_مکان"
@@ -1392,28 +1396,28 @@ msgid "You first need to allow Backups to access your %s account."
 msgstr "نخست باید بگذارید پشتیبان‌ها به حساب %sتان دسترسی یابد."
 
 #. Translators: %s is a folder.
-#: libdeja/BackendRclone.vala:65
+#: libdeja/BackendRclone.vala:69
 #, c-format
 msgid "%s with Rclone"
 msgstr "%s با آرکلون"
 
-#: libdeja/BackendRclone.vala:73
+#: libdeja/BackendRclone.vala:77
 msgid "An Rclone remote needs to be set."
 msgstr "باید دوردستی برای آرکلون تنظیم شود."
 
-#: libdeja/BackendRclone.vala:141
+#: libdeja/BackendRclone.vala:145
 msgid "Rclone config encryption password"
 msgstr "گذرواژهٔ رمزگذاری پیکربندی آرکلون"
 
-#: libdeja/BackendRclone.vala:159
+#: libdeja/BackendRclone.vala:176
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr "پروندهٔ پیکربندی آرکلونتان رمز شده است. لطفاً گذرواژه‌اش را بدهید."
 
-#: libdeja/BackendRclone.vala:160
+#: libdeja/BackendRclone.vala:177
 msgid "Rclone Config Encryption _Password"
 msgstr "_گذرواژهٔ رمزگذاری پیکربندی آرکلون"
 
-#: libdeja/BackendRclone.vala:161
+#: libdeja/BackendRclone.vala:178
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "گذرواژهٔ رمزنگاری پیکربنید آرکلون اشتباه. تلاش دوباره."
 
@@ -1597,13 +1601,12 @@ msgstr "پاک‌سازی…"
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
 #. Sometimes Restic doesn't emit an exit_error message like it should.
-#. But we only care if we can detect/process the code.
-#. It also returns an error without an actual message in cases like
-#. restoring where there are some per-file errors, which we don't want
-#. to handle as an error. So we only process this if the code is above 1.
-#. Generic ToolInstance handling will handle the 1 case.
+#. So we insert an error message here. And sometimes we caught a stray
+#. "Fatal:" message being printed to the console (--json didn't kick in).
+#. A stray fatal can happen, for example, when calling "snapshots" on a
+#. non-existent folder.
 #: libdeja/duplicity/DuplicityJob.vala:636 libdeja/duplicity/DuplicityJob.vala:1031
-#: libdeja/libtool/ToolJoblet.vala:114 libdeja/restic/ResticInstance.vala:136
+#: libdeja/libtool/ToolJoblet.vala:114 libdeja/restic/ResticInstance.vala:145
 msgid "Failed with an unknown error."
 msgstr "شکست با خطایی نامعلوم."
 
