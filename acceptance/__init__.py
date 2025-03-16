@@ -32,6 +32,7 @@ class BaseTest(unittest.TestCase):
         self.restic = False
         self.dbus = None
         self.reset_gsettings(self.get_settings())
+        self.set_string("tool-when-new", "duplicity")
 
         # Clean any previous cache files
         self.clean_cache()
@@ -307,5 +308,5 @@ class BaseTest(unittest.TestCase):
 class ResticMixin:
     def setUp(self):
         super().setUp()
-        self.set_string("tool", "restic")
+        self.set_string("tool-when-new", "restic")
         self.restic = True

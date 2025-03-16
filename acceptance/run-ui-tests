@@ -4,7 +4,14 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: Michael Terry
 
-# Note that you need to be running under X11 for these tests to work
+
+# Before you can run this, you need to do some setup:
+# - Install the dogtail Python module and its dependencies
+# - Install GNOME ponytail (https://gitlab.gnome.org/ofourdan/gnome-ponytail-daemon)
+#   - Run the ponytail daemon
+#   - Add the python package to your PYTHONPATH
+# - Enable unsafe mode for GNOME (Alt+F2, type lg, run "global.context.unsafe_mode = true")
+
 
 EXISTING=$(ps x -o pid,cmd | grep deja-dup | sed 's/^ *\([0-9]\+\).*/\1/')
 if [ -n "$EXISTING" ]; then
@@ -52,10 +59,10 @@ elif [ "$1" = "--flatpak-dev" ]; then
   shift
   export GSETTINGS_BACKEND=keyfile
   export XDG_CONFIG_HOME=$HOME/.var/app/org.gnome.DejaDupDevel/config
-  export GSETTINGS_SCHEMA_DIR="$(flatpak info --user org.gnome.DejaDupDevel -l)/files/share/glib-2.0/schemas"
+  export GSETTINGS_SCHEMA_DIR="$(flatpak info org.gnome.DejaDupDevel -l)/files/share/glib-2.0/schemas"
   export DD_MODE="flatpak"
-  export DD_EXEC="flatpak run --user --filesystem=/tmp -p org.gnome.DejaDupDevel"
-  export DD_MONITOR_EXEC="flatpak run --user -p --command=/app/libexec/deja-dup/deja-dup-monitor org.gnome.DejaDupDevel"
+  export DD_EXEC="flatpak run --filesystem=/tmp -p org.gnome.DejaDupDevel"
+  export DD_MONITOR_EXEC="flatpak run -p --command=/app/libexec/deja-dup/deja-dup-monitor org.gnome.DejaDupDevel"
   export DD_CACHE_DIR=$HOME/.var/app/org.gnome.DejaDupDevel/cache/deja-dup
   export DD_APPID=org.gnome.DejaDupDevel
   export DD_DESKTOP="X-Flatpak=org.gnome.DejaDupDevel"

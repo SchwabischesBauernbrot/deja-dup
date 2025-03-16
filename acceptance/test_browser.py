@@ -214,6 +214,9 @@ class BrowserTest(BaseTest):
             holdKey("Control_L")
             child.click()
             releaseKey("Control_L")
+            if on != child.selected:
+                # Try harder
+                keyCombo("space")
 
     def test_enable_search_mode(self):
         self.scan_dir1()

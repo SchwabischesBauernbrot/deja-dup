@@ -173,3 +173,19 @@ class ResticRemoteRestoreTest(ResticMixin, RemoteRestoreTest):
     def setUp(self):
         super().setUp()
         self.set_string("folder", self.folder + "-restic", child="remote")
+
+
+class RcloneRestoreTest(RestoreTest):
+    __test__ = True
+
+    def setUp(self):
+        super().setUp()
+        self.set_string("backend", "rclone")
+        self.set_string("remote", ":local", child="rclone")
+        self.set_string("folder", self.rootdir + "/dest", child="rclone")
+
+
+class ResticRcloneRestoreTest(ResticMixin, RcloneRestoreTest):
+    def setUp(self):
+        super().setUp()
+        self.set_string("folder", self.rootdir + "/dest-restic", child="rclone")

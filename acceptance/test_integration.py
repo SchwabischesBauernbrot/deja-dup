@@ -21,12 +21,11 @@ class IntegrationTest(BaseTest):
             self.skipTest("dev mode")
 
     def test_translations(self):
-        app = self.cmd(env="LANG=fr_FR.UTF-8 LANGUAGE=fr")
+        app = self.cmd(env="LC_ALL=fr_FR.UTF-8 LANGUAGE=fr")
         assert app.childNamed("Restaurer")
 
     def test_help(self):
-        # Also test that help is translated by passing LANG
-        app = self.cmd(env="LANG=fr_FR.UTF-8 LANGUAGE=fr")
+        app = self.cmd(env="LC_ALL=fr_FR.UTF-8 LANGUAGE=fr")
         app.childNamed("Menu principal").click()
 
         self.addCleanup(self.kill_bus, "org.gnome.Yelp")

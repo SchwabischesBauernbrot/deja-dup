@@ -89,22 +89,9 @@ class Gtk4Node:
                 maybe_top = top.findAncestor(GenericPredicate(roleName="filler"))
         assert top
 
-        from Xlib import display
-
-        d = display.Display()
-        r = d.screen().root
-        t = r.query_tree()
-        for win in t.children:
-            if win.get_wm_name() == top.name:
-                break
-        else:
-            raise Exception(f"Couldn't find window {top.name}")
-
-        root_coords = r.translate_coords(win, 0, 0)
-
         # Fix coords to take into account client side decorations.
         # Hardcoding this is super gross, I'd love a better way.
-        self.coords = (root_coords.x + 50, root_coords.y + 50)
+        self.coords = (top.node.position[0] + 50, top.node.position[1] + 50)
 
     def _get_position(self) -> tuple[int, int]:
         # Dogtail's default position uses DESKTOP_COORDS, which modern GTK
