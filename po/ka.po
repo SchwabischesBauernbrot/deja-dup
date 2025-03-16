@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-12 11:43+0000\n"
-"PO-Revision-Date: 2025-03-13 05:47+0100\n"
+"POT-Creation-Date: 2025-03-14 14:01+0000\n"
+"PO-Revision-Date: 2025-03-16 06:25+0100\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <ka@li.org>\n"
 "Language: ka\n"
@@ -419,7 +419,7 @@ msgstr "Google Drive"
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:62
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:66
 msgid "Rclone"
 msgstr "Rclone"
 
@@ -1167,6 +1167,10 @@ msgstr ""
 "Rclone მოწინავე ღრუბლოვანი საცავთან მუშაობის პრობლემაა. მეტი დეტალებისთვის "
 "იხილეთ <a href=\"https://rclone.org/\">მისი დოკუმენტაცია</a>."
 
+#: data/ui/ConfigLocationGroup.ui:180
+msgid "_Reset Config Encryption Password"
+msgstr "კონფიგურაციის დაშიფვრის პაროლის ჩამოყ_რა"
+
 #: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
 msgstr "მდებარეობა"
@@ -1458,30 +1462,29 @@ msgid "You first need to allow Backups to access your %s account."
 msgstr "ჯერ საჭიროა, Backups-ს თქვენს %s-ის ანგარიშზე მისცეთ წვდომა."
 
 #. Translators: %s is a folder.
-#: libdeja/BackendRclone.vala:65
+#: libdeja/BackendRclone.vala:69
 #, c-format
-#| msgid "Rclone"
 msgid "%s with Rclone"
 msgstr "%s Rclone-ით"
 
-#: libdeja/BackendRclone.vala:73
+#: libdeja/BackendRclone.vala:77
 msgid "An Rclone remote needs to be set."
 msgstr "Rclone remote-ის დაყენება აუცილებელია."
 
-#: libdeja/BackendRclone.vala:141
+#: libdeja/BackendRclone.vala:145
 msgid "Rclone config encryption password"
 msgstr "Rclone-ის კონფიგურაციის დაშიფვრის პაროლი"
 
-#: libdeja/BackendRclone.vala:159
+#: libdeja/BackendRclone.vala:176
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr ""
 "თქვენი Rclone-ის კონფიგურაციის ფაილი დაშიფრულია. შეიყვანეთ მისი პაროლი."
 
-#: libdeja/BackendRclone.vala:160
+#: libdeja/BackendRclone.vala:177
 msgid "Rclone Config Encryption _Password"
 msgstr "Rclone-ის კონფიგურაციის დაშიფვრის _პაროლი"
 
-#: libdeja/BackendRclone.vala:161
+#: libdeja/BackendRclone.vala:178
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "არასწორი Rclone-ის კონფიგურაციის დაშიფვრის პაროლი. თავიდან სცადეთ."
 
@@ -1695,14 +1698,13 @@ msgstr "მოსუფთავება…"
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
 #. Sometimes Restic doesn't emit an exit_error message like it should.
-#. But we only care if we can detect/process the code.
-#. It also returns an error without an actual message in cases like
-#. restoring where there are some per-file errors, which we don't want
-#. to handle as an error. So we only process this if the code is above 1.
-#. Generic ToolInstance handling will handle the 1 case.
+#. So we insert an error message here. And sometimes we caught a stray
+#. "Fatal:" message being printed to the console (--json didn't kick in).
+#. A stray fatal can happen, for example, when calling "snapshots" on a
+#. non-existent folder.
 #: libdeja/duplicity/DuplicityJob.vala:636
 #: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:114
-#: libdeja/restic/ResticInstance.vala:136
+#: libdeja/restic/ResticInstance.vala:145
 msgid "Failed with an unknown error."
 msgstr "ავარიული დასასრული უცნობი მიზეზით."
 
