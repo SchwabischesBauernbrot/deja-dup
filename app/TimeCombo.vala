@@ -94,7 +94,9 @@ public class TimeCombo : Adw.Bin
         format = _("%x %X");
 
         // Replace previous item's label too (in case it was the first on this day)
-        ((Item)store.get_item(0)).label = label_for_info(prev_info, format);
+        var replacement = new Item(label_for_info(prev_info, format), prev_info.tag);
+        store.remove(0);
+        store.insert(0, replacement);
       }
 
       prev_info = info;
