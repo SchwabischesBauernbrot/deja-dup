@@ -359,21 +359,34 @@ public class DejaDupApp : Adw.Application
     };
     dialog.issue_url = "https://gitlab.gnome.org/World/deja-dup/-/issues/new";
     dialog.license_type = Gtk.License.GPL_3_0;
-    dialog.release_notes = """
-      <p>47.0</p>
-      <ul>
-        <li>Fix a case of "another duplicity instance is already running" error</li>
-        <li>Mention when an encryption password is wrong, rather than just
-            re-showing the password prompt without explanation</li>
-        <li>Use new adwaita widgets (button rows and spinner)</li>
-        <li>Exclude Steam flatpak folder by default too
-            (in addition to normal Steam folder)</li>
-        <li>Restic: Allow creating a no-password backup</li>
-        <li>Restic: Enable post-backup verification checks</li>
-        <li>Restic: Show logs in troubleshooting dialog</li>
-        <li>Restic: Show per-file errors during restore</li>
-      </ul>
+#if ENABLE_RESTIC && RESTIC_BY_DEFAULT
+    var restic = """
+      <li>Switch to making new backups with Restic, while still
+          supporting previous Duplicity backups.</li>
     """;
+#else
+    var restic = "";
+#endif
+    dialog.release_notes = """
+      <p>48.0</p>
+      <ul>
+        %s
+        <li>Add new Rclone storage location option that can reference existing
+            Rclone remotes, thus allowing backing up to a wide variety of cloud
+            providers</li>
+        <li>Keep "backup successful" notifications around (there was a bug
+            where they sometimes disappeared right after the backup, but now
+            they persist)</li>
+        <li>Add allow-power-saver gsettings key to allow automatic backups even
+            when Power Saver mode is enabled, for folks that live in that
+            mode</li>
+        <li>Avoid another possible source of multiple tool tasks running
+            on top of each other when starting up automatic backups</li>
+        <li>Restic: avoid matching multiple files when restoring</li>
+        <li>Restic: hide noisy "status" messages from the About window debug
+            logs</li>
+      </ul>
+    """.printf(restic);
     dialog.translator_credits = _("translator-credits");
     dialog.version = Config.VERSION;
     dialog.website = "https://apps.gnome.org/DejaDup/";

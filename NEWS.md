@@ -6,11 +6,11 @@ SPDX-FileCopyrightText: Michael Terry
 # 48.0
 - Add new Rclone storage location option that can reference existing Rclone
   remotes, thus allowing backing up to a wide variety of cloud providers
-- Keep "backup successful" notifications around longer (there was a bug where
+- Keep "backup successful" notifications around (there was a bug where
   they sometimes disappeared right after the backup, but now they persist)
 - Add allow-power-saver gsettings key to allow automatic backups even when
   Power Saver mode is enabled, for folks that live in that mode
-- Avoid another possible source of multiple duplicity tasks running on top of
+- Avoid another possible source of multiple tool tasks running on top of
   each other when starting up automatic backups
 - Restic: avoid matching multiple files when restoring
 - Restic: hide noisy "status" messages from the About window debug logs

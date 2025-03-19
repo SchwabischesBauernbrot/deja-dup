@@ -110,6 +110,12 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
+    <release version="48.0" date="2025-03-21">
+      <description>
+        <p>Restic can be used for new backups and Rclone support is availabe</p>
+      </description>
+      <url>https://gitlab.gnome.org/World/deja-dup/-/releases/48.0</url>
+    </release>
     <release version="47.0" date="2024-09-29">
       <description>
         <p>UI and Restic support improvements</p>
