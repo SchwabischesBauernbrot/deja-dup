@@ -85,14 +85,9 @@ add_project_arguments(
   '-DRESTIC_COMMAND="@0@"'.format(get_option('restic_command')),
   '-DRESTIC_PACKAGES="@0@"'.format(get_option('restic_pkgs')),
   '-DVERSION="@0@"'.format(meson.project_version()),
-  # Disable some noisy warnings from Vala generated code:
-  '-Wno-address',
-  '-Wno-discarded-qualifiers',
-  '-Wno-incompatible-pointer-types',
-  '-Wno-unused-but-set-variable',
-  '-Wno-unused-function',
-  '-Wno-unused-label',
-  '-Wno-unused-variable',
+  # Disable noisy warnings from Vala generated code, as recommended by Vala:
+  # https://docs.vala.dev/tutorials/programming-language/main/07-00-tools/07-01-valac.html
+  '-w',
   language: 'c',
 )
 
