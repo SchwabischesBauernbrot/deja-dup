@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-License-Identifier: CC-BY-SA-4.0
+SPDX-FileCopyrightText: Michael Terry
+-->
+
+<interface>
+  <template class="SnapshotsPage" parent="AdwNavigationPage">
+    <property name="title" translatable="yes">Backups</property>
+
+    <signal name="hiding" handler="handle_hiding"/>
+
+    <property name="child">
+      <object class="AdwToolbarView">
+        <child type="top">
+          <object class="AdwHeaderBar">
+            <child type="end">
+              <object class="PrimaryMenuButton"/>
+            </child>
+          </object>
+        </child>
+        <property name="content">
+          <object class="GtkBox">
+            <property name="orientation">vertical</property>
+            <child>
+              <!-- in case an auto backup starts while we're sitting on this page
+                   or the user goes back from the browser during a restore op -->
+              <object class="OperationBanner"/>
+            </child>
+            <child>
+              <object class="GtkScrolledWindow">
+                <property name="vexpand">true</property>
+                <property name="child">
+                  <object class="GtkStack" id="stack">
+                    <property name="hhomogeneous">false</property>
+                    <property name="transition-type">crossfade</property>
+                    <property name="vhomogeneous">false</property>
+                    <child>
+                      <object class="GtkStackPage">
+                        <property name="name">operation</property>
+                        <property name="child">
+                          <object class="OperationStatusPage" id="status_page"/>
+                        </property>
+                      </object>
+                    </child>
+                    <child>
+                      <object class="GtkStackPage">
+                        <property name="name">no-snapshots</property>
+                        <property name="child">
+                          <object class="AdwStatusPage">
+                            <property name="icon-name">edit-find-symbolic</property>
+                            <property name="title" translatable="yes">No Backups Found</property>
+                            <property name="description" translatable="yes">This storage location is empty</property>
+                          </object>
+                        </property>
+                      </object>
+                    </child>
+                    <child>
+                      <object class="GtkStackPage">
+                        <property name="name">list</property>
+                        <property name="child">
+                          <object class="AdwClamp" id="clamp">
+                            <property name="margin-bottom">24</property>
+                            <property name="margin-end">12</property>
+                            <property name="margin-start">12</property>
+                            <property name="margin-top">24</property>
+                            <property name="maximum-size">400</property>
+                            <property name="tightening-threshold">300</property>
+                            <property name="child">
+                              <object class="GtkListBox" id="list_view">
+                                <signal name="row-activated" handler="row_activated"/>
+                                <property name="valign">start</property>
+                                <style>
+                                  <class name="boxed-list"/>
+                                  <class name="numeric"/>
+                                </style>
+                              </object>
+                            </property>
+                          </object>
+                        </property>
+                      </object>
+                    </child>
+                  </object>
+                </property>
+              </object>
+            </child>
+          </object>
+        </property>
+      </object>
+    </property>
+  </template>
+</interface>

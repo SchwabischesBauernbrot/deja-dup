@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-License-Identifier: CC-BY-SA-4.0
+SPDX-FileCopyrightText: Michael Terry
+-->
+
+<interface>
+  <template class="RestoreLocationDialog" parent="ActionDialog">
+    <property name="accept-label" translatable="yes" context="verb">_Search</property>
+    <property name="content-height">250</property>
+    <property name="content-width">400</property>
+    <property name="title" translatable="yes">Restore From Where?</property>
+
+    <property name="content">
+      <object class="ConfigLocationGroup" id="location_group">
+        <property name="read-only">true</property>
+        <property name="title"></property>
+      </object>
+    </property>
+  </template>
+</interface>

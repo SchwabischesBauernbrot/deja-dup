@@ -29,64 +29,28 @@ public class Notifications : Object
     send_status(_("Scheduled backup delayed"), reason);
   }
 
-  public static void backup_finished(Gtk.Widget parent, bool success,
-                                     bool cancelled, string? detail)
+  public static void operation_succeeded(string title, string? body, bool important)
   {
-    if (!window_is_active(parent) && success && !cancelled) {
-      string title = _("Backup completed");
-      var priority = NotificationPriority.LOW;
+    var priority = important ? NotificationPriority.NORMAL : NotificationPriority.LOW;
 
-      string body = null;
-      if (detail != null) {
-        title = _("Backup finished");
-        body = _("But not all files were successfully backed up.");
-        priority = NotificationPriority.NORMAL;
-      }
-      else if (SnapBanner.should_warn()) {
-        body = _("This snap release is deprecated and might not receive updates.");
-      }
-
-      // A "backup finished" notification shouldn't be withdrawn or replaced.
-      // It is not the same as an in-progress report and we don't want to
-      // withdraw it when the operation stops.
-      // So first, withdraw the status one, and add a new notification with
-      // a null ID so it's not withdrawable.
-      withdraw_status();
-      send_status(title, body, priority, null);
-    }
-    else if (!window_is_active(parent) && !success && !cancelled) {
-      send_status(_("Backup failed"));
-    }
-    else {
-      // We're done with this backup, no need to still talk about it
-      withdraw_status();
-    }
-  }
-
-  public static void restore_finished(Gtk.Widget parent, bool success,
-                                      bool cancelled, string? detail)
-  {
-    if (!window_is_active(parent) && !success && !cancelled)
-      send_status(_("Restore failed"));
-  }
-
-  public static void operation_blocked(Gtk.Widget parent, string title,
-                                       string? body = null)
-  {
-    if (!window_is_active(parent))
-      send_status(title, body);
-  }
-
-  public static void operation_unblocked()
-  {
+    // A "backup finished" notification shouldn't be withdrawn or replaced.
+    // It is not the same as an in-progress report and we don't want to
+    // withdraw it when the operation stops.
+    // So first, withdraw the status one, and add a new notification with
+    // a null ID so it's not withdrawable.
     withdraw_status();
+    send_status(title, body, priority, null);
+  }
+
+  public static void operation_blocked(string title, string? body = null)
+  {
+    send_status(title, body);
   }
 
   public static void attention_needed(Gtk.Widget parent, string title,
                                       string? body = null)
   {
-    if (!window_is_active(parent))
-      send_status(title, body, NotificationPriority.HIGH);
+    send_status(title, body, NotificationPriority.HIGH);
   }
 
   public static void prompt()
@@ -105,7 +69,7 @@ public class Notifications : Object
     Application.get_default().send_notification("prompt", note);
   }
 
-  public static void operation_closed()
+  public static void withdraw()
   {
     withdraw_status();
   }
@@ -143,11 +107,5 @@ public class Notifications : Object
   static void withdraw_status()
   {
     Application.get_default().withdraw_notification("backup-status");
-  }
-
-  static bool window_is_active(Gtk.Widget parent)
-  {
-    var win = parent.root as Gtk.Window;
-    return win != null && win.is_active && win.visible;
   }
 }

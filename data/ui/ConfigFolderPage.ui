@@ -9,65 +9,13 @@ SPDX-FileCopyrightText: Michael Terry
     <property name="icon_name">folder-symbolic</property>
     <property name="title" translatable="yes">Folders</property>
     <child>
-      <object class="ConfigFolderGroup">
-        <property name="add-label" translatable="yes">Add Backed _Up Folder…</property>
-        <property name="check-access">true</property>
-        <property name="key">include-list</property>
-        <property name="title" translatable="yes">Folders to Back Up</property>
-      </object>
+      <object class="ConfigIncludeFolderGroup"/>
     </child>
     <child>
-      <object class="ConfigFolderGroup">
-        <property name="add-label" translatable="yes">Add I_gnored Folder…</property>
-        <property name="key">exclude-list</property>
-        <property name="title" translatable="yes">Folders to Ignore</property>
-        <property name="header-suffix">
-          <object class="HelpButton">
-            <child>
-              <object class="GtkLabel">
-                <property name="label" translatable="yes">These folders are always ignored:</property>
-                <property name="max-width-chars">35</property>
-                <property name="wrap">true</property>
-                <property name="xalign">0.0</property>
-                <style>
-                  <class name="heading"/>
-                </style>
-              </object>
-            </child>
-            <child>
-              <object class="GtkLabel">
-                <property name="label">~/.cache
-~/.ccache
-~/.config/*/Cache
-~/.config/*/Code Cache
-~/.gvfs
-~/.Private
-~/.steam/root
-~/.var/app/*/cache
-~/.var/app/*/config/Cache
-~/.var/app/*/config/Code Cache
-~/.var/app/com.valvesoftware.Steam/.steam/root
-~/snap/*/*/.cache
-~/snap/*/*/.config/Cache
-~/snap/*/*/.config/Code Cache
-/dev
-/proc
-/run
-/sys
-/tmp</property>
-                <property name="margin-top">6</property>
-                <property name="xalign">0.0</property>
-                <style>
-                  <class name="monospace"/>
-                </style>
-              </object>
-            </child>
-          </object>
-        </property>
+      <object class="ConfigExcludeFolderGroup">
         <child>
           <object class="AdwPreferencesGroup">
             <property name="margin-top">32</property>
-            <property name="visible" bind-source="ConfigFolderPage" bind-property="show-reset" bind-flags="sync-create"/>
             <child>
               <object class="AdwButtonRow">
                 <property name="title" translatable="yes">Re_set All Folders…</property>

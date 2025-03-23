@@ -20,6 +20,8 @@ public abstract class Operation : Object
    * in case Deja Dup project ever replaces its backend.
    */
 
+  public signal void started();
+
   // success is true for normal successful finish or stop()
   // cancelled is true for stop() and cancel()
   public signal void done(bool success, bool cancelled, string? detail);
@@ -27,18 +29,30 @@ public abstract class Operation : Object
   public signal void raise_error(string errstr, string? detail);
   public signal void action_desc_changed(string action);
   public signal void action_file_changed(File file, bool actual);
-  public signal void progress(double percent);
-  public signal void passphrase_required();
-  public signal void question(string title, string msg);
-  public signal void install(string[] names, string[] ids);
   public signal void is_full(bool first);
+  public signal void progress(double percent);
+  public signal void open_url(string url);
+  public signal void mount_op_required(); // paired with set_mount_op()
+  public signal void passphrase_required(bool repeat, bool first); // paired with set_passphrase()
+  public signal void backend_password_required(string desc, string label, string? error); // paired with set_backend_password()
+  public signal void pause_changed(bool paused);
+
+  // Question() is a signal to the UI to interact with the user, with a simple
+  // cancel/continue dialog. It can't ask complicated questions with more than
+  // once answer yet, just because we haven't needed it. Examples of questions
+  // are "the last backup to this folder had a different hostname, you sure?"
+  // or "to continue, you need to install these packages, you good?".
+  // Pair it with resume() or close(). Markup may be in the description.
+  public signal void question(
+    string summary, string? header, string? description, string? action, bool safe
+  );
 
   public bool use_cached_password {get; protected set; default = true;}
   public bool needs_password {get; set;}
   public Backend backend {get; protected set;}
   public bool use_progress {get; set; default = true;}
 
-  public ToolJob.Mode mode {get; construct; default = ToolJob.Mode.INVALID;}
+  public ToolJob.Mode mode {get; protected set; default = ToolJob.Mode.INVALID;}
 
   public static string mode_to_string(ToolJob.Mode mode)
   {
@@ -62,41 +76,56 @@ public abstract class Operation : Object
     public Backend backend;
     public string passphrase;
   }
-  public State get_state() {
+  public virtual State get_state() {
     var rv = new State();
     rv.backend = backend;
     rv.passphrase = passphrase;
     return rv;
   }
-  public void set_state(State state) {
+  public virtual void set_state(State state) {
     backend = state.backend;
-    set_passphrase(state.passphrase);
+    set_passphrase_fields(state.passphrase);
   }
 
   internal ToolPlugin tool;
   internal ToolJob job;
   protected string passphrase;
+  bool initial_setup_done = false;
+  bool first_passphrase_selected = false;
   bool finished = false;
-  Operation chained_op = null;
+  protected Operation chained_op = null;
   bool searched_for_passphrase = false;
   GenericSet<string?> local_error_files = new GenericSet<string?>(str_hash, str_equal);
+  Variant? job_question_state;
+  string[] install_package_ids;
+  string oauth_url_to_open;
+
+  ~Operation()
+  {
+    debug("Finalizing Operation\n");
+  }
 
   public async virtual void start()
   {
-    action_desc_changed(_("Preparing…"));
+    started();
+    yield restart();
+  }
 
-    yield check_backend_dependencies();
-    if (finished) // might have been cancelled during check above
-      return;
+  async bool do_initial_setup()
+  {
+    if (initial_setup_done)
+      return true;
+
+    if (yield check_backend_dependencies())
+      return false;
 
     if (!yield make_tool())
-      return;
+      return false;
     if (finished)
-      return;
+      return false;
 
-    yield check_tool_dependencies();
-    if (finished)
-      return;
+    if (yield check_tool_dependencies())
+      return false;
 
     string stdout, stderr;
     if (!run_custom_tool_command(DejaDup.CUSTOM_TOOL_SETUP_KEY, out stdout, out stderr)) {
@@ -105,20 +134,41 @@ public abstract class Operation : Object
         detail = null;
       raise_error(_("Custom tool setup failed."), detail);
       send_done(false, false);
+      return false;
+    }
+
+    initial_setup_done = true;
+    return true;
+  }
+
+  async void restart()
+  {
+    if (chained_op != null) {
+      yield chained_op.restart();
       return;
     }
 
-    restart();
-  }
+    // Handle some lingering question() actions that the user must have approved:
 
-  void restart()
-  {
-    if (job != null) {
-      SignalHandler.disconnect_matched(job, SignalMatchType.DATA,
-                                       0, 0, null, null, this);
-      job.stop();
-      job = null;
+    // PackageKit installation
+    if (install_package_ids != null) {
+      yield install_dependencies(install_package_ids);
+      install_package_ids = null;
     }
+
+    // OAuth authentication dance
+    if (oauth_url_to_open != null) {
+      open_url(oauth_url_to_open);
+      return; // we will be resumed by a call to set_oauth_token()
+    }
+
+    // OK back to normal backup business.
+    reset_progress();
+
+    if (!initial_setup_done && !yield do_initial_setup())
+      return;
+
+    disconnect_job();
 
     string reason;
     if (!backend.is_acceptable(out reason)) {
@@ -134,6 +184,15 @@ public abstract class Operation : Object
       return;
     }
 
+    // Get encryption passphrase if needed
+    if (needs_password && passphrase == null) {
+      yield find_or_ask_for_passphrase();
+      return;
+    }
+
+    if (!yield prepare())
+      return;
+
     try {
       job = tool.create_job();
     }
@@ -143,29 +202,23 @@ public abstract class Operation : Object
       return;
     }
 
+    job.encrypt_password = passphrase;
     job.mode = mode;
     job.backend = backend;
+    if (job_question_state != null) {
+      job.question_state = job_question_state;
+      job_question_state = null;
+    }
     if (!use_progress)
       job.flags |= ToolJob.Flags.NO_PROGRESS;
 
     make_argv();
     connect_to_job();
 
-    ref(); // don't know what might happen in passphrase_required call
-
-    // Get encryption passphrase if needed
-    if (needs_password && passphrase == null)
-      find_passphrase_sync(); // will block and call set_passphrase when ready
-    else
-      job.encrypt_password = passphrase;
-
-    if (!finished)
-      job.start.begin();
-
-    unref();
+    yield job.start();
   }
 
-  public void cancel()
+  public virtual void cancel()
   {
     if (chained_op != null)
       chained_op.cancel();
@@ -175,7 +228,7 @@ public abstract class Operation : Object
       operation_finished.begin(false, true);
   }
 
-  public void stop()
+  public virtual void stop()
   {
     if (chained_op != null)
       chained_op.stop();
@@ -183,6 +236,58 @@ public abstract class Operation : Object
       job.stop();
     else
       operation_finished.begin(true, true);
+  }
+
+  public virtual void resume()
+  {
+    // We just came back from a question to the user, let's restart
+    restart.begin();
+  }
+
+  protected virtual async bool prepare()
+  {
+    return true;
+  }
+
+  void reset_progress() // goes back to neutral statement and 0 progress
+  {
+    action_desc_changed(mode_to_string(mode));
+    progress(0);
+  }
+
+  async void send_oauth_question(string msg, string header)
+  {
+    string desc = _("Once granted, Backups will automatically continue");
+
+    if (!yield is_secret_service_available()) {
+      desc = _("Note that you will have to grant access every time " +
+               "because your desktop session does not support saving " +
+               "credentials");
+    }
+
+    question(msg, header, desc, _("_Grant Access…"), true);
+  }
+
+  protected virtual void connect_to_backend()
+  {
+    backend.show_oauth_consent_page.connect((msg, header, url) => {
+      oauth_url_to_open = url;
+      send_oauth_question.begin(msg, header);
+    });
+    backend.pause_op.connect((header, msg) => {
+      if (header == null && msg == null) { // "unpause"
+        reset_progress();
+        pause_changed(false);
+      }
+      else {
+        action_desc_changed(msg); // ignore header TODO - is that right?
+        progress(0);
+        pause_changed(true);
+      }
+    });
+    backend.show_backend_password_page.connect((d, l, e) => {
+      backend_password_required(d, l, e);
+    });
   }
 
   protected virtual void connect_to_job()
@@ -196,23 +301,79 @@ public abstract class Operation : Object
     job.action_file_changed.connect((d, f, b) => {action_file_changed(f, b);});
     job.local_file_error.connect(note_local_file_error);
     job.progress.connect((d, p) => {progress(p);});
-    job.question.connect((d, t, m) => {question(t, m);});
+    job.question.connect((s, h, d, a, safe, state) => {
+      job_question_state = state;
+      question(s, h, d, a, safe);
+    });
     job.is_full.connect((first) => {is_full(first);});
     job.bad_encryption_password.connect(() => {
       // If tool gives us a gpg error, we set needs_password so that
       // we will prompt for it.
       needs_password = true;
       passphrase = null;
-      restart();
+      restart.begin();
     });
   }
 
-  public void set_passphrase(string? passphrase)
+  protected void set_passphrase_fields(string? passphrase)
   {
     needs_password = false;
+
+    if (chained_op != null) {
+      chained_op.set_passphrase_fields(passphrase);
+      return;
+    }
+
     this.passphrase = passphrase;
     if (job != null)
       job.encrypt_password = passphrase;
+  }
+
+  public virtual async void set_passphrase(string? passphrase, bool save)
+  {
+    var processed = DejaDup.process_passphrase(passphrase);
+    if (use_cached_password)
+      yield DejaDup.store_passphrase(processed, save); // may clear value
+
+    set_passphrase_fields(processed);
+    yield restart();
+  }
+
+  public virtual async void set_backend_password(string? password, bool save)
+  {
+    var processed = DejaDup.process_passphrase(password);
+
+    yield backend.provide_backend_password(processed, save);
+  }
+
+  public virtual void set_mount_op(MountOperation mount_op)
+  {
+    backend.mount_op = mount_op;
+    restart.begin();
+  }
+
+  public virtual bool set_oauth_token(string uri)
+  {
+    // Do some basic validation to ensure we're in the right place.
+    var oauth_backend = backend as BackendOAuth;
+    if (oauth_backend == null)
+      return false;
+
+    // Normalize backend URI through gio, so it matches incoming URI format
+    // (slashes after colon, etc)
+    var redirect_uri = File.new_for_uri(oauth_backend.get_redirect_uri()).get_uri();
+    if (!uri.has_prefix(redirect_uri))
+      return false;
+
+    oauth_url_to_open = null;
+    reset_progress();
+    oauth_backend.continue_authorization(uri);
+
+    // You might think we'd call restart.begin() here, but actually, the
+    // OAuth backend was paused and now will continue on its own.
+    // This is maybe not the best async design, but it can be fixed later.
+
+    return true;
   }
 
   // Returns any extra info (like specific files that didn't back up)
@@ -252,6 +413,17 @@ public abstract class Operation : Object
     return null;
   }
 
+  void disconnect_job()
+  {
+    if (job == null)
+      return;
+
+    SignalHandler.disconnect_matched(job, SignalMatchType.DATA,
+                                     0, 0, null, null, this);
+    job.stop();
+    job = null;
+  }
+
   protected async void chain_op(Operation subop, string desc)
   {
     /**
@@ -267,15 +439,13 @@ public abstract class Operation : Object
       chained_op = null;
     });
     subop.raise_error.connect((e, d) => {raise_error(e, d);});
+    subop.action_desc_changed.connect((d) => {action_desc_changed(d);});
     subop.progress.connect((p) => {progress(p);});
-    subop.passphrase_required.connect(() => {
+    subop.passphrase_required.connect((r, f) => {
       needs_password = true;
-      find_passphrase_sync();
-      if (!needs_password)
-        subop.set_passphrase(passphrase);
+      passphrase_required(r, f);
     });
-    subop.question.connect((t, m) => {question(t, m);});
-    subop.install.connect((p, i) => {install(p, i);});
+    subop.question.connect((s, h, d, a, safe) => {question(s, h, d, a, safe);});
 
     use_cached_password = subop.use_cached_password;
     subop.set_state(get_state());
@@ -286,33 +456,28 @@ public abstract class Operation : Object
     yield subop.start();
   }
 
-  void find_passphrase_sync()
+  async void find_or_ask_for_passphrase()
   {
+    var already_searched = searched_for_passphrase;
+
+    // If we get asked for passphrase again, it is because a
+    // saved or entered passphrase didn't work.  So don't bother
+    // searching a second time.
+    searched_for_passphrase = true;
+
     // First, looks locally in keyring
-    if (!searched_for_passphrase && !DejaDup.in_testing_mode() && use_cached_password) {
-      // If we get asked for passphrase again, it is because a
-      // saved or entered passphrase didn't work.  So don't bother
-      // searching a second time.
-      searched_for_passphrase = true;
-
-      string str = null;
-
-      // First, try user's keyring
-      var loop = new MainLoop(null);
-      DejaDup.lookup_passphrase.begin((obj, res) => {
-        str = DejaDup.lookup_passphrase.end(res);
-        loop.quit();
-      });
-      loop.run();
+    if (!already_searched && !DejaDup.in_testing_mode() && use_cached_password) {
+      var str = yield DejaDup.lookup_passphrase();
 
       // Did we get anything?
       if (str != null) {
-        set_passphrase(str);
+        set_passphrase_fields(str);
+        yield restart();
         return;
       }
     }
 
-    passphrase_required();
+    passphrase_required(already_searched, false); // tell upper layer
   }
 
   // Returns true if the command succeeded
@@ -381,11 +546,11 @@ public abstract class Operation : Object
   }
 #endif
 
-  async void check_dependencies(string[] deps)
+  async bool check_dependencies(string[] deps)
   {
 #if HAS_PACKAGEKIT
     if (deps.length == 0)
-      return;
+      return false;
 
     var client = new Pk.Client();
 
@@ -393,7 +558,7 @@ public abstract class Operation : Object
     var bitfield = Pk.Bitfield.from_enums(Pk.Filter.INSTALLED, Pk.Filter.ARCH);
     Pk.Results results = yield get_pk_results(client, bitfield, deps);
     if (results == null)
-      return;
+      return false;
 
     // Convert that to a set
     var installed = new GenericSet<string>(str_hash, str_equal);
@@ -409,7 +574,7 @@ public abstract class Operation : Object
         uninstalled += pkg;
     }
     if (uninstalled.length == 0)
-      return;
+      return false;
 
     // Now get the list of uninstalled (we do both passes, because if there is
     // an update for a package, the new version can be returned here, even if
@@ -418,7 +583,7 @@ public abstract class Operation : Object
     bitfield = Pk.Bitfield.from_enums(Pk.Filter.NOT_INSTALLED, Pk.Filter.ARCH, Pk.Filter.NEWEST);
     results = yield get_pk_results(client, bitfield, uninstalled);
     if (results == null)
-      return;
+      return false;
 
     // Convert from List to arrays
     package_array = results.get_package_array();
@@ -429,27 +594,78 @@ public abstract class Operation : Object
       package_ids += package_array.data[i].get_id();
     }
 
-    if (package_names.length > 0)
-      install(package_names, package_ids); // will block
+    if (package_names.length == 0)
+      return false;
+
+    install_package_ids = package_ids;
+
+    var msg = _("In order to continue, the following packages need to be installed:");
+    msg += " <b>" + string.joinv("</b>, <b>", package_names) + "</b>";
+
+    question(
+      _("Required packages need to be installed."),
+      _("Required Packages"), msg, C_("verb", "_Install"), true
+    );
+
+    return true;
+#else
+    return false;
 #endif
   }
 
-  async void check_backend_dependencies()
+  async bool check_backend_dependencies()
   {
-    yield check_dependencies(backend.get_dependencies());
+    return yield check_dependencies(backend.get_dependencies());
   }
 
-  async void check_tool_dependencies()
+  async bool check_tool_dependencies()
   {
-    yield check_dependencies(tool.get_dependencies());
+    return yield check_dependencies(tool.get_dependencies());
+  }
+
+  async void install_dependencies(string[] deps)
+  {
+#if HAS_PACKAGEKIT
+    action_desc_changed(_("Installing packages…"));
+    progress(0);
+
+    var client = new Pk.Client();
+
+    try {
+      yield client.install_packages_async(0, deps, null, (p, t) => {
+        progress((p.percentage / 100.0).clamp(0, 100));
+      });
+    }
+    catch (Error e) {
+      raise_error(e.message, null);
+      return;
+    }
+#endif
   }
 
   async bool make_tool()
   {
+    connect_to_backend();
     try {
-      yield backend.prepare();
+      yield backend.prepare(); // will mount as needed
+
       tool = yield DejaDup.get_tool_for_backend(backend);
+
+      // Detect initial backup case
+      if (tool == null && !first_passphrase_selected && mode == ToolJob.Mode.BACKUP) {
+        first_passphrase_selected = true;
+        passphrase_required(false, true);
+        return false;
+      }
+
+      if (tool == null)
+        tool = DejaDup.get_default_tool();
+
       return true;
+    }
+    catch (BackendError.MOUNT_OP_NEEDED e) {
+      mount_op_required();
+      return false;
     }
     catch (Error e) {
       raise_error(e.message, null);

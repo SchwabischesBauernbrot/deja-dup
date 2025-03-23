@@ -9,6 +9,7 @@ using GLib;
 public class FileStore : Object, ListModel
 {
   public DejaDup.FileTree tree {get; private set; default = null;}
+  public DejaDup.FileTree.Node current {get; private set;}
   public bool can_go_up {get; private set; default = false;}
   public string search_filter {get; set; default = null;}
 
@@ -17,13 +18,10 @@ public class FileStore : Object, ListModel
     items_changed(0, removed, 0);
   }
 
-  public void register_operation(DejaDup.OperationFiles op)
+  public void set_file_tree(DejaDup.FileTree tree)
   {
-    current = null;
-    tree = null;
-
-    clear();
-    op.listed_current_files.connect(handle_listed_files);
+    this.tree = tree;
+    move_to(tree.root);
   }
 
   public bool go_down(uint position)
@@ -32,7 +30,7 @@ public class FileStore : Object, ListModel
     if (child.kind != FileType.DIRECTORY)
       return false;
 
-    set_current(child);
+    move_to(child);
     return true;
   }
 
@@ -41,7 +39,7 @@ public class FileStore : Object, ListModel
     if (!can_go_up)
       return false;
 
-    set_current(current.parent);
+    move_to(current.parent);
     return true;
   }
 
@@ -83,7 +81,6 @@ public class FileStore : Object, ListModel
 
   ////
 
-  DejaDup.FileTree.Node current;
   GenericArray<Item> items;
 
   construct {
@@ -108,7 +105,7 @@ public class FileStore : Object, ListModel
   void update_search()
   {
     if (search_filter == null || search_filter == "") {
-      set_current(current);
+      move_to(current);
       return;
     }
 
@@ -157,7 +154,7 @@ public class FileStore : Object, ListModel
     });
   }
 
-  void set_current(DejaDup.FileTree.Node node)
+  void move_to(DejaDup.FileTree.Node node)
   {
     var removed = clear_full();
     items_changed(0, removed, 0);
@@ -212,10 +209,5 @@ public class FileStore : Object, ListModel
     }
 
     items.add(new Item(node, collate_key, path, icon, emblem, description));
-  }
-
-  void handle_listed_files(DejaDup.OperationFiles op, DejaDup.FileTree tree) {
-    this.tree = tree;
-    set_current(tree.root);
   }
 }

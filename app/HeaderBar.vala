@@ -23,6 +23,12 @@ public class HeaderBar : Adw.Bin
     switcher.ref();
     notify["title-visible"].connect(update_header_title);
     update_header_title();
+
+    var op_watcher = DejaDup.OperationWatcher.get_instance();
+    op_watcher.bind_property(
+      "active", switcher, "sensitive",
+      BindingFlags.SYNC_CREATE | BindingFlags.INVERT_BOOLEAN
+    );
   }
 
   void reset_stack()

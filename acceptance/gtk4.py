@@ -91,7 +91,7 @@ class Gtk4Node:
 
         # Fix coords to take into account client side decorations.
         # Hardcoding this is super gross, I'd love a better way.
-        self.coords = (top.node.position[0] + 50, top.node.position[1] + 50)
+        self.coords = (top.node.position[0] + 35, top.node.position[1] + 35)
 
     def _get_position(self) -> tuple[int, int]:
         # Dogtail's default position uses DESKTOP_COORDS, which modern GTK

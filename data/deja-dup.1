@@ -9,13 +9,10 @@ deja-dup - a desktop backup tool
 .br
 .B deja-dup
 --backup
-.br
-.B deja-dup
---restore FILES…
 .SH DESCRIPTION
-Déjà Dup is a simple backup tool.  It hides the complexity of backing up
-the Right Way (encrypted, off\-site, and regular) and uses duplicity as
-the backend.
+Déjà Dup is a simple backup tool. It hides the complexity of backing up
+the Right Way (encrypted, off\-site, and regular) and uses Restic & Duplicity
+behind the scenes.
 .SH OPTIONS
 .TP
 \fB\-h\fR, \fB\-\-help\fR
@@ -30,10 +27,8 @@ Show GTK Options
 \fB\-\-version\fR
 Show version
 .TP
-\fB\-\-restore\fR
-Restore given files
-.TP
 \fB\-\-backup\fR
 Immediately start a backup
 .SH "SEE ALSO"
 .BR duplicity (1)
+.BR restic (1)

@@ -29,17 +29,17 @@ class RestoreTest(BaseTest):
 
     def walk_backup(self, app):
         window = self.get_dialog(app)
-        window.button("Forward").click()  # folders
-        window.button("Forward").click()  # storage location
+        window.button("Back Up").click()
 
         self.wait_for(
-            lambda: window.findChild(
+            lambda: app.findChild(
                 GenericPredicate(roleName="text", label="Encryption password"),
                 retry=False,
                 requireResult=False,
             ),
             timeout=300,
         )
+        window = self.get_alert(app)
         window.child(roleName="text", label="Encryption password").text = "test-restore"
 
         # Confirm password if we are doing an initial backup
@@ -51,22 +51,26 @@ class RestoreTest(BaseTest):
         if confirm:
             confirm.text = "test-restore"
 
-        window.button("Forward").click()
-        self.wait_for(lambda: window.dead, timeout=600)
+        window.button("Continue").click()
+
+        self.wait_for_banner(app, "Pause")
 
     def walk_restore(self, app):
         shutil.rmtree(self.srcdir)
 
         window = self.get_dialog(app)
-        window.button("Search").click()  # from where
-        search = app.child(roleName="toggle button", name="Search")
+        window.button("Search").click()
 
         # Switched to restore pane. Enter password if using restic, which
         # unlike duplicity, does not keep unencrypted metadata locally cached.
         if self.restic:
             self.enter_browser_password(app, "test-restore")
 
+        # Select most recent date
+        app.child(roleName="list item").click()
+
         # Now select all.
+        search = app.child(roleName="toggle button", name="Search")
         self.wait_for(lambda: search.sensitive, timeout=300)
         keyCombo("<Control>a")
 
@@ -75,25 +79,10 @@ class RestoreTest(BaseTest):
         window = self.get_dialog(app)
         window.button("Restore").click()  # to where
 
-        self.wait_for(
-            lambda: window.findChild(
-                GenericPredicate(roleName="text", label="Encryption password"),
-                retry=False,
-                requireResult=False,
-            ),
-            timeout=600,
-        )
-        window.child(roleName="text", label="Encryption password").text = "test-restore"
-        window.button("Forward").click()
+        if not self.restic:
+            self.enter_browser_password(app, "test-restore")
 
-        title = "Restore Finished"
-        self.wait_for(
-            lambda: window.findChild(
-                GenericPredicate(name=title), retry=False, requireResult=False
-            ),
-            timeout=600,
-        )
-        window.button("Close").click()
+        self.wait_for_banner(app, "Stop", check_first=False)
 
         test_file = open(self.filename, "r")
         assert test_file.read(None) == self.contents
@@ -101,11 +90,12 @@ class RestoreTest(BaseTest):
     def test_simple_cycle(self):
         app = self.cmd()
 
-        app.childNamed("Create Your First Backup").click()
+        app.childNamed("Create Your First Backup…").click()
         self.walk_backup(app)
 
-        self.set_string("last-run", "")  # to go back to welcome screen
-        app.childNamed("Restore From a Previous Backup").click()
+        self.set_string("last-run", "")  # go back to welcome screen
+
+        app.childNamed("Restore From a Previous Backup…").click()
         self.walk_restore(app)
 
 

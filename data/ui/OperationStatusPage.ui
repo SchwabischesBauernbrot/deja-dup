@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-License-Identifier: CC-BY-SA-4.0
+SPDX-FileCopyrightText: Michael Terry
+-->
+
+<interface>
+  <template class="OperationStatusPage" parent="AdwBin">
+    <child>
+      <object class="GtkStack" id="stack">
+        <property name="halign">center</property>
+        <property name="margin-bottom">12</property>
+        <property name="margin-end">12</property>
+        <property name="margin-start">12</property>
+        <property name="margin-top">12</property>
+        <property name="transition-type">crossfade</property>
+        <property name="valign">center</property>
+        <child>
+          <object class="GtkStackPage">
+            <property name="name">spinner</property>
+            <property name="child">
+              <object class="GtkBox">
+                <property name="orientation">vertical</property>
+                <property name="spacing">12</property>
+                <child>
+                  <object class="AdwSpinner">
+                    <property name="height-request">64</property>
+                    <property name="width-request">64</property>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkLabel" id="spinner_label">
+                    <property name="max-width-chars">50</property>
+                    <property name="wrap">true</property>
+                  </object>
+                </child>
+              </object>
+            </property>
+          </object>
+        </child>
+        <child>
+          <object class="GtkStackPage">
+            <property name="name">action</property>
+            <property name="child">
+              <object class="GtkBox">
+                <property name="orientation">vertical</property>
+                <property name="spacing">12</property>
+                <child>
+                  <object class="GtkLabel" id="summary">
+                    <property name="max-width-chars">50</property>
+                    <property name="wrap">true</property>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkButton" id="button">
+                    <property name="halign">center</property>
+                    <property name="use-underline">true</property>
+                    <signal name="clicked" handler="on_button_clicked"/>
+                  </object>
+                </child>
+              </object>
+            </property>
+          </object>
+        </child>
+      </object>
+    </child>
+  </template>
+</interface>

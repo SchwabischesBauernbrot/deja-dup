@@ -57,8 +57,8 @@ SPDX-FileCopyrightText: Michael Terry
             </child>
             <child>
               <object class="GtkShortcutsShortcut">
-                <property name="accelerator">&lt;Alt&gt;Left</property>
-                <property name="title" translatable="yes" context="shortcut window">Go back</property>
+                <property name="accelerator">&lt;Alt&gt;Up</property>
+                <property name="title" translatable="yes" context="shortcut window">Go up</property>
               </object>
             </child>
             <child>

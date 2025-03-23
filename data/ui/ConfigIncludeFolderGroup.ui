@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-License-Identifier: CC-BY-SA-4.0
+SPDX-FileCopyrightText: Michael Terry
+-->
+
+<interface>
+  <template class="ConfigIncludeFolderGroup" parent="ConfigFolderGroup">
+    <property name="add-label" translatable="yes">Add Backed _Up Folder…</property>
+    <property name="check-access">true</property>
+    <property name="key">include-list</property>
+    <property name="title" translatable="yes">Folders to Back Up</property>
+  </template>
+</interface>

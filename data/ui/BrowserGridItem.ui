@@ -20,7 +20,7 @@ SPDX-FileCopyrightText: Michael Terry
             <child>
               <object class="GtkImage">
                 <property name="accessible-role">presentation</property>
-                <property name="pixel-size">48</property>
+                <property name="pixel-size">64</property>
                 <property name="use-fallback">true</property>
                 <binding name="gicon">
                   <lookup name="icon" type="FileStoreItem">

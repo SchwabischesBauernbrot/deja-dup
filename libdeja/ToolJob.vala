@@ -14,7 +14,8 @@ public class DejaDup.SnapshotInfo : Object
   // Time associated with the snapshot by the tool (start or end :shrug:)
   public DateTime time;
 
-  // A tag is a machine-readable identifier for a specific snapshot
+  // A tag is a machine-readable identifier for a specific snapshot.
+  // The empty string means the latest one
   public string tag;
 
   // An "external" snapshot is one that isn't from Deja Dup on this machine.
@@ -47,7 +48,10 @@ public abstract class DejaDup.ToolJob : Object
 
   // hints that interaction is needed
   public signal void bad_encryption_password();
-  public signal void question(string title, string msg);
+  public signal void question(
+    string summary, string? header, string? description, string? action,
+    bool safe, Variant? state
+  );
 
   // type-specific signals
   public signal void collection_dates(List<SnapshotInfo> infos); // STATUS
@@ -81,6 +85,7 @@ public abstract class DejaDup.ToolJob : Object
   public Backend backend {get; set;}
   public string encrypt_password {get; set;}
   public string tag {get; set;}
+  public Variant question_state {get; set;}
 
   public List<File> includes; // BACKUP
   public List<File> excludes; // BACKUP

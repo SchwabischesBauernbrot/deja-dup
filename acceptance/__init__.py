@@ -74,6 +74,7 @@ class BaseTest(unittest.TestCase):
                 return
             timeout -= 1
             sleep(1)
+        self.get_app().dump()
         assert func()
 
     def get_bus_pid(self, name):
@@ -152,13 +153,20 @@ class BaseTest(unittest.TestCase):
                 pass
         return obj.parent.child(**kwargs)
 
-    def walk_initial_backup(self, app, password=None, wait=True, remember=False):
-        window = self.get_dialog(app)
-        window.button("Forward").click()  # folders
-        window.button("Forward").click()  # storage location
+    def wait_for_banner(self, parent, label, check_first=True):
+        if check_first:
+            parent.button(label)
+        self.wait_for(
+            lambda: not parent.findChild(
+                GenericPredicate(roleName="button", label=label),
+                retry=False,
+                requireResult=False,
+            ),
+            timeout=600,
+        )
 
-        # window might have closed if auto-launched, so regrab it
-        window = self.get_dialog(app)
+    def walk_initial_backup(self, app, password=None, wait=True, remember=False):
+        window = self.get_alert(app)
         if password:
             window.child(roleName="text", label="Encryption password").text = password
             window.child(roleName="text", label="Confirm password").text = password
@@ -169,43 +177,20 @@ class BaseTest(unittest.TestCase):
                 roleName="check box", name="Password-protect your backup"
             ).click()
 
-        window.button("Forward").click()
+        window.button("Continue").click()
 
         if wait:
-            self.wait_for(lambda: window.dead, timeout=60)
-            return None
-        else:
-            return window
+            self.wait_for_banner(app, "Pause")
 
-    def walk_incremental_backup(self, app, password="", wait=True, title=None):
+    def walk_incremental_backup(self, app, password="", wait=True):
         if password:
-            window = self.get_dialog(app)
-            window.child(roleName="text", label="Encryption password").typeText(
-                password
-            )
-            window.button("Forward").click()
-        else:
-            window = self.get_dialog(app)
+            self.enter_browser_password(app, password)
 
         if wait:
-            self.wait_for(lambda: window.dead)
-            return None
-        else:
-            return window
+            self.wait_for_banner(app, "Pause")
 
     def enter_browser_password(self, app, password):
-        # I'm having trouble with Enter Password appearing visible to dogtail,
-        # but not really being rendered. So let's click it and see if a dialog appears.
-        def click_and_see():
-            app.button("Enter Password").click()
-            return app.findChild(
-                GenericPredicate(roleName="text entry", label="Encryption password"),
-                retry=False,
-                requireResult=False,
-            )
-
-        self.wait_for(click_and_see)
-        app.child(roleName="text entry", label="Encryption password").typeText(password)
+        app.child(roleName="text entry", label="Encryption password").text = password
         app.button("Continue").click()
 
     def get_file_chooser(self, name):
@@ -216,11 +201,14 @@ class BaseTest(unittest.TestCase):
 
         return dlg
 
+    def get_alert(self, app):
+        return app.child(roleName="alert")
+
     def get_dialog(self, app):
         return app.child(roleName="dialog")
 
     def click_restore_button(self, parent):
-        parent.child(roleName="button", name="Restore").click()
+        parent.child(roleName="button", name="Restore…").click()
 
     def get_config(self, section, option, fallback=None, required=True):
         if not self.config:

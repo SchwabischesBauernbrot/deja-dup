@@ -10,11 +10,7 @@ using GLib;
 public class OverviewToolbarView : Adw.Bin
 {
   [GtkChild]
-  unowned HeaderBar header;
-  [GtkChild]
   unowned Gtk.Stack overview_stack;
-  [GtkChild]
-  unowned Adw.ViewSwitcherBar bottom_bar;
 
   unowned MainWindow app_window;
 
@@ -23,17 +19,18 @@ public class OverviewToolbarView : Adw.Bin
     settings.bind_with_mapping(DejaDup.LAST_RUN_KEY, overview_stack, "visible-child-name",
                                SettingsBindFlags.GET, get_visible_child, set_visible_child,
                                null, null);
+
   }
 
   public void bind_to_window(MainWindow win)
   {
     app_window = win;
-    header.stack = win.get_view_stack();
-    bottom_bar.stack = win.get_view_stack();
+    //header.stack = win.get_view_stack();
+    //bottom_bar.stack = win.get_view_stack();
 
-    app_window.notify["thin-mode"].connect(update_header_bar);
-    overview_stack.notify["visible-child-name"].connect(update_header_bar);
-    update_header_bar();
+    //app_window.notify["thin-mode"].connect(update_header_bar);
+    //overview_stack.notify["visible-child-name"].connect(update_header_bar);
+    //update_header_bar();
   }
 
   static bool get_visible_child(Value val, Variant variant, void *data)
@@ -49,12 +46,5 @@ public class OverviewToolbarView : Adw.Bin
   static Variant set_visible_child(Value val, VariantType expected_type, void *data)
   {
     return new Variant.string("");
-  }
-
-  void update_header_bar()
-  {
-    var welcome_state = overview_stack.visible_child_name == "initial";
-    header.title_visible = !app_window.thin_mode && !welcome_state;
-    bottom_bar.reveal = app_window.thin_mode && !welcome_state;
   }
 }

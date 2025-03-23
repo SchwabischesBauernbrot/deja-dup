@@ -9,44 +9,49 @@ using GLib;
 [GtkTemplate (ui = "/org/gnome/DejaDup/MainWindow.ui")]
 public class MainWindow : Adw.ApplicationWindow
 {
-  public bool thin_mode {get; set; default = false;}
-
-  public unowned Adw.ViewStack get_view_stack()
+  public void add_toast(string message)
   {
-    return stack;
+    toast_overlay.add_toast(new Adw.Toast(message));
   }
 
   [GtkChild]
-  unowned Adw.ViewStack stack;
+  unowned Adw.ToastOverlay toast_overlay;
   [GtkChild]
-  unowned Adw.ViewStackPage backups_page;
+  unowned Adw.NavigationView nav_view;
   [GtkChild]
-  unowned OverviewToolbarView overview_view;
+  unowned Adw.NavigationPage overview_page;
   [GtkChild]
-  unowned RestoreToolbarView restore_view;
+  unowned SnapshotsPage snapshots_page;
+  [GtkChild]
+  unowned BrowserPage browser_page;
+
+  DejaDup.FilteredSettings settings;
+  OperationWrapper wrapper;
 
   construct {
-    var deja_app = DejaDupApp.get_instance();
-
-    // Set a few icons that are hardcoded in ui files
-    backups_page.icon_name = Config.ICON_NAME + "-symbolic";
-
     if (Config.PROFILE == "Devel")
       add_css_class("devel"); // changes look of headerbars usually
 
-    var settings = DejaDup.get_settings();
+    settings = DejaDup.get_settings();
     settings.bind(DejaDup.WINDOW_WIDTH_KEY, this, "default-width", SettingsBindFlags.DEFAULT);
     settings.bind(DejaDup.WINDOW_HEIGHT_KEY, this, "default-height", SettingsBindFlags.DEFAULT);
     settings.bind(DejaDup.WINDOW_MAXIMIZED_KEY, this, "maximized", SettingsBindFlags.DEFAULT);
     settings.bind(DejaDup.WINDOW_FULLSCREENED_KEY, this, "fullscreened", SettingsBindFlags.DEFAULT);
 
-    // If a custom restore backend is set, we switch to restore.
-    // If we switch away, we undo the custom restore backend.
-    stack.notify["visible-child-name"].connect(on_stack_child_changed);
-    deja_app.notify["custom-backend"].connect(on_custom_backend_changed);
+    settings.changed[DejaDup.LAST_RUN_KEY].connect(update_visible_child);
+    update_visible_child();
 
-    overview_view.bind_to_window(this);
-    restore_view.bind_to_window(this);
+    var watcher = DejaDup.OperationWatcher.get_instance();
+    watcher.notify["active"].connect(update_preferences);
+    update_preferences();
+
+    watcher.bind_property("active", this, "hide-on-close", BindingFlags.SYNC_CREATE);
+
+    // Use a wrapper to tell whether to close when hidden, because it has the
+    // extra logic to keep being active during an error - which we want if the
+    // user was notified via desktop notifications and clicks it to see error.
+    wrapper = new OperationWrapper(watcher, this);
+    wrapper.notify["active"].connect(maybe_destroy);
   }
 
   ~MainWindow()
@@ -54,15 +59,61 @@ public class MainWindow : Adw.ApplicationWindow
     debug("Finalizing MainWindow\n");
   }
 
-  void on_stack_child_changed()
+  void update_visible_child()
   {
-    if (stack.visible_child_name != "restore")
-      DejaDupApp.get_instance().custom_backend = null;
+    if (settings.get_string(DejaDup.LAST_RUN_KEY) == "")
+      nav_view.replace_with_tags({"welcome"});
+    else
+      nav_view.replace_with_tags({"overview"});
   }
 
-  void on_custom_backend_changed()
+  void maybe_destroy()
   {
-    if (DejaDupApp.get_instance().custom_backend != null)
-      stack.visible_child_name = "restore";
+    if (!wrapper.active && !visible)
+      destroy();
+  }
+
+  [GtkCallback]
+  void update_preferences()
+  {
+    // Only enable preferences on the base views - not during any restore views.
+    // And only if an operation isn't active
+    var is_basic_page = nav_view.visible_page == overview_page;
+    var enabled = !DejaDup.OperationWatcher.get_instance().active && is_basic_page;
+    var action = DejaDupApp.get_instance().lookup_action("preferences") as SimpleAction;
+    action.set_enabled(enabled);
+  }
+
+  [GtkCallback]
+  void on_welcome_backup()
+  {
+    DejaDupApp.get_instance().lookup_action("backup").activate(null);
+    nav_view.replace_with_tags({"overview"});
+  }
+
+  [GtkCallback]
+  void on_welcome_browse(DejaDup.Backend backend)
+  {
+    snapshots_page.scan(backend);
+    nav_view.push_by_tag("snapshots");
+  }
+
+  [GtkCallback]
+  void on_browse_snapshots(bool all)
+  {
+    if (all) {
+      snapshots_page.scan();
+      nav_view.push_by_tag("snapshots");
+    } else {
+      browser_page.scan("");
+      nav_view.push_by_tag("browser");
+    }
+  }
+
+  [GtkCallback]
+  void on_browse_files(DejaDup.Operation.State state, string tag)
+  {
+    browser_page.scan(tag, state);
+    nav_view.push_by_tag("browser");
   }
 }

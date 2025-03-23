@@ -16,6 +16,11 @@ from . import BaseTest
 class PreferencesTest(BaseTest):
     def setUp(self):
         super().setUp()
+
+        # Remove welcome screen so that we can get to preferences
+        now = GLib.DateTime.new_now_utc().format_iso8601()
+        self.set_string("last-run", now)
+
         self.app = self.cmd()
         keyCombo("<Control>comma")
 
@@ -27,12 +32,6 @@ class PreferencesTest(BaseTest):
         return self.get_dialog(self.app)
 
     def test_general(self):
-        # Test that there's a special first time welcome screen
-        self.app.childNamed("Create Your First Backup")
-
-        # Grab switch from main window, set last-run time so the switch shows up
-        now = GLib.DateTime.new_now_utc().format_iso8601()
-        self.set_string("last-run", now)
         main = self.app.window("Backups")
         periodic_main = self.get_auto_check(main)
 

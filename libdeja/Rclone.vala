@@ -8,7 +8,7 @@ using GLib;
 
 internal class Rclone : Object
 {
-  public static string? fill_envp_from_backend(DejaDup.Backend backend, ref List<string> envp)
+  public static string? fill_envp_from_backend(DejaDup.Backend? backend, ref List<string> envp)
   {
     // In case we mess up and forget to set the config password, ask Rclone to
     // never wait for user input and just bail right away.
@@ -38,7 +38,7 @@ internal class Rclone : Object
       return Config.RCLONE_COMMAND;
   }
 
-  public static async Subprocess? run(DejaDup.Backend backend, string[] argv, bool add_target = true)
+  public static async Subprocess? run(string[] argv, DejaDup.Backend? backend = null, bool add_target = true)
   {
     var envp = new List<string>();
     var target = Rclone.fill_envp_from_backend(backend, ref envp);
@@ -52,7 +52,7 @@ internal class Rclone : Object
     var args = new StrvBuilder();
     args.add(Rclone.rclone_command());
     args.addv(argv);
-    if (add_target)
+    if (target != null && add_target)
       args.add(target);
 
     // Launch it!
@@ -69,7 +69,7 @@ internal class Rclone : Object
     free = DejaDup.Backend.INFINITE_SPACE;
     total = DejaDup.Backend.INFINITE_SPACE;
 
-    var rclone = yield Rclone.run(backend, {"about", "--json"});
+    var rclone = yield Rclone.run({"about", "--json"}, backend);
     if (rclone == null)
       return;
 
@@ -106,7 +106,7 @@ internal class Rclone : Object
 
   public static async List<string> list_files(DejaDup.Backend backend, int max)
   {
-    var rclone = yield Rclone.run(backend, {"lsf"});
+    var rclone = yield Rclone.run({"lsf"}, backend);
     if (rclone == null)
       return new List<string>();
 

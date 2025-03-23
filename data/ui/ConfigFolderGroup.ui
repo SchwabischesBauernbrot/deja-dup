@@ -6,6 +6,8 @@ SPDX-FileCopyrightText: Michael Terry
 
 <interface>
   <template class="ConfigFolderGroup" parent="AdwPreferencesGroup">
+    <signal name="notify::key" handler="on_key_changed"/>
+    <signal name="notify::check-access" handler="on_check_access_changed"/>
     <child>
       <object class="AdwButtonRow" id="add_row">
         <property name="start-icon-name">list-add-symbolic</property>

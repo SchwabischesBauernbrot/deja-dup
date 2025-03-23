@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-License-Identifier: CC-BY-SA-4.0
+SPDX-FileCopyrightText: Michael Terry
+-->
+
+<interface>
+  <template class="FirstBackupDialog" parent="ActionDialog">
+    <property name="accept_label" translatable="yes" context="back up is verb">_Back Up</property>
+    <property name="content-height">650</property>
+    <property name="content-width">500</property>
+    <property name="title" translatable="yes">New Backup</property>
+
+    <property name="content">
+      <object class="GtkBox">
+        <property name="orientation">vertical</property>
+        <property name="spacing">12</property>
+        <child>
+          <object class="ConfigLocationGroup" id="location_group"/>
+        </child>
+        <child>
+          <object class="ConfigIncludeFolderGroup" id="includes"/>
+        </child>
+        <child>
+          <object class="ConfigExcludeFolderGroup" id="excludes"/>
+        </child>
+      </object>
+    </property>
+  </template>
+</interface>

@@ -31,6 +31,9 @@ internal class ResticJoblet : DejaDup.ToolJoblet
 
   protected override async void prepare() throws Error
   {
+    if (tag == "")
+      tag = "latest";
+
     yield base.prepare();
     // Cache this while we are in an async function, so we can use it
     // later in sync functions.
@@ -394,14 +397,13 @@ internal class ResticBackupJoblet : ResticJoblet
 
   protected override void handle_no_repository()
   {
-    disconnect_inst(); // otherwise we might run handle_done() during is_full
-
-    // We need to notify upper layers that we have a first backup!
-    is_full(true); // this will take over main loop to ask user for passphrase
+    // Notify upper layers that we have a full backup to do
+    is_full(true);
 
     chain.prepend_to_chain(new ResticBackupJoblet()); // 2nd
     chain.prepend_to_chain(new ResticInitJoblet()); // 1st
 
+    disconnect_inst();
     done(true, false);
   }
 
@@ -603,6 +605,11 @@ internal class ResticListJoblet : ResticJoblet
     base.prepare_args(ref argv, ref envp);
     argv.append("ls");
     argv.append(tag);
+
+    if (tag == "latest") {
+      argv.append("--host=" + Environment.get_host_name());
+      argv.append("--tag=deja-dup");
+    }
   }
 
   protected override bool process_message(string? msgid, Json.Reader reader)
@@ -707,6 +714,11 @@ internal class ResticRestoreJoblet : ResticJoblet
     argv.append("%s:%s".printf(tag, remote_target_dir));
     // Anchor the include pattern with / so only match at toplevel
     argv.append("--include=/" + escape_path(remote_target_file));
+
+    if (tag == "latest") {
+      argv.append("--host=" + Environment.get_host_name());
+      argv.append("--tag=deja-dup");
+    }
 
     if (local.get_parent() == null) // original location
       argv.append("--target=" + Path.get_dirname(local_target));

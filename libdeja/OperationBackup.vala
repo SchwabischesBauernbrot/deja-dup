@@ -8,8 +8,10 @@ using GLib;
 
 public class DejaDup.OperationBackup : Operation
 {
-  public OperationBackup(Backend backend) {
-    Object(mode: ToolJob.Mode.BACKUP, backend: backend);
+  public bool automatic {get; construct;}
+
+  public OperationBackup(Backend backend, bool automatic) {
+    Object(mode: ToolJob.Mode.BACKUP, backend: backend, automatic: automatic);
   }
 
   public async override void start()
@@ -39,12 +41,40 @@ public class DejaDup.OperationBackup : Operation
     if (success && !cancelled)
       DejaDup.update_last_run_timestamp(DejaDup.LAST_BACKUP_KEY);
 
-    if (success && !cancelled) {
+    if (success && !cancelled && chained_op == null) {
       var verify = new OperationVerify(backend, job.tag);
       yield chain_op(verify, _("Verifying backup…"));
     } else {
       yield base.operation_finished(success, cancelled);
     }
+  }
+
+  async string[] get_unavailable_includes()
+  {
+    string[] unavailable = {};
+    var install_env = DejaDup.InstallEnv.instance();
+    var settings = DejaDup.get_settings();
+    var include_list = settings.get_file_list(DejaDup.INCLUDE_LIST_KEY);
+    foreach (var include in include_list) {
+      if (!install_env.is_file_available(include))
+        unavailable += yield DejaDup.get_nickname(include);
+    }
+    return unavailable;
+  }
+
+  protected override async bool prepare()
+  {
+    // Check that we aren't trying to back up any unavailable files
+    var unavailable = yield get_unavailable_includes();
+    if (unavailable.length > 0) {
+      var msg = _("The following folders cannot be backed up because Backups does not have access to them:");
+      msg += " " + string.joinv(", ", unavailable);
+      raise_error(msg, null);
+      done(false, false, null);
+      return false;
+    }
+
+    return true;
   }
 
   protected override List<string>? make_argv()

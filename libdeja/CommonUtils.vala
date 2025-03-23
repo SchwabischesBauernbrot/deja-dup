@@ -604,8 +604,10 @@ public Secret.Schema get_passphrase_schema()
 }
 
 // Process (strips) a passphrase
-public string process_passphrase(string input)
+public string process_passphrase(string? input)
 {
+  if (input == null)
+    return ""; // handled the same as a null password by tools
   var processed = input.strip();
   if (processed == "") // all whitespace password?  allow it...
     return input;
@@ -616,7 +618,7 @@ public string process_passphrase(string input)
 public async void store_passphrase(string passphrase, bool remember)
 {
   try {
-    if (remember) {
+    if (remember && passphrase != "") {
       // Save passphrase long term
       Secret.password_store_sync(get_passphrase_schema(),
                                  Secret.COLLECTION_DEFAULT,
@@ -636,7 +638,7 @@ public async void store_passphrase(string passphrase, bool remember)
     }
   }
   catch (Error e) {
-    warning("Could not save password: %s", e.message);
+    debug("Could not save password: %s", e.message);
   }
 }
 

@@ -85,14 +85,14 @@ public ToolPlugin get_default_tool()
 
 // Backend must already have prepare() called. This will inspect the files
 // in the backend location to see which tool is being used there.
-public async ToolPlugin get_tool_for_backend(Backend backend) throws OptionError
+public async ToolPlugin? get_tool_for_backend(Backend backend) throws OptionError
 {
   var filenames = yield backend.peek_at_files();
   filenames.sort(strcmp);
 
-  // If the folder is empty, let's use the default tool
+  // If the folder is empty, no tool present
   if (filenames == null)
-    return get_default_tool();
+    return null;
 
   // All duplicity files have the same basic prefix. We also must allow for a
   // legacy "restic" folder, which works here because the filenames are sorted

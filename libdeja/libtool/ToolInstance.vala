@@ -80,6 +80,7 @@ internal abstract class ToolInstance : Object
 
   uint watch_id;
   Pid child_pid;
+  bool reading_done;
   bool process_done;
   int status;
   int stdout;
@@ -169,17 +170,14 @@ internal abstract class ToolInstance : Object
     string stanza = "";
     while (reader != null) {
       try {
-        if (process_done) {
-          if (is_started())
-            send_done_for_status();
-          break;
-        }
-
         var line = yield reader.read_line_utf8_async();
         if (line == null) { // EOF
-          // We're reading faster than the tool can provide.  Wait a bit before trying again.
-          yield DejaDup.wait(1);
-          continue;
+          reading_done = true;
+
+          if (process_done)
+              send_done_for_status();
+
+          break;
         }
 
         if (verbose)
@@ -250,7 +248,7 @@ internal abstract class ToolInstance : Object
     write_tail_to_cache();
 
     process_done = true;
-    if (read_loop == null)
+    if (reading_done)
       send_done_for_status();
   }
 

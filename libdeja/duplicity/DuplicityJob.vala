@@ -98,6 +98,10 @@ internal class DuplicityJob : DejaDup.ToolJob
     saved_argv = new List<string>();
     saved_envp = new List<string>();
 
+    if (question_state != null) {
+      saved_argv.append(question_state.dup_string());
+    }
+
     var settings = DejaDup.get_settings();
     delete_age = settings.get_int(DejaDup.DELETE_AFTER_KEY);
 
@@ -444,7 +448,7 @@ internal class DuplicityJob : DejaDup.ToolJob
       is_full(first_backup);
     }
 
-    if (mode != DejaDup.ToolJob.Mode.INVALID && !restart()) {
+    if (!restart()) {
       done(false, false);
     }
   }
@@ -817,14 +821,13 @@ internal class DuplicityJob : DejaDup.ToolJob
     }
   }
 
-  bool ask_question(string t, string m)
+  void ask_question(
+    string summary, string? header, string? description, string? action,
+    bool safe, Variant? state
+  )
   {
     disconnect_inst();
-    question(t, m);
-    var rv = mode != DejaDup.ToolJob.Mode.INVALID; // return whether we were canceled
-    if (!rv)
-      handle_done(null, false, true);
-    return rv;
+    question(summary, header, description, action, safe, state);
   }
 
   // Hacky function to return later parts of a duplicity filename.
@@ -906,12 +909,16 @@ internal class DuplicityJob : DejaDup.ToolJob
           var msg = _("The existing backup is of a computer named %s, but the " +
                       "current computer’s name is %s.  If this is unexpected, " +
                       "you should back up to a different location.");
-          if (!ask_question(_("Computer name changed"), msg.printf(firstline[3], firstline[2])))
-            return;
+          ask_question(_("Unexpected computer name encountered"),
+                       _("Computer Name Changed"), msg.printf(firstline[3], firstline[2]),
+                       null, false, new Variant.string("--allow-source-mismatch"));
+          return;
         }
-        // Else just assume that user wants to allow the mismatch...
+
+        // Else assume that user wants to allow the mismatch...
         // A little troubling but better than not letting user proceed
         saved_argv.append("--allow-source-mismatch");
+
         if (restart())
           return;
         break;
@@ -1381,7 +1388,7 @@ internal class DuplicityJob : DejaDup.ToolJob
         break;
       case DejaDup.ToolJob.Mode.RESTORE:
         argv.prepend("restore");
-        if (tag != null && tag != "now")
+        if (tag != null && tag != "" && tag != "now")
           argv.append("--time=%s".printf(tag));
         // We can't restore owner uid without root access, and if duplicity
         // tries and fails, it won't restore other attributes like modified
@@ -1397,7 +1404,7 @@ internal class DuplicityJob : DejaDup.ToolJob
         break;
       case DejaDup.ToolJob.Mode.LIST_FILES:
         argv.prepend("list-current-files");
-        if (tag != null && tag != "now")
+        if (tag != null && tag != "" && tag != "now")
           argv.append("--time=%s".printf(tag));
         argv.append(get_remote());
         break;

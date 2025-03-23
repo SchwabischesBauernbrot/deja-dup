@@ -257,7 +257,9 @@ public abstract class DejaDup.BackendOAuth : Backend
     // And show the oauth consent page finally
     show_oauth_consent_page(
       // Translators: %s is a brand name like Google or Microsoft
-      _("You first need to allow Backups to access your %s account.").printf(brand_name),
+      _("Access to your %s account is required").printf(brand_name),
+      // Translators: %s is a brand name like Google or Microsoft
+      _("Grant Access to %s").printf(brand_name),
       get_consent_location()
     );
 
@@ -272,7 +274,6 @@ public abstract class DejaDup.BackendOAuth : Backend
       return;
     }
 
-    show_oauth_consent_page(null, null); // continue on from paused screen
     yield get_credentials(code);
   }
 

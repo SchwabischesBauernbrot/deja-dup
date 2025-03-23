@@ -31,9 +31,6 @@ SPDX-FileCopyrightText: Michael Terry
             </child>
           </object>
         </property>
-        <child type="bottom">
-          <object class="AdwViewSwitcherBar" id="bottom_bar"/>
-        </child>
       </object>
     </child>
   </template>

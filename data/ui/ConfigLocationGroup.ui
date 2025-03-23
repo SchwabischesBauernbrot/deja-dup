@@ -15,6 +15,7 @@ SPDX-FileCopyrightText: Michael Terry
     <!-- Google -->
     <child type="google">
       <object class="AdwEntryRow" id="google_folder">
+        <property name="activates-default">true</property>
         <property name="input-hints">no-spellcheck</property>
         <property name="title" translatable="yes">_Folder</property>
         <property name="use-underline">true</property>
@@ -46,6 +47,7 @@ SPDX-FileCopyrightText: Michael Terry
     <!-- Microsoft -->
     <child type="microsoft">
       <object class="AdwEntryRow" id="microsoft_folder">
+        <property name="activates-default">true</property>
         <property name="input-hints">no-spellcheck</property>
         <property name="title" translatable="yes">_Folder</property>
         <property name="use-underline">true</property>
@@ -111,6 +113,7 @@ SPDX-FileCopyrightText: Michael Terry
     <!-- Local -->
     <child type="local">
       <object class="AdwEntryRow" id="local_folder">
+        <property name="activates-default">true</property>
         <property name="input-hints">no-spellcheck</property>
         <property name="title" translatable="yes">_Folder</property>
         <property name="use-underline">true</property>
