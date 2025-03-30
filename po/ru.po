@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-10-07 01:19+0000\n"
-"PO-Revision-Date: 2024-10-07 15:23+0300\n"
+"POT-Creation-Date: 2025-03-19 23:55+0000\n"
+"PO-Revision-Date: 2025-03-29 17:25+0300\n"
 "Last-Translator: Artur So <arturios2005@mail.ru>\n"
 "Language-Team: Russian <ru@li.org>\n"
 "Language: ru\n"
@@ -42,7 +42,7 @@ msgid "_Close"
 msgstr "_Закрыть"
 
 #: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
-#: data/ui/PassphraseDialog.ui:29
+#: data/ui/PassphraseDialog.ui:33
 msgid "_Cancel"
 msgstr "_Отменить"
 
@@ -107,7 +107,7 @@ msgstr "Резервное копирование…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:945
 msgid "Backups needs your input to continue"
 msgstr "Резервные копии нуждаются в вашем участии для продолжения работы"
 
@@ -123,28 +123,28 @@ msgstr "Откуда восстановить?"
 msgid "_Search"
 msgstr "П_оиск"
 
-#: app/AssistantOperation.vala:166
+#: app/AssistantOperation.vala:173
 msgid "Scanning:"
 msgstr "Сканируется:"
 
-#: app/AssistantOperation.vala:167
+#: app/AssistantOperation.vala:174
 msgid "Scanning…"
 msgstr "Сканирование…"
 
-#: app/AssistantOperation.vala:271
+#: app/AssistantOperation.vala:278
 msgid "_Details"
 msgstr "_Подробности"
 
-#: app/AssistantOperation.vala:318 app/Browser.vala:276
+#: app/AssistantOperation.vala:325 app/Browser.vala:320
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "Чтобы продолжить, необходимо установить следующие пакеты:"
 
-#: app/AssistantOperation.vala:350
+#: app/AssistantOperation.vala:357
 msgid "Wrong encryption password. Try again."
 msgstr "Неверный пароль шифрования. Попробуйте еще раз."
 
 #. always default to encrypted
-#: app/AssistantOperation.vala:361
+#: app/AssistantOperation.vala:368
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
@@ -152,20 +152,20 @@ msgstr ""
 "Потребуется указать пароль для восстановления файлов. Возможно, его лучше "
 "записать."
 
-#: app/AssistantOperation.vala:362
+#: app/AssistantOperation.vala:369
 msgid "_Password-protect your backup"
 msgstr "Защитите _паролем резервную копию"
 
-#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
-#: data/ui/PassphraseDialog.ui:18
+#: app/AssistantOperation.vala:376 app/AssistantOperation.vala:419
+#: app/Browser.vala:193
 msgid "E_ncryption password"
 msgstr "Пароль шифрования"
 
-#: app/AssistantOperation.vala:378
+#: app/AssistantOperation.vala:385
 msgid "Confir_m password"
 msgstr "Подвер_дить пароль"
 
-#: app/AssistantOperation.vala:400
+#: app/AssistantOperation.vala:407
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
@@ -175,48 +175,48 @@ msgstr ""
 "ситуации, пожалуйста, снова введите пароль для доступа к зашифрованным "
 "данным, чтобы выполнить проверку на восстановление."
 
-#: app/AssistantOperation.vala:419
+#: app/AssistantOperation.vala:426
 msgid "Test every two _months"
 msgstr "Проверять каждые два _месяца"
 
-#: app/AssistantOperation.vala:446
+#: app/AssistantOperation.vala:453
 msgid "_Grant Access"
 msgstr "_Разрешить доступ"
 
-#: app/AssistantOperation.vala:511
+#: app/AssistantOperation.vala:555
 msgid "Install Packages"
 msgstr "Установить пакеты"
 
-#: app/AssistantOperation.vala:526
+#: app/AssistantOperation.vala:570
 msgid "Summary"
 msgstr "Сводка"
 
-#: app/AssistantOperation.vala:548
+#: app/AssistantOperation.vala:592
 msgid "Restore Test"
 msgstr "Проверка восстановления"
 
-#: app/AssistantOperation.vala:556
+#: app/AssistantOperation.vala:600
 msgid "Grant Access"
 msgstr "_Разрешить доступ"
 
-#: app/AssistantOperation.vala:786
-msgid "Require Password?"
-msgstr "Хотите ли вы установить пароль?"
-
-#: app/AssistantOperation.vala:788
+#: app/AssistantOperation.vala:607 app/AssistantOperation.vala:859
 msgid "Encryption Password Needed"
 msgstr "Требуется пароль шифрования"
 
-#: app/AssistantOperation.vala:835
+#: app/AssistantOperation.vala:857
+msgid "Require Password?"
+msgstr "Хотите ли вы установить пароль?"
+
+#: app/AssistantOperation.vala:896
 msgid "Backups needs your encryption password to continue"
 msgstr "Для продолжения резервного копирования необходим пароль шифрования"
 
-#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:987 data/ui/Browser.ui:277
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Установить"
 
-#: app/AssistantOperation.vala:914 app/Browser.vala:278
+#: app/AssistantOperation.vala:992 app/Browser.vala:322
 msgid "Backups needs to install packages to continue"
 msgstr "Для продолжения резервного копирования необходимо установить пакеты"
 
@@ -239,6 +239,7 @@ msgstr "Восстановить в _указанную папку"
 #: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
 #: data/ui/ConfigLocationGroup.ui:50 data/ui/ConfigLocationGroup.ui:97
 #: data/ui/ConfigLocationGroup.ui:106 data/ui/ConfigLocationGroup.ui:115
+#: data/ui/ConfigLocationGroup.ui:168
 msgid "_Folder"
 msgstr "_Папка"
 
@@ -325,11 +326,11 @@ msgstr "Восстановление в процессе выполнения"
 msgid "Cannot back up automatically"
 msgstr "Невозможно автоматическое резервное копирование"
 
-#: app/Browser.vala:217
+#: app/Browser.vala:250
 msgid "Authentication needed"
 msgstr "Необходима аутентификация"
 
-#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1017
+#: app/Browser.vala:430 libdeja/duplicity/DuplicityJob.vala:1012
 msgid "No backup files found"
 msgstr "Резервных копий не обнаружено"
 
@@ -426,36 +427,40 @@ msgstr ""
 "ней доступа."
 
 #. *** Basic entries ***
-#: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
+#: app/ConfigLocationRow.vala:53 libdeja/BackendGoogle.vala:74
 msgid "Google Drive"
 msgstr "Google Диск"
 
-#: app/ConfigLocationRow.vala:54 libdeja/BackendMicrosoft.vala:70
+#: app/ConfigLocationRow.vala:55 libdeja/BackendMicrosoft.vala:70
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:56
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:66
+msgid "Rclone"
+msgstr "Rclone"
+
+#: app/ConfigLocationRow.vala:59
 msgid "Local Folder"
 msgstr "Локальная папка"
 
-#: app/ConfigLocationRow.vala:58
+#: app/ConfigLocationRow.vala:61
 msgid "Network Server"
 msgstr "Сетевой сервер"
 
 #. *** Old deprecated cloud entries, kept just for a kinder migration ***
-#: app/ConfigLocationRow.vala:63
+#: app/ConfigLocationRow.vala:66
 msgid "Google Cloud Storage"
 msgstr "Облачное хранилище Google"
 
-#: app/ConfigLocationRow.vala:65
+#: app/ConfigLocationRow.vala:68
 msgid "OpenStack Swift"
 msgstr "OpenStack Swift"
 
-#: app/ConfigLocationRow.vala:67
+#: app/ConfigLocationRow.vala:70
 msgid "Rackspace Cloud Files"
 msgstr "Облачные файлы Rackspace"
 
-#: app/ConfigLocationRow.vala:69
+#: app/ConfigLocationRow.vala:72
 msgid "Amazon S3"
 msgstr "Amazon S3"
 
@@ -476,8 +481,8 @@ msgstr[1] "Каждые %d дня"
 msgstr[2] "Каждые %d дней"
 
 #: app/ConfigResticRow.vala:12
-msgid "Use _Restic instead of Duplicity"
-msgstr "Использовать _Restic вместо Duplicity"
+msgid "Use _Restic for new backups"
+msgstr "Использовать _Restic для новых резервных копий"
 
 #: app/FileStore.vala:196
 msgid "File"
@@ -499,44 +504,44 @@ msgstr "Выберите папку"
 msgid "Location not available"
 msgstr "Расположение не доступно"
 
-#: app/Notifications.vala:13
+#: app/Notifications.vala:24
 msgid "Starting scheduled backup"
 msgstr "Запуск запланированного резервного копирования"
 
-#: app/Notifications.vala:18
+#: app/Notifications.vala:29
 msgid "Scheduled backup delayed"
 msgstr "Отложено создание резервной копии по расписанию"
 
-#: app/Notifications.vala:25
+#: app/Notifications.vala:36
 msgid "Backup completed"
 msgstr "Резервное копирование выполнено"
 
-#: app/Notifications.vala:30
+#: app/Notifications.vala:41
 msgid "Backup finished"
 msgstr "Создание резервной копии завершено"
 
-#: app/Notifications.vala:31
+#: app/Notifications.vala:42
 msgid "But not all files were successfully backed up."
 msgstr "Но не все файлы были успешно резервированы."
 
-#: app/Notifications.vala:35 data/ui/SnapBanner.ui:12
+#: app/Notifications.vala:46 data/ui/SnapBanner.ui:12
 msgid "This snap release is deprecated and might not receive updates."
 msgstr "Этот выпуск snap устарел и может не получать обновлений."
 
-#: app/Notifications.vala:41
+#: app/Notifications.vala:58
 msgid "Backup failed"
 msgstr "Сбой архивации"
 
-#: app/Notifications.vala:53
+#: app/Notifications.vala:70
 msgid "Restore failed"
 msgstr "Восстановление не удалось"
 
-#: app/Notifications.vala:79
+#: app/Notifications.vala:96
 msgid "Keep your files safe by backing up regularly"
 msgstr ""
 "Сохраняйте свои файлы в безопасности, регулярно создавая резервные копии"
 
-#: app/Notifications.vala:80
+#: app/Notifications.vala:97
 msgid ""
 "Important documents, data, and settings can be protected by storing them in "
 "a backup. In the case of a disaster, you would be able to recover them from "
@@ -546,11 +551,11 @@ msgstr ""
 "копию. В случае потери данных вы сможете восстановить их из этой резервной "
 "копии."
 
-#: app/Notifications.vala:85
+#: app/Notifications.vala:102
 msgid "Don’t Show Again"
 msgstr "Не показывать больше"
 
-#: app/Notifications.vala:86
+#: app/Notifications.vala:103
 msgid "Open Backups"
 msgstr "Открытые резервные копии"
 
@@ -665,11 +670,11 @@ msgstr "Немедлено начать архивирование"
 msgid "Please list files to restore"
 msgstr "Пожалуйста, перечислите файлы для восстановления"
 
-#: app/main.vala:96 app/main.vala:109
+#: app/main.vala:95 app/main.vala:107
 msgid "An operation is already in progress"
 msgstr "Операция уже выполняется"
 
-#: app/main.vala:379
+#: app/main.vala:390
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -704,7 +709,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:484 data/app.metainfo.xml.in:11
+#: app/main.vala:495 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Резервные копии Déjà Dup"
 
@@ -945,11 +950,11 @@ msgstr ""
 "выполнение команды инструмента. Примером значения может быть 'trickle -u "
 "500', в результате чего deja-dup выполнит 'trickle -u 500 duplicity ...'."
 
-#: data/app.gschema.xml.in:129
+#: data/app.gschema.xml.in:141
 msgid "Type of location to store backup"
 msgstr "Тип места хранения копий"
 
-#: data/app.gschema.xml.in:130
+#: data/app.gschema.xml.in:142
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
@@ -957,13 +962,13 @@ msgstr ""
 "Тип расположения резервной копии. Если ‘auto’, будет использоваться "
 "доступное расположение по умолчанию."
 
-#: data/app.gschema.xml.in:142 data/app.gschema.xml.in:165
-#: data/app.gschema.xml.in:178 data/app.gschema.xml.in:186
-#: data/app.gschema.xml.in:193
+#: data/app.gschema.xml.in:155 data/app.gschema.xml.in:178
+#: data/app.gschema.xml.in:191 data/app.gschema.xml.in:199
+#: data/app.gschema.xml.in:206 data/app.gschema.xml.in:218
 msgid "The folder where backups are stored"
 msgstr "Папка содержащая резервные копии"
 
-#: data/app.gschema.xml.in:143
+#: data/app.gschema.xml.in:156
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
@@ -971,11 +976,11 @@ msgstr ""
 "Иерархия папок, в которых сохраняются резервные копии. Расположения могут "
 "быть абсолютными или относительными к домашней папке."
 
-#: data/app.gschema.xml.in:150
+#: data/app.gschema.xml.in:163
 msgid "UUID"
 msgstr "UUID"
 
-#: data/app.gschema.xml.in:151
+#: data/app.gschema.xml.in:164
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
@@ -983,23 +988,23 @@ msgstr ""
 "Уникальный идентификатор накопителя, который используется для опознавания "
 "накопителя при его подключении."
 
-#: data/app.gschema.xml.in:155 data/ui/Browser.ui:313
+#: data/app.gschema.xml.in:168 data/ui/Browser.ui:350
 msgid "Name"
 msgstr "Имя"
 
-#: data/app.gschema.xml.in:156
+#: data/app.gschema.xml.in:169
 msgid "The name of the external drive."
 msgstr "Имя внешнего накопителя."
 
-#: data/app.gschema.xml.in:160
+#: data/app.gschema.xml.in:173
 msgid "Icon"
 msgstr "Значок"
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:174
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "Значок внешнего диска в виде сериализованного GIcon."
 
-#: data/app.gschema.xml.in:166
+#: data/app.gschema.xml.in:179
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
@@ -1007,15 +1012,15 @@ msgstr ""
 "Иерархия папок, в которых сохраняются резервные копии. Расположения могут "
 "быть относительными к диску."
 
-#: data/app.gschema.xml.in:173
+#: data/app.gschema.xml.in:186
 msgid "The server address"
 msgstr "Адрес сервера"
 
-#: data/app.gschema.xml.in:174
+#: data/app.gschema.xml.in:187
 msgid "The URI of the remote server location."
 msgstr "URI расположения на удаленном сервере."
 
-#: data/app.gschema.xml.in:179
+#: data/app.gschema.xml.in:192 data/app.gschema.xml.in:219
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
@@ -1023,16 +1028,28 @@ msgstr ""
 "Иерархия папок, в которых сохраняются резервные копии. Расположения могут "
 "быть абсолютными или относительными к имени узла."
 
+#: data/app.gschema.xml.in:213
+msgid "The Rclone remote"
+msgstr "Утилита удаленного доступа Rclone"
+
+#: data/app.gschema.xml.in:214
+msgid ""
+"The name of a pre-configured Rclone remote. See Rclone documentation for how "
+"to configure one."
+msgstr ""
+"Имя предварительно настроенной утилиты удаленного доступа Rclone. Как ее "
+"настроить, смотрите в документации Rclone."
+
 #: data/app.metainfo.xml.in:14
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses duplicity as the "
-"backend."
+"Right Way (encrypted, off-site, and regular) and uses Restic &amp; Duplicity "
+"behind the scenes."
 msgstr ""
 "Déjà Dup — это простое средство резервного копирования. Оно скрывает "
 "сложность правильного создания резервных копий (использование шифрования, "
 "хранение отдельно от компьютера, регулярность копирования) и использует "
-"duplicity в качестве внутреннего интерфейса."
+"Restic и Duplicity за кулисами."
 
 #: data/app.metainfo.xml.in:16
 msgid ""
@@ -1101,7 +1118,7 @@ msgstr "Менеджер резервного копирования"
 msgid "Schedules backups at regular intervals"
 msgstr "Производит резервное копирование через регулярные интервалы"
 
-#: data/ui/Browser.ui:27 data/ui/Browser.ui:306
+#: data/ui/Browser.ui:27 data/ui/Browser.ui:343
 msgid "Files"
 msgstr "Файлы"
 
@@ -1134,15 +1151,15 @@ msgstr "_Подключиться"
 msgid "Encryption password needed"
 msgstr "Требуется пароль для шифрования"
 
-#: data/ui/Browser.ui:204
+#: data/ui/Browser.ui:204 data/ui/Browser.ui:241
 msgid "_Enter Password"
 msgstr "_Введите пароль"
 
-#: data/ui/Browser.ui:277
+#: data/ui/Browser.ui:314
 msgid "Installing packages…"
 msgstr "Установка пакетов…"
 
-#: data/ui/Browser.ui:392
+#: data/ui/Browser.ui:429
 msgid "Location"
 msgstr "Расположение"
 
@@ -1190,6 +1207,22 @@ msgstr "С_бросить доступ к учетной записи"
 msgid "Ser_ver Address"
 msgstr "Ад_рес сервера"
 
+#: data/ui/ConfigLocationGroup.ui:147
+msgid "_Remote"
+msgstr "_Удаленный"
+
+#: data/ui/ConfigLocationGroup.ui:158
+msgid ""
+"Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
+"\">its documentation</a> for how to configure a remote."
+msgstr ""
+"Rclone - это продвинутый инструмент для облачного хранения данных. "
+"Прочтите <a href=\"https://rclone.org/\">его документацию</a>, чтобы узнать, как настроить удаленное хранилище."
+
+#: data/ui/ConfigLocationGroup.ui:180
+msgid "_Reset Config Encryption Password"
+msgstr "_Сбросить пароль шифрования конфигурации"
+
 #: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
 msgstr "_Расположение"
@@ -1210,27 +1243,27 @@ msgstr "Место хранения"
 msgid "_Back Up Now"
 msgstr "_Сделать резервную копию сейчас"
 
-#: data/ui/PassphraseDialog.ui:30
+#: data/ui/PassphraseDialog.ui:34
 msgid "Con_tinue"
 msgstr "Продол_жить"
 
-#: data/ui/PreferencesDialog.ui:13
+#: data/ui/PreferencesDialog.ui:12
 msgid "General"
 msgstr "Общие"
 
-#: data/ui/PreferencesDialog.ui:19
+#: data/ui/PreferencesDialog.ui:18
 msgid "Schedule"
 msgstr "Расписание"
 
-#: data/ui/PreferencesDialog.ui:25
+#: data/ui/PreferencesDialog.ui:24
 msgid "Automatic Backup _Frequency"
 msgstr "_Частота атоматического резервного копирования"
 
-#: data/ui/PreferencesDialog.ui:31
+#: data/ui/PreferencesDialog.ui:30
 msgid "_Keep Backups"
 msgstr "_Сохранить резервные копии"
 
-#: data/ui/PreferencesDialog.ui:38
+#: data/ui/PreferencesDialog.ui:37
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
@@ -1239,11 +1272,11 @@ msgstr ""
 "места, или храниться до трех месяцев дольше, чтобы избежать удаления "
 "связанных резервных копий."
 
-#: data/ui/PreferencesDialog.ui:61
+#: data/ui/PreferencesDialog.ui:60
 msgid "Labs"
 msgstr "Лаборатории"
 
-#: data/ui/PreferencesDialog.ui:65
+#: data/ui/PreferencesDialog.ui:64
 msgid "Restic"
 msgstr "Restic"
 
@@ -1411,7 +1444,7 @@ msgstr "Выделить все"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:488
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:495
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s на %2$s"
@@ -1431,7 +1464,7 @@ msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Ожидание подключения  ‘%s’…"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:164
+#: libdeja/BackendRclone.vala:43 monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr "Резервное копирование будет начато при подключении к сети."
 
@@ -1456,7 +1489,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s на Microsoft OneDrive"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:111
+#: libdeja/BackendMicrosoft.vala:95
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "Вы должны предоставить папку Microsoft OneDrive."
 
@@ -1480,7 +1513,33 @@ msgstr "%s учетные данные для Déjà Dup"
 #, c-format
 msgid "You first need to allow Backups to access your %s account."
 msgstr ""
-"Сначала вам нужно разрешить Программе доступ к вашей учетной записи %s."
+"Сначала вам нужно разрешить приложению доступ к вашей учетной записи %s."
+
+#. Translators: %s is a folder.
+#: libdeja/BackendRclone.vala:69
+#, c-format
+msgid "%s with Rclone"
+msgstr "%s с помощью Rclone"
+
+#: libdeja/BackendRclone.vala:77
+msgid "An Rclone remote needs to be set."
+msgstr "Необходимо настроить удаленный доступ Rclone."
+
+#: libdeja/BackendRclone.vala:145
+msgid "Rclone config encryption password"
+msgstr "Пароль шифрования конфигурации Rclone"
+
+#: libdeja/BackendRclone.vala:176
+msgid "Your Rclone config file is encrypted. Please provide its password."
+msgstr "Ваш файл конфигурации Rclone зашифрован. Укажите его пароль."
+
+#: libdeja/BackendRclone.vala:177
+msgid "Rclone Config Encryption _Password"
+msgstr "_Пароль шифрования конфигурации Rclone"
+
+#: libdeja/BackendRclone.vala:178
+msgid "Wrong Rclone config encryption password. Try again."
+msgstr "Неверный пароль шифрования конфигурации Rclone. Попробуйте еще раз."
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
@@ -1543,22 +1602,22 @@ msgid "Samba network locations must include both a hostname and a share name."
 msgstr "Сетевые расположения Samba должны включать имя узла и общего ресурса."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:541
+#: libdeja/CommonUtils.vala:551
 #, c-format
 msgid "Home (%s)"
 msgstr "Домашняя папка (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:546
+#: libdeja/CommonUtils.vala:556
 msgid "Home"
 msgstr "Домашняя папка"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:551
+#: libdeja/CommonUtils.vala:561
 msgid "Trash"
 msgstr "Корзина"
 
-#: libdeja/CommonUtils.vala:613
+#: libdeja/CommonUtils.vala:623
 msgid "Backup encryption password"
 msgstr "Сделать резервную копию пароля шифрования"
 
@@ -1590,14 +1649,14 @@ msgstr "Проверка резервных копий…"
 msgid "Listing files…"
 msgstr "Список файлов…"
 
-#: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:314
-#: libdeja/duplicity/DuplicityJob.vala:325
-#: libdeja/duplicity/DuplicityJob.vala:361
+#: libdeja/Operation.vala:55 libdeja/Operation.vala:86
+#: libdeja/duplicity/DuplicityJob.vala:313
+#: libdeja/duplicity/DuplicityJob.vala:324
+#: libdeja/duplicity/DuplicityJob.vala:360
 msgid "Preparing…"
 msgstr "Выполняется подготовка…"
 
-#: libdeja/Operation.vala:96
+#: libdeja/Operation.vala:106
 msgid "Custom tool setup failed."
 msgstr "Не удалось выполнить настройку пользовательского инструмента."
 
@@ -1625,8 +1684,23 @@ msgstr ""
 "Невозможно восстановить следующие файлы.  Пожалуйста, убедитесь, что у вас "
 "есть разрешение на запись."
 
+#. Translators: '%s' is a backup tool name like Restic or Borg
+#: libdeja/ToolSupport.vala:17
+#, c-format
+msgid ""
+"%s backups are not supported in this release. Try using another storage "
+"location."
+msgstr ""
+"Резервное копирование %s не поддерживается в этом выпуске. "
+"Попробуйте использовать другое место хранения."
+
+#. Error case (unrecognized files)
+#: libdeja/ToolSupport.vala:127
+msgid "Unrecognized files in storage location. Choose an empty folder instead."
+msgstr "Нераспознанные файлы в месте хранения. Выберите вместо этого пустую папку."
+
 #: libdeja/duplicity/DuplicityJob.vala:75
-#: libdeja/duplicity/DuplicityJob.vala:137
+#: libdeja/duplicity/DuplicityJob.vala:136
 msgid "Paused (no network)"
 msgstr "Приостановлено (нет сети)"
 
@@ -1634,21 +1708,21 @@ msgstr "Приостановлено (нет сети)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:339
+#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:329
 msgid "Backup location is too small."
 msgstr "Расположение резервного копирования слишком маленькое."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:340
+#: libdeja/duplicity/DuplicityJob.vala:486 libdeja/restic/ResticJob.vala:330
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Попробуйте использовать расположение, содержащее не менее %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:492
+#: libdeja/duplicity/DuplicityJob.vala:487
 msgid "(Space for two full backups is required.)"
 msgstr "(Необходимо место для двух полных резервных копий)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:513
+#: libdeja/duplicity/DuplicityJob.vala:508
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
@@ -1656,7 +1730,7 @@ msgstr ""
 "В расположении резервного копирования недостаточно свободного места. "
 "Пожалуйста, освободите не менее %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:515
+#: libdeja/duplicity/DuplicityJob.vala:510
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1665,8 +1739,8 @@ msgstr ""
 "В расположении резервного копирования недостаточно свободного места. "
 "Попробуйте использовать расположение, в котором свободно не менее %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:535
-#: libdeja/duplicity/DuplicityJob.vala:549
+#: libdeja/duplicity/DuplicityJob.vala:530
+#: libdeja/duplicity/DuplicityJob.vala:544
 msgid "Cleaning up…"
 msgstr "Очистка…"
 
@@ -1678,31 +1752,30 @@ msgstr "Очистка…"
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
 #. Sometimes Restic doesn't emit an exit_error message like it should.
-#. But we only care if we can detect/process the code.
-#. It also returns an error without an actual message in cases like
-#. restoring where there are some per-file errors, which we don't want
-#. to handle as an error. So we only process this if the code is above 1.
-#. Generic ToolInstance handling will handle the 1 case.
-#: libdeja/duplicity/DuplicityJob.vala:641
-#: libdeja/duplicity/DuplicityJob.vala:1036 libdeja/libtool/ToolJoblet.vala:115
-#: libdeja/restic/ResticInstance.vala:130
+#. So we insert an error message here. And sometimes we caught a stray
+#. "Fatal:" message being printed to the console (--json didn't kick in).
+#. A stray fatal can happen, for example, when calling "snapshots" on a
+#. non-existent folder.
+#: libdeja/duplicity/DuplicityJob.vala:636
+#: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:114
+#: libdeja/restic/ResticInstance.vala:145
 msgid "Failed with an unknown error."
 msgstr "Не удалось (неизвестная ошибка)"
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:851
+#: libdeja/duplicity/DuplicityJob.vala:846
 msgid "Bad encryption password."
 msgstr "Неверный пароль шифрования."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:900
+#: libdeja/duplicity/DuplicityJob.vala:895
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Не удалось восстановить  ‘%s’: файл не найден в резервной копии"
 
-#: libdeja/duplicity/DuplicityJob.vala:911
+#: libdeja/duplicity/DuplicityJob.vala:906
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1713,57 +1786,57 @@ msgstr ""
 "избежание непредсказуемых последствий, рекомендуется создать резервную копию "
 "на другом носителе."
 
-#: libdeja/duplicity/DuplicityJob.vala:914
+#: libdeja/duplicity/DuplicityJob.vala:909
 msgid "Computer name changed"
 msgstr "Изменилось название компьютера"
 
-#: libdeja/duplicity/DuplicityJob.vala:949
+#: libdeja/duplicity/DuplicityJob.vala:944
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Доступ запрещён при попытке создать ‘%s’."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:953
-#: libdeja/duplicity/DuplicityJob.vala:957
+#: libdeja/duplicity/DuplicityJob.vala:948
+#: libdeja/duplicity/DuplicityJob.vala:952
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Доступ запрещён при попытке прочитать ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:961
+#: libdeja/duplicity/DuplicityJob.vala:956
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Доступ запрещён при попытке удаления ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:968
+#: libdeja/duplicity/DuplicityJob.vala:963
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "Носитель ‘%s’ не существует."
 
-#: libdeja/duplicity/DuplicityJob.vala:974
-#: libdeja/duplicity/DuplicityJob.vala:1007
+#: libdeja/duplicity/DuplicityJob.vala:969
+#: libdeja/duplicity/DuplicityJob.vala:1002
 msgid "No space left."
 msgstr "Не осталось свободного места."
 
-#: libdeja/duplicity/DuplicityJob.vala:996
+#: libdeja/duplicity/DuplicityJob.vala:991
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Ошибка чтения файла ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:998
+#: libdeja/duplicity/DuplicityJob.vala:993
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Ошибка записи файла ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1009
+#: libdeja/duplicity/DuplicityJob.vala:1004
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Не осталось свободного места на ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1067
+#: libdeja/duplicity/DuplicityJob.vala:1062
 msgid "Uploading…"
 msgstr "Передача…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1528
+#: libdeja/duplicity/DuplicityJob.vala:1523
 msgid "could not restore test file"
 msgstr "не удалось восстановить тестовый файл"
 
@@ -1785,7 +1858,7 @@ msgstr ""
 msgid "Could not understand duplicity version."
 msgstr "Невозможно определить версию duplicity."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:106
+#: libdeja/duplicity/DuplicityPlugin.vala:107
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
@@ -1794,16 +1867,16 @@ msgstr ""
 "использовать duplicity напрямую для резервного копирования или "
 "восстановления файлов."
 
-#: libdeja/libtool/ToolJoblet.vala:125
+#: libdeja/libtool/ToolJoblet.vala:124
 #, c-format
 msgid "An error occurred while validating your backup: ‘%s’."
 msgstr "При проверке вашей резервной копии произошла ошибка: '%s'."
 
-#: libdeja/libtool/ToolJoblet.vala:127
+#: libdeja/libtool/ToolJoblet.vala:126
 msgid "The backup might be corrupted."
 msgstr "Резервная копия может быть повреждена."
 
-#: libdeja/libtool/ToolJoblet.vala:129
+#: libdeja/libtool/ToolJoblet.vala:128
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr ""
 "Пожалуйста, выясните причину проблемы или создайте новую, отдельную "
@@ -1815,7 +1888,7 @@ msgid "Could not find storage location ‘%s’."
 msgstr "Не удалось найти расположение хранилища ‘%s’."
 
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:593
+#: libdeja/restic/ResticJob.vala:583
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "внешнее"
@@ -1838,7 +1911,7 @@ msgstr ""
 msgid "Could not understand restic version."
 msgstr "Не удалось понять версию restic."
 
-#: libdeja/restic/ResticPlugin.vala:121
+#: libdeja/restic/ResticPlugin.vala:122
 msgid "This storage location is not yet supported."
 msgstr "Это место хранения пока не поддерживается."
 
@@ -1855,8 +1928,8 @@ msgstr ""
 "Резервное копирование начнется, когда будет доступно безлимитное сетевое "
 "соединение."
 
-#~ msgid "Set Encryption Password"
-#~ msgstr "Установка пароля шифрования"
+#~ msgid "Use _Restic instead of Duplicity"
+#~ msgstr "Использовать _Restic вместо Duplicity"
 
 #~ msgid ""
 #~ "Your backup appears to be corrupted.  You should delete the backup and "
