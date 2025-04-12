@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-08 14:54+0000\n"
-"PO-Revision-Date: 2025-03-10 22:14+0100\n"
+"POT-Creation-Date: 2025-03-19 23:55+0000\n"
+"PO-Revision-Date: 2025-04-12 14:25+0200\n"
 "Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -41,7 +41,7 @@ msgid "_Close"
 msgstr "_Stäng"
 
 #: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
-#: data/ui/PassphraseDialog.ui:29
+#: data/ui/PassphraseDialog.ui:33
 msgid "_Cancel"
 msgstr "_Avbryt"
 
@@ -105,7 +105,7 @@ msgstr "Säkerhetskopierar…"
 #. In the unlikely event the user turned on automatic backups but never
 #. made a backup, we should tell them if we start up and need to be
 #. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
+#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:945
 msgid "Backups needs your input to continue"
 msgstr "Säkerhetskopior kräver inmatning från dig för att fortsätta"
 
@@ -121,28 +121,28 @@ msgstr "Återställ från?"
 msgid "_Search"
 msgstr "_Sök"
 
-#: app/AssistantOperation.vala:166
+#: app/AssistantOperation.vala:173
 msgid "Scanning:"
 msgstr "Söker av:"
 
-#: app/AssistantOperation.vala:167
+#: app/AssistantOperation.vala:174
 msgid "Scanning…"
 msgstr "Söker av…"
 
-#: app/AssistantOperation.vala:271
+#: app/AssistantOperation.vala:278
 msgid "_Details"
 msgstr "_Detaljer"
 
-#: app/AssistantOperation.vala:318 app/Browser.vala:276
+#: app/AssistantOperation.vala:325 app/Browser.vala:320
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "För att fortsätta måste följande paket installeras:"
 
-#: app/AssistantOperation.vala:350
+#: app/AssistantOperation.vala:357
 msgid "Wrong encryption password. Try again."
 msgstr "Fel krypteringslösenord. Försök igen."
 
 #. always default to encrypted
-#: app/AssistantOperation.vala:361
+#: app/AssistantOperation.vala:368
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
@@ -150,20 +150,20 @@ msgstr ""
 "Du behöver ditt lösenord för att återställa dina filer. Du bör skriva ner "
 "lösenordet och spara det."
 
-#: app/AssistantOperation.vala:362
+#: app/AssistantOperation.vala:369
 msgid "_Password-protect your backup"
 msgstr "_Lösenordsskydda din säkerhetskopia"
 
-#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
-#: data/ui/PassphraseDialog.ui:18
+#: app/AssistantOperation.vala:376 app/AssistantOperation.vala:419
+#: app/Browser.vala:193
 msgid "E_ncryption password"
 msgstr "Kr_ypteringslösenord"
 
-#: app/AssistantOperation.vala:378
+#: app/AssistantOperation.vala:385
 msgid "Confir_m password"
 msgstr "B_ekräfta lösenordet"
 
-#: app/AssistantOperation.vala:400
+#: app/AssistantOperation.vala:407
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
@@ -173,48 +173,48 @@ msgstr ""
 "skriv ditt krypteringslösenord igen för att utföra ett snabbt "
 "återställningstest."
 
-#: app/AssistantOperation.vala:419
+#: app/AssistantOperation.vala:426
 msgid "Test every two _months"
 msgstr "Testa varannan _månad"
 
-#: app/AssistantOperation.vala:446
+#: app/AssistantOperation.vala:453
 msgid "_Grant Access"
 msgstr "_Bevilja åtkomst"
 
-#: app/AssistantOperation.vala:511
+#: app/AssistantOperation.vala:555
 msgid "Install Packages"
 msgstr "Installera paket"
 
-#: app/AssistantOperation.vala:526
+#: app/AssistantOperation.vala:570
 msgid "Summary"
 msgstr "Sammandrag"
 
-#: app/AssistantOperation.vala:548
+#: app/AssistantOperation.vala:592
 msgid "Restore Test"
 msgstr "Återställningstest"
 
-#: app/AssistantOperation.vala:556
+#: app/AssistantOperation.vala:600
 msgid "Grant Access"
 msgstr "Bevilja åtkomst"
 
-#: app/AssistantOperation.vala:786
-msgid "Require Password?"
-msgstr "Kräv lösenord?"
-
-#: app/AssistantOperation.vala:788
+#: app/AssistantOperation.vala:607 app/AssistantOperation.vala:859
 msgid "Encryption Password Needed"
 msgstr "Krypteringslösenord krävs"
 
-#: app/AssistantOperation.vala:835
+#: app/AssistantOperation.vala:857
+msgid "Require Password?"
+msgstr "Kräv lösenord?"
+
+#: app/AssistantOperation.vala:896
 msgid "Backups needs your encryption password to continue"
 msgstr "Säkerhetskopior behöver ditt krypteringslösenord för att fortsätta"
 
-#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
+#: app/AssistantOperation.vala:987 data/ui/Browser.ui:277
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Installera"
 
-#: app/AssistantOperation.vala:914 app/Browser.vala:278
+#: app/AssistantOperation.vala:992 app/Browser.vala:322
 msgid "Backups needs to install packages to continue"
 msgstr "Säkerhetskopior behöver installera paket för att fortsätta"
 
@@ -237,6 +237,7 @@ msgstr "Återställ till _specifik mapp"
 #: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
 #: data/ui/ConfigLocationGroup.ui:50 data/ui/ConfigLocationGroup.ui:97
 #: data/ui/ConfigLocationGroup.ui:106 data/ui/ConfigLocationGroup.ui:115
+#: data/ui/ConfigLocationGroup.ui:168
 msgid "_Folder"
 msgstr "_Mapp"
 
@@ -321,11 +322,11 @@ msgstr "Återställning pågår"
 msgid "Cannot back up automatically"
 msgstr "Kan inte säkerhetskopiera automatiskt"
 
-#: app/Browser.vala:217
+#: app/Browser.vala:250
 msgid "Authentication needed"
 msgstr "Autentisering krävs"
 
-#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1016
+#: app/Browser.vala:430 libdeja/duplicity/DuplicityJob.vala:1012
 msgid "No backup files found"
 msgstr "Inga säkerhetskopior hittades"
 
@@ -420,36 +421,40 @@ msgstr ""
 "åtkomst till den."
 
 #. *** Basic entries ***
-#: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
+#: app/ConfigLocationRow.vala:53 libdeja/BackendGoogle.vala:74
 msgid "Google Drive"
 msgstr "Google Drive"
 
-#: app/ConfigLocationRow.vala:54 libdeja/BackendMicrosoft.vala:70
+#: app/ConfigLocationRow.vala:55 libdeja/BackendMicrosoft.vala:70
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:56
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:66
+msgid "Rclone"
+msgstr "Rclone"
+
+#: app/ConfigLocationRow.vala:59
 msgid "Local Folder"
 msgstr "Lokal mapp"
 
-#: app/ConfigLocationRow.vala:58
+#: app/ConfigLocationRow.vala:61
 msgid "Network Server"
 msgstr "Nätverksserver"
 
 #. *** Old deprecated cloud entries, kept just for a kinder migration ***
-#: app/ConfigLocationRow.vala:63
+#: app/ConfigLocationRow.vala:66
 msgid "Google Cloud Storage"
 msgstr "Google Cloud-lagring"
 
-#: app/ConfigLocationRow.vala:65
+#: app/ConfigLocationRow.vala:68
 msgid "OpenStack Swift"
 msgstr "OpenStack Swift"
 
-#: app/ConfigLocationRow.vala:67
+#: app/ConfigLocationRow.vala:70
 msgid "Rackspace Cloud Files"
 msgstr "Rackspace Cloud Files"
 
-#: app/ConfigLocationRow.vala:69
+#: app/ConfigLocationRow.vala:72
 msgid "Amazon S3"
 msgstr "Amazon S3"
 
@@ -663,7 +668,7 @@ msgstr "Lista filer att återställa"
 msgid "An operation is already in progress"
 msgstr "En operation pågår redan"
 
-#: app/main.vala:377
+#: app/main.vala:390
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -687,7 +692,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:482 data/app.metainfo.xml.in:11
+#: app/main.vala:495 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Säkerhetskopior"
 
@@ -925,11 +930,11 @@ msgstr ""
 "körningen av verktygskommandot. Ett exempelvärde kan vara ”trickle -u 500” "
 "som skulle resultera i att deja-dup kör ”trickle -u 500 duplicity …”."
 
-#: data/app.gschema.xml.in:140
+#: data/app.gschema.xml.in:141
 msgid "Type of location to store backup"
 msgstr "Typ av plats för att lagra säkerhetskopior"
 
-#: data/app.gschema.xml.in:141
+#: data/app.gschema.xml.in:142
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
@@ -937,13 +942,13 @@ msgstr ""
 "Typ av plats för säkerhetskopia. Vid ”auto” kommer ett standardvärde väljas "
 "baserat på vad som finns tillgängligt."
 
-#: data/app.gschema.xml.in:153 data/app.gschema.xml.in:176
-#: data/app.gschema.xml.in:189 data/app.gschema.xml.in:197
-#: data/app.gschema.xml.in:204
+#: data/app.gschema.xml.in:155 data/app.gschema.xml.in:178
+#: data/app.gschema.xml.in:191 data/app.gschema.xml.in:199
+#: data/app.gschema.xml.in:206 data/app.gschema.xml.in:218
 msgid "The folder where backups are stored"
 msgstr "Mappen där säkerhetskopior sparas"
 
-#: data/app.gschema.xml.in:154
+#: data/app.gschema.xml.in:156
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
@@ -951,11 +956,11 @@ msgstr ""
 "Mapphierarkin där säkerhetskopior lagras. Sökvägar kan vara absoluta eller i "
 "förhållande till din hemkatalog."
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:163
 msgid "UUID"
 msgstr "UUID"
 
-#: data/app.gschema.xml.in:162
+#: data/app.gschema.xml.in:164
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
@@ -963,23 +968,23 @@ msgstr ""
 "Den unika filsystemsidentifieraren för enheten, används för att känna igen "
 "enheten när den är ansluten."
 
-#: data/app.gschema.xml.in:166 data/ui/Browser.ui:313
+#: data/app.gschema.xml.in:168 data/ui/Browser.ui:350
 msgid "Name"
 msgstr "Namn"
 
-#: data/app.gschema.xml.in:167
+#: data/app.gschema.xml.in:169
 msgid "The name of the external drive."
 msgstr "Namnet på den externa enheten."
 
-#: data/app.gschema.xml.in:171
+#: data/app.gschema.xml.in:173
 msgid "Icon"
 msgstr "Ikon"
 
-#: data/app.gschema.xml.in:172
+#: data/app.gschema.xml.in:174
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "Ikonen för den externa enheten, som en serialiserad GIcon."
 
-#: data/app.gschema.xml.in:177
+#: data/app.gschema.xml.in:179
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
@@ -987,21 +992,33 @@ msgstr ""
 "Mapphierarkin där säkerhetskopior lagras. Sökvägar är i förhållande till "
 "enheten."
 
-#: data/app.gschema.xml.in:184
+#: data/app.gschema.xml.in:186
 msgid "The server address"
 msgstr "Serverns adress"
 
-#: data/app.gschema.xml.in:185
+#: data/app.gschema.xml.in:187
 msgid "The URI of the remote server location."
 msgstr "URI för fjärrserverplatsen."
 
-#: data/app.gschema.xml.in:190
+#: data/app.gschema.xml.in:192 data/app.gschema.xml.in:219
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
 msgstr ""
 "Mapphierarkin där säkerhetskopior lagras. Sökvägar kan vara absoluta eller "
 "relativa till värden."
+
+#: data/app.gschema.xml.in:213
+msgid "The Rclone remote"
+msgstr "Rclone-fjärren"
+
+#: data/app.gschema.xml.in:214
+msgid ""
+"The name of a pre-configured Rclone remote. See Rclone documentation for how "
+"to configure one."
+msgstr ""
+"Namnet på en förkonfigurerad Rclone-fjärr. Se Rclone-dokumentationen för att "
+"se hur du konfigurerar en sådan."
 
 #: data/app.metainfo.xml.in:14
 msgid ""
@@ -1081,7 +1098,7 @@ msgstr "Övervakning för säkerhetskopiering"
 msgid "Schedules backups at regular intervals"
 msgstr "Schemalägger säkerhetskopiering vid regelbundna intervaller"
 
-#: data/ui/Browser.ui:27 data/ui/Browser.ui:306
+#: data/ui/Browser.ui:27 data/ui/Browser.ui:343
 msgid "Files"
 msgstr "Filer"
 
@@ -1114,15 +1131,15 @@ msgstr "A_nslut"
 msgid "Encryption password needed"
 msgstr "Lösenord för kryptering krävs"
 
-#: data/ui/Browser.ui:204
+#: data/ui/Browser.ui:204 data/ui/Browser.ui:241
 msgid "_Enter Password"
 msgstr "_Ange lösenord"
 
-#: data/ui/Browser.ui:277
+#: data/ui/Browser.ui:314
 msgid "Installing packages…"
 msgstr "Installerar paket…"
 
-#: data/ui/Browser.ui:392
+#: data/ui/Browser.ui:429
 msgid "Location"
 msgstr "Plats"
 
@@ -1170,6 +1187,23 @@ msgstr "Å_terställ kontoåtkomst"
 msgid "Ser_ver Address"
 msgstr "Ser_veradress"
 
+#: data/ui/ConfigLocationGroup.ui:147
+msgid "_Remote"
+msgstr "_Fjärr"
+
+#: data/ui/ConfigLocationGroup.ui:158
+msgid ""
+"Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
+"\">its documentation</a> for how to configure a remote."
+msgstr ""
+"Rclone är ett avancerat molnlagringsverktyg. Läs <a href=\"https://"
+"rclone.org/\">dess dokumentation</a> för att lära dig hur du konfigurerar en "
+"fjärr."
+
+#: data/ui/ConfigLocationGroup.ui:180
+msgid "_Reset Config Encryption Password"
+msgstr "Åte_rställ krypteringslösenord för konfiguration"
+
 #: data/ui/ConfigLocationRow.ui:48
 msgid "_Location"
 msgstr "_Plats"
@@ -1190,7 +1224,7 @@ msgstr "Lagringsplats"
 msgid "_Back Up Now"
 msgstr "_Säkerhetskopiera nu"
 
-#: data/ui/PassphraseDialog.ui:30
+#: data/ui/PassphraseDialog.ui:34
 msgid "Con_tinue"
 msgstr "_Fortsätt"
 
@@ -1411,7 +1445,7 @@ msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Väntar på att ”%s” ska anslutas…"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:164
+#: libdeja/BackendRclone.vala:43 monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr ""
 "Säkerhetskopieringen kommer att påbörjas när en nätverksanslutning blir "
@@ -1438,7 +1472,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s på Microsoft OneDrive"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:116
+#: libdeja/BackendMicrosoft.vala:95
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "Du måste tillhandahålla en Microsoft OneDrive-mapp."
 
@@ -1463,6 +1497,32 @@ msgstr "%s-uppgifter för Déjà Dup"
 msgid "You first need to allow Backups to access your %s account."
 msgstr ""
 "Du måste först ge Säkerhetskopior tillstånd att komma åt ditt %s-konto."
+
+#. Translators: %s is a folder.
+#: libdeja/BackendRclone.vala:69
+#, c-format
+msgid "%s with Rclone"
+msgstr "%s med Rclone"
+
+#: libdeja/BackendRclone.vala:77
+msgid "An Rclone remote needs to be set."
+msgstr "En Rclone-fjärr behöver ställas in."
+
+#: libdeja/BackendRclone.vala:145
+msgid "Rclone config encryption password"
+msgstr "Krypteringslösenord för Rclone-konfiguration"
+
+#: libdeja/BackendRclone.vala:176
+msgid "Your Rclone config file is encrypted. Please provide its password."
+msgstr "Din Rclone-konfigurationsfil är krypterad. Ange dess lösenord."
+
+#: libdeja/BackendRclone.vala:177
+msgid "Rclone Config Encryption _Password"
+msgstr "Krypterings_lösenord för Rclone-konfiguration"
+
+#: libdeja/BackendRclone.vala:178
+msgid "Wrong Rclone config encryption password. Try again."
+msgstr "Fel krypteringslösenord för Rclone-konfiguration. Försök igen."
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
@@ -1627,28 +1687,28 @@ msgstr "Pausad (inget nätverk)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:335
+#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:329
 msgid "Backup location is too small."
 msgstr "Plats för säkerhetskopior är för liten."
 
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:336
+#: libdeja/duplicity/DuplicityJob.vala:486 libdeja/restic/ResticJob.vala:330
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Prova att använda en plats med minst %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:491
+#: libdeja/duplicity/DuplicityJob.vala:487
 msgid "(Space for two full backups is required.)"
 msgstr "(Utrymme för två fullständiga säkerhetskopior krävs.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:512
+#: libdeja/duplicity/DuplicityJob.vala:508
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr ""
 "Säkerhetskopieringsplatsen har för lite ledigt utrymme. Frigör åtminstone %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:514
+#: libdeja/duplicity/DuplicityJob.vala:510
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1657,8 +1717,8 @@ msgstr ""
 "Säkerhetskopieringsplatsen har för lite ledigt utrymme. Prova att använda en "
 "plats med minst %s ledigt."
 
-#: libdeja/duplicity/DuplicityJob.vala:534
-#: libdeja/duplicity/DuplicityJob.vala:548
+#: libdeja/duplicity/DuplicityJob.vala:530
+#: libdeja/duplicity/DuplicityJob.vala:544
 msgid "Cleaning up…"
 msgstr "Rensar upp…"
 
@@ -1670,31 +1730,30 @@ msgstr "Rensar upp…"
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
 #. Sometimes Restic doesn't emit an exit_error message like it should.
-#. But we only care if we can detect/process the code.
-#. It also returns an error without an actual message in cases like
-#. restoring where there are some per-file errors, which we don't want
-#. to handle as an error. So we only process this if the code is above 1.
-#. Generic ToolInstance handling will handle the 1 case.
-#: libdeja/duplicity/DuplicityJob.vala:640
-#: libdeja/duplicity/DuplicityJob.vala:1035 libdeja/libtool/ToolJoblet.vala:114
-#: libdeja/restic/ResticInstance.vala:135
+#. So we insert an error message here. And sometimes we caught a stray
+#. "Fatal:" message being printed to the console (--json didn't kick in).
+#. A stray fatal can happen, for example, when calling "snapshots" on a
+#. non-existent folder.
+#: libdeja/duplicity/DuplicityJob.vala:636
+#: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:114
+#: libdeja/restic/ResticInstance.vala:145
 msgid "Failed with an unknown error."
 msgstr "Misslyckades med ett okänt fel."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:850
+#: libdeja/duplicity/DuplicityJob.vala:846
 msgid "Bad encryption password."
 msgstr "Krypteringslösenord är felaktigt."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:899
+#: libdeja/duplicity/DuplicityJob.vala:895
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Kunde inte återställa ”%s”: Filen hittades inte i säkerhetskopian"
 
-#: libdeja/duplicity/DuplicityJob.vala:910
+#: libdeja/duplicity/DuplicityJob.vala:906
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1705,57 +1764,57 @@ msgstr ""
 "den aktuella datorn är %s. Om detta inte var väntat så bör du "
 "säkerhetskopiera till en annan plats."
 
-#: libdeja/duplicity/DuplicityJob.vala:913
+#: libdeja/duplicity/DuplicityJob.vala:909
 msgid "Computer name changed"
 msgstr "Datornamnet har ändrats"
 
-#: libdeja/duplicity/DuplicityJob.vala:948
+#: libdeja/duplicity/DuplicityJob.vala:944
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Åtkomst nekades vid försök att skapa ”%s”."
 
 #. assume error is on backend side
+#: libdeja/duplicity/DuplicityJob.vala:948
 #: libdeja/duplicity/DuplicityJob.vala:952
-#: libdeja/duplicity/DuplicityJob.vala:956
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Åtkomst nekades vid försök att läsa ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:960
+#: libdeja/duplicity/DuplicityJob.vala:956
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Åtkomst nekades vid försök att ta bort ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:967
+#: libdeja/duplicity/DuplicityJob.vala:963
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "Platsen ”%s” för säkerhetskopior finns inte."
 
-#: libdeja/duplicity/DuplicityJob.vala:973
-#: libdeja/duplicity/DuplicityJob.vala:1006
+#: libdeja/duplicity/DuplicityJob.vala:969
+#: libdeja/duplicity/DuplicityJob.vala:1002
 msgid "No space left."
 msgstr "Inget ledigt utrymme kvar."
 
-#: libdeja/duplicity/DuplicityJob.vala:995
+#: libdeja/duplicity/DuplicityJob.vala:991
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Fel vid läsning av filen ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:997
+#: libdeja/duplicity/DuplicityJob.vala:993
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Fel vid skrivning av filen ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1008
+#: libdeja/duplicity/DuplicityJob.vala:1004
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Inget ledigt utrymme på ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1066
+#: libdeja/duplicity/DuplicityJob.vala:1062
 msgid "Uploading…"
 msgstr "Skickar…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1527
+#: libdeja/duplicity/DuplicityJob.vala:1523
 msgid "could not restore test file"
 msgstr "kunde inte återställa testfil"
 
@@ -1777,7 +1836,7 @@ msgstr ""
 msgid "Could not understand duplicity version."
 msgstr "Kunde inte förstå duplicity-version."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:106
+#: libdeja/duplicity/DuplicityPlugin.vala:107
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
@@ -1804,7 +1863,7 @@ msgid "Could not find storage location ‘%s’."
 msgstr "Kunde inte hitta lagringsplatsen ”%s”."
 
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:589
+#: libdeja/restic/ResticJob.vala:583
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "extern"
@@ -1827,7 +1886,7 @@ msgstr ""
 msgid "Could not understand restic version."
 msgstr "Kunde inte förstå restic-version."
 
-#: libdeja/restic/ResticPlugin.vala:121
+#: libdeja/restic/ResticPlugin.vala:122
 msgid "This storage location is not yet supported."
 msgstr "Denna lagringsplats stöds inte ännu."
 
@@ -1844,9 +1903,6 @@ msgstr ""
 
 #~ msgid "Use _Restic instead of Duplicity"
 #~ msgstr "Använd _Restic i stället för Duplicity"
-
-#~ msgid "Set Encryption Password"
-#~ msgstr "Ställ in krypteringslösenord"
 
 #~ msgid ""
 #~ "Your backup appears to be corrupted.  You should delete the backup and "
