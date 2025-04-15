@@ -110,6 +110,13 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
+    <release version="48.1" date="2025-04-14">
+      <description>
+        <p>Improve the message when some source files can't be read during a
+           backup by actually listing the affected files</p>
+      </description>
+      <url>https://gitlab.gnome.org/World/deja-dup/-/releases/48.1</url>
+    </release>
     <release version="48.0" date="2025-03-21">
       <description>
         <p>Restic can be used for new backups and Rclone support is availabe</p>

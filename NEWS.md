@@ -3,6 +3,10 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
+# 48.1
+- Restic: improve the message when some source files can't be read during a
+  backup by actually listing the affected files
+
 # 48.0
 - Add new Rclone storage location option that can reference existing Rclone
   remotes, thus allowing backing up to a wide variety of cloud providers

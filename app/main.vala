@@ -368,6 +368,11 @@ public class DejaDupApp : Adw.Application
     var restic = "";
 #endif
     dialog.release_notes = """
+      <p>48.1</p>
+      <ul>
+        <li>Restic: improve the message when some source files can't be read
+            during a backup by actually listing the affected files</li>
+      </ul>
       <p>48.0</p>
       <ul>
         %s
