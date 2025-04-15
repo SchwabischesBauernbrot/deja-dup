@@ -94,6 +94,12 @@ internal class ResticInstance : ToolInstance
 
   void process_exit_error(int code, string message)
   {
+    // Ignore "at least one source file could not be read" errors.
+    // We separately catch each error message as it comes through and collect
+    // them, but we don't want to treat it like a complete backup error.
+    if (code == ERROR_INVALID_SOURCE_DATA)
+      return;
+
     // Handle cases that aren't converted to a code yet
     // FIXME: need to fix these upstream to emit a json message instead
     if (message.has_suffix(": no space left on device")) {
