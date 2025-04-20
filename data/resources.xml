@@ -39,6 +39,8 @@ SPDX-FileCopyrightText: Michael Terry
     <file preprocess="xml-stripblanks" alias="icons/scalable/places/deja-dup-google-drive.svg">icons/deja-dup-google-drive.svg</file>
     <file preprocess="xml-stripblanks" alias="icons/scalable/places/deja-dup-microsoft-onedrive.svg">icons/deja-dup-microsoft-onedrive.svg</file>
     <file preprocess="xml-stripblanks" alias="icons/scalable/places/deja-dup-rclone.svg">icons/deja-dup-rclone.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/status/exclamation-mark-symbolic.svg">icons/exclamation-mark-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/status/info-outline-symbolic.svg">icons/info-outline-symbolic.svg</file>
     <!-- add our main app icons as fallbacks of last resort -->
     <file preprocess="xml-stripblanks" alias="icons/scalable/apps/@icon@.svg">icons/@icon@.svg</file>
     <file preprocess="xml-stripblanks" alias="icons/scalable/apps/@icon@-symbolic.svg">icons/org.gnome.DejaDup-symbolic.svg</file>

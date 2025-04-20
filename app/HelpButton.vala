@@ -9,7 +9,7 @@ using GLib;
 [GtkTemplate (ui = "/org/gnome/DejaDup/HelpButton.ui")]
 public class HelpButton : Adw.Bin, Gtk.Buildable
 {
-  public string icon_name {get; set; default = "dialog-information-symbolic";}
+  public string icon_name {get; set; default = "info-outline-symbolic";}
 
   [GtkChild]
   unowned Gtk.Box box;

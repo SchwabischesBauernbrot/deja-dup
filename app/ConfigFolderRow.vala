@@ -46,10 +46,10 @@ public class ConfigFolderRow : Adw.ActionRow
 
     if (has_warning) {
       warning_button.visible = true;
-      add_css_class("error");
+      add_css_class("warning");
     } else {
       warning_button.visible = false;
-      remove_css_class("error");
+      remove_css_class("warning");
     }
   }
 

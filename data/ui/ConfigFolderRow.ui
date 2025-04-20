@@ -10,7 +10,7 @@ SPDX-FileCopyrightText: Michael Terry
 
     <child>
       <object class="HelpButton" id="warning_button">
-        <property name="icon-name">dialog-warning-symbolic</property>
+        <property name="icon-name">exclamation-mark-symbolic</property>
         <property name="valign">center</property>
         <property name="visible">false</property>
         <child>
