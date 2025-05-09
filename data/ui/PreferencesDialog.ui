@@ -51,30 +51,5 @@ SPDX-FileCopyrightText: Michael Terry
     <child>
       <object class="ConfigFolderPage"/>
     </child>
-    <child>
-      <object class="AdwPreferencesPage" id="labs_page">
-        <property name="visible">0</property>
-        <property name="icon_name">applications-science-symbolic</property>
-        <property name="title" translatable="yes">Labs</property>
-        <child>
-          <object class="AdwPreferencesGroup" id="restic_group">
-            <property name="visible">0</property>
-            <property name="title" translatable="yes">Restic</property>
-            <child>
-              <object class="ConfigResticRow"/>
-            </child>
-            <child>
-              <object class="GtkLabel" id="restic_description">
-                <property name="margin_top">8</property>
-                <property name="margin_start">16</property>
-                <property name="margin_end">16</property>
-                <property name="wrap">1</property>
-                <property name="xalign">0</property>
-              </object>
-            </child>
-          </object>
-        </child>
-      </object>
-    </child>
   </template>
 </interface>

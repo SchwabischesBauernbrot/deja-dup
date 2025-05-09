@@ -8,7 +8,7 @@ project(
   'vala',
   license: 'GPL-3.0-or-later',
   meson_version: '>= 0.64',
-  version: '48.1',
+  version: '49.alpha',
 )
 
 gnome = import('gnome')
@@ -105,13 +105,6 @@ endif
 
 if get_option('enable_borg')
   add_project_arguments('--define=ENABLE_BORG', language: 'vala')
-endif
-
-if get_option('enable_restic')
-  add_project_arguments('--define=ENABLE_RESTIC', language: 'vala')
-  if get_option('restic_by_default')
-    add_project_arguments('--define=RESTIC_BY_DEFAULT', language: 'vala')
-  endif
 endif
 
 add_test_setup(

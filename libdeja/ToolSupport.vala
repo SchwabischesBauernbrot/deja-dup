@@ -31,18 +31,12 @@ ToolPlugin make_borg_tool() throws OptionError
 #endif
 }
 
-#if ENABLE_RESTIC
 ToolPlugin restic_tool = null;
-#endif
 ToolPlugin make_restic_tool() throws OptionError
 {
-#if ENABLE_RESTIC
   if (restic_tool == null)
     restic_tool = new ResticPlugin();
   return restic_tool;
-#else
-  throw new OptionError.BAD_VALUE(unsupported_msg("Restic"));
-#endif
 }
 
 ToolPlugin duplicity_tool = null;
@@ -59,16 +53,12 @@ ToolPlugin make_tool(string tool_name) throws OptionError
   {
     case "borg":
       return make_borg_tool();
-    case "restic":
-      return make_restic_tool();
+    case "duplicity":
+      return make_duplicity_tool();
     case "auto":
-#if ENABLE_RESTIC && RESTIC_BY_DEFAULT
       return make_restic_tool();
-#else
-      return make_duplicity_tool();
-#endif
     default:
-      return make_duplicity_tool();
+      return make_restic_tool();
   }
 }
 

@@ -23,9 +23,9 @@ patch, try reading [CONTRIBUTING.md](CONTRIBUTING.md) instead.
 You can also see these listed in [meson.build](meson.build), but for your
 convenience:
 
-- Adwaita 1.6
-- GLib 2.76
-- GTK 4.12
+- Adwaita 1.7
+- GLib 2.80
+- GTK 4.18
 - JSON-GLib 1.2
 - libgpg-error 1.33
 - libsecret 0.18.6
@@ -33,35 +33,24 @@ convenience:
 
 ### Runtime Dependencies
 
+- Restic (0.17.1 or greater)
 - Duplicity (2.1.0 or greater)
+- Rclone
 - GVfs, its FUSE layer, and its backends (it'd be nice to ensure the `afp`,
   `dav`, `ftp`, `nfs`, `sftp`, and `smb` backends at least are installed)
-- Rclone
+
+### Duplicity
+
+Duplicity was the previous default backend.
+
+It is still used when reading / writing to existing Duplicity repositories.
+Because of this, it is still necessary to depend on Duplicity.
+
+Over time, it may be less and less necessary.
+If you want to avoid a hard-dependency on it,
+you can enable PackageKit support.
 
 ## Optional Dependencies
-
-### Restic
-
-Restic is an alternative backup tool (instead of Duplicity) that Déjà Dup
-supports. It is not yet enabled by default.
-
-Eventually, we may switch to it for some advanced features that Duplicity can't
-provide, like changing the encryption password or more fine-tuned storage
-management.
-
-Once enabled, users still have to opt-into the feature, with a big warning
-about its experimental nature.
-Thus, it should be safe to enable.
-I'd love it if you could, so that I get more user testing and feedback.
-
-Here's how you enable it as an opt-in feature for users:
-
-- Set `-Denable_restic=true` when building
-- Depend on `restic` 0.17.1
-
-To go even further and enable it by default (i.e. without an opt-in, only
-using Duplicity for existing backups):
-- Also set `-Drestic_by_default=true`
 
 ### PackageKit
 

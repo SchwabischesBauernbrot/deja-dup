@@ -13,7 +13,7 @@ SPDX-FileCopyrightText: Michael Terry
 
   <name xml:lang="en">Déjà Dup</name>
   <shortdesc xml:lang="en">Déjà Dup Backups</shortdesc>
-  <description xml:lang="en">Déjà Dup is a simple backup tool. It hides the complexity of backing up the Right Way (encrypted, off-site, and regular) and uses Restic &amp; Duplicity behind the scenes.</description>
+  <description xml:lang="en">Déjà Dup is a simple backup tool. It hides the complexity of backing up the Right Way (encrypted, off-site, and regular) and uses Restic behind the scenes.</description>
   <license rdf:resource="https://spdx.org/licenses/GPL-3.0-or-later" />
   <homepage rdf:resource="https://apps.gnome.org/DejaDup/" />
   <support-forum rdf:resource="https://discourse.gnome.org/tags/c/applications/7/deja-dup" />

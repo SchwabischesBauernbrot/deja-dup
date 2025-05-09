@@ -7,11 +7,6 @@
 # ********************************************************
 
 
-# Experimental restic support, feel free to enable - users still have to opt in to actually using it.
-# Note that enabling restic will also require rclone to be installed (rclone-specific options are below)
-option('enable_restic', type: 'boolean', value: false, description: 'Enable Restic support')
-option('restic_by_default', type: 'boolean', value: false, description: 'Use Restic by default')
-
 # Wildly experimental borg support, not even exposed in UI yet. You likely don't want to enable this.
 option('enable_borg', type: 'boolean', value: false, description: 'Enable experimental borg support')
 
@@ -45,3 +40,7 @@ option('profile', type: 'string', value: '', description: 'Profile name, for par
 # Note that the installed mimetypes we use for the OAuth login flow are based off these option values.
 option('google_client_id', type: 'string', value: '916137916439-evn6skqan91m96fmsskk8102e3iepv22.apps.googleusercontent.com', description: 'Google API client ID')
 option('microsoft_client_id', type: 'string', value: '5291592c-3c09-44fb-a275-5027aa238645', description: 'Microsoft API client ID')
+
+# Deprecated options
+option('enable_restic', type: 'boolean', value: false, description: 'Enable Restic support', deprecated: true)
+option('restic_by_default', type: 'boolean', value: false, description: 'Use Restic by default', deprecated: true)

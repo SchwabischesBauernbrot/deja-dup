@@ -7,8 +7,7 @@ SPDX-FileCopyrightText: Michael Terry
 
 Déjà Dup is a simple backup tool. It hides the complexity of backing up the
 Right Way (encrypted, off-site, and regular) and uses
-[Restic](https://restic.net/) & [Duplicity](https://duplicity.gitlab.io/)
-behind the scenes.
+[Restic](https://restic.net/) behind the scenes.
 
  * Support for local, remote, or cloud backup locations such as Google Drive
  * Securely encrypts and compresses your data

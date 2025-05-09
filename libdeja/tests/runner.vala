@@ -712,7 +712,6 @@ void duplicity_run()
   }
 }
 
-#if ENABLE_RESTIC
 string parse_path(string path)
 {
   return path.replace("$HOME", Environment.get_home_dir())
@@ -1106,7 +1105,6 @@ void restic_run()
     assert_not_reached();
   }
 }
-#endif
 
 const OptionEntry[] OPTIONS = {
   {null}
@@ -1166,14 +1164,12 @@ int main(string[] args)
     found_group = true;
   }
 
-#if ENABLE_RESTIC
   if (keyfile.has_group("Restic")) {
     var suite = new TestSuite("restic");
     suite.add(new TestCase(testname, backup_setup, restic_run, backup_teardown));
     TestSuite.get_root().add_suite((owned)suite);
     found_group = true;
   }
-#endif
 
   if (!found_group)
     assert_not_reached();
