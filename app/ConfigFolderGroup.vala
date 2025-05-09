@@ -9,20 +9,32 @@ using GLib;
 [GtkTemplate (ui = "/org/gnome/DejaDup/ConfigFolderGroup.ui")]
 public class ConfigFolderGroup : Adw.PreferencesGroup
 {
-  public string key {get; construct;}
-  public bool check_access {get; construct;}
-  public string add_label {get; construct;}
+  public string key {get; set;}
+  public bool check_access {get; set;}
+  public string add_label {get; set;}
 
   [GtkChild]
   unowned Gtk.Widget add_row;
 
   DejaDup.FilteredSettings settings;
   List<unowned Gtk.Widget> rows;
-  construct {
+
+  [GtkCallback]
+  void on_key_changed()
+  {
+    if (key == null)
+      return;
+
     settings = DejaDup.get_settings();
     settings.bind_writable(key, this, "sensitive", false);
 
     settings.changed[key].connect(() => {update_list_items.begin();});
+    update_list_items.begin();
+  }
+
+  [GtkCallback]
+  void on_check_access_changed()
+  {
     update_list_items.begin();
   }
 

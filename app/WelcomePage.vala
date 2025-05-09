@@ -7,8 +7,11 @@
 using GLib;
 
 [GtkTemplate (ui = "/org/gnome/DejaDup/WelcomePage.ui")]
-public class WelcomePage : Gtk.Box
+public class WelcomePage : Adw.NavigationPage
 {
+  signal void back_up();
+  signal void browse(DejaDup.Backend backend);
+
   [GtkChild]
   unowned Adw.StatusPage status_page;
 
@@ -17,8 +20,18 @@ public class WelcomePage : Gtk.Box
   }
 
   [GtkCallback]
+  void on_initial_backup()
+  {
+    var dlg = new FirstBackupDialog();
+    dlg.back_up.connect(() => {back_up();});
+    dlg.present(this);
+  }
+
+  [GtkCallback]
   void on_initial_restore()
   {
-    DejaDupApp.get_instance().start_custom_restore();
+    var dlg = new RestoreLocationDialog();
+    dlg.browse.connect((backend) => {browse(backend);});
+    dlg.present(this);
   }
 }

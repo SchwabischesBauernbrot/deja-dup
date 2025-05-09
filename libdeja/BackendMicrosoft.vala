@@ -107,6 +107,11 @@ public class BackendMicrosoft : BackendOAuth
 
   public string fill_envp(ref List<string> envp)
   {
+    // Setting the config path to empty prevents Rclone from trying to read
+    // from its default config file (which we don't need, but might be
+    // encrypted and thus cause an error).
+    envp.append("RCLONE_CONFIG=");
+
     envp.append("RCLONE_ONEDRIVE_CLIENT_ID=" + client_id);
     envp.append("RCLONE_ONEDRIVE_TOKEN=" + full_token);
     envp.append("RCLONE_ONEDRIVE_DRIVE_ID=" + drive_id);

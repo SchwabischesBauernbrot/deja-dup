@@ -172,8 +172,12 @@ async void tool_detect() throws Error
 
   DejaDup.ToolPlugin plugin;
 
-  // check that the default tool on an empty folder is correct
+  // check that the detected tool on an empty folder is null
   plugin = yield DejaDup.get_tool_for_backend(backend);
+  assert(plugin == null);
+
+  // is the default tool correct?
+  plugin = DejaDup.get_default_tool();
 #if ENABLE_RESTIC && RESTIC_BY_DEFAULT
   assert(plugin.name == "restic");
 #else
@@ -182,11 +186,11 @@ async void tool_detect() throws Error
 
   // can adjust the tool for empty folders
   DejaDup.get_settings().set_string("tool-when-new", "restic");
-  plugin = yield DejaDup.get_tool_for_backend(backend);
+  plugin = DejaDup.get_default_tool();
   assert(plugin.name == "restic");
 
   DejaDup.get_settings().set_string("tool-when-new", "duplicity");
-  plugin = yield DejaDup.get_tool_for_backend(backend);
+  plugin = DejaDup.get_default_tool();
   assert(plugin.name == "duplicity");
 
   // can detect duplicity files

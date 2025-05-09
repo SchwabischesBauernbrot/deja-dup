@@ -7,25 +7,35 @@ SPDX-FileCopyrightText: Michael Terry
 <gresources>
   <!-- intentionally not using profile, to make it easier to reference from vala -->
   <gresource prefix="/org/gnome/DejaDup">
+    <file preprocess="xml-stripblanks">ActionDialog.ui</file>
     <file preprocess="xml-stripblanks">Browser.ui</file>
     <file preprocess="xml-stripblanks">BrowserGridItem.ui</file>
+    <file preprocess="xml-stripblanks">BrowserPage.ui</file>
+    <file preprocess="xml-stripblanks">ConfigExcludeFolderGroup.ui</file>
     <file preprocess="xml-stripblanks">ConfigFolderGroup.ui</file>
     <file preprocess="xml-stripblanks">ConfigFolderPage.ui</file>
     <file preprocess="xml-stripblanks">ConfigFolderRow.ui</file>
+    <file preprocess="xml-stripblanks">ConfigIncludeFolderGroup.ui</file>
     <file preprocess="xml-stripblanks">ConfigLocationGroup.ui</file>
     <file preprocess="xml-stripblanks">ConfigLocationRow.ui</file>
+    <file preprocess="xml-stripblanks">FirstBackupDialog.ui</file>
     <file preprocess="xml-stripblanks">HeaderBar.ui</file>
     <file preprocess="xml-stripblanks">HelpButton.ui</file>
     <file preprocess="xml-stripblanks">MainWindow.ui</file>
+    <file preprocess="xml-stripblanks">OperationBanner.ui</file>
+    <file preprocess="xml-stripblanks">OperationStatusPage.ui</file>
     <file preprocess="xml-stripblanks">OverviewPage.ui</file>
     <file preprocess="xml-stripblanks">OverviewToolbarView.ui</file>
     <file preprocess="xml-stripblanks">PassphraseDialog.ui</file>
     <file preprocess="xml-stripblanks">PreferencesDialog.ui</file>
     <file preprocess="xml-stripblanks">PrimaryMenuButton.ui</file>
     <file preprocess="xml-stripblanks">RecentBackupRow.ui</file>
+    <file preprocess="xml-stripblanks">RestoreLocationDialog.ui</file>
+    <file preprocess="xml-stripblanks">RestoreTargetDialog.ui</file>
+    <file preprocess="xml-stripblanks">RestoreTargetWarningButton.ui</file>
     <file preprocess="xml-stripblanks">RestoreToolbarView.ui</file>
     <file preprocess="xml-stripblanks">ServerAddressHelp.ui</file>
-    <file preprocess="xml-stripblanks">SnapBanner.ui</file>
+    <file preprocess="xml-stripblanks">SnapshotsPage.ui</file>
     <file preprocess="xml-stripblanks">SwitchRow.ui</file>
     <file preprocess="xml-stripblanks">TimeCombo.ui</file>
     <file preprocess="xml-stripblanks">WelcomePage.ui</file>

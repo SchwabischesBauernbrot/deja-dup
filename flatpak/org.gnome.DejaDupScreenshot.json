@@ -45,8 +45,9 @@ SPDX-FileCopyrightText: Michael Terry
           "type": "script",
           "dest-filename": "wrapper",
           "commands": [
-            "mkdir -p ~/.deja-demo/src/full ~/.deja-demo/src/empty",
-            "cd ~/.deja-demo/src/full",
+            "rm -r ~/.deja-demo/src",
+            "mkdir -p ~/.deja-demo/src",
+            "cd ~/.deja-demo/src",
             "mkdir -p Recipes Homework Pictures Music",
             "touch screen1.png screen2.png screen3.png",
             "touch report.odt TODO.txt memo.ogg notes.txt",

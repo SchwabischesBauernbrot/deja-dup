@@ -83,15 +83,12 @@ public class BackendRclone : Backend
 
   async bool is_rclone_config_encrypted()
   {
-    // clear out an existing password else it will interfere
-    config_password = null;
-
     // There is also an "encryption check" command, but that seems more
     // interested in confirming you have the right password already.
     // Unencrypted returns 1 and encrypted-but-bad-password also returns 1.
     // But trying to remove a password without providing one does have a clear
     // difference. (we do use encryption check below for validating password)
-    var rclone = yield Rclone.run(this, {"config", "encryption", "remove"}, false);
+    var rclone = yield Rclone.run({"config", "encryption", "remove"});
     try {
       yield rclone.wait_async();
     } catch (Error err) {
@@ -107,7 +104,7 @@ public class BackendRclone : Backend
     if (config_password == null)
       return false;
 
-    var rclone = yield Rclone.run(this, {"config", "encryption", "check"}, false);
+    var rclone = yield Rclone.run({"config", "encryption", "check"}, this, false);
     try {
       yield rclone.wait_async();
     } catch (Error err) {
@@ -166,7 +163,8 @@ public class BackendRclone : Backend
   public override async void prepare() throws Error
   {
     if (yield is_rclone_config_encrypted()) {
-      config_password = yield lookup_config_password();
+      if (config_password == null)
+        config_password = yield lookup_config_password();
 
       var repeat = false;
       while (!yield is_rclone_config_password_valid()) {
@@ -190,6 +188,8 @@ public class BackendRclone : Backend
 
     if (save)
       yield store_config_password();
+    else
+      yield clear_config_password();
 
     if (config_password_callback != null)
       config_password_callback();

@@ -9,116 +9,81 @@ using GLib;
 [GtkTemplate (ui = "/org/gnome/DejaDup/RestoreToolbarView.ui")]
 public class RestoreToolbarView : Adw.Bin
 {
-  const ActionEntry[] ACTIONS = {
-    {"select-all", select_all},
-    {"go-up", go_up},
-    {"search", activate_search},
-  };
+  public signal void restore();
+
+  public Gtk.Widget content {get; set;}
+  public Browser browser {get; set;}
+  public bool thin_mode {get; set;}
+
+  public void activate_search() {
+    search_bar.search_mode_enabled = true;
+  }
 
   [GtkChild]
-  unowned HeaderBar header;
+  unowned Adw.ToolbarView view;
+  [GtkChild]
+  unowned Gtk.Button restore_button;
   [GtkChild]
   unowned Gtk.SearchBar search_bar;
   [GtkChild]
   unowned Gtk.SearchEntry search_entry;
   [GtkChild]
-  unowned Browser browser;
-  [GtkChild]
-  unowned Gtk.Button restore_button;
-  [GtkChild]
-  unowned TimeCombo timecombo;
-  [GtkChild]
-  unowned Adw.ViewSwitcherBar switcher_bar;
+  unowned Gtk.ActionBar action_bar;
 
-  unowned MainWindow app_window;
-  SimpleActionGroup action_group;
+  construct {
+    var op_watcher = DejaDup.OperationWatcher.get_instance();
+    op_watcher.notify["active"].connect(update_restore_button);
+    update_restore_button();
 
-  construct
+    notify["browser"].connect(new_browser);
+  }
+
+  void new_browser()
   {
-    var application = DejaDupApp.get_instance();
+    if (browser == null)
+      return;
 
-    // Set up actions
-    action_group = new SimpleActionGroup();
-    action_group.add_action_entries(ACTIONS, this);
-    application.set_accels_for_action("restore.select-all", {"<Control>A"});
-    application.set_accels_for_action("restore.go-up", {"<Alt>Left", "<Alt>Up"});
-    application.set_accels_for_action("restore.search", {"<Control>F"});
-
-    var go_up_action = action_group.lookup_action("go-up");
-    browser.bind_property("can-go-up", go_up_action, "enabled", BindingFlags.SYNC_CREATE);
-
-    var select_all_action = action_group.lookup_action("select-all");
-    browser.bind_property("files-filled", select_all_action, "enabled", BindingFlags.SYNC_CREATE);
-
-    search_bar.bind_property("search-mode-enabled", header,
-                             "search-active", BindingFlags.BIDIRECTIONAL);
-    browser.bind_property("files-filled", header, "search-sensitive",
-                          BindingFlags.SYNC_CREATE);
-    browser.notify["has-selection"].connect(selection_changed);
-
-    search_entry.search_changed.connect(update_search_filter);
-    browser.folder_changed.connect(folder_changed);
+    browser.notify["has-selection"].connect(update_restore_button);
+    update_restore_button();
   }
 
-  public void bind_to_window(MainWindow win)
+  void update_restore_button()
   {
-    var main_stack = win.get_view_stack();
-    app_window = win;
-    header.stack = main_stack;
-    switcher_bar.stack = main_stack;
-
-    app_window.notify["thin-mode"].connect(update_header_bar);
-    update_header_bar();
-
-    // Drop action group when not in focus
-    main_stack.notify["visible-child"].connect(() => {
-      var is_visible_page = main_stack.visible_child == this;
-      browser.is_visible_page = is_visible_page;
-      if (is_visible_page) {
-        app_window.insert_action_group("restore", action_group);
-      } else {
-        app_window.insert_action_group("restore", null);
-      }
-    });
-
-    browser.bind_to_window(win, timecombo);
-  }
-
-  void go_up() {
-    browser.go_up();
-  }
-
-  void select_all() {
-    browser.select_all();
-  }
-
-  void activate_search() {
-    search_bar.search_mode_enabled = true;
-    search_entry.grab_focus();
-  }
-
-  void update_search_filter()
-  {
-    browser.search_filter = search_entry.text;
-  }
-
-  void folder_changed() {
-    search_bar.search_mode_enabled = false;
-  }
-
-  void selection_changed() {
-    restore_button.sensitive = browser.has_selection;
+    var active_op = DejaDup.OperationWatcher.get_instance().active;
+    var has_selection = browser != null && browser.has_selection;
+    restore_button.sensitive = !active_op && has_selection;
   }
 
   [GtkCallback]
-  void start_restore()
-  {
-    browser.start_restore();
+  void go_up() {
+    if (browser != null)
+      browser.go_up();
   }
 
-  void update_header_bar()
+  [GtkCallback]
+  void on_search_changed()
   {
-    header.title_visible = !app_window.thin_mode;
-    switcher_bar.reveal = app_window.thin_mode;
+    if (browser != null)
+      browser.search_filter = search_entry.text;
+  }
+
+  [GtkCallback]
+  void emit_restore()
+  {
+    restore();
+  }
+
+  [GtkCallback]
+  void on_thin_mode_changed()
+  {
+    // OK we have to move the search bar up or down
+    view.remove(search_bar);
+    if (thin_mode) {
+      view.add_bottom_bar(search_bar);
+      view.remove(action_bar);
+      view.add_bottom_bar(action_bar);
+    }
+    else
+      view.add_top_bar(search_bar);
   }
 }

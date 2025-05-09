@@ -5,11 +5,14 @@
 Type=backup
 
 [Duplicity]
-Runs=status;dry 1;dry 2;backup;status-restore;verify;
+Runs=status 1;dry 1;status 2;dry 2;backup;status-restore;verify;
 
 [Duplicity dry 1]
 #ERROR 3 'new' 'old'
 Output=true
+
+[Duplicity status 2]
+ExtraArgs=--allow-source-mismatch
 
 [Duplicity dry 2]
 ExtraArgs=--allow-source-mismatch

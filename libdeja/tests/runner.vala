@@ -332,18 +332,23 @@ class BackupRunner : Object
     op.progress.connect((percent) => {
     });
 
-    op.passphrase_required.connect(() => {
+    op.passphrase_required.connect((repeat, first) => {
+      if (first) {
+        op.set_passphrase.begin(null, false);
+        return; // ignore the initial report
+      }
       Test.message("Passphrase required");
       if (passphrases == 0)
         warning("Passphrase needed but not provided");
       else {
         passphrases--;
-        op.set_passphrase("test");
+        op.set_passphrase.begin("test", false);
       }
     });
 
     op.question.connect((title, msg) => {
       Test.message("Question asked: %s, %s", title, msg);
+      op.resume();
     });
 
     var seen_is_full = false;
@@ -501,7 +506,7 @@ void process_operation_block(KeyFile keyfile, string group, BackupRunner br) thr
   }
   var type = keyfile.get_string(group, "Type");
   if (type == "backup")
-    br.op = new DejaDup.OperationBackup(DejaDup.Backend.get_default());
+    br.op = new DejaDup.OperationBackup(DejaDup.Backend.get_default(), false);
   else if (type == "restore") {
     // Create a FileTree to pass the restore operation. In the future, we might
     // want to have scripts also walk us through a list operation. But for now,

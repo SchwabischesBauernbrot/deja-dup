@@ -9,18 +9,13 @@ using GLib;
 
 public class DejaDupApp : Adw.Application
 {
-  public DejaDup.Backend custom_backend {get; set; default = null;}
-  public signal void operation_started();
-
   WeakRef main_window;
   WeakRef preferences_window;
-  WeakRef operation;
   SimpleAction preferences_action = null;
   SimpleAction quit_action = null;
 
   const OptionEntry[] OPTIONS = {
     {"version", 0, 0, OptionArg.NONE, null, N_("Show version"), null},
-    {"restore", 0, 0, OptionArg.NONE, null, N_("Restore given files"), null},
     {"backup", 0, 0, OptionArg.NONE, null, N_("Immediately start a backup"), null},
     {"auto", 0, OptionFlags.HIDDEN, OptionArg.NONE, null, null, null},
     {"delay", 0, OptionFlags.HIDDEN, OptionArg.STRING, null, null, null},
@@ -39,7 +34,7 @@ public class DejaDupApp : Adw.Application
     {"preferences", preferences},
     {"help", help},
     {"about", about},
-    {"quit", quit},
+    {"close", close_window},
     // redundant with default activation usually, but is used by notifications
     {"show", show},
   };
@@ -85,29 +80,7 @@ public class DejaDupApp : Adw.Application
         files += command_line.create_file_for_arg(filename);
     }
 
-    if (options.contains("restore")) {
-      if (files.length == 0) {
-        command_line.printerr("%s\n", _("Please list files to restore"));
-        return 1;
-      }
-
-      if (get_operation() != null) {
-        command_line.printerr("%s\n", _("An operation is already in progress"));
-        return 1;
-      }
-
-      var file_list = new List<File>();
-      foreach (var file in files)
-        file_list.append(file);
-
-      restore_files(file_list);
-    }
-    else if (options.contains("backup")) {
-      if (get_operation() != null) {
-        command_line.printerr("%s\n", _("An operation is already in progress"));
-        return 1;
-      }
-
+    if (options.contains("backup")) {
       backup_full(options.contains("auto"));
     }
     else if (options.contains("delay")) {
@@ -145,33 +118,20 @@ public class DejaDupApp : Adw.Application
   {
     base.activate();
 
-    // No matter what, we want to ensure a main window.
     ensure_app_window();
-    get_app_window().visible = true;
-
-    // Now present either the operation dialog or the window
-    if (get_operation() != null) {
-      var was_parented = get_operation().parent != null;
-      get_operation().present(get_app_window());
-      if (!was_parented) {
-        get_operation().unref(); // was ref'd in assign_op()
-      }
-    } else
-      get_app_window().present();
+    get_app_window().present();
   }
 
   public override void open(GLib.File[] files, string hint)
   {
-    var oauth_backend = get_restore_backend() as DejaDup.BackendOAuth;
+    var operation = OperationLauncher.get_instance().operation;
 
-    // We might be in middle of oauth flow, and are given an expected redirect uri
-    // like 'com.googleusercontent.apps.123:/oauth2redirect?code=xxx'
-    if (files.length == 1 && oauth_backend != null)
+    // We might be in middle of oauth flow, and are given an expected redirect
+    // uri like 'com.googleusercontent.apps.123:/oauth2redirect?code=xxx'
+    if (files.length == 1 && operation != null)
     {
       var provided_uri = files[0].get_uri();
-      // Normalize backend URI through gio, so it matches incoming URI format (slashes after colon, etc)
-      var expected_uri = File.new_for_uri(oauth_backend.get_redirect_uri()).get_uri();
-      if (provided_uri.has_prefix(expected_uri) && oauth_backend.continue_authorization(provided_uri)) {
+      if (operation.set_oauth_token(provided_uri)) {
         activate();
         return;
       }
@@ -182,14 +142,15 @@ public class DejaDupApp : Adw.Application
       warning("Ignoring unexpected file: %s", file.get_parse_name());
   }
 
-  MainWindow? get_app_window()
+  public MainWindow? get_app_window()
   {
     return main_window.get() as MainWindow;
   }
 
-  AssistantOperation? get_operation()
+  public bool is_focused()
   {
-    return operation.get() as AssistantOperation;
+    var window = get_app_window();
+    return window != null && window.is_active && window.visible;
   }
 
   void show()
@@ -197,10 +158,17 @@ public class DejaDupApp : Adw.Application
     activate();
   }
 
-  bool exit_cleanly()
+  bool exit_cleanly() // used for signal handlers
   {
     quit();
     return Source.REMOVE;
+  }
+
+  void close_window() // used for ctrl+w/ctrl+q
+  {
+    var window = get_app_window();
+    if (window != null)
+      window.close();
   }
 
   // Eventually, when we can assume that the system supports color schemes,
@@ -224,14 +192,16 @@ public class DejaDupApp : Adw.Application
     base.startup();
     DejaDup.gui_initialize();
 
-    add_action_entries(ACTIONS, this);
     set_accels_for_action("app.help", {"F1"});
     set_accels_for_action("app.preferences", {"<Control>comma"});
-    set_accels_for_action("app.quit", {"<Control>w", "<Control>q"});
-    preferences_action = lookup_action("preferences") as SimpleAction;
-    quit_action = lookup_action("quit") as SimpleAction;
+    set_accels_for_action("app.close", {"<Control>w", "<Control>q"});
+    set_accels_for_action("restore.select-all", {"<Control>a"});
+    set_accels_for_action("restore.go-up", {"<Alt>Up"});
+    set_accels_for_action("restore.search", {"<Control>f"});
 
-    notify["custom-backend"].connect(check_preferences_enabled);
+    add_action_entries(ACTIONS, this);
+    preferences_action = lookup_action("preferences") as SimpleAction;
+    quit_action = lookup_action("close") as SimpleAction;
 
     // Cleanly exit (shutting down duplicity as we go)
     Unix.signal_add(ProcessSignal.HUP, exit_cleanly);
@@ -263,51 +233,11 @@ public class DejaDupApp : Adw.Application
 
   public override void shutdown()
   {
-    if (get_operation() != null)
-      get_operation().stop();
+    var current_op = OperationLauncher.get_instance().operation;
+    if (current_op != null)
+      current_op.stop();
+    Notifications.withdraw();
     base.shutdown();
-  }
-
-  void check_preferences_enabled()
-  {
-    preferences_action.set_enabled(get_operation() == null && custom_backend == null);
-  }
-
-  void operation_closing(AssistantOperation op)
-  {
-    // If we never parented the operation dialog (e.g. auto backup that
-    // succeeded and never needed to be opened/visible), we want to clean
-    // up the ref() we added in assign_op so that the dialog can die.
-    if (op.parent == null)
-      op.unref();
-  }
-
-  void operation_destroyed()
-  {
-    check_preferences_enabled();
-    quit_action.set_enabled(true);
-  }
-
-  void assign_op(AssistantOperation op, bool automatic)
-  {
-    if (get_operation() != null) {
-      warning("Trying to override operation! This shouldn't happen.");
-      return;
-    }
-
-    op.ref(); // unref'd by activate() when attached to a window
-    operation.set(op);
-    ((Gtk.Widget)op).destroy.connect(operation_destroyed);
-    op.closing.connect(operation_closing);
-    check_preferences_enabled();
-    quit_action.set_enabled(false);
-    operation_started();
-
-    if (automatic) {
-      Notifications.automatic_backup_started();
-    } else {
-      activate();
-    }
   }
 
   public void delay(GLib.SimpleAction action, GLib.Variant? parameter)
@@ -400,7 +330,7 @@ public class DejaDupApp : Adw.Application
 
   public void backup()
   {
-    if (get_operation() != null) {
+    if (OperationLauncher.get_instance().operation != null) {
       activate();
     } else {
       backup_full(false);
@@ -409,14 +339,15 @@ public class DejaDupApp : Adw.Application
 
   public void backup_auto()
   {
-    if (get_operation() == null) {
+    if (OperationLauncher.get_instance().operation == null) {
       backup_full(true);
     }
   }
 
   public void backup_auto_stop()
   {
-    var backup_op = get_operation() as AssistantBackup;
+    var op = OperationLauncher.get_instance().operation;
+    var backup_op = op as DejaDup.OperationBackup;
     if (backup_op != null && backup_op.automatic) {
       backup_op.stop();
     }
@@ -424,38 +355,10 @@ public class DejaDupApp : Adw.Application
 
   void backup_full(bool automatic)
   {
-    close_excess_modals();
-    assign_op(new AssistantBackup(automatic), automatic);
-  }
-
-  public DejaDup.Backend get_restore_backend()
-  {
-    if (custom_backend == null)
-      return DejaDup.Backend.get_default();
-    else
-      return custom_backend;
-  }
-
-  // Start a restore with a custom backend (e.g. first time restore)
-  public void start_custom_restore()
-  {
-    var assist = new AssistantLocation();
-    assist.present(get_app_window());
-  }
-
-  public void search_custom_restore(DejaDup.Backend backend)
-  {
-    custom_backend = backend; // code in MainWindow will notice this change
-  }
-
-  public void restore_files(List<File> file_list, string? when = null, DejaDup.FileTree? tree = null)
-  {
-    if (get_operation() != null) {
+    ensure_app_window();
+    if (!automatic)
       activate();
-    } else {
-      close_excess_modals();
-      assign_op(new AssistantRestore.with_files(file_list, when, tree), false);
-    }
+    OperationLauncher.get_instance().start_backup(automatic);
   }
 
   void prompt_ok()
@@ -467,24 +370,6 @@ public class DejaDupApp : Adw.Application
   void prompt_cancel()
   {
     DejaDup.update_prompt_time(true);
-  }
-
-  void close_excess_modals()
-  {
-    // Things like the about or preference dialogs or no-longer-active progress
-    // dialogs. These should be closed if we're about to do something new like
-    // a backup or restore operation.
-    if (get_operation() != null && !get_operation().has_active_op()) {
-      get_operation().stop();
-      operation.set(null);
-    }
-
-    if (get_operation() != null || get_app_window() == null)
-      return; // not safe or needed to continue closing modals
-
-    while (get_app_window().visible_dialog != null) {
-      get_app_window().visible_dialog.force_close();
-    }
   }
 }
 
@@ -499,16 +384,25 @@ int main(string[] args)
   // phrase "Déjà Dup" may not be very translatable.
   var appname = _("Déjà Dup Backups");
 
+  if (Config.PROFILE == "Devel") {
+    Environment.set_variable("DEJA_DUP_DEBUG", "1", false);
+    Environment.set_variable("G_MESSAGES_DEBUG", "deja-dup", false);
+  }
+
   Environment.set_application_name(appname);
   Environment.set_prgname(Config.APPLICATION_ID);
   Gtk.Window.set_default_icon_name(Config.ICON_NAME);
 
   // FIXME: there must be a better way than this?
+  typeof(ActionDialog).ensure();
   typeof(Browser).ensure();
+  typeof(BrowserPage).ensure();
   typeof(ConfigAutoBackupRow).ensure();
   typeof(ConfigDelete).ensure();
+  typeof(ConfigExcludeFolderGroup).ensure();
   typeof(ConfigFolderGroup).ensure();
   typeof(ConfigFolderPage).ensure();
+  typeof(ConfigIncludeFolderGroup).ensure();
   typeof(ConfigLocationGroup).ensure();
   typeof(ConfigLocationRow).ensure();
   typeof(ConfigLocationRow.Item).ensure();
@@ -517,15 +411,17 @@ int main(string[] args)
   typeof(FolderChooserButton).ensure();
   typeof(HeaderBar).ensure();
   typeof(HelpButton).ensure();
+  typeof(OperationBanner).ensure();
+  typeof(OperationStatusPage).ensure();
   typeof(OverviewPage).ensure();
   typeof(OverviewToolbarView).ensure();
   typeof(PrimaryMenuButton).ensure();
   typeof(RecentBackupRow).ensure();
-  typeof(RestoreHeaderBar).ensure();
   typeof(RestoreToolbarView).ensure();
+  typeof(RestoreTargetWarningButton).ensure();
   typeof(SavePasswordRow).ensure();
   typeof(ServerAddressHelp).ensure();
-  typeof(SnapBanner).ensure();
+  typeof(SnapshotsPage).ensure();
   typeof(TimeCombo).ensure();
   typeof(TimeCombo.Item).ensure();
   typeof(TooltipBox).ensure();

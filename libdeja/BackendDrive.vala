@@ -220,8 +220,9 @@ public class BackendDrive : BackendFile
       return false;
     } catch (IOError.FAILED_HANDLED e) {
       // needed mount_op but none provided
-      needed_mount_op();
-      return false;
+      throw new BackendError.MOUNT_OP_NEEDED("");
+    } catch (IOError.PERMISSION_DENIED e) {
+      throw new BackendError.MOUNT_OP_NEEDED("");
     } catch (IOError.DBUS_ERROR e) {
       // This is not very descriptive, but IOError.DBUS_ERROR is the
       // error given when someone else is mounting at the same time.  Sometimes

@@ -6,6 +6,10 @@
 
 using GLib;
 
+errordomain DejaDup.BackendError {
+    MOUNT_OP_NEEDED,
+}
+
 public abstract class DejaDup.Backend : Object
 {
   public enum Kind {
@@ -26,10 +30,9 @@ public abstract class DejaDup.Backend : Object
   public bool needs_backend_password {get; protected set;}
   public virtual async void provide_backend_password(string password, bool save) {}
 
-  public signal void show_oauth_consent_page(string? message, string? url);
+  public signal void show_oauth_consent_page(string message, string header, string url);
 
   public MountOperation mount_op {get; set;}
-  public signal void needed_mount_op(); // if user interaction was required, but not provided
 
   public abstract bool is_native(); // must be callable when nothing is mounted, nothing is prepared
 
@@ -67,7 +70,7 @@ public abstract class DejaDup.Backend : Object
   public virtual async void cleanup() {}
 
   // Must be prepared already. Returns at most 20 files (used for detecting
-  // what time of tool repository is present, if any).
+  // what type of tool repository is present, if any).
   public virtual async List<string> peek_at_files() {return new List<string>();}
 
   // Only called during backup

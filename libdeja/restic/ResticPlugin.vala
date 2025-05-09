@@ -103,13 +103,6 @@ public class ResticPlugin : DejaDup.ToolPlugin
   {
     explanation = null;
 
-    try {
-      do_initial_setup();
-    } catch (Error e) {
-      explanation = e.message;
-      return false;
-    }
-
     switch(kind) {
       case DejaDup.Backend.Kind.LOCAL:
       case DejaDup.Backend.Kind.GVFS: // via fuse

@@ -17,13 +17,6 @@ public async void run_error_dialog(Gtk.Widget parent, string header, string mess
   yield dlg.choose(parent, null);
 }
 
-public string get_oauth_libsecret_error()
-{
-  return "\n\n" + _("(Note that you will have to grant access every time " +
-                    "because your desktop session does not support saving " +
-                    "credentials.)");
-}
-
 // Convenience call that sets each side margin to the same value.
 // Used as a porting aid from gtk3, to replace border-width.
 public void set_margins(Gtk.Widget w, int margin)

@@ -6,18 +6,84 @@ SPDX-FileCopyrightText: Michael Terry
 
 <interface>
   <template class="RestoreToolbarView" parent="AdwBin">
+    <signal name="notify::thin-mode" handler="on_thin_mode_changed"/>
+
     <child>
-      <object class="AdwToolbarView">
+      <object class="AdwToolbarView" id="view">
+        <property name="content" bind-source="RestoreToolbarView"
+                  bind-property="content" bind-flags="sync-create"/>
+        <property name="reveal-bottom-bars" bind-source="RestoreToolbarView"
+                  bind-property="thin-mode" bind-flags="sync-create"/>
+
         <child type="top">
-          <object class="RestoreHeaderBar" id="header"/>
+          <object class="AdwHeaderBar">
+            <child type="start">
+              <object class="GtkButton" id="up_button">
+                <property name="action-name">restore.go-up</property>
+                <property name="icon-name">go-up-symbolic</property>
+                <property name="name" translatable="yes">Up</property>
+                <property name="receives-default">true</property>
+                <property name="tooltip-text" translatable="yes">Up</property>
+                <binding name="sensitive">
+                  <lookup name="can-go-up" type="Browser">
+                    <lookup name="browser">RestoreToolbarView</lookup>
+                  </lookup>
+                </binding>
+                <signal name="clicked" handler="go_up"/>
+              </object>
+            </child>
+            <child type="start">
+              <object class="GtkButton" id="restore_button">
+                <property name="label" translatable="yes">_Restore…</property>
+                <property name="receives-default">true</property>
+                <property name="use-underline">true</property>
+                <property name="visible" bind-source="RestoreToolbarView"
+                          bind-property="thin-mode" bind-flags="sync-create|invert-boolean"/>
+                <signal name="clicked" handler="emit_restore"/>
+                <style>
+                  <class name="suggested-action"/>
+                </style>
+              </object>
+            </child>
+            <child type="end">
+              <object class="PrimaryMenuButton"/>
+            </child>
+            <child type="end">
+              <object class="GtkToggleButton" id="search_button">
+                <property name="icon-name">edit-find-symbolic</property>
+                <property name="name" translatable="yes">Search</property>
+                <property name="receives-default">true</property>
+                <property name="tooltip-text" translatable="yes">Search</property>
+                <property name="visible" bind-source="RestoreToolbarView"
+                          bind-property="thin-mode" bind-flags="sync-create|invert-boolean"/>
+                <binding name="sensitive">
+                  <lookup name="has-content" type="Browser">
+                    <lookup name="browser">RestoreToolbarView</lookup>
+                  </lookup>
+                </binding>
+              </object>
+            </child>
+          </object>
         </child>
         <child type="top">
           <object class="GtkSearchBar" id="search_bar">
+            <property name="key-capture-widget">RestoreToolbarView</property>
+            <property name="search-mode-enabled" bind-source="search_button"
+                      bind-property="active" bind-flags="bidirectional"/>
+
+            <binding name="sensitive">
+              <lookup name="has-content" type="Browser">
+                <lookup name="browser">RestoreToolbarView</lookup>
+              </lookup>
+            </binding>
+
             <accessibility>
               <relation name="labelled-by">search_entry</relation>
             </accessibility>
+
             <child>
               <object class="GtkSearchEntry" id="search_entry">
+                <signal name="search-changed" handler="on_search_changed"/>
                 <accessibility>
                   <property name="label" translatable="yes">Search</property>
                 </accessibility>
@@ -25,38 +91,41 @@ SPDX-FileCopyrightText: Michael Terry
             </child>
           </object>
         </child>
-        <property name="content">
-          <object class="GtkBox">
-            <property name="orientation">vertical</property>
-            <child>
-              <object class="SnapBanner"/>
-            </child>
-            <child>
-              <object class="Browser" id="browser"/>
-            </child>
-         </object>
-        </property>
+
         <child type="bottom">
-          <object class="GtkActionBar">
+          <object class="GtkActionBar" id="action_bar">
             <child>
-              <object class="GtkButton" id="restore_button">
-                <property name="label" translatable="yes">_Restore</property>
-                <property name="sensitive">false</property>
+              <object class="GtkButton" id="bottom_restore_button">
+                <property name="label" translatable="yes">_Restore…</property>
                 <property name="receives_default">true</property>
                 <property name="use_underline">true</property>
-                <signal name="clicked" handler="start_restore"/>
+                <binding name="sensitive">
+                  <lookup name="has-selection" type="Browser">
+                    <lookup name="browser">RestoreToolbarView</lookup>
+                  </lookup>
+                </binding>
+                <signal name="clicked" handler="emit_restore"/>
                 <style>
                   <class name="suggested-action"/>
                 </style>
               </object>
             </child>
             <child type="end">
-              <object class="TimeCombo" id="timecombo"/>
+              <object class="GtkToggleButton" id="bottom_search_button">
+                <property name="active" bind-source="search_button"
+                          bind-flags="bidirectional"/>
+                <property name="icon-name">edit-find-symbolic</property>
+                <property name="name" translatable="yes">Search</property>
+                <property name="receives-default">true</property>
+                <property name="tooltip-text" translatable="yes">Search</property>
+                <binding name="sensitive">
+                  <lookup name="has-content" type="Browser">
+                    <lookup name="browser">RestoreToolbarView</lookup>
+                  </lookup>
+                </binding>
+              </object>
             </child>
           </object>
-        </child>
-        <child type="bottom">
-          <object class="AdwViewSwitcherBar" id="switcher_bar"/>
         </child>
       </object>
     </child>

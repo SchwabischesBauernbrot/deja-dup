@@ -74,7 +74,7 @@ public class ConfigLocationRow : Adw.ComboRow
 
     // *** Removable drives ***
 
-    drive_settings.notify[DejaDup.DRIVE_UUID_KEY].connect(handle_drive_uuid_change);
+    drive_settings.changed[DejaDup.DRIVE_UUID_KEY].connect(handle_drive_uuid_change);
     var monitor = DejaDup.get_volume_monitor();
     foreach (Volume v in monitor.get_volumes()) {
       add_volume(monitor, v);

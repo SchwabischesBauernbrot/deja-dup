@@ -76,7 +76,7 @@ internal class DejaDup.ToolJobChain : DejaDup.ToolJob
     job.progress.connect((p) => {progress(p);});
     job.is_full.connect((f) => {is_full(f);});
     job.bad_encryption_password.connect(() => {bad_encryption_password();});
-    job.question.connect((t, m) => {question(t, m);});
+    job.question.connect((s, h, d, a, safe, state) => {question(s, h, d, a, safe, state);});
     job.collection_dates.connect((d) => {collection_dates(d);});
     job.listed_current_files.connect((f, t) => {listed_current_files(f, t);});
 
@@ -88,6 +88,7 @@ internal class DejaDup.ToolJobChain : DejaDup.ToolJob
     sync_property(job, "tag");
     sync_property(job, "restore-files");
     sync_property(job, "tree");
+    sync_property(job, "question-state");
 
     // Not actual gobject properties:
     job.includes = includes.copy_deep ((CopyFunc) Object.ref);

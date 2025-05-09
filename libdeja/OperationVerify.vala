@@ -14,16 +14,14 @@ public class DejaDup.OperationVerify : Operation
   public string tag {get; construct;}
 
   public OperationVerify(Backend backend, string tag) {
-    var mode = is_nag_time() ? ToolJob.Mode.VERIFY_CLEAN : ToolJob.Mode.VERIFY_BASIC;
-    Object(mode: mode, backend: backend, tag: tag);
-  }
-
-  construct {
     // Should we nag user about password, etc?  What this really means is that
     // we try to do our normal verification routine in as close an emulation
     // to a fresh restore after a disaster as possible.  So fresh cache, no
     // saved password, etc.  We do *not* explicitly unmount the backend,
     // because we may not be the only consumers.
+    var mode = is_nag_time() ? ToolJob.Mode.VERIFY_CLEAN : ToolJob.Mode.VERIFY_BASIC;
+
+    Object(mode: mode, backend: backend, tag: tag);
     if (mode == ToolJob.Mode.VERIFY_CLEAN) {
       use_cached_password = false;
     }
@@ -32,9 +30,9 @@ public class DejaDup.OperationVerify : Operation
   public async override void start()
   {
     if (mode == ToolJob.Mode.VERIFY_CLEAN) {
-      var fake_state = new State();
-      fake_state.backend = backend;//.ref() as DejaDup.Backend;
-      set_state(fake_state);
+      var tmp_state = get_state();
+      tmp_state.passphrase = null;
+      set_state(tmp_state);
     }
     action_desc_changed(_("Verifying backup…"));
     yield base.start();

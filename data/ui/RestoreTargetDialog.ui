@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SPDX-License-Identifier: CC-BY-SA-4.0
+SPDX-FileCopyrightText: Michael Terry
+-->
+
+<interface>
+  <template class="RestoreTargetDialog" parent="ActionDialog">
+    <property name="accept-label" translatable="yes">_Restore</property>
+    <property name="content-height">250</property>
+    <property name="content-width">400</property>
+    <property name="title" translatable="yes">Restore to Where?</property>
+
+    <property name="content">
+      <object class="AdwPreferencesGroup">
+        <child>
+          <object class="AdwActionRow" id="orig_row">
+            <property name="activatable-widget">orig_radio</property>
+            <property name="title" translatable="yes">Restore files to their _original locations</property>
+            <property name="use-underline">true</property>
+
+            <child type="prefix">
+              <object class="GtkCheckButton" id="orig_radio">
+                <property name="active">true</property>
+                <property name="can-focus">false</property>
+              </object>
+            </child>
+
+            <child type="suffix">
+              <object class="RestoreTargetWarningButton" id="orig_warning">
+                <property name="valign">center</property>
+                <property name="visible">false</property>
+              </object>
+            </child>
+          </object>
+        </child>
+        <child>
+          <object class="AdwActionRow" id="folder_row">
+            <property name="activatable-widget">folder_radio</property>
+            <property name="title" translatable="yes">Restore files to a _specific folder</property>
+            <property name="use-underline">true</property>
+
+            <child type="prefix">
+              <object class="GtkCheckButton" id="folder_radio">
+                <property name="can-focus">false</property>
+                <property name="group">orig_radio</property>
+
+                <signal name="toggled" handler="update_responses"/>
+              </object>
+            </child>
+
+            <child type="suffix">
+              <object class="RestoreTargetWarningButton" id="folder_warning">
+                <property name="valign">center</property>
+                <property name="visible">false</property>
+              </object>
+            </child>
+          </object>
+        </child>
+        <child>
+          <object class="AdwEntryRow" id="folder_entry">
+            <property name="activates-default">true</property>
+            <property name="input-hints">no-spellcheck</property>
+            <property name="title" translatable="yes">_Folder</property>
+            <property name="use-underline">true</property>
+
+            <property name="sensitive" bind-source="folder_radio"
+                      bind-property="active" bind-flags="sync-create"/>
+
+            <signal name="changed" handler="update_responses"/>
+
+            <child type="suffix">
+              <object class="FolderChooserButton" id="open_button">
+                <property name="valign">center</property>
+                <signal name="file-selected" handler="handle_file_selected"/>
+                <style>
+                  <class name="flat"/>
+                </style>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </property>
+  </template>
+</interface>

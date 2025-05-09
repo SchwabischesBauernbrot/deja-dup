@@ -221,16 +221,9 @@ public class BackendRemote : BackendFile
       return false;
     } catch (IOError.FAILED_HANDLED e) {
       // needed mount_op but none provided
-      needed_mount_op();
-      return false;
-    } catch (Error e) {
-      // try once more with same response in case we timed out while waiting for user
-      if (mount_op != null)
-        mount_op.@set("retry_mode", true);
-      yield root.mount_enclosing_volume(MountMountFlags.NONE, mount_op, null);
-    } finally {
-      if (mount_op != null)
-        mount_op.@set("retry_mode", false);
+      throw new BackendError.MOUNT_OP_NEEDED("");
+    } catch (IOError.PERMISSION_DENIED e) {
+      throw new BackendError.MOUNT_OP_NEEDED("");
     }
 
     check_fuse(root);

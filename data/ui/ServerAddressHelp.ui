@@ -17,7 +17,7 @@ SPDX-FileCopyrightText: 2015 Georges Basile Stavracas Neto <georges.stavracas@gm
           <attribute name="weight" value="bold"></attribute>
         </attributes>
         <style>
-          <class name="dim-label"/>
+          <class name="dimmed"/>
         </style>
       </object>
     </child>

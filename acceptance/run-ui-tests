@@ -83,6 +83,7 @@ elif [ "$1" = "--dev" ]; then
   export DD_MONITOR_EXEC="meson devenv -C _build deja-dup-monitor"
   export DD_CACHE_DIR=$HOME/.cache/deja-dup
   export DD_APPID=org.gnome.DejaDupDevel
+  export GSETTINGS_SCHEMA_DIR="_build/data"
 
 else
   echo "Must provide a mode"
