@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-14 14:01+0000\n"
-"PO-Revision-Date: 2025-03-16 06:25+0100\n"
+"POT-Creation-Date: 2025-05-09 22:11+0000\n"
+"PO-Revision-Date: 2025-05-10 03:40+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <ka@li.org>\n"
 "Language: ka\n"
@@ -18,312 +18,18 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.5\n"
 
-#: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
-msgid "Co_ntinue"
-msgstr "_გაგრძელება"
-
-#: app/Assistant.vala:293
-msgctxt "verb"
-msgid "_Test"
-msgstr "_ტესტი"
-
-#: app/Assistant.vala:329
-msgid "_Pause"
-msgstr "_გაჩერება"
-
-#: app/Assistant.vala:332
-msgid "_Back"
-msgstr "_უკან"
-
-#: app/Assistant.vala:334
-msgid "_Close"
-msgstr "და_კეტვა"
-
-#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
-#: data/ui/PassphraseDialog.ui:33
-msgid "_Cancel"
-msgstr "გაუქმება"
-
-#: app/Assistant.vala:350
-msgid "_Forward"
-msgstr "_გადაგზავნა"
-
-#: app/AssistantBackup.vala:21
-msgctxt "back up is verb"
-msgid "Back Up"
-msgstr "მარქაფი"
-
-#: app/AssistantBackup.vala:28
-msgctxt "back up is verb"
-msgid "_Back Up"
-msgstr "_მარქაფი"
-
-#: app/AssistantBackup.vala:67
-msgid ""
-"The following folders cannot be backed up because Backups does not have "
-"access to them:"
-msgstr ""
-"შეუძლებელია შემდეგი საქაღალდეების მარქაფი, რადგან Backups-ს მათზე წვდომა არ "
-"გააჩნია:"
-
-#: app/AssistantBackup.vala:83
-msgid "Creating the first backup.  This may take a while."
-msgstr "იქმნება პირველი მარქაფი.   ამას საკმაო დრო შეიძლება, დასჭირდეს."
-
-#: app/AssistantBackup.vala:84
-msgid ""
-"Creating a fresh backup to protect against backup corruption.  This will "
-"take longer than normal."
-msgstr ""
-"იქმნება ახალი მარქაფი მისი დაზიანების თავიდანა საცილებლად.  ამას "
-"ჩვეულებრივზე მეტი დრო დასჭირდება."
-
-#. Translators:  This is the phrase 'Backing up' in the larger phrase
-#. "Backing up '%s'".  %s is a filename.
-#: app/AssistantBackup.vala:99
-msgid "Backing up:"
-msgstr "მარქაფი:"
-
-#: app/AssistantBackup.vala:108
-msgid "Backup Failed"
-msgstr "მარქაფის შეცდომა"
-
-#: app/AssistantBackup.vala:111
-msgid "Backup Finished"
-msgstr "მარქაფი დასრულდა"
-
-#. Also leave ourselves up if we just finished a restore test.
-#: app/AssistantBackup.vala:115
-msgid "Your files were successfully backed up and tested."
-msgstr "თქვენი ფაილები წარმატებით დამარქაფდა და დაიტესტა."
-
-#: app/AssistantBackup.vala:122
-msgid "Backing Up…"
-msgstr "მარქაფი…"
-
-#. In the unlikely event the user turned on automatic backups but never
-#. made a backup, we should tell them if we start up and need to be
-#. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:945
-msgid "Backups needs your input to continue"
-msgstr "მარქაფის გასაგრძელებლად თქვენი ყურადღებაა საჭირო"
-
-#: app/AssistantBackup.vala:149
-msgid "Backup in progress"
-msgstr "მარქაფი მიმდინარეობს"
-
-#: app/AssistantLocation.vala:15
-msgid "Restore From Where?"
-msgstr "საიდან აღვადგინო?"
-
-#: app/AssistantLocation.vala:23
-msgid "_Search"
-msgstr "_ძებნა"
-
-#: app/AssistantOperation.vala:173
-msgid "Scanning:"
-msgstr "სკანირება:"
-
-#: app/AssistantOperation.vala:174
-msgid "Scanning…"
-msgstr "სკანირება…"
-
-#: app/AssistantOperation.vala:278
-msgid "_Details"
-msgstr "_დეტალები"
-
-#: app/AssistantOperation.vala:325 app/Browser.vala:320
-msgid "In order to continue, the following packages need to be installed:"
-msgstr "გასაგრძელებლად, აუცილებელია, შემდეგი პაკეტების დაყენება:"
-
-#: app/AssistantOperation.vala:357
-msgid "Wrong encryption password. Try again."
-msgstr "არასწორი დაშიფვრის პაროლი. თავიდან სცადეთ."
-
-#. always default to encrypted
-#: app/AssistantOperation.vala:368
-msgid ""
-"You will need your password to restore your files. You might want to write "
-"it down."
-msgstr "ფაილების აღსადგენად თქვენი პაროლი დაგჭირდებათ. სჯობს, ჩაიწეროთ ის."
-
-#: app/AssistantOperation.vala:369
-msgid "_Password-protect your backup"
-msgstr "თქვენი მარქაფების პაროლით დაცვა"
-
-#: app/AssistantOperation.vala:376 app/AssistantOperation.vala:419
-#: app/Browser.vala:193
-msgid "E_ncryption password"
-msgstr "_დაშიფვრის პაროლი"
-
-#: app/AssistantOperation.vala:385
-msgid "Confir_m password"
-msgstr "_პაროლის დადასურება"
-
-#: app/AssistantOperation.vala:407
-msgid ""
-"In order to check that you will be able to retrieve your files in the case "
-"of an emergency, please enter your encryption password again to perform a "
-"brief restore test."
-msgstr ""
-"იმისათვის, რომ შეამოწმოთ, შეგიძლიათ თუ არა ფაილების აღდგენა გადაუდებელი "
-"მდგომარეობის შემთხვევაში, შეიყვანეთ თქვენი დაშიფვრის პაროლი კიდევ ერთხელ და "
-"ჩვენ მოკლე აღდგენის ტესტს გავუშვებთ."
-
-#: app/AssistantOperation.vala:426
-msgid "Test every two _months"
-msgstr "ტესტირება _ყოველ ორ თვეში"
-
-#: app/AssistantOperation.vala:453
-msgid "_Grant Access"
-msgstr "წვდომის _მინიჭება"
-
-#: app/AssistantOperation.vala:555
-msgid "Install Packages"
-msgstr "პაკეტების დაყენება"
-
-#: app/AssistantOperation.vala:570
-msgid "Summary"
-msgstr "შეჯამება"
-
-#: app/AssistantOperation.vala:592
-msgid "Restore Test"
-msgstr "აღდგენის ტესტი"
-
-#: app/AssistantOperation.vala:600
-msgid "Grant Access"
-msgstr "უარი წვდომაზე"
-
-#: app/AssistantOperation.vala:607 app/AssistantOperation.vala:859
-msgid "Encryption Password Needed"
-msgstr "საჭიროა დაშიფვრის პაროლი"
-
-#: app/AssistantOperation.vala:857
-msgid "Require Password?"
-msgstr "მოვითხოვო პაროლი?"
-
-#: app/AssistantOperation.vala:896
-msgid "Backups needs your encryption password to continue"
-msgstr "მარქაფის გასაგრძელებლად თქვენი დაშიფვრის პაროლია საჭირო"
-
-#: app/AssistantOperation.vala:987 data/ui/Browser.ui:277
-msgctxt "verb"
-msgid "_Install"
-msgstr "_დაყენება"
-
-#: app/AssistantOperation.vala:992 app/Browser.vala:322
-msgid "Backups needs to install packages to continue"
-msgstr "მარქაფის გასაგრძელებლად საჭიროა შემდეგი პაკეტების დაყენება"
-
-#: app/AssistantRestore.vala:59 data/ui/MainWindow.ui:38
-msgid "Restore"
-msgstr "აღდგენა"
-
-#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:43
-msgid "_Restore"
-msgstr "_აღდგენა"
-
-#: app/AssistantRestore.vala:152
-msgid "Restore files to _original locations"
-msgstr "ფაილების _საწყის მდებარეობაზე აღდგენა"
-
-#: app/AssistantRestore.vala:166
-msgid "Restore to _specific folder"
-msgstr "_მითითებულ საქაღალდეში აღდგენა"
-
-#: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
-#: data/ui/ConfigLocationGroup.ui:50 data/ui/ConfigLocationGroup.ui:97
-#: data/ui/ConfigLocationGroup.ui:106 data/ui/ConfigLocationGroup.ui:115
-#: data/ui/ConfigLocationGroup.ui:168
-msgid "_Folder"
-msgstr "_საქაღალდე"
-
-#: app/AssistantRestore.vala:201
-msgid "Backups does not have permission to restore the following files:"
-msgstr "მარქაფს არ აქვს უფლება, შემდეგი ფაილები აღადგინოს:"
-
-#: app/AssistantRestore.vala:264
-msgid "Backup location"
-msgstr "მარქაფის მდებარეობა"
-
-#. Translators: label for the date from which we are restoring
-#: app/AssistantRestore.vala:279
-msgid "Restore date"
-msgstr "აღდგენის თარიღი"
-
-#. Translators: label for the folder into which we putting restored files
-#: app/AssistantRestore.vala:288
-msgid "Restore folder"
-msgstr "საქაღალდის აღდგენა"
-
-#: app/AssistantRestore.vala:312
-msgid "Checking for Backups…"
-msgstr "მარქაფების შემოწმება…"
-
-#: app/AssistantRestore.vala:320
-msgid "Restore From When?"
-msgstr "საიდან აღვადგინო და როდის?"
-
-#: app/AssistantRestore.vala:331
-msgid "Restore to Where?"
-msgstr "სად  აღვადგინო?"
-
-#. Translators:  This is the word 'Restoring' in the phrase
-#. "Restoring '%s'".  %s is a filename.
-#: app/AssistantRestore.vala:364
-msgid "Restoring:"
-msgstr "აღდგენა:"
-
-#: app/AssistantRestore.vala:376
-msgid "No backups to restore"
-msgstr "აღსადგენი მარქაფების გარეშე"
-
-#: app/AssistantRestore.vala:454
-msgid "Original location"
-msgstr "საწყისი მდებარეობა"
-
-#: app/AssistantRestore.vala:468
-msgid "File to restore"
-msgid_plural "Files to restore"
-msgstr[0] "აღსადგენი ფაილი"
-
-#: app/AssistantRestore.vala:493
-msgid "Restore Failed"
-msgstr "აღდგენის შეცდომა"
-
-#: app/AssistantRestore.vala:495
-msgid "Restore Finished"
-msgstr "აღდგენა დასრულდა"
-
-#. if it *is* visible, a header will be set already
-#: app/AssistantRestore.vala:498
-msgid "Your files were successfully restored."
-msgstr "თქვენი ფაილების აღდგენა წარმატებულია."
-
-#: app/AssistantRestore.vala:501
-msgid "Your file was successfully restored."
-msgid_plural "Your files were successfully restored."
-msgstr[0] "ფაილის აღდგენა წარმატებულია."
-
-#: app/AssistantRestore.vala:508 libdeja/Operation.vala:49
-msgid "Restoring…"
-msgstr "აღდგენა…"
-
-#: app/AssistantRestore.vala:578
-msgid "Restore in progress"
-msgstr "აღდგენა მიმდინარეობს"
-
 #: app/Background.vala:79
 msgid "Cannot back up automatically"
 msgstr "ავტომატური მარქაფის შეცდომა"
 
-#: app/Browser.vala:250
-msgid "Authentication needed"
-msgstr "ავთენტიკაცია საჭიროა"
+#: app/BrowserPage.vala:130
+msgctxt "noun"
+msgid "Search"
+msgstr "ძებნა"
 
-#: app/Browser.vala:430 libdeja/duplicity/DuplicityJob.vala:1012
-msgid "No backup files found"
-msgstr "მარქაფის ფაილი ვერ ვიპოვა"
+#: app/BrowserPage.vala:134 data/ui/Browser.ui:25 data/ui/Browser.ui:76
+msgid "Files"
+msgstr "ფაილები"
 
 #: app/ConfigAutoBackupRow.vala:21
 msgid "Back Up _Automatically"
@@ -385,15 +91,20 @@ msgid "At least %d day"
 msgid_plural "At least %d days"
 msgstr[0] "%d დღეში"
 
-#: app/ConfigFolderPage.vala:23
+#: app/ConfigFolderPage.vala:21
 msgid "Reset All Folders?"
 msgstr "ჩამოვყარო ყველა საქაღალდე?"
 
-#: app/ConfigFolderPage.vala:24
+#: app/ConfigFolderPage.vala:22
 msgid "All changes to backed up and ignored folders will be lost."
 msgstr "დამარქაფებული და გამოტოვებული საქაღალდის ცვლილებები დაიკარგება."
 
-#: app/ConfigFolderPage.vala:27
+#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:379
+#: data/ui/ActionDialog.ui:20 data/ui/PassphraseDialog.ui:61
+msgid "_Cancel"
+msgstr "გაუქმება"
+
+#: app/ConfigFolderPage.vala:25
 msgid "Rese_t"
 msgstr "ჩამო_ყრა"
 
@@ -466,25 +177,21 @@ msgstr[0] "ყოველ %d დღეში"
 msgid "Use _Restic for new backups"
 msgstr "_Restic-ის გამოყენება ახალი მარქაფებისთვის"
 
-#: app/FileStore.vala:196
+#: app/FileStore.vala:193
 msgid "File"
 msgstr "ფაილი"
 
-#: app/FileStore.vala:198
+#: app/FileStore.vala:195
 msgid "Link"
 msgstr "ბმული"
 
-#: app/FileStore.vala:200
+#: app/FileStore.vala:197
 msgid "Folder"
 msgstr "საქაღალდე"
 
 #: app/FolderChooserButton.vala:21
 msgid "Choose Folder"
 msgstr "აირჩიეთ საქაღალდე"
-
-#: app/MountOperationAssistant.vala:68
-msgid "Location not available"
-msgstr "მდებარეობა ხელმიუწვდომელია"
 
 #: app/Notifications.vala:24
 msgid "Starting scheduled backup"
@@ -494,35 +201,11 @@ msgstr "დაგეგმილი მარქაფის დასაწყ�
 msgid "Scheduled backup delayed"
 msgstr "დაგეგმილი მარქაფის დაყოვნებულია"
 
-#: app/Notifications.vala:36
-msgid "Backup completed"
-msgstr "მარქაფი დასრულდა"
-
-#: app/Notifications.vala:41
-msgid "Backup finished"
-msgstr "მარქაფი დასრულდა"
-
-#: app/Notifications.vala:42
-msgid "But not all files were successfully backed up."
-msgstr "ყველა ფაილი არ დამარქაფებულა."
-
-#: app/Notifications.vala:46 data/ui/SnapBanner.ui:12
-msgid "This snap release is deprecated and might not receive updates."
-msgstr "ეს snap-ის გამოცემა მოძველებულია და ალბათ განახლებებს არ მიიღებს."
-
-#: app/Notifications.vala:58
-msgid "Backup failed"
-msgstr "მარქაფის შეცდომა"
-
-#: app/Notifications.vala:70
-msgid "Restore failed"
-msgstr "აღდგენის შეცდომა"
-
-#: app/Notifications.vala:96
+#: app/Notifications.vala:60
 msgid "Keep your files safe by backing up regularly"
 msgstr "იქონიეთ თქვენი ფაილები უსაფრთხოდ მათი ხშირი მარქაფით"
 
-#: app/Notifications.vala:97
+#: app/Notifications.vala:61
 msgid ""
 "Important documents, data, and settings can be protected by storing them in "
 "a backup. In the case of a disaster, you would be able to recover them from "
@@ -531,41 +214,155 @@ msgstr ""
 "მნიშვნელოვანი დოკუმენტები, მონაცემები და პარამეტრ მათი მარქაფით შეგიძლიათ, "
 "დაიცვათ. კატასტროფის შემთხვევაში, მათი მარქაფიდან აღდგენა შეგეძლებათ."
 
-#: app/Notifications.vala:102
+#: app/Notifications.vala:66
 msgid "Don’t Show Again"
 msgstr "აღარ მაჩვენო"
 
-#: app/Notifications.vala:103
+#: app/Notifications.vala:67
 msgid "Open Backups"
 msgstr "მარქაფების გახსნა"
 
-#: app/PreferencesDialog.vala:28
+#: app/OperationLauncher.vala:60
+msgid "Failed to start backup; there's already an ongoing operation"
+msgstr "მარქაფის გაშვება ჩავარდა. არსებობს უკვე მიმდინარე ოპერაცია"
+
+#: app/OperationLauncher.vala:82
+msgid "Failed to restore; there's already an ongoing operation"
+msgstr "აღდგენა ჩავარდა. ოპერაცია უკვე მიმდინარეობს"
+
+#: app/OperationLauncher.vala:101 app/OperationLauncher.vala:118
+msgid "There's already an ongoing operation"
+msgstr "არსებობს უკვე მიმდინარე ოპერაცია"
+
+#: app/OperationLauncher.vala:223 app/OperationWrapper.vala:187
+msgid "Backup completed"
+msgstr "მარქაფი დასრულდა"
+
+#: app/OperationLauncher.vala:225
+msgid "But not all files were successfully backed up"
+msgstr "მაგრამ ყველა ფაილი არ დამარქაფებულა"
+
+#: app/OperationLauncher.vala:228 app/OperationWrapper.vala:189
+msgid "Restore completed"
+msgstr "აღდგენა დასრულდა"
+
+#: app/OperationLauncher.vala:230
+msgid "But not all files were successfully restored"
+msgstr "მაგრამ ყველა ფაილი არ აღდგენილა"
+
+#: app/OperationLauncher.vala:246
+msgid "Backup in progress"
+msgstr "მარქაფი მიმდინარეობს"
+
+#: app/OperationLauncher.vala:257
+msgid "Restore in progress"
+msgstr "აღდგენა მიმდინარეობს"
+
+#. Note: keep this language in sync with notification sent from OperationLauncher
+#: app/OperationWrapper.vala:170
+msgid "Backup completed, but not all files were successfully backed up"
+msgstr "მარქაფი დასრულდა, მაგრამ ყველა ფაილი არ დამარქაფებულა"
+
+#: app/OperationWrapper.vala:172
+msgid "Restore completed, but not all files were successfully restored"
+msgstr "აღდგენა დასრულდა, მაგრამ ყველა ფაილი წარმატებით არ აღდგენილა"
+
+#: app/OperationWrapper.vala:174 app/OperationWrapper.vala:245
+#: app/OperationWrapper.vala:292 app/OperationWrapper.vala:375
+msgid "_Details"
+msgstr "_დეტალები"
+
+#: app/OperationWrapper.vala:177 app/OperationWrapper.vala:250
+msgid "_Close"
+msgstr "და_კეტვა"
+
+#: app/OperationWrapper.vala:212
+msgid "_Pause"
+msgstr "_გაჩერება"
+
+#: app/OperationWrapper.vala:214
+msgid "_Stop"
+msgstr "_გაჩერება"
+
+#: app/OperationWrapper.vala:236
+msgid "Failed to back up"
+msgstr "მარქაფი ჩავარდა"
+
+#: app/OperationWrapper.vala:241
+msgid "Failed to list files"
+msgstr "ფაილების ჩამონათვლის მიღება ჩავარდა"
+
+#: app/OperationWrapper.vala:243
+msgid "Failed to restore"
+msgstr "აღდგენა ჩავარდა"
+
+#: app/OperationWrapper.vala:263
+msgid "E_ncryption password"
+msgstr "_დაშიფვრის პაროლი"
+
+#: app/OperationWrapper.vala:282 app/OperationWrapper.vala:337
+msgid "_Enter Password…"
+msgstr "_შეიყვანეთ პაროლი…"
+
+#: app/OperationWrapper.vala:286
+msgid "Wrong encryption password, try again"
+msgstr "არასწორი დაშიფვრის პაროლი. თავიდან სცადეთ"
+
+#: app/OperationWrapper.vala:287
+msgid "Wrong Encryption Password"
+msgstr "არასწორი დაშიფვრის პაროლი"
+
+#: app/OperationWrapper.vala:288
+msgid "Try again."
+msgstr "კიდევ სცადეთ."
+
+#: app/OperationWrapper.vala:291
+msgid "Encryption setup needed"
+msgstr "საჭიროა დაშიფვრის მორგება"
+
+#: app/OperationWrapper.vala:293
+msgid "Require Password?"
+msgstr "მოვითხოვო პაროლი?"
+
+#: app/OperationWrapper.vala:294
 msgid ""
-"Restic is a another backup tool that can be used under the hood instead of "
-"Duplicity."
-msgstr ""
-"Restic კიდევ ერთი მარქაფის პროგრამაა, რომელიც უკანაბოლოს სახით, Duplicity-ის "
-"მაგიერ შეიძლება, გამოყენებულ იქნეს."
+"You will need your password to restore your files. You might want to write "
+"it down."
+msgstr "ფაილების აღსადგენად თქვენი პაროლი დაგჭირდებათ. სჯობს, ჩაიწეროთ ის."
 
-#: app/PreferencesDialog.vala:29
+#: app/OperationWrapper.vala:297
+msgid "Encryption password needed"
+msgstr "საჭიროა დაშიფვრის პაროლი"
+
+#: app/OperationWrapper.vala:298
+msgid "Encryption Password Needed"
+msgstr "საჭიროა დაშიფვრის პაროლი"
+
+#: app/OperationWrapper.vala:303
 msgid ""
-"It is hoped that Restic will enable new features more easily in the future."
-msgstr "იმედია, Restic, მომავალში, ახალ ფუნქციებს უფრო იოლად მოგვაწოდებს."
-
-#: app/PreferencesDialog.vala:31
-msgid "This is an experimental feature and may be removed at any time."
-msgstr "ეს ექსპერიმენტული თვისებაა და ნებისმიერ დროს შეიძლება, გაქრეს."
-
-#: app/PreferencesDialog.vala:32
-msgid "Use caution, but any testing you can manage is appreciated."
+"In order to check that you will be able to retrieve your files in the case "
+"of an emergency, please enter your encryption password again to perform a "
+"brief restore test."
 msgstr ""
-"ფრთხილად, იყავით, მაგრამ ნებისმიერი ტესტი, რომელსაც გაივლით, პატივსაცემია."
+"იმისათვის, რომ შეამოწმოთ, შეგიძლიათ თუ არა ფაილების აღდგენა გადაუდებელი "
+"მდგომარეობის შემთხვევაში, შეიყვანეთ თქვენი დაშიფვრის პაროლი კიდევ ერთხელ და "
+"ჩვენ მოკლე აღდგენის ტესტს გავუშვებთ."
 
-#. Translators: the %s formatting is a link start and end.
-#: app/PreferencesDialog.vala:35
-#, c-format
-msgid "Please %sreport%s successes or failures when enabled."
-msgstr "გთხოვთ %sreport%s წარმატებები ან ჩავარდნები, როცა ჩართულია."
+#: app/OperationWrapper.vala:317
+msgid "Enter Password"
+msgstr "შეიყვანეთ პაროლი"
+
+#: app/OperationWrapper.vala:353
+msgid "Authentication needed"
+msgstr "ავთენტიკაცია საჭიროა"
+
+#: app/OperationWrapper.vala:354
+msgid "_Connect…"
+msgstr "_დაკავშირება…"
+
+#: app/OperationWrapper.vala:380
+msgid "Co_ntinue"
+msgstr "_გაგრძელება"
 
 #. Check for some really simple/common friendly names
 #: app/RecentBackupRow.vala:39
@@ -588,15 +385,6 @@ msgstr[0] "%d დღის წინ"
 msgctxt "backups"
 msgid "None"
 msgstr "არაფერი"
-
-#: app/RestoreHeaderBar.vala:19 app/RestoreHeaderBar.vala:20
-msgid "Back"
-msgstr "უკან"
-
-#: app/RestoreHeaderBar.vala:26 app/RestoreHeaderBar.vala:27
-#: data/ui/RestoreToolbarView.ui:22
-msgid "Search"
-msgstr "ძებნა"
 
 #: app/SavePasswordRow.vala:14
 msgid "_Remember password"
@@ -623,36 +411,15 @@ msgstr "%x %X"
 msgid "_OK"
 msgstr "_OK"
 
-#: app/WidgetUtils.vala:22
-msgid ""
-"(Note that you will have to grant access every time because your desktop "
-"session does not support saving credentials.)"
-msgstr ""
-"(დაიმახსოვრეთ, რომ წვდომის უფლების მინიჭება ყოველ ჯერზე მოგიწევთ, რადგან "
-"თქვენი სამუშაო მაგიდის სესიას ავტორიზაციის დეტალების შენახვის მხარდაჭერა არ "
-"გააჩნია.)"
-
-#: app/main.vala:22 monitor/monitor.vala:19
+#: app/main.vala:18 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "ვერსიის ჩვენება"
 
-#: app/main.vala:23
-msgid "Restore given files"
-msgstr "მითითებული ფაილების აღდგენა"
-
-#: app/main.vala:24
+#: app/main.vala:19
 msgid "Immediately start a backup"
 msgstr "მარქაფის ახლავე დაწყება"
 
-#: app/main.vala:90
-msgid "Please list files to restore"
-msgstr "მიუთითეთ აღსადგენი ფაილები"
-
-#: app/main.vala:95 app/main.vala:107
-msgid "An operation is already in progress"
-msgstr "ოპერაცია უკვე მიმდინარეობს"
-
-#: app/main.vala:377
+#: app/main.vala:299
 msgid "translator-credits"
 msgstr "მთარგმნელის შესახებ"
 
@@ -661,11 +428,12 @@ msgstr "მთარგმნელის შესახებ"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:482 data/app.metainfo.xml.in:11
+#: app/main.vala:359 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup მარქაფები"
 
-#: data/app.desktop.in:6 data/ui/MainWindow.ui:9
+#: data/app.desktop.in:6 data/ui/MainWindow.ui:9 data/ui/OverviewPage.ui:9
+#: data/ui/SnapshotsPage.ui:9 data/ui/WelcomePage.ui:9
 msgid "Backups"
 msgstr "მარქაფები"
 
@@ -940,7 +708,7 @@ msgstr ""
 "ფაილური სისტემის უნიკალური იდენტიფიკატორი დისკისთვის, რომელიც გამოიყენება "
 "მის საცნობად, როცა შეაერთებთ."
 
-#: data/app.gschema.xml.in:168 data/ui/Browser.ui:350
+#: data/app.gschema.xml.in:168 data/ui/Browser.ui:83
 msgid "Name"
 msgstr "სახელი"
 
@@ -995,8 +763,8 @@ msgstr ""
 #: data/app.metainfo.xml.in:14
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses Restic &amp; Duplicity "
-"behind the scenes."
+"Right Way (encrypted, off-site, and regular) and uses Restic behind the "
+"scenes."
 msgstr ""
 "Deja Dup მარტივი მარქაფის ხელსაწყოა. ის მალავს მარქაფების სწორად გაკეთების "
 "სირთულეს (დაშიფრული, გატანილი, ჩვეულებრივი) და უკანაბოლოდ duplicity-ს, ან "
@@ -1066,76 +834,39 @@ msgstr "მარქაფის მონიტორი"
 msgid "Schedules backups at regular intervals"
 msgstr "დაგეგმილი მარქაფები რეგულარული შუალედით"
 
-#: data/ui/Browser.ui:27 data/ui/Browser.ui:343
-msgid "Files"
-msgstr "ფაილები"
-
-#. Translators: this means scanning the storage location data files, not the source folders
-#: data/ui/Browser.ui:72
-msgid "Scanning backup files…"
-msgstr "მარქაფის ფაილების სკანირება…"
-
-#: data/ui/Browser.ui:89
+#: data/ui/Browser.ui:41
 msgid "Folder is Empty"
 msgstr "საქაღალდე ცარიელია"
 
-#: data/ui/Browser.ui:100
+#: data/ui/Browser.ui:52
 msgid "No Results Found"
 msgstr "შედეგების გარეშე"
 
-#: data/ui/Browser.ui:101
+#: data/ui/Browser.ui:53
 msgid "Try a different search"
 msgstr "სცადეთ სხვა ძებნა"
 
-#: data/ui/Browser.ui:128
-msgid "_Retry"
-msgstr "_თავიდან ცდა"
-
-#: data/ui/Browser.ui:165
-msgid "_Connect"
-msgstr "_შეერთება"
-
-#: data/ui/Browser.ui:190
-msgid "Encryption password needed"
-msgstr "საჭიროა დაშიფვრის პაროლი"
-
-#: data/ui/Browser.ui:204 data/ui/Browser.ui:241
-msgid "_Enter Password"
-msgstr "_შეიყვანეთ პაროლი"
-
-#: data/ui/Browser.ui:314
-msgid "Installing packages…"
-msgstr "პაკეტების დაყენება…"
-
-#: data/ui/Browser.ui:429
+#: data/ui/Browser.ui:162
 msgid "Location"
 msgstr "მდებარეობა"
+
+#: data/ui/ConfigExcludeFolderGroup.ui:9
+msgid "Add I_gnored Folder…"
+msgstr "_გამოტოვებული საქაღალდის დამატება…"
+
+#: data/ui/ConfigExcludeFolderGroup.ui:11
+msgid "Folders to Ignore"
+msgstr "გამოსატოვებელი საქაღალდეები"
+
+#: data/ui/ConfigExcludeFolderGroup.ui:16
+msgid "These folders are always ignored:"
+msgstr "ეს საქაღალდეები ყოველთვის გამოტოვებული იქნება:"
 
 #: data/ui/ConfigFolderPage.ui:10
 msgid "Folders"
 msgstr "საქაღალდეები"
 
-#: data/ui/ConfigFolderPage.ui:13
-msgid "Add Backed _Up Folder…"
-msgstr "დამარქაფებ_ული საქაღალდის დამატება…"
-
-#: data/ui/ConfigFolderPage.ui:16
-msgid "Folders to Back Up"
-msgstr "დასამარქაფებელი საქაღლდეები"
-
 #: data/ui/ConfigFolderPage.ui:21
-msgid "Add I_gnored Folder…"
-msgstr "_გამოტოვებული საქაღალდის დამატება…"
-
-#: data/ui/ConfigFolderPage.ui:23
-msgid "Folders to Ignore"
-msgstr "გამოსატოვებელი საქაღალდეები"
-
-#: data/ui/ConfigFolderPage.ui:28
-msgid "These folders are always ignored:"
-msgstr "ეს საქაღალდეები ყოველთვის გამოტოვებული იქნება:"
-
-#: data/ui/ConfigFolderPage.ui:73
 msgid "Re_set All Folders…"
 msgstr "ყველა _საქაღალდის ჩამოყრა…"
 
@@ -1143,23 +874,38 @@ msgstr "ყველა _საქაღალდის ჩამოყრა…
 msgid "Remove"
 msgstr "წაშლა"
 
+#: data/ui/ConfigIncludeFolderGroup.ui:9
+msgid "Add Backed _Up Folder…"
+msgstr "დამარქაფებ_ული საქაღალდის დამატება…"
+
+#: data/ui/ConfigIncludeFolderGroup.ui:12
+msgid "Folders to Back Up"
+msgstr "დასამარქაფებელი საქაღლდეები"
+
 #: data/ui/ConfigLocationGroup.ui:9
 msgid "Storage"
 msgstr "საცავი"
 
-#: data/ui/ConfigLocationGroup.ui:31 data/ui/ConfigLocationGroup.ui:62
+#: data/ui/ConfigLocationGroup.ui:20 data/ui/ConfigLocationGroup.ui:52
+#: data/ui/ConfigLocationGroup.ui:99 data/ui/ConfigLocationGroup.ui:108
+#: data/ui/ConfigLocationGroup.ui:118 data/ui/ConfigLocationGroup.ui:171
+#: data/ui/RestoreTargetDialog.ui:64
+msgid "_Folder"
+msgstr "_საქაღალდე"
+
+#: data/ui/ConfigLocationGroup.ui:32 data/ui/ConfigLocationGroup.ui:64
 msgid "_Reset Account Access"
 msgstr "_ანგარიშის წვდომების საწყის მნიშვნელობებზე _დაბრუნება"
 
-#: data/ui/ConfigLocationGroup.ui:82
+#: data/ui/ConfigLocationGroup.ui:84
 msgid "Ser_ver Address"
 msgstr "_სერვერის მისამართი"
 
-#: data/ui/ConfigLocationGroup.ui:147
+#: data/ui/ConfigLocationGroup.ui:150
 msgid "_Remote"
 msgstr "_დაშორებული"
 
-#: data/ui/ConfigLocationGroup.ui:158
+#: data/ui/ConfigLocationGroup.ui:161
 msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
 "\">its documentation</a> for how to configure a remote."
@@ -1167,7 +913,7 @@ msgstr ""
 "Rclone მოწინავე ღრუბლოვანი საცავთან მუშაობის პრობლემაა. მეტი დეტალებისთვის "
 "იხილეთ <a href=\"https://rclone.org/\">მისი დოკუმენტაცია</a>."
 
-#: data/ui/ConfigLocationGroup.ui:180
+#: data/ui/ConfigLocationGroup.ui:183
 msgid "_Reset Config Encryption Password"
 msgstr "კონფიგურაციის დაშიფვრის პაროლის ჩამოყ_რა"
 
@@ -1175,23 +921,48 @@ msgstr "კონფიგურაციის დაშიფვრის პ�
 msgid "_Location"
 msgstr "მდებარეობა"
 
+#: data/ui/FirstBackupDialog.ui:9
+msgctxt "back up is verb"
+msgid "_Back Up"
+msgstr "_მარქაფი"
+
+#: data/ui/FirstBackupDialog.ui:12
+msgid "New Backup"
+msgstr "ახალი მარქაფი"
+
 #: data/ui/HelpButton.ui:28
 msgid "Help"
 msgstr "დახმარება"
 
-#: data/ui/MainWindow.ui:27
-msgid "Overview"
-msgstr "მიმოხილვა"
-
-#: data/ui/OverviewPage.ui:37
+#: data/ui/OverviewPage.ui:50
 msgid "Storage Location"
 msgstr "საცავის მდებარეობა"
 
-#: data/ui/OverviewPage.ui:64
+#: data/ui/OverviewPage.ui:74
+msgid "Browse _Latest Backup Files"
+msgstr "უახ_კლესი დამარქაფებული ფაილების დათვალიერება"
+
+#: data/ui/OverviewPage.ui:83
+msgid "Bro_wse Backups"
+msgstr "მარქაფების და_თვალიერება"
+
+#: data/ui/OverviewPage.ui:94
 msgid "_Back Up Now"
 msgstr "ახლა _დამარქაფება"
 
-#: data/ui/PassphraseDialog.ui:34
+#: data/ui/PassphraseDialog.ui:22
+msgid "_Password-protect your backup"
+msgstr "თქვენი მარქაფების პაროლით დაცვა"
+
+#: data/ui/PassphraseDialog.ui:39
+msgid "Confir_m password"
+msgstr "_პაროლის დადასურება"
+
+#: data/ui/PassphraseDialog.ui:54
+msgid "Test every two _months"
+msgstr "ტესტირება _ყოველ ორ თვეში"
+
+#: data/ui/PassphraseDialog.ui:62
 msgid "Con_tinue"
 msgstr "_გაგრძელება"
 
@@ -1218,14 +989,6 @@ msgid ""
 msgstr ""
 "უძველესი მარქაფები წაიშლება, როცა მდებარეობაზე ადგილი ცოტა დარჩება, ან "
 "მარქაფები 3 თვეზე ძველია."
-
-#: data/ui/PreferencesDialog.ui:60
-msgid "Labs"
-msgstr "ლაბი"
-
-#: data/ui/PreferencesDialog.ui:64
-msgid "Restic"
-msgstr "Restic"
 
 #: data/ui/PrimaryMenuButton.ui:15
 msgid "Main Menu"
@@ -1254,6 +1017,49 @@ msgstr "მარქაფების შესახებ"
 #: data/ui/RecentBackupRow.ui:10
 msgid "Most Recent Backup"
 msgstr "უახლესი მარქაფი"
+
+#: data/ui/RestoreLocationDialog.ui:9
+msgctxt "verb"
+msgid "_Search"
+msgstr "_ძებნა"
+
+#: data/ui/RestoreLocationDialog.ui:12
+msgid "Restore From Where?"
+msgstr "საიდან აღვადგინო?"
+
+#: data/ui/RestoreTargetDialog.ui:9
+msgid "_Restore"
+msgstr "_აღდგენა"
+
+#: data/ui/RestoreTargetDialog.ui:12
+msgid "Restore to Where?"
+msgstr "სად  აღვადგინო?"
+
+#: data/ui/RestoreTargetDialog.ui:19
+msgid "Restore files to their _original locations"
+msgstr "ფაილების აღდგენა _საწყის მდებარეობებზე"
+
+#: data/ui/RestoreTargetDialog.ui:40
+msgid "Restore files to a _specific folder"
+msgstr "აღდგენა _მითითებულ საქაღალდეში"
+
+#: data/ui/RestoreTargetWarningButton.ui:20
+msgid "Backups does not have permission to restore the following files:"
+msgstr "მარქაფს არ აქვს უფლება, შემდეგი ფაილები აღადგინოს:"
+
+#: data/ui/RestoreToolbarView.ui:24 data/ui/RestoreToolbarView.ui:26
+msgid "Up"
+msgstr "მაღლა"
+
+#: data/ui/RestoreToolbarView.ui:37 data/ui/RestoreToolbarView.ui:99
+msgid "_Restore…"
+msgstr "_აღდგენა…"
+
+#: data/ui/RestoreToolbarView.ui:54 data/ui/RestoreToolbarView.ui:56
+#: data/ui/RestoreToolbarView.ui:88 data/ui/RestoreToolbarView.ui:118
+#: data/ui/RestoreToolbarView.ui:120
+msgid "Search"
+msgstr "ძებნა"
 
 #: data/ui/ServerAddressHelp.ui:15
 msgid "Server Addresses"
@@ -1319,25 +1125,29 @@ msgstr "sftp:// or ssh://"
 msgid "dav:// or davs://"
 msgstr "dav:// ან davs://"
 
-#: data/ui/SnapBanner.ui:11
-msgid "_Learn More"
-msgstr "_გაიგე მეტი"
+#: data/ui/SnapshotsPage.ui:52
+msgid "No Backups Found"
+msgstr "მარქაფები აღმოჩენილი არაა"
+
+#: data/ui/SnapshotsPage.ui:53
+msgid "This storage location is empty"
+msgstr "ეს საცავის მდებარეობა ცარიელია"
 
 #: data/ui/TimeCombo.ui:15
 msgid "_Date"
 msgstr "_თარიღი"
 
-#: data/ui/WelcomePage.ui:17
+#: data/ui/WelcomePage.ui:23
 msgid "Welcome to Backups"
 msgstr "მოგესალმებით მარქაფებში"
 
-#: data/ui/WelcomePage.ui:40
-msgid "Create Your First _Backup"
-msgstr "შექმენით თქვენი პირველი _მარქაფი"
+#: data/ui/WelcomePage.ui:46
+msgid "Create Your First _Backup…"
+msgstr "შექმენით თქვენი პირველი _მარქაფი…"
 
-#: data/ui/WelcomePage.ui:61
-msgid "_Restore From a Previous Backup"
-msgstr "_წინა მარქაფიდან აღდგენა"
+#: data/ui/WelcomePage.ui:67
+msgid "_Restore From a Previous Backup…"
+msgstr "აღდგენა _წინა მარქაფიდან…"
 
 #: data/ui/help-overlay.ui:16
 msgctxt "shortcut window"
@@ -1381,8 +1191,8 @@ msgstr "ძებნა"
 
 #: data/ui/help-overlay.ui:61
 msgctxt "shortcut window"
-msgid "Go back"
-msgstr "უკან დაბრუნება"
+msgid "Go up"
+msgstr "მაღლა ასვლა"
 
 #: data/ui/help-overlay.ui:67
 msgctxt "shortcut window"
@@ -1401,11 +1211,11 @@ msgstr "%1$s - %2$s"
 msgid "Backup will begin when %s is connected."
 msgstr "მარქაფი მაშინ დაიწყება, როცა %s-სთან მიერთება აღდგება."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
+#: libdeja/BackendDrive.vala:251 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
 msgstr "მარქაფის მდებარეობა ხელმიუწვდომელია"
 
-#: libdeja/BackendDrive.vala:250
+#: libdeja/BackendDrive.vala:251
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
 msgstr "ველოდები ‘%s’-ის მიერთებას…"
@@ -1458,8 +1268,14 @@ msgstr "%s ავტორიზაციის დეტალები Déjà 
 #. Translators: %s is a brand name like Google or Microsoft
 #: libdeja/BackendOAuth.vala:260
 #, c-format
-msgid "You first need to allow Backups to access your %s account."
-msgstr "ჯერ საჭიროა, Backups-ს თქვენს %s-ის ანგარიშზე მისცეთ წვდომა."
+msgid "Access to your %s account is required"
+msgstr "საჭიროა წვდომა თქვენი %s-ის ანგარიშთან"
+
+#. Translators: %s is a brand name like Google or Microsoft
+#: libdeja/BackendOAuth.vala:262
+#, c-format
+msgid "Grant Access to %s"
+msgstr "წვდომის მინიჭება %s-ზე"
 
 #. Translators: %s is a folder.
 #: libdeja/BackendRclone.vala:69
@@ -1471,20 +1287,20 @@ msgstr "%s Rclone-ით"
 msgid "An Rclone remote needs to be set."
 msgstr "Rclone remote-ის დაყენება აუცილებელია."
 
-#: libdeja/BackendRclone.vala:145
+#: libdeja/BackendRclone.vala:142
 msgid "Rclone config encryption password"
 msgstr "Rclone-ის კონფიგურაციის დაშიფვრის პაროლი"
 
-#: libdeja/BackendRclone.vala:176
+#: libdeja/BackendRclone.vala:174
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr ""
 "თქვენი Rclone-ის კონფიგურაციის ფაილი დაშიფრულია. შეიყვანეთ მისი პაროლი."
 
-#: libdeja/BackendRclone.vala:177
+#: libdeja/BackendRclone.vala:175
 msgid "Rclone Config Encryption _Password"
 msgstr "Rclone-ის კონფიგურაციის დაშიფვრის _პაროლი"
 
-#: libdeja/BackendRclone.vala:178
+#: libdeja/BackendRclone.vala:176
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "არასწორი Rclone-ის კონფიგურაციის დაშიფვრის პაროლი. თავიდან სცადეთ."
 
@@ -1565,7 +1381,7 @@ msgstr "სახლი"
 msgid "Trash"
 msgstr "ნაგავი"
 
-#: libdeja/CommonUtils.vala:623
+#: libdeja/CommonUtils.vala:625
 msgid "Backup encryption password"
 msgstr "მარქაფის დაშიფვრის პაროლი"
 
@@ -1585,30 +1401,71 @@ msgstr ""
 "თქვენი სამუშაო მაგიდის სესიას Flatpak-ის აპების ავტომატური გაშვების "
 "მხარდაჭერა არ გააჩნია."
 
-#: libdeja/Operation.vala:47
+#: libdeja/Operation.vala:61
 msgid "Backing up…"
 msgstr "მარქაფი…"
 
-#: libdeja/Operation.vala:51
+#: libdeja/Operation.vala:63
+msgid "Restoring…"
+msgstr "აღდგენა…"
+
+#: libdeja/Operation.vala:65
 msgid "Checking for backups…"
 msgstr "მარქაფების შემოწმება…"
 
-#: libdeja/Operation.vala:53
+#: libdeja/Operation.vala:67
 msgid "Listing files…"
 msgstr "ფაილების სია…"
 
-#: libdeja/Operation.vala:55 libdeja/Operation.vala:86
-#: libdeja/duplicity/DuplicityJob.vala:313
-#: libdeja/duplicity/DuplicityJob.vala:324
-#: libdeja/duplicity/DuplicityJob.vala:360
+#: libdeja/Operation.vala:69 libdeja/duplicity/DuplicityJob.vala:317
+#: libdeja/duplicity/DuplicityJob.vala:328
+#: libdeja/duplicity/DuplicityJob.vala:364
 msgid "Preparing…"
 msgstr "მომზადება…"
 
-#: libdeja/Operation.vala:106
+#: libdeja/Operation.vala:135
 msgid "Custom tool setup failed."
 msgstr "მომხმარებლის პროგრამის მორგება ჩავარდა."
 
-#: libdeja/OperationBackup.vala:27
+#: libdeja/Operation.vala:260
+msgid "Once granted, Backups will automatically continue"
+msgstr "მინიჭების შემდეგ მარქაფები ავტომატურად გაგრძელდება"
+
+#: libdeja/Operation.vala:263
+msgid ""
+"Note that you will have to grant access every time because your desktop "
+"session does not support saving credentials"
+msgstr ""
+"დაიმახსოვრეთ, რომ წვდომის უფლების მინიჭება ყოველ ჯერზე მოგიწევთ, რადგან "
+"თქვენი სამუშაო მაგიდის სესიას ავტორიზაციის დეტალების შენახვის მხარდაჭერა არ "
+"გააჩნია"
+
+#: libdeja/Operation.vala:268
+msgid "_Grant Access…"
+msgstr "წვდომის _მინიჭება…"
+
+#: libdeja/Operation.vala:602
+msgid "In order to continue, the following packages need to be installed:"
+msgstr "გასაგრძელებლად აუცილებელია შემდეგი პაკეტების დაყენება:"
+
+#: libdeja/Operation.vala:606
+msgid "Required packages need to be installed."
+msgstr "აუცილებელია საჭირო პაკეტების დაყენება."
+
+#: libdeja/Operation.vala:607
+msgid "Required Packages"
+msgstr "საჭირო პაკეტები"
+
+#: libdeja/Operation.vala:607
+msgctxt "verb"
+msgid "_Install"
+msgstr "_დაყენება"
+
+#: libdeja/Operation.vala:629
+msgid "Installing packages…"
+msgstr "პაკეტების დაყენება…"
+
+#: libdeja/OperationBackup.vala:29
 msgid ""
 "Could not back up the following files.  Please make sure you are able to "
 "open them."
@@ -1616,9 +1473,17 @@ msgstr ""
 "შეუძლებელია შემდეგი ფაილების მარქაფი.  დარწმუნდით, რომ შეგიძლიათ, გახსნათ "
 "ისინი."
 
-#: libdeja/OperationBackup.vala:44 libdeja/OperationVerify.vala:39
+#: libdeja/OperationBackup.vala:46 libdeja/OperationVerify.vala:37
 msgid "Verifying backup…"
 msgstr "მარქაფის გადამოწმება…"
+
+#: libdeja/OperationBackup.vala:70
+msgid ""
+"The following folders cannot be backed up because Backups does not have "
+"access to them:"
+msgstr ""
+"შეუძლებელია შემდეგი საქაღალდეების მარქაფი, რადგან Backups-ს მათზე წვდომა არ "
+"გააჩნია:"
 
 #: libdeja/OperationRestore.vala:35
 msgid "Restoring files…"
@@ -1643,12 +1508,12 @@ msgstr ""
 "მდებარეობა გამოიყენოთ."
 
 #. Error case (unrecognized files)
-#: libdeja/ToolSupport.vala:127
+#: libdeja/ToolSupport.vala:117
 msgid "Unrecognized files in storage location. Choose an empty folder instead."
 msgstr "უცნობი ფაილები საცავის მდებარეობაში. აირჩიეთ ცარიელი საქაღალდე."
 
 #: libdeja/duplicity/DuplicityJob.vala:75
-#: libdeja/duplicity/DuplicityJob.vala:136
+#: libdeja/duplicity/DuplicityJob.vala:140
 msgid "Paused (no network)"
 msgstr "შეჩერებულია (ქსელი გათიშულია)"
 
@@ -1656,27 +1521,27 @@ msgstr "შეჩერებულია (ქსელი გათიშულ
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:329
+#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:332
 msgid "Backup location is too small."
 msgstr "მარქაფის მდებარეობა ძალიან პატარაა."
 
-#: libdeja/duplicity/DuplicityJob.vala:486 libdeja/restic/ResticJob.vala:330
+#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:333
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "სცადეთ, მდებარეობა, სულ ცოტა %s-ით გამოიყენოთ."
 
-#: libdeja/duplicity/DuplicityJob.vala:487
+#: libdeja/duplicity/DuplicityJob.vala:491
 msgid "(Space for two full backups is required.)"
 msgstr "(საჭიროა ადგილი ორი მარქაფისთვის.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:508
+#: libdeja/duplicity/DuplicityJob.vala:512
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr "მარქაფის მდებარეობაზე ადგილი საკმარისი არაა. საჭიროა კიდევ %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:510
+#: libdeja/duplicity/DuplicityJob.vala:514
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1685,8 +1550,8 @@ msgstr ""
 "მარქაფის მდებარეობაზე ადგილი საკმარისი არაა. გამოიყენეთ ადგილი, სადაც სულ "
 "ცოტა %s არის თავისუფალი."
 
-#: libdeja/duplicity/DuplicityJob.vala:530
-#: libdeja/duplicity/DuplicityJob.vala:544
+#: libdeja/duplicity/DuplicityJob.vala:534
+#: libdeja/duplicity/DuplicityJob.vala:548
 msgid "Cleaning up…"
 msgstr "მოსუფთავება…"
 
@@ -1697,31 +1562,26 @@ msgstr "მოსუფთავება…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#. Sometimes Restic doesn't emit an exit_error message like it should.
-#. So we insert an error message here. And sometimes we caught a stray
-#. "Fatal:" message being printed to the console (--json didn't kick in).
-#. A stray fatal can happen, for example, when calling "snapshots" on a
-#. non-existent folder.
-#: libdeja/duplicity/DuplicityJob.vala:636
-#: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:114
-#: libdeja/restic/ResticInstance.vala:145
+#: libdeja/duplicity/DuplicityJob.vala:640
+#: libdeja/duplicity/DuplicityJob.vala:1038 libdeja/libtool/ToolJoblet.vala:114
+#: libdeja/restic/ResticInstance.vala:165
 msgid "Failed with an unknown error."
 msgstr "ავარიული დასასრული უცნობი მიზეზით."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:846
+#: libdeja/duplicity/DuplicityJob.vala:849
 msgid "Bad encryption password."
 msgstr "არასწორი დაშიფვრის პაროლი."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:895
+#: libdeja/duplicity/DuplicityJob.vala:898
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "'%s'-ის აღდგენა შეუძლებელია: ეს ფაილი არქივში არ არსებობს"
 
-#: libdeja/duplicity/DuplicityJob.vala:906
+#: libdeja/duplicity/DuplicityJob.vala:909
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1732,57 +1592,65 @@ msgstr ""
 "კომპიუტერის სახელია %s.   თუ ეს მოულოდნელია, მარქაფი სხვა ადგილას უნდა "
 "შეინახოთ."
 
-#: libdeja/duplicity/DuplicityJob.vala:909
-msgid "Computer name changed"
+#: libdeja/duplicity/DuplicityJob.vala:912
+msgid "Unexpected computer name encountered"
+msgstr "აღმოჩენილია მოულოდნელი კომპიუტერის სახელი"
+
+#: libdeja/duplicity/DuplicityJob.vala:913
+msgid "Computer Name Changed"
 msgstr "კომპიუტერის სახელი შეიცვალა"
 
-#: libdeja/duplicity/DuplicityJob.vala:944
+#: libdeja/duplicity/DuplicityJob.vala:951
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "'%s'-ის შექმნის წვდომა აკრძალულია."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:948
-#: libdeja/duplicity/DuplicityJob.vala:952
+#: libdeja/duplicity/DuplicityJob.vala:955
+#: libdeja/duplicity/DuplicityJob.vala:959
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "'%s'-ის წაკითხვის წვდომა აკრძალულია."
 
-#: libdeja/duplicity/DuplicityJob.vala:956
+#: libdeja/duplicity/DuplicityJob.vala:963
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "'%s'-ის წაშლის წვდომა აკრძალულია."
 
-#: libdeja/duplicity/DuplicityJob.vala:963
+#: libdeja/duplicity/DuplicityJob.vala:970
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "მარქაფის მდებარეობა '%s' არ არსებობს."
 
-#: libdeja/duplicity/DuplicityJob.vala:969
-#: libdeja/duplicity/DuplicityJob.vala:1002
+#: libdeja/duplicity/DuplicityJob.vala:976
+#: libdeja/duplicity/DuplicityJob.vala:1009
 msgid "No space left."
 msgstr "ადგილი არ დარჩა."
 
-#: libdeja/duplicity/DuplicityJob.vala:991
+#: libdeja/duplicity/DuplicityJob.vala:998
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "ფაილის \"%s\" წაკითხვის შეცდომა."
 
-#: libdeja/duplicity/DuplicityJob.vala:993
+#: libdeja/duplicity/DuplicityJob.vala:1000
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "შეცდომა '%s' ფაილის ჩაწერისას."
 
-#: libdeja/duplicity/DuplicityJob.vala:1004
+#: libdeja/duplicity/DuplicityJob.vala:1011
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "'%s'-ში ადგილი აღარ დარჩა."
 
-#: libdeja/duplicity/DuplicityJob.vala:1062
+#: libdeja/duplicity/DuplicityJob.vala:1019
+msgid "No backup files found"
+msgstr "მარქაფის ფაილი ვერ ვიპოვა"
+
+#: libdeja/duplicity/DuplicityJob.vala:1069
 msgid "Uploading…"
 msgstr "ატვირთვა…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1523
+#: libdeja/duplicity/DuplicityJob.vala:1530
 msgid "could not restore test file"
 msgstr "შემოწმების ფაილის აღდგენა შეუძლებელია"
 
@@ -1804,7 +1672,7 @@ msgstr ""
 msgid "Could not understand duplicity version."
 msgstr "Duplicity-ის ვერსიის მიღება შეუძლებელია."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:107
+#: libdeja/duplicity/DuplicityPlugin.vala:100
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
@@ -1825,13 +1693,13 @@ msgstr "მარქაფი, შეიძლება, დაზიანე�
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "გამოიძიეთ პრობლემა, ან ახალი, სხვა მარქაფი შექმენით."
 
-#: libdeja/restic/ResticJob.vala:177
+#: libdeja/restic/ResticJob.vala:180
 #, c-format
 msgid "Could not find storage location ‘%s’."
 msgstr "საცავის მდებარეობის ('%s') პოვნა შეუძლებელია."
 
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:583
+#: libdeja/restic/ResticJob.vala:585
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "გარე"
@@ -1854,7 +1722,7 @@ msgstr ""
 msgid "Could not understand restic version."
 msgstr "Restic-ის ვერსიის მიღება შეუძლებელია."
 
-#: libdeja/restic/ResticPlugin.vala:122
+#: libdeja/restic/ResticPlugin.vala:115
 msgid "This storage location is not yet supported."
 msgstr "ეს საცავის მდებარეობა ჯერ მხარდაჭერილი არაა."
 
@@ -1868,6 +1736,179 @@ msgstr ""
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "მარქაფი მაშინ დაიწყება, როცა ქსელი გაზომვადი არ იქნება."
+
+#~ msgctxt "verb"
+#~ msgid "_Test"
+#~ msgstr "_ტესტი"
+
+#~ msgid "_Back"
+#~ msgstr "_უკან"
+
+#~ msgid "_Forward"
+#~ msgstr "_გადაგზავნა"
+
+#~ msgctxt "back up is verb"
+#~ msgid "Back Up"
+#~ msgstr "მარქაფი"
+
+#~ msgid "Creating the first backup.  This may take a while."
+#~ msgstr "იქმნება პირველი მარქაფი.   ამას საკმაო დრო შეიძლება, დასჭირდეს."
+
+#~ msgid ""
+#~ "Creating a fresh backup to protect against backup corruption.  This will "
+#~ "take longer than normal."
+#~ msgstr ""
+#~ "იქმნება ახალი მარქაფი მისი დაზიანების თავიდანა საცილებლად.  ამას "
+#~ "ჩვეულებრივზე მეტი დრო დასჭირდება."
+
+#~ msgid "Backing up:"
+#~ msgstr "მარქაფი:"
+
+#~ msgid "Backup Failed"
+#~ msgstr "მარქაფის შეცდომა"
+
+#~ msgid "Backup Finished"
+#~ msgstr "მარქაფი დასრულდა"
+
+#~ msgid "Your files were successfully backed up and tested."
+#~ msgstr "თქვენი ფაილები წარმატებით დამარქაფდა და დაიტესტა."
+
+#~ msgid "Backing Up…"
+#~ msgstr "მარქაფი…"
+
+#~ msgid "Backups needs your input to continue"
+#~ msgstr "მარქაფის გასაგრძელებლად თქვენი ყურადღებაა საჭირო"
+
+#~ msgid "Scanning:"
+#~ msgstr "სკანირება:"
+
+#~ msgid "Scanning…"
+#~ msgstr "სკანირება…"
+
+#~ msgid "Install Packages"
+#~ msgstr "პაკეტების დაყენება"
+
+#~ msgid "Summary"
+#~ msgstr "შეჯამება"
+
+#~ msgid "Restore Test"
+#~ msgstr "აღდგენის ტესტი"
+
+#~ msgid "Backups needs your encryption password to continue"
+#~ msgstr "მარქაფის გასაგრძელებლად თქვენი დაშიფვრის პაროლია საჭირო"
+
+#~ msgid "Backups needs to install packages to continue"
+#~ msgstr "მარქაფის გასაგრძელებლად საჭიროა შემდეგი პაკეტების დაყენება"
+
+#~ msgid "Restore"
+#~ msgstr "აღდგენა"
+
+#~ msgid "Backup location"
+#~ msgstr "მარქაფის მდებარეობა"
+
+#~ msgid "Restore date"
+#~ msgstr "აღდგენის თარიღი"
+
+#~ msgid "Checking for Backups…"
+#~ msgstr "მარქაფების შემოწმება…"
+
+#~ msgid "Restore From When?"
+#~ msgstr "საიდან აღვადგინო და როდის?"
+
+#~ msgid "Restoring:"
+#~ msgstr "აღდგენა:"
+
+#~ msgid "No backups to restore"
+#~ msgstr "აღსადგენი მარქაფების გარეშე"
+
+#~ msgid "Original location"
+#~ msgstr "საწყისი მდებარეობა"
+
+#~ msgid "Restore Failed"
+#~ msgstr "აღდგენის შეცდომა"
+
+#~ msgid "Restore Finished"
+#~ msgstr "აღდგენა დასრულდა"
+
+#~ msgid "Your file was successfully restored."
+#~ msgid_plural "Your files were successfully restored."
+#~ msgstr[0] "ფაილის აღდგენა წარმატებულია."
+
+#~ msgid "Location not available"
+#~ msgstr "მდებარეობა ხელმიუწვდომელია"
+
+#~ msgid "Backup finished"
+#~ msgstr "მარქაფი დასრულდა"
+
+#~ msgid "This snap release is deprecated and might not receive updates."
+#~ msgstr "ეს snap-ის გამოცემა მოძველებულია და ალბათ განახლებებს არ მიიღებს."
+
+#~ msgid "Backup failed"
+#~ msgstr "მარქაფის შეცდომა"
+
+#~ msgid "Restore failed"
+#~ msgstr "აღდგენის შეცდომა"
+
+#~ msgid ""
+#~ "Restic is a another backup tool that can be used under the hood instead "
+#~ "of Duplicity."
+#~ msgstr ""
+#~ "Restic კიდევ ერთი მარქაფის პროგრამაა, რომელიც უკანაბოლოს სახით, Duplicity-"
+#~ "ის მაგიერ შეიძლება, გამოყენებულ იქნეს."
+
+#~ msgid ""
+#~ "It is hoped that Restic will enable new features more easily in the "
+#~ "future."
+#~ msgstr "იმედია, Restic, მომავალში, ახალ ფუნქციებს უფრო იოლად მოგვაწოდებს."
+
+#~ msgid "This is an experimental feature and may be removed at any time."
+#~ msgstr "ეს ექსპერიმენტული თვისებაა და ნებისმიერ დროს შეიძლება, გაქრეს."
+
+#~ msgid "Use caution, but any testing you can manage is appreciated."
+#~ msgstr ""
+#~ "ფრთხილად, იყავით, მაგრამ ნებისმიერი ტესტი, რომელსაც გაივლით, პატივსაცემია."
+
+#, c-format
+#~ msgid "Please %sreport%s successes or failures when enabled."
+#~ msgstr "გთხოვთ %sreport%s წარმატებები ან ჩავარდნები, როცა ჩართულია."
+
+#~ msgid "Back"
+#~ msgstr "უკან"
+
+#~ msgid "Restore given files"
+#~ msgstr "მითითებული ფაილების აღდგენა"
+
+#~ msgid "Please list files to restore"
+#~ msgstr "მიუთითეთ აღსადგენი ფაილები"
+
+#~ msgid "An operation is already in progress"
+#~ msgstr "ოპერაცია უკვე მიმდინარეობს"
+
+#~ msgid "Scanning backup files…"
+#~ msgstr "მარქაფის ფაილების სკანირება…"
+
+#~ msgid "_Retry"
+#~ msgstr "_თავიდან ცდა"
+
+#~ msgid "Overview"
+#~ msgstr "მიმოხილვა"
+
+#~ msgid "Labs"
+#~ msgstr "ლაბი"
+
+#~ msgid "Restic"
+#~ msgstr "Restic"
+
+#~ msgid "_Learn More"
+#~ msgstr "_გაიგე მეტი"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Go back"
+#~ msgstr "უკან დაბრუნება"
+
+#, c-format
+#~ msgid "You first need to allow Backups to access your %s account."
+#~ msgstr "ჯერ საჭიროა, Backups-ს თქვენს %s-ის ანგარიშზე მისცეთ წვდომა."
 
 #~ msgid "Use _Restic instead of Duplicity"
 #~ msgstr "Duplicity-ის მაგიერ _Restic-ის გამოყენება"
