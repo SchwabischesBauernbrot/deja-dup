@@ -116,11 +116,13 @@ internal class Rclone : Object
 
     // And gather up the first `max` lines
     var files = new List<string>();
-    for (int i = 0; i < max; i++) {
+    while (files.length() < max) {
       try {
         var line = yield stdout.read_line_utf8_async(Priority.LOW);
         if (line == null)
           break;
+        if (line[0] == '.')
+          continue;
         if (line.data[line.length - 1] == '/')
           line.data[line.length - 1] = 0;
         files.append(line);

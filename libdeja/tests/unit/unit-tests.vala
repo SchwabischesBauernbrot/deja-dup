@@ -192,6 +192,8 @@ async void tool_detect() throws Error
   // can detect duplicity files
   DejaDup.get_settings("Local").set_string("folder", root + "/dup");
   yield backend.prepare();
+  FileUtils.set_contents(root + "/dup/bogus-extra-file", ""); // ignored
+  FileUtils.set_contents(root + "/dup/.bogus-hidden-file", ""); // ignored
   FileUtils.set_contents(root + "/dup/duplicity-longname.vol1.gpg", "");
   DirUtils.create(root + "/dup/restic", 0700); // confirm this doesn't confuse us
   plugin = yield DejaDup.get_tool_for_backend(backend);
@@ -204,8 +206,22 @@ async void tool_detect() throws Error
   DirUtils.create(root + "/rest/data", 0700);
   DirUtils.create(root + "/rest/index", 0700);
   DirUtils.create(root + "/rest/keys", 0700);
-  DirUtils.create(root + "/rest/locks", 0700);
   DirUtils.create(root + "/rest/snapshots", 0700);
+  DirUtils.create(root + "/rest/.bogus-hidden-dir", 0700); // ignored
+  DirUtils.create(root + "/rest/bogus-extra-dir", 0700); // ignored
+  plugin = yield DejaDup.get_tool_for_backend(backend);
+  assert(plugin.name == "restic");
+
+  // if both exist, we go restic
+  DejaDup.get_settings("Local").set_string("folder", root + "/both");
+  yield backend.prepare();
+  FileUtils.set_contents(root + "/both/bogus-extra-file", ""); // ignored
+  FileUtils.set_contents(root + "/both/config", "");
+  FileUtils.set_contents(root + "/both/duplicity-longname.vol1.gpg", "");
+  DirUtils.create(root + "/both/data", 0700);
+  DirUtils.create(root + "/both/index", 0700);
+  DirUtils.create(root + "/both/keys", 0700);
+  DirUtils.create(root + "/both/snapshots", 0700);
   plugin = yield DejaDup.get_tool_for_backend(backend);
   assert(plugin.name == "restic");
 
@@ -217,9 +233,10 @@ async void tool_detect() throws Error
     yield DejaDup.get_tool_for_backend(backend);
     assert(false);
   } catch (OptionError.FAILED err) {
-    assert(err.message == "Unrecognized files in storage location. Choose an empty folder instead.");
+    assert(err.message == "Unrecognized file in storage location: 'hello.txt'. Choose an empty folder instead.");
   }
 }
+
 void wrap_tool_detect()
 {
   var loop = new MainLoop();

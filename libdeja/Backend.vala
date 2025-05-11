@@ -69,8 +69,11 @@ public abstract class DejaDup.Backend : Object
 
   public virtual async void cleanup() {}
 
-  // Must be prepared already. Returns at most 20 files (used for detecting
-  // what type of tool repository is present, if any).
+  // Must be prepared already. Returns at least 20 files (used for detecting
+  // what type of tool repository is present, if any). Ignores hidden files
+  // (usually dotfiles, but that can be filesystem dependent).
+  // May return files in any order from the directory (i.e. the last 20
+  // non-hidden files).
   public virtual async List<string> peek_at_files() {return new List<string>();}
 
   // Only called during backup
