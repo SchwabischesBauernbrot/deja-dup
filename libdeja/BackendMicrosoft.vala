@@ -73,6 +73,11 @@ public class BackendMicrosoft : BackendOAuth
       return _("%s on Microsoft OneDrive").printf(folder);
   }
 
+  protected override string get_unique_location()
+  {
+    return "microsoft:" + get_folder();
+  }
+
   public override async void cleanup()
   {
     rclone = null;

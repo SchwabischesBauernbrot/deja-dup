@@ -952,6 +952,7 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
     case "verify-clean":
       args.append("check");
       args.append("--read-data-subset=64M");
+      args.append("--no-cache");
       break;
 
     default:

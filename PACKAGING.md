@@ -38,6 +38,7 @@ convenience:
 - Rclone
 - GVfs, its FUSE layer, and its backends (it'd be nice to ensure the `afp`,
   `dav`, `ftp`, `nfs`, `sftp`, and `smb` backends at least are installed)
+- FUSE and fusermount (or fusermount3)
 
 ### Duplicity
 
@@ -102,6 +103,7 @@ I don't judge.
 That's easy to tell us about. Just set the following option flags:
 
 - `duplicity_command`
+- `fusermount_command`
 - `rclone_command`
 - `restic_command`
 

@@ -42,6 +42,18 @@ internal class ResticInstance : ToolInstance
     fatal_error(ERROR_GENERIC, e.message);
   }
 
+  protected override void _edit_envp(List<string> envp)
+  {
+    // Add our custom bin folder to PATH (it holds fusermount wrappers)
+    var new_path = Config.PKG_LIBEXEC_DIR;
+    var cur_path = Environment.get_variable("PATH");
+    if (cur_path != null && cur_path != "")
+      new_path += ":" + cur_path;
+    // We are the only current code editing PATH, so we don't need to check
+    // for conflicting PATH edits.
+    envp.append("PATH=" + new_path);
+  }
+
   protected override bool _process_line(string stanza, string line, out bool loggable) throws Error
   {
     loggable = true;

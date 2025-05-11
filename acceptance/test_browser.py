@@ -14,7 +14,7 @@ from dogtail.predicate import GenericPredicate
 from dogtail.rawinput import holdKey, keyCombo, pressKey, releaseKey, typeText
 from gi.repository import GLib
 
-from . import BaseTest, ResticMixin
+from . import BaseTest
 
 
 class BrowserTest(BaseTest):
@@ -45,9 +45,6 @@ class BrowserTest(BaseTest):
     def scan(self, error=None):
         self.app.button("Browse Backups").click()
 
-        if self.password and self.restic:
-            self.enter_browser_password(self.app, self.password)
-
         if error:
             self.app.child(roleName="label", name=error)
             return
@@ -55,7 +52,7 @@ class BrowserTest(BaseTest):
         # Select most recent snapshot
         self.app.child(roleName="list item").click()
 
-        if self.password and not self.restic:
+        if self.password:
             self.enter_browser_password(self.app, self.password)
 
         search = self.app.child(roleName="toggle button", name="Search")
@@ -343,25 +340,3 @@ class BrowserTest(BaseTest):
         self.walk_restore()
         self.check_files(("1.txt", "1"), ("subdir/2.txt", "2"))
 
-
-class ResticBrowserTest(ResticMixin, BrowserTest):
-    def scan_dir1(self):
-        self.password = "test1"
-        self.use_backup_dir("restic1")
-        self.scan()
-
-    def scan_dir2(self):
-        self.password = "test2"
-        self.use_backup_dir("restic2")
-        self.scan()
-        hostname = socket.gethostname()
-        self.snapshots = [
-            "Mon Aug \u20072 15:34:06 2021",
-            "Mon Aug \u20072 15:33:43 2021",
-            "Wed Jul 28 11:43:15 2021",
-        ]
-
-    def scan_dir3(self):
-        self.password = "t"
-        self.use_backup_dir("restic3")
-        self.scan()

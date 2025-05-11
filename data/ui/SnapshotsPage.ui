@@ -28,6 +28,13 @@ SPDX-FileCopyrightText: Michael Terry
               <object class="OperationBanner"/>
             </child>
             <child>
+              <object class="GtkProgressBar" id="progress">
+                <style>
+                  <class name="osd"/>
+                </style>
+              </object>
+            </child>
+            <child>
               <object class="GtkScrolledWindow">
                 <property name="vexpand">true</property>
                 <property name="child">

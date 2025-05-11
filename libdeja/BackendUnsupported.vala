@@ -23,6 +23,11 @@ public class BackendUnsupported : Backend
   {
     return key; // it's not much, but it's something
   }
+
+  protected override string get_unique_location()
+  {
+    return "unsupported:" + key;
+  }
 }
 
 } // end namespace

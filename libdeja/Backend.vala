@@ -44,6 +44,16 @@ public abstract class DejaDup.Backend : Object
 
   public abstract async string get_location_pretty(); // short description for user
 
+  // Returns a short hash of this backend location, to distinguish it from
+  // other backend locations (useful for caches or mount dirs).
+  // Is not suitable for security-oriented tasks, as it uses MD5.
+  public string get_unique_id() {
+    var location = get_unique_location();
+    // Version the unique ID with a prefix, just in case.
+    return "0." + Checksum.compute_for_string(ChecksumType.MD5, location);
+  }
+  protected abstract string get_unique_location();
+
   // list of what-provides hints
   public virtual string[] get_dependencies() {return {};}
 

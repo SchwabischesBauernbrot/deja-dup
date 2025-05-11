@@ -108,10 +108,12 @@ libdeja/InstallEnv.vala
 libdeja/InstallEnvFlatpak.vala
 libdeja/InstallEnvSnap.vala
 libdeja/LogObscurer.vala
+libdeja/MountManager.vala
 libdeja/Network.vala
 libdeja/Operation.vala
 libdeja/OperationBackup.vala
 libdeja/OperationFiles.vala
+libdeja/OperationMount.vala
 libdeja/OperationRestore.vala
 libdeja/OperationStatus.vala
 libdeja/OperationVerify.vala

@@ -452,6 +452,18 @@ internal class ResticDeleteJobletBase : ResticJoblet
     argv.append("--group-by=host,tags");
     argv.append("--prune");
   }
+
+  protected override async void prepare() throws Error
+  {
+    yield base.prepare();
+
+    // Because "forget" is an exclusive-lock operation, try to unmount if we
+    // can, to clear the way before we attempt to forget.
+    var manager = DejaDup.MountManager.get_instance();
+    var dir = manager.get_mount_dir(DejaDup.make_restic_tool(), backend);
+    // don't worry about success or not, we'll solve that in handle_fatal_error
+    manager.unmount(dir);
+  }
 }
 
 internal class ResticDeleteOldBackupsJoblet : ResticDeleteJobletBase
@@ -466,6 +478,18 @@ internal class ResticDeleteOldBackupsJoblet : ResticDeleteJobletBase
   {
     base.prepare_args(ref argv, ref envp);
     argv.append("--keep-within=%dd".printf(delete_after));
+  }
+
+  protected override void handle_fatal_error(int code, string msg)
+  {
+    if (code == ResticInstance.ERROR_ALREADY_LOCKED) {
+      // This is only called to support the DELETE_AFTER_KEY, which is a
+      // best-effort feature - if the repo is in active use (like if we have an
+      // open mount), we can wait til the next backup to clean up old snapshots.
+      ignore_errors = true;
+    }
+
+    base.handle_fatal_error(code, msg);
   }
 }
 
@@ -486,6 +510,16 @@ internal class ResticDeleteOldestBackupJoblet : ResticDeleteJobletBase
       chain_set_num_snapshots(chain_get_num_snapshots() - 1);
 
     base.handle_done(success, cancelled);
+  }
+
+  protected override void handle_fatal_error(int code, string msg)
+  {
+    var new_msg = msg;
+    if (code == ResticInstance.ERROR_ALREADY_LOCKED)
+      new_msg = _("The storage location is out of space but busy.") + " " +
+                _("Try closing any open file manager windows and try again.");
+
+    base.handle_fatal_error(code, new_msg);
   }
 }
 
@@ -575,6 +609,20 @@ internal class ResticSnapshotsJoblet : ResticJoblet
     collection_dates(dates);
     chain_set_num_snapshots(dates.length());
     return true;
+  }
+}
+
+internal class ResticMountJoblet : ResticJoblet
+{
+  protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
+  {
+    base.prepare_args(ref argv, ref envp);
+    argv.append("mount");
+    argv.append("--path-template=ids/%I"); // use long IDs, to match our tags
+
+    var manager = DejaDup.MountManager.get_instance();
+    var dir = manager.get_mount_dir(DejaDup.make_restic_tool(), backend);
+    argv.append(dir);
   }
 }
 
@@ -725,6 +773,7 @@ internal class ResticCheckJoblet : ResticJoblet
       // 64M is arbitrary - enough to test four "packs" (with the default pack
       // size of 16MiB), but still respectful of bandwidth.
       argv.append("--read-data-subset=64M");
+      argv.append("--no-cache");
     } else {
       // Read as little data as possible
       argv.append("--with-cache");
@@ -733,6 +782,12 @@ internal class ResticCheckJoblet : ResticJoblet
 
   protected override void handle_fatal_error(int code, string msg)
   {
+    if (code == ResticInstance.ERROR_ALREADY_LOCKED) {
+      // Some other restic job is running - either the user's own run or our
+      // own mount job. In either case, 'check' is optional and can wait.
+      ignore_errors = true;
+    }
+
     var new_msg = make_verification_error_message(msg);
     base.handle_fatal_error(code, new_msg);
   }
@@ -783,6 +838,10 @@ internal class ResticJob : DejaDup.ToolJobChain
     case Mode.VERIFY_CLEAN:
       append_to_chain(new ResticUnlockJoblet());
       append_to_chain(new ResticCheckJoblet(true));
+      break;
+    case Mode.MOUNT:
+      append_to_chain(new ResticUnlockJoblet());
+      append_to_chain(new ResticMountJoblet());
       break;
     default:
       warning("Unknown mode %d", mode);

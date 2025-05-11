@@ -42,6 +42,13 @@ public abstract class DejaDup.BackendFile : Backend
     return yield get_file_desc(file);
   }
 
+  protected override string get_unique_location()
+  {
+    var file = get_file_from_settings();
+    var uri = file == null ? "" : file.get_uri();
+    return "file:" + uri;
+  }
+
   public override bool is_native() {
     return true;
   }
@@ -59,7 +66,7 @@ public abstract class DejaDup.BackendFile : Backend
     try {
       yield file.query_info_async(FileAttribute.STANDARD_TYPE,
                                   FileQueryInfoFlags.NONE,
-                                  Priority.DEFAULT, null);
+                                  Priority.LOW, null);
       return true;
     }
     catch (Error e) {

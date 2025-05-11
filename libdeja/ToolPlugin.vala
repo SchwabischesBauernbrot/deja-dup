@@ -13,4 +13,5 @@ public abstract class DejaDup.ToolPlugin : Object
   public virtual string[] get_dependencies() {return {};} // list of what-provides hints
   public abstract DejaDup.ToolJob create_job() throws Error;
   public abstract bool supports_backend(Backend.Kind kind, out string explanation);
+  public virtual bool supports_mount() {return false;}
 }

@@ -125,4 +125,6 @@ public class ResticPlugin : DejaDup.ToolPlugin
     else
       return Config.RESTIC_COMMAND;
   }
+
+  public override bool supports_mount() {return true;}
 }

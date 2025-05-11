@@ -27,6 +27,7 @@ public class SnapshotsPage : Adw.NavigationPage
       status_page.set_error_state(e.message);
     }
 
+    cancel_mount.reset();
     stack.visible_child_name = "operation";
   }
 
@@ -36,9 +37,12 @@ public class SnapshotsPage : Adw.NavigationPage
   unowned Gtk.ListBox list_view;
   [GtkChild]
   unowned OperationStatusPage status_page;
+  [GtkChild]
+  unowned Gtk.ProgressBar progress;
 
   WeakRef operation;
   DejaDup.Operation.State saved_state;
+  Cancellable cancel_mount;
 
   construct {
     var op_watcher = DejaDup.OperationWatcher.get_instance();
@@ -46,11 +50,14 @@ public class SnapshotsPage : Adw.NavigationPage
       "active", list_view, "sensitive",
       BindingFlags.SYNC_CREATE | BindingFlags.INVERT_BOOLEAN
     );
+
+    cancel_mount = new Cancellable();
   }
 
   [GtkCallback]
   void handle_hiding()
   {
+    cancel_mount.cancel();
     var op = operation.get() as DejaDup.Operation;
     if (op != null)
       op.stop();
@@ -85,15 +92,54 @@ public class SnapshotsPage : Adw.NavigationPage
     row.activatable = true;
     row.title = title;
     row.subtitle = desc;
-    row.add_suffix(new Gtk.Image.from_icon_name("go-next-symbolic"));
+    var icon_name = "go-next-symbolic";
+    if (saved_state.tool.supports_mount())
+      icon_name = "external-link-symbolic";
+    row.add_suffix(new Gtk.Image.from_icon_name(icon_name));
     row.set_data_full("tag", tag.dup(), free);
     return row;
+  }
+
+  async void mount(string tag)
+  {
+    list_view.sensitive = false;
+
+    var pulse_id = Timeout.add(250, () => {
+      progress.visible = true;
+      progress.pulse();
+      return Source.CONTINUE;
+    });
+
+    string error_msg = null;
+    try {
+      var dir = yield DejaDup.MountManager.get_instance().mount(saved_state, tag, cancel_mount);
+      if (dir != null) {
+        var launcher = new Gtk.FileLauncher(File.new_for_path(dir));
+        yield launcher.launch(this.root as Gtk.Window, cancel_mount);
+      }
+    } catch (IOError.CANCELLED e) {
+      // ignore
+    } catch (Error e) {
+      error_msg = e.message;
+    }
+
+    if (error_msg != null) {
+      error_msg += "\n\n" + _("Try closing any open file manager windows and trying again.");
+      yield DejaDup.run_error_dialog(this, _("Failed to Open Backup"), error_msg);
+    }
+
+    Source.remove(pulse_id);
+    progress.visible = false;
+    list_view.sensitive = true;
   }
 
   [GtkCallback]
   void row_activated(Gtk.ListBoxRow row)
   {
     var tag = row.get_data<string>("tag");
-    browse(saved_state, tag);
+    if (saved_state.tool.supports_mount())
+      mount.begin(tag);
+    else
+      browse(saved_state, tag);
   }
 }

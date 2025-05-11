@@ -74,16 +74,19 @@ public abstract class Operation : Object
   // to another.
   public class State {
     public Backend backend;
+    public ToolPlugin tool;
     public string passphrase;
   }
   public virtual State get_state() {
     var rv = new State();
     rv.backend = backend;
+    rv.tool = tool;
     rv.passphrase = passphrase;
     return rv;
   }
   public virtual void set_state(State state) {
     backend = state.backend;
+    tool = state.tool;
     set_passphrase_fields(state.passphrase);
   }
 

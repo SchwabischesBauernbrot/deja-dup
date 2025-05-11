@@ -71,6 +71,7 @@ public abstract class DejaDup.ToolJob : Object
     LIST_FILES,
     VERIFY_BASIC, // simple verify, done after every backup
     VERIFY_CLEAN, // the 'nag' verify (no cache, no remembered password)
+    MOUNT,
     LAST_MODE,
   }
   public Mode mode {get; set; default = Mode.INVALID;}
