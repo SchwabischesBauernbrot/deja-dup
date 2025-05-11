@@ -94,37 +94,46 @@ public async ToolPlugin get_tool_for_backend(Backend backend) throws OptionError
   if (filenames == null)
     return get_default_tool();
 
-  // All duplicity files have the same basic prefix. We also must allow for a
-  // legacy "restic" folder, which works here because the filenames are sorted
-  // and duplicity- ones will come first.
-  if (filenames.data.has_prefix("duplicity-"))
-    return make_tool("duplicity");
+  // The basic approach is: look for files we recognize, and try to ignore
+  // some files we don't notice. (Hidden files are already ignored.)
+  // This covers some edge cases of random files being thrown in there, but
+  // will still complain about widespread dual-uses of the folder, which we
+  // largely want to allow to be completely owned by the underlying tool.
+  // Note that the peek_at_files() call above only guarantees that we'll see 20
+  // of the files, so if there *is* widespread dual-use of the folder, we may
+  // only see a partial view.
 
   // Restic repos have these entries:
   //   config data/ index/ keys/ snapshots/ (and sometimes locks/)
   // Let's check for those, but allow other files, to try to be a little
   // future proof in case Restic expands its file format on us.
   string[] expected = {"config", "data", "index", "keys", "snapshots"};
-  foreach (var filename in filenames) {
+  int restic_found = 0;
+  unowned List<string> iter = filenames;
+  while (iter != null) {
+    unowned List<string> next = iter.next;
     for (int i = 0; i < expected.length; i++) {
-      if (filename == expected[i]) {
-        expected[i] = null;
+      if (iter.data == expected[i]) {
+        filenames.delete_link(iter); // avoid complaining later about this file
+        restic_found++;
         break;
       }
     }
+    iter = next;
   }
-  var found_all = true;
-  for (int i = 0; i < expected.length; i++) {
-    if (expected[i] != null) {
-      found_all = false;
-      break;
-    }
-  }
-  if (found_all)
+  if (restic_found == expected.length)
     return make_tool("restic");
 
+  // All duplicity files have the same basic prefix. (We also must allow for a
+  // legacy "restic" folder. While we're at it, allow other random files too.)
+  foreach (var filename in filenames) {
+    if (filename.has_prefix("duplicity-"))
+      return make_tool("duplicity");
+  }
+
   // Error case (unrecognized files)
-  throw new OptionError.FAILED(_("Unrecognized files in storage location. Choose an empty folder instead."));
+  var msg = _("Unrecognized file in storage location: '%s'. Choose an empty folder instead.").printf(filenames.data);
+  throw new OptionError.FAILED(msg);
 }
 
 }

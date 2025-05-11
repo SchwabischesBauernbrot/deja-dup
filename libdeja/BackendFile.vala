@@ -73,12 +73,19 @@ public abstract class DejaDup.BackendFile : Backend
     var gfile = get_file_from_settings();
     try {
       var enumerator = yield gfile.enumerate_children_async(
-                         FileAttribute.STANDARD_NAME,
-                         FileQueryInfoFlags.NONE,
-                         Priority.LOW, null);
-      var infos = yield enumerator.next_files_async(20, Priority.LOW, null);
-      foreach (var info in infos) {
-        filenames.append(info.get_name());
+         FileAttribute.STANDARD_NAME + "," + FileAttribute.STANDARD_IS_HIDDEN,
+         FileQueryInfoFlags.NONE,
+         Priority.LOW,
+         null
+      );
+      while (filenames.length() < 20) {
+        var infos = yield enumerator.next_files_async(20, Priority.LOW, null);
+        if (infos.length() == 0)
+          break; // no more files
+        foreach (var info in infos) {
+          if (!info.get_is_hidden())
+            filenames.append(info.get_name());
+        }
       }
       return filenames;
     }
