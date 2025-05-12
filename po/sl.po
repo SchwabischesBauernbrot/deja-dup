@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-10 11:34+0000\n"
-"PO-Revision-Date: 2025-05-11 10:03+0200\n"
+"POT-Creation-Date: 2025-05-11 23:56+0000\n"
+"PO-Revision-Date: 2025-05-12 06:58+0200\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <sl@li.org>\n"
 "Language: sl\n"
@@ -1545,11 +1545,13 @@ msgstr ""
 "mesto za shranjevanje."
 
 #. Error case (unrecognized files)
-#: libdeja/ToolSupport.vala:117
-msgid "Unrecognized files in storage location. Choose an empty folder instead."
+#: libdeja/ToolSupport.vala:125
+#, c-format
+msgid ""
+"Unrecognized file in storage location: '%s'. Choose an empty folder instead."
 msgstr ""
-"Neprepoznane datoteke na mestu za shranjevanje. Namesto tega izberite prazno "
-"mapo."
+"Neprepoznana datoteka na mestu za shranjevanje: »%s«. Namesto tega izberite "
+"prazno mapo."
 
 #: libdeja/duplicity/DuplicityJob.vala:75
 #: libdeja/duplicity/DuplicityJob.vala:140
