@@ -8,7 +8,7 @@ project(
   'vala',
   license: 'GPL-3.0-or-later',
   meson_version: '>= 0.64',
-  version: '48.1',
+  version: '48.2',
 )
 
 gnome = import('gnome')
