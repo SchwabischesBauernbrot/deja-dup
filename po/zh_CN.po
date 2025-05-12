@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-10 11:34+0000\n"
-"PO-Revision-Date: 2025-05-11 17:59+0800\n"
+"POT-Creation-Date: 2025-05-11 23:56+0000\n"
+"PO-Revision-Date: 2025-05-12 19:21+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -1456,9 +1456,11 @@ msgid ""
 msgstr "此发布中不支持 %s 备份。请使用其它存储位置。"
 
 #. Error case (unrecognized files)
-#: libdeja/ToolSupport.vala:117
-msgid "Unrecognized files in storage location. Choose an empty folder instead."
-msgstr "存储位置中有未识别文件。请选择空文件夹。"
+#: libdeja/ToolSupport.vala:125
+#, c-format
+msgid ""
+"Unrecognized file in storage location: '%s'. Choose an empty folder instead."
+msgstr "存储位置中有未识别文件：“%s”。请选择空文件夹。"
 
 #: libdeja/duplicity/DuplicityJob.vala:75
 #: libdeja/duplicity/DuplicityJob.vala:140
