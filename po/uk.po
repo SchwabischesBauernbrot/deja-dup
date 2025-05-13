@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-10 11:34+0000\n"
-"PO-Revision-Date: 2025-05-10 21:48+0300\n"
+"POT-Creation-Date: 2025-05-11 23:56+0000\n"
+"PO-Revision-Date: 2025-05-13 15:34+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -25,7 +25,6 @@ msgid "Cannot back up automatically"
 msgstr "Резервне копіювання в автоматичному режимі неможливе"
 
 #: app/BrowserPage.vala:130
-#| msgid "Search"
 msgctxt "noun"
 msgid "Search"
 msgstr "Пошук"
@@ -253,17 +252,14 @@ msgid "Backup completed"
 msgstr "Резервне копіювання завершено"
 
 #: app/OperationLauncher.vala:225
-#| msgid "But not all files were successfully backed up."
 msgid "But not all files were successfully backed up"
 msgstr "Але резервні копії успішно створено не для усіх файлів"
 
 #: app/OperationLauncher.vala:228 app/OperationWrapper.vala:189
-#| msgid "Restore folder"
 msgid "Restore completed"
 msgstr "Відновлення завершено"
 
 #: app/OperationLauncher.vala:230
-#| msgid "But not all files were successfully backed up."
 msgid "But not all files were successfully restored"
 msgstr "Але відновлено не усі файли"
 
@@ -277,14 +273,12 @@ msgstr "Виконуємо відновлення"
 
 #. Note: keep this language in sync with notification sent from OperationLauncher
 #: app/OperationWrapper.vala:170
-#| msgid "But not all files were successfully backed up."
 msgid "Backup completed, but not all files were successfully backed up"
 msgstr ""
-"Резервне копіювання завершено, але резервні копії успішно створено не для"
-" усіх файлів."
+"Резервне копіювання завершено, але резервні копії успішно створено не для "
+"усіх файлів."
 
 #: app/OperationWrapper.vala:172
-#| msgid "Your files were successfully restored."
 msgid "Restore completed, but not all files were successfully restored"
 msgstr "Відновлення завершено, але успішно відновлено не усі файли"
 
@@ -306,19 +300,14 @@ msgid "_Stop"
 msgstr "З_упинити"
 
 #: app/OperationWrapper.vala:236
-#| msgid "Folders to Back Up"
 msgid "Failed to back up"
 msgstr "Не вдалося створити резервні копії"
 
 #: app/OperationWrapper.vala:241
-#| msgid "File to restore"
-#| msgid_plural "Files to restore"
 msgid "Failed to list files"
 msgstr "Не вдалося створити список файлів"
 
 #: app/OperationWrapper.vala:243
-#| msgid "File to restore"
-#| msgid_plural "Files to restore"
 msgid "Failed to restore"
 msgstr "Не вдалося відновити"
 
@@ -327,17 +316,14 @@ msgid "E_ncryption password"
 msgstr "Пароль шифрування"
 
 #: app/OperationWrapper.vala:282 app/OperationWrapper.vala:337
-#| msgid "_Enter Password"
 msgid "_Enter Password…"
 msgstr "_Ввести пароль…"
 
 #: app/OperationWrapper.vala:286
-#| msgid "Wrong encryption password. Try again."
 msgid "Wrong encryption password, try again"
 msgstr "Помилковий пароль шифрування. Повторіть спробу."
 
 #: app/OperationWrapper.vala:287
-#| msgid "E_ncryption password"
 msgid "Wrong Encryption Password"
 msgstr "Помилковий пароль шифрування"
 
@@ -346,7 +332,6 @@ msgid "Try again."
 msgstr "Спробуйте ще."
 
 #: app/OperationWrapper.vala:291
-#| msgid "Encryption password needed"
 msgid "Encryption setup needed"
 msgstr "Слід налаштувати шифрування"
 
@@ -380,7 +365,6 @@ msgstr ""
 "даних, щоб виконати тест на відновлення."
 
 #: app/OperationWrapper.vala:317
-#| msgid "_Enter Password"
 msgid "Enter Password"
 msgstr "Введіть пароль"
 
@@ -389,7 +373,6 @@ msgid "Authentication needed"
 msgstr "Слід пройти розпізнавання"
 
 #: app/OperationWrapper.vala:354
-#| msgid "_Connect"
 msgid "_Connect…"
 msgstr "З'_єднатись…"
 
@@ -621,8 +604,7 @@ msgstr ""
 #: data/app.gschema.xml.in:65
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
-msgstr ""
-"Коли Déjà Dup останній раз перевіряв необхідність запиту вашого паролю"
+msgstr "Коли Déjà Dup останній раз перевіряв необхідність запиту вашого паролю"
 
 #: data/app.gschema.xml.in:66
 msgid ""
@@ -813,10 +795,6 @@ msgstr ""
 "налаштовування, ознайомтеся із документацією до Rclone."
 
 #: data/app.metainfo.xml.in:14
-#| msgid ""
-#| "Déjà Dup is a simple backup tool. It hides the complexity of backing up "
-#| "the Right Way (encrypted, off-site, and regular) and uses Restic &amp; "
-#| "Duplicity behind the scenes."
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
 "Right Way (encrypted, off-site, and regular) and uses Restic behind the "
@@ -824,8 +802,8 @@ msgid ""
 msgstr ""
 "Déjà Dup — це простий засіб резервного копіювання. Він приховує складність "
 "правильного створення резервних копій (використання шифрування, зберігання "
-"окремо від комп’ютера, регулярність копіювання) й використовує Restic за"
-" лаштунками."
+"окремо від комп’ютера, регулярність копіювання) й використовує Restic за "
+"лаштунками."
 
 #: data/app.metainfo.xml.in:16
 msgid ""
@@ -992,7 +970,6 @@ msgid "_Back Up"
 msgstr "_Резервна копія"
 
 #: data/ui/FirstBackupDialog.ui:12
-#| msgid "Open Backups"
 msgid "New Backup"
 msgstr "Нова резервна копія"
 
@@ -1005,13 +982,10 @@ msgid "Storage Location"
 msgstr "Місце сховища"
 
 #: data/ui/OverviewPage.ui:74
-#| msgctxt "shortcut window"
-#| msgid "Browsing Backed Up Files"
 msgid "Browse _Latest Backup Files"
 msgstr "Навігація н_айсвіжішими файлами резервних копій"
 
 #: data/ui/OverviewPage.ui:83
-#| msgid "_Keep Backups"
 msgid "Bro_wse Backups"
 msgstr "_Навігація резервними копіями"
 
@@ -1089,7 +1063,6 @@ msgid "Most Recent Backup"
 msgstr "Найсвіжіша резервна копія"
 
 #: data/ui/RestoreLocationDialog.ui:9
-#| msgid "_Search"
 msgctxt "verb"
 msgid "_Search"
 msgstr "_Шукати"
@@ -1107,12 +1080,10 @@ msgid "Restore to Where?"
 msgstr "Куди відновлювати?"
 
 #: data/ui/RestoreTargetDialog.ui:19
-#| msgid "Restore files to _original locations"
 msgid "Restore files to their _original locations"
 msgstr "Відновити файли до _початкових місць"
 
 #: data/ui/RestoreTargetDialog.ui:40
-#| msgid "Restore to _specific folder"
 msgid "Restore files to a _specific folder"
 msgstr "Відновити файли до _певної теки"
 
@@ -1125,7 +1096,6 @@ msgid "Up"
 msgstr "Вгору"
 
 #: data/ui/RestoreToolbarView.ui:37 data/ui/RestoreToolbarView.ui:99
-#| msgid "_Restore"
 msgid "_Restore…"
 msgstr "_Відновити…"
 
@@ -1200,12 +1170,10 @@ msgid "dav:// or davs://"
 msgstr "dav:// або davs://"
 
 #: data/ui/SnapshotsPage.ui:52
-#| msgid "No backup files found"
 msgid "No Backups Found"
 msgstr "Резервних копій не знайдено"
 
 #: data/ui/SnapshotsPage.ui:53
-#| msgid "This storage location is not yet supported."
 msgid "This storage location is empty"
 msgstr "Це місце для зберігання даних є порожнім"
 
@@ -1218,12 +1186,10 @@ msgid "Welcome to Backups"
 msgstr "Вітаємо у «Резервних копіях»"
 
 #: data/ui/WelcomePage.ui:46
-#| msgid "Create Your First _Backup"
 msgid "Create Your First _Backup…"
 msgstr "Створити першу _резервну копію…"
 
 #: data/ui/WelcomePage.ui:67
-#| msgid "_Restore From a Previous Backup"
 msgid "_Restore From a Previous Backup…"
 msgstr "_Відновити дані зі створеної резервної копії…"
 
@@ -1352,7 +1318,6 @@ msgstr "Потрібен доступ до вашого облікового з�
 #. Translators: %s is a brand name like Google or Microsoft
 #: libdeja/BackendOAuth.vala:262
 #, c-format
-#| msgid "Grant Access"
 msgid "Grant Access to %s"
 msgstr "Надати доступ до %s"
 
@@ -1514,9 +1479,6 @@ msgid "Once granted, Backups will automatically continue"
 msgstr "Після надання доступу «Резервні копії» автоматично продовжать обробку"
 
 #: libdeja/Operation.vala:263
-#| msgid ""
-#| "(Note that you will have to grant access every time because your desktop "
-#| "session does not support saving credentials.)"
 msgid ""
 "Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials"
@@ -1525,7 +1487,6 @@ msgstr ""
 "стільничному сеансі не передбачено підтримки збереження реєстраційних даних"
 
 #: libdeja/Operation.vala:268
-#| msgid "_Grant Access"
 msgid "_Grant Access…"
 msgstr "_Надати доступ…"
 
@@ -1534,12 +1495,10 @@ msgid "In order to continue, the following packages need to be installed:"
 msgstr "Щоб продовжити, потрібно встановити наступні пакунки:"
 
 #: libdeja/Operation.vala:606
-#| msgid "In order to continue, the following packages need to be installed:"
 msgid "Required packages need to be installed."
 msgstr "Слід встановити потрібні програмі пакунки."
 
 #: libdeja/Operation.vala:607
-#| msgid "Require Password?"
 msgid "Required Packages"
 msgstr "Потрібні пакунки"
 
@@ -1595,10 +1554,13 @@ msgstr ""
 "скористатися іншим місцем для зберігання даних."
 
 #. Error case (unrecognized files)
-#: libdeja/ToolSupport.vala:117
+#: libdeja/ToolSupport.vala:125
+#, c-format
+#| msgid ""
+#| "Unrecognized files in storage location. Choose an empty folder instead."
 msgid ""
-"Unrecognized files in storage location. Choose an empty folder instead."
-msgstr "Нерозпізнані файли у місці сховища даних. Виберіть порожню теку."
+"Unrecognized file in storage location: '%s'. Choose an empty folder instead."
+msgstr "Нерозпізнаний файл у місці сховища даних «%s». Виберіть порожню теку."
 
 #: libdeja/duplicity/DuplicityJob.vala:75
 #: libdeja/duplicity/DuplicityJob.vala:140
@@ -1687,7 +1649,6 @@ msgid "Unexpected computer name encountered"
 msgstr "Виявлено неочікувану назву комп'ютера"
 
 #: libdeja/duplicity/DuplicityJob.vala:913
-#| msgid "Computer name changed"
 msgid "Computer Name Changed"
 msgstr "Змінено назву комп’ютера"
 
