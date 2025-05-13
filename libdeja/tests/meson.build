@@ -18,8 +18,6 @@ test_runner = executable(
 tests = [
   'bad-hostname',
   'bad-volume',
-  'cancel-noop',
-  'cancel',
   'clean-cache-if-full',
   'clean-cache',
   'clean-incomplete',

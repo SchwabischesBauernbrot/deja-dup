@@ -251,18 +251,6 @@ internal class DuplicityJob : DejaDup.ToolJob
     includes.concat(includes_priority.copy_deep((CopyFunc)Object.ref));
   }
 
-  public override void cancel() {
-    var prev_mode = mode;
-    mode = DejaDup.ToolJob.Mode.INVALID;
-
-    if (prev_mode == DejaDup.ToolJob.Mode.BACKUP && state == State.NORMAL) {
-      if (cleanup())
-        return;
-    }
-
-    cancel_inst();
-  }
-
   public override void stop() {
     // just abruptly stop, without a cleanup, duplicity will resume
     was_stopped = true;

@@ -542,7 +542,6 @@ void process_duplicity_run_block(KeyFile keyfile, string run, BackupRunner br) t
   string exclude_args = "";
   string file_to_restore = null;
   bool encrypted = false;
-  bool cancel = false;
   bool stop = false;
   bool passphrase = false;
   bool tmp_archive = false;
@@ -558,8 +557,6 @@ void process_duplicity_run_block(KeyFile keyfile, string run, BackupRunner br) t
   if (keyfile.has_group(group)) {
     if (keyfile.has_key(group, "ArchiveDirIsTmp"))
       tmp_archive = keyfile.get_boolean(group, "ArchiveDirIsTmp");
-    if (keyfile.has_key(group, "Cancel"))
-      cancel = keyfile.get_boolean(group, "Cancel");
     if (keyfile.has_key(group, "Encrypted"))
       encrypted = keyfile.get_boolean(group, "Encrypted");
     if (keyfile.has_key(group, "ExtraArgs")) {
@@ -623,13 +620,6 @@ void process_duplicity_run_block(KeyFile keyfile, string run, BackupRunner br) t
 
   if (tmp_archive)
     dupscript += "\n" + "TMP_ARCHIVE";
-
-  if (cancel) {
-    dupscript += "\n" + "DELAY: 10";
-    br.callback = (op) => {
-      op.cancel();
-    };
-  }
 
   if (stop) {
     dupscript += "\n" + "DELAY: 10";
@@ -978,7 +968,6 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
 
 void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) throws Error
 {
-  bool cancel = false;
   string[] excludes = null;
   string[] sym_target_excludes = null;
   string[] includes = null;
@@ -997,8 +986,6 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
   var group = "Restic " + run;
 
   if (keyfile.has_group(group)) {
-    if (keyfile.has_key(group, "Cancel"))
-      cancel = keyfile.get_boolean(group, "Cancel");
     if (keyfile.has_key(group, "ExtraExcludes"))
       excludes = get_string_list(keyfile, group, "ExtraExcludes");
     if (keyfile.has_key(group, "ExtraIncludes"))
@@ -1028,13 +1015,6 @@ void process_restic_run_block(KeyFile keyfile, string run, BackupRunner br) thro
   var dupscript = "ARGS: " + restic_args(br, mode, excludes, sym_target_excludes,
                                          includes, keep_last, keep_within,
                                          file_to_restore, snapshot, !passphrase);
-
-  if (cancel) {
-    dupscript += "\n" + "DELAY: 10";
-    br.callback = (op) => {
-      op.cancel();
-    };
-  }
 
   if (stop) {
     dupscript += "\n" + "DELAY: 10";

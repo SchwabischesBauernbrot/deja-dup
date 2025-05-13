@@ -11,13 +11,6 @@ internal abstract class DejaDup.ToolJoblet : DejaDup.ToolJob
   // Public interface
   public ToolJobChain chain {get; set;}
 
-  public override void cancel() { // with cleanup, no success
-    disconnect_inst();
-    if (cancel_cleanup())
-      done(true, false); // go to next job
-    else
-      done(false, true);
-  }
   public override void stop() { // no cleanup, with success
     disconnect_inst();
     done(true, true);
@@ -53,11 +46,6 @@ internal abstract class DejaDup.ToolJoblet : DejaDup.ToolJob
   protected abstract ToolInstance make_instance();
   protected abstract void prepare_args(ref List<string> argv, ref List<string> envp) throws Error;
   protected virtual async void prepare() throws Error {}
-
-  // If this returns true, that means you are handling the cancel and you are
-  // responsible for calling done().
-  // The chain can be assumed to be empty by the time this is called.
-  protected virtual bool cancel_cleanup() { return false; }
 
   protected void add_handler(ulong id) {
     handlers.append(id);

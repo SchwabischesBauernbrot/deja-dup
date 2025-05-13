@@ -23,7 +23,7 @@ public abstract class Operation : Object
   public signal void started();
 
   // success is true for normal successful finish or stop()
-  // cancelled is true for stop() and cancel()
+  // cancelled is true for stop()
   public signal void done(bool success, bool cancelled, string? detail);
 
   public signal void raise_error(string errstr, string? detail);
@@ -216,16 +216,6 @@ public abstract class Operation : Object
     connect_to_job();
 
     yield job.start();
-  }
-
-  public virtual void cancel()
-  {
-    if (chained_op != null)
-      chained_op.cancel();
-    else if (job != null)
-      job.cancel();
-    else
-      operation_finished.begin(false, true);
   }
 
   public virtual void stop()

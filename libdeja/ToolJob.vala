@@ -59,7 +59,6 @@ public abstract class DejaDup.ToolJob : Object
 
   // life cycle control
   public abstract async void start ();
-  public abstract void cancel (); // destroy progress so far
   public abstract void stop (); // just abruptly stop
   public abstract void pause (string? reason);
   public abstract void resume ();

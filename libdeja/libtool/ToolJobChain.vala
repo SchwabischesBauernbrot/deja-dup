@@ -18,15 +18,6 @@ internal class DejaDup.ToolJobChain : DejaDup.ToolJob
     yield start_first();
   }
 
-  public override void cancel()
-  {
-    chain = null;
-    if (current != null)
-      current.cancel(); // sends done(false, true)
-    else
-      done(false, true);
-  }
-
   public override void stop()
   {
     chain = null;

@@ -237,32 +237,12 @@ internal class ResticUnlockJoblet : ResticJoblet
   }
 }
 
-internal class ResticPruneJoblet : ResticJoblet
-{
-  protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error
-  {
-    base.prepare_args(ref argv, ref envp);
-    argv.append("prune");
-  }
-
-  protected override void handle_done(bool success, bool cancelled)
-  {
-    base.handle_done(false, true); // prune is always part of a cancel
-  }
-}
-
 internal class ResticBackupJoblet : ResticJoblet
 {
   bool snapshot_made = false;
   int64 seconds_elapsed = -1;
   uint64 free_space = DejaDup.Backend.INFINITE_SPACE;
   uint64 total_space = DejaDup.Backend.INFINITE_SPACE;
-
-  protected override bool cancel_cleanup()
-  {
-    chain.append_to_chain(new ResticPruneJoblet());
-    return true;
-  }
 
   protected override void handle_done(bool success, bool cancelled)
   {
