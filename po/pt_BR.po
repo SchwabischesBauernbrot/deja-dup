@@ -43,340 +43,41 @@
 # Leônidas Araújo <leorusvellt@hotmail.com>, 2022-2023.
 # Juliano de Souza Camargo <julianosc@pm.me>, 2024.
 # Rafael Fontenelle <rafaelff@gnome.org>, 2020-2025.
-# Álvaro Burns, 2025.
+# Álvaro Burns <>, 2025.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-14 17:07+0000\n"
-"PO-Revision-Date: 2025-03-14 15:26-0300\n"
-"Last-Translator: Álvaro Burns\n"
-"Language-Team: Brazilian Portuguese\n"
+"POT-Creation-Date: 2025-05-14 23:23+0000\n"
+"PO-Revision-Date: 2025-05-13 19:55-0300\n"
+"Last-Translator: Álvaro Burns <>\n"
+"Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:15+0000\n"
-"X-Generator: Gtranslator 47.1\n"
+"X-Generator: Gtranslator 48.0\n"
 "X-DL-Team: pt_BR\n"
 "X-DL-Module: deja-dup\n"
 "X-DL-Branch: main\n"
 "X-DL-Domain: po\n"
 "X-DL-State: Translating\n"
 
-#: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
-msgid "Co_ntinue"
-msgstr "Co_ntinuar"
-
-#: app/Assistant.vala:293
-msgctxt "verb"
-msgid "_Test"
-msgstr "_Testar"
-
-#: app/Assistant.vala:329
-msgid "_Pause"
-msgstr "_Pausar"
-
-#: app/Assistant.vala:332
-msgid "_Back"
-msgstr "_Voltar"
-
-#: app/Assistant.vala:334
-msgid "_Close"
-msgstr "_Fechar"
-
-#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
-#: data/ui/PassphraseDialog.ui:33
-msgid "_Cancel"
-msgstr "_Cancelar"
-
-#: app/Assistant.vala:350
-msgid "_Forward"
-msgstr "A_vançar"
-
-#: app/AssistantBackup.vala:21
-msgctxt "back up is verb"
-msgid "Back Up"
-msgstr "Fazer backup"
-
-#: app/AssistantBackup.vala:28
-msgctxt "back up is verb"
-msgid "_Back Up"
-msgstr "Fazer _backup"
-
-#: app/AssistantBackup.vala:67
-msgid ""
-"The following folders cannot be backed up because Backups does not have "
-"access to them:"
-msgstr ""
-"Não é possível fazer backup das seguintes pastas porque Backups não tem "
-"acesso a elas:"
-
-#: app/AssistantBackup.vala:83
-msgid "Creating the first backup.  This may take a while."
-msgstr "Criando o primeiro backup. Isso pode demorar um pouco."
-
-#: app/AssistantBackup.vala:84
-msgid ""
-"Creating a fresh backup to protect against backup corruption.  This will "
-"take longer than normal."
-msgstr ""
-"Criando um novo backup para proteger contra corrompimento. Isso demorará "
-"mais do que o normal."
-
-#. Translators:  This is the phrase 'Backing up' in the larger phrase
-#. "Backing up '%s'".  %s is a filename.
-#: app/AssistantBackup.vala:99
-msgid "Backing up:"
-msgstr "Copiando:"
-
-#: app/AssistantBackup.vala:108
-msgid "Backup Failed"
-msgstr "O backup falhou"
-
-#: app/AssistantBackup.vala:111
-msgid "Backup Finished"
-msgstr "Backup finalizado"
-
-#. Also leave ourselves up if we just finished a restore test.
-#: app/AssistantBackup.vala:115
-msgid "Your files were successfully backed up and tested."
-msgstr "O backup de seus arquivos foi criado e testado com sucesso."
-
-#: app/AssistantBackup.vala:122
-msgid "Backing Up…"
-msgstr "Fazendo backup…"
-
-#. In the unlikely event the user turned on automatic backups but never
-#. made a backup, we should tell them if we start up and need to be
-#. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:945
-msgid "Backups needs your input to continue"
-msgstr "Backups precisa de uma entrada sua para continuar"
-
-#: app/AssistantBackup.vala:149
-msgid "Backup in progress"
-msgstr "Backup em progresso"
-
-#: app/AssistantLocation.vala:15
-msgid "Restore From Where?"
-msgstr "Restaurar de onde?"
-
-#: app/AssistantLocation.vala:23
-msgid "_Search"
-msgstr "_Pesquisar"
-
-#: app/AssistantOperation.vala:173
-msgid "Scanning:"
-msgstr "Verificando:"
-
-#: app/AssistantOperation.vala:174
-msgid "Scanning…"
-msgstr "Verificando…"
-
-#: app/AssistantOperation.vala:278
-msgid "_Details"
-msgstr "_Detalhes"
-
-#: app/AssistantOperation.vala:325 app/Browser.vala:320
-msgid "In order to continue, the following packages need to be installed:"
-msgstr "Para continuar, os seguintes pacotes precisam ser instalados:"
-
-#: app/AssistantOperation.vala:357
-msgid "Wrong encryption password. Try again."
-msgstr "Senha de criptografia errada. Tente novamente."
-
-#. always default to encrypted
-#: app/AssistantOperation.vala:368
-msgid ""
-"You will need your password to restore your files. You might want to write "
-"it down."
-msgstr ""
-"Você precisará da sua senha para restaurar os seus arquivos. Você pode "
-"querer anotá-la."
-
-#: app/AssistantOperation.vala:369
-msgid "_Password-protect your backup"
-msgstr "_Proteger seu backup com uma senha"
-
-#: app/AssistantOperation.vala:376 app/AssistantOperation.vala:419
-#: app/Browser.vala:193
-msgid "E_ncryption password"
-msgstr "Senha de cr_iptografia"
-
-#: app/AssistantOperation.vala:385
-msgid "Confir_m password"
-msgstr "Confir_mar senha"
-
-#: app/AssistantOperation.vala:407
-msgid ""
-"In order to check that you will be able to retrieve your files in the case "
-"of an emergency, please enter your encryption password again to perform a "
-"brief restore test."
-msgstr ""
-"Para verificar que se você será capaz de restaurar seus arquivos em caso de "
-"emergência, digite sua senha de criptografia novamente para executar um "
-"teste rápido de restauração."
-
-#: app/AssistantOperation.vala:426
-msgid "Test every two _months"
-msgstr "Testar a cada dois _meses"
-
-#: app/AssistantOperation.vala:453
-msgid "_Grant Access"
-msgstr "Conceder _acesso"
-
-#: app/AssistantOperation.vala:555
-msgid "Install Packages"
-msgstr "Instalar pacotes"
-
-#: app/AssistantOperation.vala:570
-msgid "Summary"
-msgstr "Resumo"
-
-#: app/AssistantOperation.vala:592
-msgid "Restore Test"
-msgstr "Teste de restauração"
-
-#: app/AssistantOperation.vala:600
-msgid "Grant Access"
-msgstr "Conceder acesso"
-
-#: app/AssistantOperation.vala:607 app/AssistantOperation.vala:859
-msgid "Encryption Password Needed"
-msgstr "Senha de criptografia necessária"
-
-#: app/AssistantOperation.vala:857
-msgid "Require Password?"
-msgstr "Exigir senha?"
-
-#: app/AssistantOperation.vala:896
-msgid "Backups needs your encryption password to continue"
-msgstr "Backups precisa de sua senha de criptografia para continuar"
-
-#: app/AssistantOperation.vala:987 data/ui/Browser.ui:277
-msgctxt "verb"
-msgid "_Install"
-msgstr "_Instalar"
-
-#: app/AssistantOperation.vala:992 app/Browser.vala:322
-msgid "Backups needs to install packages to continue"
-msgstr "Backups precisa instalar pacotes para continuar"
-
-#: app/AssistantRestore.vala:59 data/ui/MainWindow.ui:38
-msgid "Restore"
-msgstr "Restaurar"
-
-#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:43
-msgid "_Restore"
-msgstr "_Restaurar"
-
-#: app/AssistantRestore.vala:152
-msgid "Restore files to _original locations"
-msgstr "Restaurar arquivos para os locais _originais"
-
-#: app/AssistantRestore.vala:166
-msgid "Restore to _specific folder"
-msgstr "Restaurar para pasta e_specífica"
-
-#: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
-#: data/ui/ConfigLocationGroup.ui:50 data/ui/ConfigLocationGroup.ui:97
-#: data/ui/ConfigLocationGroup.ui:106 data/ui/ConfigLocationGroup.ui:115
-#: data/ui/ConfigLocationGroup.ui:168
-msgid "_Folder"
-msgstr "_Pasta"
-
-#: app/AssistantRestore.vala:201
-msgid "Backups does not have permission to restore the following files:"
-msgstr "Os backups não têm permissão para restaurar os seguintes arquivos:"
-
-#: app/AssistantRestore.vala:264
-msgid "Backup location"
-msgstr "Local de backup"
-
-#. Translators: label for the date from which we are restoring
-#: app/AssistantRestore.vala:279
-msgid "Restore date"
-msgstr "Restaurar a data"
-
-#. Translators: label for the folder into which we putting restored files
-#: app/AssistantRestore.vala:288
-msgid "Restore folder"
-msgstr "Restaurar pasta"
-
-#: app/AssistantRestore.vala:312
-msgid "Checking for Backups…"
-msgstr "Verificando por backups…"
-
-#: app/AssistantRestore.vala:320
-msgid "Restore From When?"
-msgstr "Restaurar de quando?"
-
-#: app/AssistantRestore.vala:331
-msgid "Restore to Where?"
-msgstr "Restaurar para onde?"
-
-#. Translators:  This is the word 'Restoring' in the phrase
-#. "Restoring '%s'".  %s is a filename.
-#: app/AssistantRestore.vala:364
-msgid "Restoring:"
-msgstr "Restaurando:"
-
-#: app/AssistantRestore.vala:376
-msgid "No backups to restore"
-msgstr "Sem backups para restaurar"
-
-#: app/AssistantRestore.vala:454
-msgid "Original location"
-msgstr "Local original"
-
-#: app/AssistantRestore.vala:468
-msgid "File to restore"
-msgid_plural "Files to restore"
-msgstr[0] "Arquivo para restaurar"
-msgstr[1] "Arquivos para restaurar"
-
-#: app/AssistantRestore.vala:493
-msgid "Restore Failed"
-msgstr "A restauração falhou"
-
-#: app/AssistantRestore.vala:495
-msgid "Restore Finished"
-msgstr "A restauração foi concluída"
-
-#. if it *is* visible, a header will be set already
-#: app/AssistantRestore.vala:498
-msgid "Your files were successfully restored."
-msgstr "Os seus arquivos foram restaurados com sucesso."
-
-#: app/AssistantRestore.vala:501
-msgid "Your file was successfully restored."
-msgid_plural "Your files were successfully restored."
-msgstr[0] "O seu arquivo foi restaurado com sucesso."
-msgstr[1] "Os seus arquivos foram restaurados com sucesso."
-
-#: app/AssistantRestore.vala:508 libdeja/Operation.vala:49
-msgid "Restoring…"
-msgstr "Restaurando…"
-
-# Opção de linha de comando -- Rafael
-#: app/AssistantRestore.vala:578
-msgid "Restore in progress"
-msgstr "Restauração em progresso"
-
 #: app/Background.vala:79
 msgid "Cannot back up automatically"
 msgstr "Não foi possível fazer backup automaticamente"
 
-#: app/Browser.vala:250
-msgid "Authentication needed"
-msgstr "Autenticação necessária"
+#: app/BrowserPage.vala:130
+msgctxt "noun"
+msgid "Search"
+msgstr "Pesquisar"
 
-#: app/Browser.vala:430 libdeja/duplicity/DuplicityJob.vala:1012
-msgid "No backup files found"
-msgstr "Nenhum arquivo de backup encontrado"
+#: app/BrowserPage.vala:134 data/ui/Browser.ui:25 data/ui/Browser.ui:76
+msgid "Files"
+msgstr "Arquivos"
 
 #: app/ConfigAutoBackupRow.vala:21
 msgid "Back Up _Automatically"
@@ -441,15 +142,20 @@ msgid_plural "At least %d days"
 msgstr[0] "Pelo menos %d dia"
 msgstr[1] "Pelo menos %d dias"
 
-#: app/ConfigFolderPage.vala:23
+#: app/ConfigFolderPage.vala:21
 msgid "Reset All Folders?"
 msgstr "Redefinir todas as pastas?"
 
-#: app/ConfigFolderPage.vala:24
+#: app/ConfigFolderPage.vala:22
 msgid "All changes to backed up and ignored folders will be lost."
 msgstr "Todas as alterações nas pastas ignoradas e de backup serão perdidas."
 
-#: app/ConfigFolderPage.vala:27
+#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:379
+#: data/ui/ActionDialog.ui:20 data/ui/PassphraseDialog.ui:61
+msgid "_Cancel"
+msgstr "_Cancelar"
+
+#: app/ConfigFolderPage.vala:25
 msgid "Rese_t"
 msgstr "Re_definir"
 
@@ -522,25 +228,21 @@ msgstr[1] "A cada %d dias"
 msgid "Use _Restic for new backups"
 msgstr "Usar _Restic para novos backups"
 
-#: app/FileStore.vala:196
+#: app/FileStore.vala:193
 msgid "File"
 msgstr "Arquivo"
 
-#: app/FileStore.vala:198
+#: app/FileStore.vala:195
 msgid "Link"
 msgstr "Link"
 
-#: app/FileStore.vala:200
+#: app/FileStore.vala:197
 msgid "Folder"
 msgstr "Pasta"
 
 #: app/FolderChooserButton.vala:21
 msgid "Choose Folder"
 msgstr "Escolher pasta"
-
-#: app/MountOperationAssistant.vala:68
-msgid "Location not available"
-msgstr "Local não disponível"
 
 #: app/Notifications.vala:24
 msgid "Starting scheduled backup"
@@ -550,35 +252,11 @@ msgstr "Iniciando backup agendado"
 msgid "Scheduled backup delayed"
 msgstr "Backup agendado atrasado"
 
-#: app/Notifications.vala:36
-msgid "Backup completed"
-msgstr "O backup foi concluído"
-
-#: app/Notifications.vala:41
-msgid "Backup finished"
-msgstr "O backup foi concluído"
-
-#: app/Notifications.vala:42
-msgid "But not all files were successfully backed up."
-msgstr "Mas nem todos os arquivos foram adicionados ao backup com sucesso."
-
-#: app/Notifications.vala:46 data/ui/SnapBanner.ui:12
-msgid "This snap release is deprecated and might not receive updates."
-msgstr "Esta versão snap está obsoleta e pode não receber atualizações."
-
-#: app/Notifications.vala:58
-msgid "Backup failed"
-msgstr "Backup falhou"
-
-#: app/Notifications.vala:70
-msgid "Restore failed"
-msgstr "Restauração falhou"
-
-#: app/Notifications.vala:96
+#: app/Notifications.vala:60
 msgid "Keep your files safe by backing up regularly"
 msgstr "Mantenha os seus arquivos seguros, fazendo backups regularmente"
 
-#: app/Notifications.vala:97
+#: app/Notifications.vala:61
 msgid ""
 "Important documents, data, and settings can be protected by storing them in "
 "a backup. In the case of a disaster, you would be able to recover them from "
@@ -588,42 +266,160 @@ msgstr ""
 "meio do seu armazenamento em um backup. No caso de um infortúnio, você será "
 "capaz de recuperá-las a partir do backup."
 
-#: app/Notifications.vala:102
+#: app/Notifications.vala:66
 msgid "Don’t Show Again"
 msgstr "Não mostrar novamente"
 
-#: app/Notifications.vala:103
+#: app/Notifications.vala:67
 msgid "Open Backups"
 msgstr "Abrir backups"
 
-#: app/PreferencesDialog.vala:28
+#: app/OperationLauncher.vala:60
+msgid "Failed to start backup; there's already an ongoing operation"
+msgstr "Falha ao iniciar backup; já há uma operação em andamento"
+
+#: app/OperationLauncher.vala:82
+msgid "Failed to restore; there's already an ongoing operation"
+msgstr "Falha ao restaurar; já há uma operação em andamento"
+
+#: app/OperationLauncher.vala:101 app/OperationLauncher.vala:118
+msgid "There's already an ongoing operation"
+msgstr "Já há uma operação em andamento"
+
+#: app/OperationLauncher.vala:223 app/OperationWrapper.vala:187
+msgid "Backup completed"
+msgstr "O backup foi concluído"
+
+#: app/OperationLauncher.vala:225
+msgid "But not all files were successfully backed up"
+msgstr "Mas nem todos os arquivos foram adicionados ao backup com sucesso"
+
+#: app/OperationLauncher.vala:228 app/OperationWrapper.vala:189
+msgid "Restore completed"
+msgstr "Restauração completa"
+
+#: app/OperationLauncher.vala:230
+msgid "But not all files were successfully restored"
+msgstr "Mas nem todos os arquivos foram restaurados com sucesso"
+
+#: app/OperationLauncher.vala:246
+msgid "Backup in progress"
+msgstr "Backup em progresso"
+
+# Opção de linha de comando -- Rafael
+#: app/OperationLauncher.vala:257
+msgid "Restore in progress"
+msgstr "Restauração em progresso"
+
+#. Note: keep this language in sync with notification sent from OperationLauncher
+#: app/OperationWrapper.vala:170
+msgid "Backup completed, but not all files were successfully backed up"
+msgstr ""
+"Backup completo, mas nem todos os arquivos foram adicionados com sucesso"
+
+#: app/OperationWrapper.vala:172
+msgid "Restore completed, but not all files were successfully restored"
+msgstr ""
+"Restauração completa, mas nem todos os arquivos foram restaurados com sucesso"
+
+#: app/OperationWrapper.vala:174 app/OperationWrapper.vala:245
+#: app/OperationWrapper.vala:292 app/OperationWrapper.vala:375
+msgid "_Details"
+msgstr "_Detalhes"
+
+#: app/OperationWrapper.vala:177 app/OperationWrapper.vala:250
+msgid "_Close"
+msgstr "_Fechar"
+
+#: app/OperationWrapper.vala:212
+msgid "_Pause"
+msgstr "_Pausar"
+
+#: app/OperationWrapper.vala:214
+msgid "_Stop"
+msgstr "_Parar"
+
+#: app/OperationWrapper.vala:236
+msgid "Failed to back up"
+msgstr "Falha ao fazer backup"
+
+#: app/OperationWrapper.vala:241
+msgid "Failed to list files"
+msgstr "Falha ao listar arquivos"
+
+#: app/OperationWrapper.vala:243
+msgid "Failed to restore"
+msgstr "Falha ao restaurar"
+
+#: app/OperationWrapper.vala:263
+msgid "E_ncryption password"
+msgstr "Senha de cr_iptografia"
+
+#: app/OperationWrapper.vala:282 app/OperationWrapper.vala:337
+msgid "_Enter Password…"
+msgstr "_Inserir senha…"
+
+#: app/OperationWrapper.vala:286
+msgid "Wrong encryption password, try again"
+msgstr "Senha de criptografia errada, tente novamente"
+
+#: app/OperationWrapper.vala:287
+msgid "Wrong Encryption Password"
+msgstr "Senha de criptografia errada"
+
+#: app/OperationWrapper.vala:288
+msgid "Try again."
+msgstr "Tente novamente."
+
+#: app/OperationWrapper.vala:291
+msgid "Encryption setup needed"
+msgstr "Configuração de criptografia necessária"
+
+#: app/OperationWrapper.vala:293
+msgid "Require Password?"
+msgstr "Exigir senha?"
+
+#: app/OperationWrapper.vala:294
 msgid ""
-"Restic is a another backup tool that can be used under the hood instead of "
-"Duplicity."
+"You will need your password to restore your files. You might want to write "
+"it down."
 msgstr ""
-"Restic é outra ferramenta de backup que pode ser usada debaixo do capô em "
-"vez do Duplicity."
+"Você precisará da sua senha para restaurar os seus arquivos. Você pode "
+"querer anotá-la."
 
-#: app/PreferencesDialog.vala:29
+#: app/OperationWrapper.vala:297
+msgid "Encryption password needed"
+msgstr "Senha de criptografia necessária"
+
+#: app/OperationWrapper.vala:298
+msgid "Encryption Password Needed"
+msgstr "Senha de criptografia necessária"
+
+#: app/OperationWrapper.vala:303
 msgid ""
-"It is hoped that Restic will enable new features more easily in the future."
+"In order to check that you will be able to retrieve your files in the case "
+"of an emergency, please enter your encryption password again to perform a "
+"brief restore test."
 msgstr ""
-"Espera-se que o Restic habilite novos recursos com mais facilidade no futuro."
+"Para verificar que se você será capaz de restaurar seus arquivos em caso de "
+"emergência, digite sua senha de criptografia novamente para executar um "
+"teste rápido de restauração."
 
-#: app/PreferencesDialog.vala:31
-msgid "This is an experimental feature and may be removed at any time."
-msgstr "Este é um recurso experimental e pode ser removido a qualquer momento."
+#: app/OperationWrapper.vala:317
+msgid "Enter Password"
+msgstr "Inserir senha"
 
-#: app/PreferencesDialog.vala:32
-msgid "Use caution, but any testing you can manage is appreciated."
-msgstr ""
-"Tenha cuidado, mas qualquer teste que você puder realizar será apreciado."
+#: app/OperationWrapper.vala:353
+msgid "Authentication needed"
+msgstr "Autenticação necessária"
 
-#. Translators: the %s formatting is a link start and end.
-#: app/PreferencesDialog.vala:35
-#, c-format
-msgid "Please %sreport%s successes or failures when enabled."
-msgstr "%sRelate%s sucessos ou falhas quando habilitado."
+#: app/OperationWrapper.vala:354
+msgid "_Connect…"
+msgstr "_Conectar…"
+
+#: app/OperationWrapper.vala:380
+msgid "Co_ntinue"
+msgstr "Co_ntinuar"
 
 #. Check for some really simple/common friendly names
 #: app/RecentBackupRow.vala:39
@@ -647,15 +443,6 @@ msgstr[1] "%d dias atrás"
 msgctxt "backups"
 msgid "None"
 msgstr "Nenhum"
-
-#: app/RestoreHeaderBar.vala:19 app/RestoreHeaderBar.vala:20
-msgid "Back"
-msgstr "Voltar"
-
-#: app/RestoreHeaderBar.vala:26 app/RestoreHeaderBar.vala:27
-#: data/ui/RestoreToolbarView.ui:22
-msgid "Search"
-msgstr "Pesquisar"
 
 #: app/SavePasswordRow.vala:14
 msgid "_Remember password"
@@ -682,38 +469,17 @@ msgstr "%x %X"
 msgid "_OK"
 msgstr "_OK"
 
-#: app/WidgetUtils.vala:22
-msgid ""
-"(Note that you will have to grant access every time because your desktop "
-"session does not support saving credentials.)"
-msgstr ""
-"(Note que você deve garantir acessar sempre acesso porque sua sessão de área "
-"de trabalho não suporta salvar credenciais.)"
-
 # Opção de linha de comando -- Rafael
-#: app/main.vala:22 monitor/monitor.vala:19
+#: app/main.vala:18 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "Mostra a versão"
 
 # Opção de linha de comando -- Rafael
-#: app/main.vala:23
-msgid "Restore given files"
-msgstr "Restaura os arquivos dados"
-
-# Opção de linha de comando -- Rafael
-#: app/main.vala:24
+#: app/main.vala:19
 msgid "Immediately start a backup"
 msgstr "Inicia um backup imediatamente"
 
-#: app/main.vala:90
-msgid "Please list files to restore"
-msgstr "Liste os arquivos para restaurar"
-
-#: app/main.vala:95 app/main.vala:107
-msgid "An operation is already in progress"
-msgstr "Uma operação já está em andamento"
-
-#: app/main.vala:377
+#: app/main.vala:299
 msgid "translator-credits"
 msgstr ""
 "Contribuições do GNOME:\n"
@@ -763,11 +529,12 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:482 data/app.metainfo.xml.in:11
+#: app/main.vala:359 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Backups"
 
-#: data/app.desktop.in:6 data/ui/MainWindow.ui:9
+#: data/app.desktop.in:6 data/ui/MainWindow.ui:9 data/ui/OverviewPage.ui:9
+#: data/ui/SnapshotsPage.ui:9 data/ui/WelcomePage.ui:9
 msgid "Backups"
 msgstr "Backups"
 
@@ -777,11 +544,11 @@ msgstr "Proteja-se contra perda de dados"
 
 #. These keywords are used when searching for applications in dashes, etc.
 #. Keep the English keywords and add your own keywords in your language, separated by semicolons.
-#: data/app.desktop.in:29
+#: data/app.desktop.in:27
 msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 msgstr "déjà;deja;dup;arquivo;arquivamento;backup;backups;back up;"
 
-#: data/app.desktop.in:37
+#: data/app.desktop.in:35
 msgid "Back Up"
 msgstr "Backup"
 
@@ -1040,7 +807,7 @@ msgstr ""
 "O identificador exclusivo do sistema de arquivos da unidade, usado para "
 "reconhecer a unidade quando está conectada."
 
-#: data/app.gschema.xml.in:168 data/ui/Browser.ui:350
+#: data/app.gschema.xml.in:168 data/ui/Browser.ui:83
 msgid "Name"
 msgstr "Nome"
 
@@ -1095,12 +862,12 @@ msgstr ""
 #: data/app.metainfo.xml.in:14
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses Restic &amp; Duplicity "
-"behind the scenes."
+"Right Way (encrypted, off-site, and regular) and uses Restic behind the "
+"scenes."
 msgstr ""
 "Déjà Dup é uma ferramenta de backup simples. Ela oculta a complexidade de "
 "fazer um backup da maneira correta (criptografada, fora do local e regular) "
-"e usa Restic &amp; Duplicity por trás das cenas."
+"e usa Restic por trás das cenas."
 
 #: data/app.metainfo.xml.in:16
 msgid ""
@@ -1167,76 +934,39 @@ msgstr "Monitor de backups"
 msgid "Schedules backups at regular intervals"
 msgstr "Agende backups em intervalos regulares"
 
-#: data/ui/Browser.ui:27 data/ui/Browser.ui:343
-msgid "Files"
-msgstr "Arquivos"
-
-#. Translators: this means scanning the storage location data files, not the source folders
-#: data/ui/Browser.ui:72
-msgid "Scanning backup files…"
-msgstr "Verificando arquivos de backup…"
-
-#: data/ui/Browser.ui:89
+#: data/ui/Browser.ui:41
 msgid "Folder is Empty"
 msgstr "Pasta está vazia"
 
-#: data/ui/Browser.ui:100
+#: data/ui/Browser.ui:52
 msgid "No Results Found"
 msgstr "Nenhum resultado localizado"
 
-#: data/ui/Browser.ui:101
+#: data/ui/Browser.ui:53
 msgid "Try a different search"
 msgstr "Tente uma pesquisa diferente"
 
-#: data/ui/Browser.ui:128
-msgid "_Retry"
-msgstr "_Tentar novamente"
-
-#: data/ui/Browser.ui:165
-msgid "_Connect"
-msgstr "_Conectar"
-
-#: data/ui/Browser.ui:190
-msgid "Encryption password needed"
-msgstr "Senha de criptografia necessária"
-
-#: data/ui/Browser.ui:204 data/ui/Browser.ui:241
-msgid "_Enter Password"
-msgstr "_Inserir senha"
-
-#: data/ui/Browser.ui:314
-msgid "Installing packages…"
-msgstr "Instalando pacotes…"
-
-#: data/ui/Browser.ui:429
+#: data/ui/Browser.ui:162
 msgid "Location"
 msgstr "Local"
+
+#: data/ui/ConfigExcludeFolderGroup.ui:9
+msgid "Add I_gnored Folder…"
+msgstr "Adicionar pasta ig_norada…"
+
+#: data/ui/ConfigExcludeFolderGroup.ui:11
+msgid "Folders to Ignore"
+msgstr "Pastas para ignorar"
+
+#: data/ui/ConfigExcludeFolderGroup.ui:16
+msgid "These folders are always ignored:"
+msgstr "Estas pastas são sempre ignoradas:"
 
 #: data/ui/ConfigFolderPage.ui:10
 msgid "Folders"
 msgstr "Pastas"
 
-#: data/ui/ConfigFolderPage.ui:13
-msgid "Add Backed _Up Folder…"
-msgstr "Adicionar pasta de back_up…"
-
-#: data/ui/ConfigFolderPage.ui:16
-msgid "Folders to Back Up"
-msgstr "Pastas para fazer backup"
-
 #: data/ui/ConfigFolderPage.ui:21
-msgid "Add I_gnored Folder…"
-msgstr "Adicionar pasta ig_norada…"
-
-#: data/ui/ConfigFolderPage.ui:23
-msgid "Folders to Ignore"
-msgstr "Pastas para ignorar"
-
-#: data/ui/ConfigFolderPage.ui:28
-msgid "These folders are always ignored:"
-msgstr "Estas pastas são sempre ignoradas:"
-
-#: data/ui/ConfigFolderPage.ui:73
 msgid "Re_set All Folders…"
 msgstr "Re_definir todas as pastas…"
 
@@ -1244,23 +974,38 @@ msgstr "Re_definir todas as pastas…"
 msgid "Remove"
 msgstr "Remover"
 
+#: data/ui/ConfigIncludeFolderGroup.ui:9
+msgid "Add Backed _Up Folder…"
+msgstr "Adicionar pasta de back_up…"
+
+#: data/ui/ConfigIncludeFolderGroup.ui:12
+msgid "Folders to Back Up"
+msgstr "Pastas para fazer backup"
+
 #: data/ui/ConfigLocationGroup.ui:9
 msgid "Storage"
 msgstr "Armazenamento"
 
-#: data/ui/ConfigLocationGroup.ui:31 data/ui/ConfigLocationGroup.ui:62
+#: data/ui/ConfigLocationGroup.ui:20 data/ui/ConfigLocationGroup.ui:52
+#: data/ui/ConfigLocationGroup.ui:99 data/ui/ConfigLocationGroup.ui:108
+#: data/ui/ConfigLocationGroup.ui:118 data/ui/ConfigLocationGroup.ui:171
+#: data/ui/RestoreTargetDialog.ui:64
+msgid "_Folder"
+msgstr "_Pasta"
+
+#: data/ui/ConfigLocationGroup.ui:32 data/ui/ConfigLocationGroup.ui:64
 msgid "_Reset Account Access"
 msgstr "_Redefinir acesso da conta"
 
-#: data/ui/ConfigLocationGroup.ui:82
+#: data/ui/ConfigLocationGroup.ui:84
 msgid "Ser_ver Address"
 msgstr "Endereço do ser_vidor"
 
-#: data/ui/ConfigLocationGroup.ui:147
+#: data/ui/ConfigLocationGroup.ui:150
 msgid "_Remote"
 msgstr "_Remoto"
 
-#: data/ui/ConfigLocationGroup.ui:158
+#: data/ui/ConfigLocationGroup.ui:161
 msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
 "\">its documentation</a> for how to configure a remote."
@@ -1269,7 +1014,7 @@ msgstr ""
 "href=\"https://rclone.org/\">sua documentação</a> para saber como configurar "
 "um remoto."
 
-#: data/ui/ConfigLocationGroup.ui:180
+#: data/ui/ConfigLocationGroup.ui:183
 msgid "_Reset Config Encryption Password"
 msgstr "_Redefinir configuração de senha de criptografia"
 
@@ -1277,23 +1022,48 @@ msgstr "_Redefinir configuração de senha de criptografia"
 msgid "_Location"
 msgstr "_Local"
 
+#: data/ui/FirstBackupDialog.ui:9
+msgctxt "back up is verb"
+msgid "_Back Up"
+msgstr "Fazer _backup"
+
+#: data/ui/FirstBackupDialog.ui:12
+msgid "New Backup"
+msgstr "Novo backup"
+
 #: data/ui/HelpButton.ui:28
 msgid "Help"
 msgstr "Ajuda"
 
-#: data/ui/MainWindow.ui:27
-msgid "Overview"
-msgstr "Visão geral"
-
-#: data/ui/OverviewPage.ui:37
+#: data/ui/OverviewPage.ui:50
 msgid "Storage Location"
 msgstr "Local de armazenamento"
 
-#: data/ui/OverviewPage.ui:64
+#: data/ui/OverviewPage.ui:74
+msgid "Browse _Latest Backup Files"
+msgstr "Navegar ú_ltimos arquivos do backup"
+
+#: data/ui/OverviewPage.ui:83
+msgid "Bro_wse Backups"
+msgstr "Nav_egar backups"
+
+#: data/ui/OverviewPage.ui:94
 msgid "_Back Up Now"
 msgstr "Fazer _backup agora"
 
-#: data/ui/PassphraseDialog.ui:34
+#: data/ui/PassphraseDialog.ui:22
+msgid "_Password-protect your backup"
+msgstr "_Proteger seu backup com uma senha"
+
+#: data/ui/PassphraseDialog.ui:39
+msgid "Confir_m password"
+msgstr "Confir_mar senha"
+
+#: data/ui/PassphraseDialog.ui:54
+msgid "Test every two _months"
+msgstr "Testar a cada dois _meses"
+
+#: data/ui/PassphraseDialog.ui:62
 msgid "Con_tinue"
 msgstr "Con_tinuar"
 
@@ -1322,14 +1092,6 @@ msgstr ""
 "estiver com pouco espaço ou mantidos por até mais três meses para evitar a "
 "exclusão de backups relacionados."
 
-#: data/ui/PreferencesDialog.ui:60
-msgid "Labs"
-msgstr "Labs"
-
-#: data/ui/PreferencesDialog.ui:64
-msgid "Restic"
-msgstr "Restic"
-
 #: data/ui/PrimaryMenuButton.ui:15
 msgid "Main Menu"
 msgstr "Menu principal"
@@ -1357,6 +1119,49 @@ msgstr "_Sobre o Backups"
 #: data/ui/RecentBackupRow.ui:10
 msgid "Most Recent Backup"
 msgstr "Backup mais recente"
+
+#: data/ui/RestoreLocationDialog.ui:9
+msgctxt "verb"
+msgid "_Search"
+msgstr "_Pesquisar"
+
+#: data/ui/RestoreLocationDialog.ui:12
+msgid "Restore From Where?"
+msgstr "Restaurar de onde?"
+
+#: data/ui/RestoreTargetDialog.ui:9
+msgid "_Restore"
+msgstr "_Restaurar"
+
+#: data/ui/RestoreTargetDialog.ui:12
+msgid "Restore to Where?"
+msgstr "Restaurar para onde?"
+
+#: data/ui/RestoreTargetDialog.ui:19
+msgid "Restore files to their _original locations"
+msgstr "Restaurar arquivos para os locais _originais"
+
+#: data/ui/RestoreTargetDialog.ui:40
+msgid "Restore files to a _specific folder"
+msgstr "Restaurar arquivos para uma pasta _específica"
+
+#: data/ui/RestoreTargetWarningButton.ui:20
+msgid "Backups does not have permission to restore the following files:"
+msgstr "Os backups não têm permissão para restaurar os seguintes arquivos:"
+
+#: data/ui/RestoreToolbarView.ui:24 data/ui/RestoreToolbarView.ui:26
+msgid "Up"
+msgstr "Acima"
+
+#: data/ui/RestoreToolbarView.ui:37 data/ui/RestoreToolbarView.ui:99
+msgid "_Restore…"
+msgstr "_Restaurar…"
+
+#: data/ui/RestoreToolbarView.ui:54 data/ui/RestoreToolbarView.ui:56
+#: data/ui/RestoreToolbarView.ui:88 data/ui/RestoreToolbarView.ui:118
+#: data/ui/RestoreToolbarView.ui:120
+msgid "Search"
+msgstr "Pesquisar"
 
 #: data/ui/ServerAddressHelp.ui:15
 msgid "Server Addresses"
@@ -1422,25 +1227,29 @@ msgstr "sftp:// ou ssh://"
 msgid "dav:// or davs://"
 msgstr "dav:// ou davs://"
 
-#: data/ui/SnapBanner.ui:11
-msgid "_Learn More"
-msgstr "_Saiba mais"
+#: data/ui/SnapshotsPage.ui:52
+msgid "No Backups Found"
+msgstr "Nenhum backup encontrado"
+
+#: data/ui/SnapshotsPage.ui:53
+msgid "This storage location is empty"
+msgstr "Este local de armazenamento está vazio"
 
 #: data/ui/TimeCombo.ui:15
 msgid "_Date"
 msgstr "_Data"
 
-#: data/ui/WelcomePage.ui:17
+#: data/ui/WelcomePage.ui:23
 msgid "Welcome to Backups"
 msgstr "Boas vindas ao Backups"
 
-#: data/ui/WelcomePage.ui:40
-msgid "Create Your First _Backup"
-msgstr "Criar seu Primeiro _Backup"
+#: data/ui/WelcomePage.ui:46
+msgid "Create Your First _Backup…"
+msgstr "Criar seu primeiro _backup…"
 
-#: data/ui/WelcomePage.ui:61
-msgid "_Restore From a Previous Backup"
-msgstr "_Restaurar de um backup anterior"
+#: data/ui/WelcomePage.ui:67
+msgid "_Restore From a Previous Backup…"
+msgstr "_Restaurar de um backup anterior…"
 
 #: data/ui/help-overlay.ui:16
 msgctxt "shortcut window"
@@ -1484,8 +1293,8 @@ msgstr "Pesquisa"
 
 #: data/ui/help-overlay.ui:61
 msgctxt "shortcut window"
-msgid "Go back"
-msgstr "Volta"
+msgid "Go up"
+msgstr "Para cima"
 
 #: data/ui/help-overlay.ui:67
 msgctxt "shortcut window"
@@ -1504,11 +1313,11 @@ msgstr "%1$s em %2$s"
 msgid "Backup will begin when %s is connected."
 msgstr "O backup começará quando %s estiver conectado."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
+#: libdeja/BackendDrive.vala:251 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
 msgstr "Local de armazenamento não disponível"
 
-#: libdeja/BackendDrive.vala:250
+#: libdeja/BackendDrive.vala:251
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Aguardando “%s” se conectar…"
@@ -1555,15 +1364,20 @@ msgstr "Não foi possível se autenticar nos servidores de %s."
 msgid "%s credentials for Déjà Dup"
 msgstr "Credenciais de %s para Déjà Dup"
 
-# Backups é parte do nome do Déjà Dup Backups -- Rafael
 #. We need a random string between 43 and 128 chars. UUIDs are an easy way
 #. to get random strings, but they are only 37 chars long. So just add two.
 #. And show the oauth consent page finally
 #. Translators: %s is a brand name like Google or Microsoft
 #: libdeja/BackendOAuth.vala:260
 #, c-format
-msgid "You first need to allow Backups to access your %s account."
-msgstr "Primeiro, você precisa permitir que o Backups acesse sua conta %s."
+msgid "Access to your %s account is required"
+msgstr "Acesso à sua conta %s é necessário"
+
+#. Translators: %s is a brand name like Google or Microsoft
+#: libdeja/BackendOAuth.vala:262
+#, c-format
+msgid "Grant Access to %s"
+msgstr "Conceder acesso a %s"
 
 #. Translators: %s is a folder.
 #: libdeja/BackendRclone.vala:69
@@ -1575,21 +1389,21 @@ msgstr "%s com Rclone"
 msgid "An Rclone remote needs to be set."
 msgstr "Um remoto de Rclone precisa ser definido."
 
-#: libdeja/BackendRclone.vala:145
+#: libdeja/BackendRclone.vala:142
 msgid "Rclone config encryption password"
 msgstr "Senha de criptografia de configuração do Rclone"
 
-#: libdeja/BackendRclone.vala:176
+#: libdeja/BackendRclone.vala:174
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr ""
 "Seu arquivo de configuração do Rclone está criptografado. Por favor, forneça "
 "sua senha."
 
-#: libdeja/BackendRclone.vala:177
+#: libdeja/BackendRclone.vala:175
 msgid "Rclone Config Encryption _Password"
 msgstr "_Senha de criptografia de configuração do Rclone"
 
-#: libdeja/BackendRclone.vala:178
+#: libdeja/BackendRclone.vala:176
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr ""
 "Senha incorreta de criptografia de configuração do Rclone. Tente novamente."
@@ -1672,7 +1486,7 @@ msgstr "Pasta pessoal"
 msgid "Trash"
 msgstr "Lixeira"
 
-#: libdeja/CommonUtils.vala:623
+#: libdeja/CommonUtils.vala:625
 msgid "Backup encryption password"
 msgstr "Senha de criptografia do backup"
 
@@ -1691,30 +1505,70 @@ msgid ""
 msgstr ""
 "Sua área de trabalho não suporta iniciar automaticamente aplicações Flatpak."
 
-#: libdeja/Operation.vala:47
+#: libdeja/Operation.vala:61
 msgid "Backing up…"
 msgstr "Fazendo backup…"
 
-#: libdeja/Operation.vala:51
+#: libdeja/Operation.vala:63
+msgid "Restoring…"
+msgstr "Restaurando…"
+
+#: libdeja/Operation.vala:65
 msgid "Checking for backups…"
 msgstr "Verificando por backups…"
 
-#: libdeja/Operation.vala:53
+#: libdeja/Operation.vala:67
 msgid "Listing files…"
 msgstr "Listando arquivos…"
 
-#: libdeja/Operation.vala:55 libdeja/Operation.vala:86
-#: libdeja/duplicity/DuplicityJob.vala:313
-#: libdeja/duplicity/DuplicityJob.vala:324
-#: libdeja/duplicity/DuplicityJob.vala:360
+#: libdeja/Operation.vala:69 libdeja/duplicity/DuplicityJob.vala:305
+#: libdeja/duplicity/DuplicityJob.vala:316
+#: libdeja/duplicity/DuplicityJob.vala:352
 msgid "Preparing…"
 msgstr "Preparando…"
 
-#: libdeja/Operation.vala:106
+#: libdeja/Operation.vala:135
 msgid "Custom tool setup failed."
 msgstr "Configuração da ferramenta personalizada falhou."
 
-#: libdeja/OperationBackup.vala:27
+#: libdeja/Operation.vala:250
+msgid "Once granted, Backups will automatically continue"
+msgstr "Assim que concedido, backups continuarão automaticamente"
+
+#: libdeja/Operation.vala:253
+msgid ""
+"Note that you will have to grant access every time because your desktop "
+"session does not support saving credentials"
+msgstr ""
+"Note que você deve conceder acesso sempre porque sua sessão de área de "
+"trabalho não suporta salvar credenciais"
+
+#: libdeja/Operation.vala:258
+msgid "_Grant Access…"
+msgstr "_Conceder acesso…"
+
+#: libdeja/Operation.vala:592
+msgid "In order to continue, the following packages need to be installed:"
+msgstr "Para continuar, os seguintes pacotes precisam ser instalados:"
+
+#: libdeja/Operation.vala:596
+msgid "Required packages need to be installed."
+msgstr "Pacotes necessários precisam estar instalados."
+
+#: libdeja/Operation.vala:597
+msgid "Required Packages"
+msgstr "Pacotes necessários"
+
+#: libdeja/Operation.vala:597
+msgctxt "verb"
+msgid "_Install"
+msgstr "_Instalar"
+
+#: libdeja/Operation.vala:619
+msgid "Installing packages…"
+msgstr "Instalando pacotes…"
+
+#: libdeja/OperationBackup.vala:29
 msgid ""
 "Could not back up the following files.  Please make sure you are able to "
 "open them."
@@ -1722,9 +1576,17 @@ msgstr ""
 "Não foi possível fazer backup dos seguintes arquivos. Por favor, certifique-"
 "se que é capaz de abri-los."
 
-#: libdeja/OperationBackup.vala:44 libdeja/OperationVerify.vala:39
+#: libdeja/OperationBackup.vala:46 libdeja/OperationVerify.vala:37
 msgid "Verifying backup…"
 msgstr "Verificando backup…"
+
+#: libdeja/OperationBackup.vala:70
+msgid ""
+"The following folders cannot be backed up because Backups does not have "
+"access to them:"
+msgstr ""
+"Não é possível fazer backup das seguintes pastas porque Backups não tem "
+"acesso a elas:"
 
 #: libdeja/OperationRestore.vala:35
 msgid "Restoring files…"
@@ -1749,13 +1611,16 @@ msgstr ""
 "armazenamento."
 
 #. Error case (unrecognized files)
-#: libdeja/ToolSupport.vala:127
-msgid "Unrecognized files in storage location. Choose an empty folder instead."
+#: libdeja/ToolSupport.vala:125
+#, c-format
+msgid ""
+"Unrecognized file in storage location: '%s'. Choose an empty folder instead."
 msgstr ""
-"Arquivos não reconhecidos no armazenamento local. Escolha uma pasta vazia."
+"Arquivos não reconhecidos no local de armazenamento: '%s'. Escolha uma pasta "
+"vazia."
 
 #: libdeja/duplicity/DuplicityJob.vala:75
-#: libdeja/duplicity/DuplicityJob.vala:136
+#: libdeja/duplicity/DuplicityJob.vala:140
 msgid "Paused (no network)"
 msgstr "Pausado (sem conexão)"
 
@@ -1763,21 +1628,21 @@ msgstr "Pausado (sem conexão)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:329
+#: libdeja/duplicity/DuplicityJob.vala:477 libdeja/restic/ResticJob.vala:312
 msgid "Backup location is too small."
 msgstr "O local de backup é muito pequeno."
 
-#: libdeja/duplicity/DuplicityJob.vala:486 libdeja/restic/ResticJob.vala:330
+#: libdeja/duplicity/DuplicityJob.vala:478 libdeja/restic/ResticJob.vala:313
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Tente usar um local com pelo menos %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:487
+#: libdeja/duplicity/DuplicityJob.vala:479
 msgid "(Space for two full backups is required.)"
 msgstr "(É necessário espaço para dois backups completos.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:508
+#: libdeja/duplicity/DuplicityJob.vala:500
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
@@ -1785,7 +1650,7 @@ msgstr ""
 "O local de backup não tem espaço livre suficiente. Por favor, libere pelo "
 "menos %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:510
+#: libdeja/duplicity/DuplicityJob.vala:502
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1794,8 +1659,8 @@ msgstr ""
 "O local de backup não tem espaço livre suficiente. Tente usar um local com "
 "pelo menos %s livre."
 
-#: libdeja/duplicity/DuplicityJob.vala:530
-#: libdeja/duplicity/DuplicityJob.vala:544
+#: libdeja/duplicity/DuplicityJob.vala:522
+#: libdeja/duplicity/DuplicityJob.vala:536
 msgid "Cleaning up…"
 msgstr "Limpando…"
 
@@ -1806,31 +1671,26 @@ msgstr "Limpando…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#. Sometimes Restic doesn't emit an exit_error message like it should.
-#. So we insert an error message here. And sometimes we caught a stray
-#. "Fatal:" message being printed to the console (--json didn't kick in).
-#. A stray fatal can happen, for example, when calling "snapshots" on a
-#. non-existent folder.
-#: libdeja/duplicity/DuplicityJob.vala:636
-#: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:114
-#: libdeja/restic/ResticInstance.vala:145
+#: libdeja/duplicity/DuplicityJob.vala:628
+#: libdeja/duplicity/DuplicityJob.vala:1026 libdeja/libtool/ToolJoblet.vala:102
+#: libdeja/restic/ResticInstance.vala:165
 msgid "Failed with an unknown error."
 msgstr "Falhou devido a um erro desconhecido."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:846
+#: libdeja/duplicity/DuplicityJob.vala:837
 msgid "Bad encryption password."
 msgstr "Senha de criptografia errada."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:895
+#: libdeja/duplicity/DuplicityJob.vala:886
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Não foi possível restaurar “%s”: Arquivo não encontrado no backup"
 
-#: libdeja/duplicity/DuplicityJob.vala:906
+#: libdeja/duplicity/DuplicityJob.vala:897
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1841,57 +1701,65 @@ msgstr ""
 "atual é %s. Se isso não era esperado, você deveria fazer o backup em um "
 "local diferente."
 
-#: libdeja/duplicity/DuplicityJob.vala:909
-msgid "Computer name changed"
+#: libdeja/duplicity/DuplicityJob.vala:900
+msgid "Unexpected computer name encountered"
+msgstr "Nome de computador inesperado encontrado"
+
+#: libdeja/duplicity/DuplicityJob.vala:901
+msgid "Computer Name Changed"
 msgstr "O nome do computador mudou"
 
-#: libdeja/duplicity/DuplicityJob.vala:944
+#: libdeja/duplicity/DuplicityJob.vala:939
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Permissão negada ao tentar criar “%s”."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:948
-#: libdeja/duplicity/DuplicityJob.vala:952
+#: libdeja/duplicity/DuplicityJob.vala:943
+#: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Permissão negada ao tentar ler “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:956
+#: libdeja/duplicity/DuplicityJob.vala:951
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Permissão negada ao tentar excluir “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:963
+#: libdeja/duplicity/DuplicityJob.vala:958
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "O local de backup “%s” não existe."
 
-#: libdeja/duplicity/DuplicityJob.vala:969
-#: libdeja/duplicity/DuplicityJob.vala:1002
+#: libdeja/duplicity/DuplicityJob.vala:964
+#: libdeja/duplicity/DuplicityJob.vala:997
 msgid "No space left."
 msgstr "Não há espaço restante."
 
-#: libdeja/duplicity/DuplicityJob.vala:991
+#: libdeja/duplicity/DuplicityJob.vala:986
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Erro ao ler o arquivo “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:993
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Erro ao gravar o arquivo “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1004
+#: libdeja/duplicity/DuplicityJob.vala:999
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Não há espaço restante em “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1062
+#: libdeja/duplicity/DuplicityJob.vala:1007
+msgid "No backup files found"
+msgstr "Nenhum arquivo de backup encontrado"
+
+#: libdeja/duplicity/DuplicityJob.vala:1057
 msgid "Uploading…"
 msgstr "Enviando…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1523
+#: libdeja/duplicity/DuplicityJob.vala:1518
 msgid "could not restore test file"
 msgstr "não foi possível restaurar o arquivo de teste"
 
@@ -1915,7 +1783,7 @@ msgid "Could not understand duplicity version."
 msgstr "Não foi possível entender versão do duplicity."
 
 # duplicity é um nome de programa -- Rafael
-#: libdeja/duplicity/DuplicityPlugin.vala:107
+#: libdeja/duplicity/DuplicityPlugin.vala:100
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
@@ -1923,26 +1791,26 @@ msgstr ""
 "Este local de armazenamento não é mais suportado. Você ainda pode usar o "
 "duplicity diretamente para fazer backup ou restaurar seus arquivos."
 
-#: libdeja/libtool/ToolJoblet.vala:124
+#: libdeja/libtool/ToolJoblet.vala:112
 #, c-format
 msgid "An error occurred while validating your backup: ‘%s’."
 msgstr "Ocorreu um erro ao validar seu backup: ‘%s’."
 
-#: libdeja/libtool/ToolJoblet.vala:126
+#: libdeja/libtool/ToolJoblet.vala:114
 msgid "The backup might be corrupted."
 msgstr "O backup pode estar corrompido."
 
-#: libdeja/libtool/ToolJoblet.vala:128
+#: libdeja/libtool/ToolJoblet.vala:116
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "Investigue o problema ou inicie um novo backup separado."
 
-#: libdeja/restic/ResticJob.vala:177
+#: libdeja/restic/ResticJob.vala:180
 #, c-format
 msgid "Could not find storage location ‘%s’."
 msgstr "Impossível encontrar o local de armazenamento ‘%s’."
 
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:583
+#: libdeja/restic/ResticJob.vala:565
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "externo"
@@ -1966,7 +1834,7 @@ msgstr ""
 msgid "Could not understand restic version."
 msgstr "Não foi possível entender versão do restic."
 
-#: libdeja/restic/ResticPlugin.vala:122
+#: libdeja/restic/ResticPlugin.vala:115
 msgid "This storage location is not yet supported."
 msgstr "Este local de armazenamento ainda não é compatível."
 
@@ -1982,6 +1850,185 @@ msgid ""
 msgstr ""
 "O backup será iniciado quando uma conexão de rede não limitada ficar "
 "disponível."
+
+#~ msgctxt "verb"
+#~ msgid "_Test"
+#~ msgstr "_Testar"
+
+#~ msgid "_Back"
+#~ msgstr "_Voltar"
+
+#~ msgid "_Forward"
+#~ msgstr "A_vançar"
+
+#~ msgctxt "back up is verb"
+#~ msgid "Back Up"
+#~ msgstr "Fazer backup"
+
+#~ msgid "Creating the first backup.  This may take a while."
+#~ msgstr "Criando o primeiro backup. Isso pode demorar um pouco."
+
+#~ msgid ""
+#~ "Creating a fresh backup to protect against backup corruption.  This will "
+#~ "take longer than normal."
+#~ msgstr ""
+#~ "Criando um novo backup para proteger contra corrompimento. Isso demorará "
+#~ "mais do que o normal."
+
+#~ msgid "Backing up:"
+#~ msgstr "Copiando:"
+
+#~ msgid "Backup Failed"
+#~ msgstr "O backup falhou"
+
+#~ msgid "Backup Finished"
+#~ msgstr "Backup finalizado"
+
+#~ msgid "Your files were successfully backed up and tested."
+#~ msgstr "O backup de seus arquivos foi criado e testado com sucesso."
+
+#~ msgid "Backing Up…"
+#~ msgstr "Fazendo backup…"
+
+#~ msgid "Backups needs your input to continue"
+#~ msgstr "Backups precisa de uma entrada sua para continuar"
+
+#~ msgid "Scanning:"
+#~ msgstr "Verificando:"
+
+#~ msgid "Scanning…"
+#~ msgstr "Verificando…"
+
+#~ msgid "Install Packages"
+#~ msgstr "Instalar pacotes"
+
+#~ msgid "Summary"
+#~ msgstr "Resumo"
+
+#~ msgid "Restore Test"
+#~ msgstr "Teste de restauração"
+
+#~ msgid "Backups needs your encryption password to continue"
+#~ msgstr "Backups precisa de sua senha de criptografia para continuar"
+
+#~ msgid "Backups needs to install packages to continue"
+#~ msgstr "Backups precisa instalar pacotes para continuar"
+
+#~ msgid "Restore"
+#~ msgstr "Restaurar"
+
+#~ msgid "Backup location"
+#~ msgstr "Local de backup"
+
+#~ msgid "Restore date"
+#~ msgstr "Restaurar a data"
+
+#~ msgid "Checking for Backups…"
+#~ msgstr "Verificando por backups…"
+
+#~ msgid "Restore From When?"
+#~ msgstr "Restaurar de quando?"
+
+#~ msgid "Restoring:"
+#~ msgstr "Restaurando:"
+
+#~ msgid "No backups to restore"
+#~ msgstr "Sem backups para restaurar"
+
+#~ msgid "Original location"
+#~ msgstr "Local original"
+
+#~ msgid "Restore Failed"
+#~ msgstr "A restauração falhou"
+
+#~ msgid "Restore Finished"
+#~ msgstr "A restauração foi concluída"
+
+#~ msgid "Your file was successfully restored."
+#~ msgid_plural "Your files were successfully restored."
+#~ msgstr[0] "O seu arquivo foi restaurado com sucesso."
+#~ msgstr[1] "Os seus arquivos foram restaurados com sucesso."
+
+#~ msgid "Location not available"
+#~ msgstr "Local não disponível"
+
+#~ msgid "Backup finished"
+#~ msgstr "O backup foi concluído"
+
+#~ msgid "This snap release is deprecated and might not receive updates."
+#~ msgstr "Esta versão snap está obsoleta e pode não receber atualizações."
+
+#~ msgid "Backup failed"
+#~ msgstr "Backup falhou"
+
+#~ msgid "Restore failed"
+#~ msgstr "Restauração falhou"
+
+#~ msgid ""
+#~ "Restic is a another backup tool that can be used under the hood instead "
+#~ "of Duplicity."
+#~ msgstr ""
+#~ "Restic é outra ferramenta de backup que pode ser usada debaixo do capô em "
+#~ "vez do Duplicity."
+
+#~ msgid ""
+#~ "It is hoped that Restic will enable new features more easily in the "
+#~ "future."
+#~ msgstr ""
+#~ "Espera-se que o Restic habilite novos recursos com mais facilidade no "
+#~ "futuro."
+
+#~ msgid "This is an experimental feature and may be removed at any time."
+#~ msgstr ""
+#~ "Este é um recurso experimental e pode ser removido a qualquer momento."
+
+#~ msgid "Use caution, but any testing you can manage is appreciated."
+#~ msgstr ""
+#~ "Tenha cuidado, mas qualquer teste que você puder realizar será apreciado."
+
+#, c-format
+#~ msgid "Please %sreport%s successes or failures when enabled."
+#~ msgstr "%sRelate%s sucessos ou falhas quando habilitado."
+
+#~ msgid "Back"
+#~ msgstr "Voltar"
+
+# Opção de linha de comando -- Rafael
+#~ msgid "Restore given files"
+#~ msgstr "Restaura os arquivos dados"
+
+#~ msgid "Please list files to restore"
+#~ msgstr "Liste os arquivos para restaurar"
+
+#~ msgid "An operation is already in progress"
+#~ msgstr "Uma operação já está em andamento"
+
+#~ msgid "Scanning backup files…"
+#~ msgstr "Verificando arquivos de backup…"
+
+#~ msgid "_Retry"
+#~ msgstr "_Tentar novamente"
+
+#~ msgid "Overview"
+#~ msgstr "Visão geral"
+
+#~ msgid "Labs"
+#~ msgstr "Labs"
+
+#~ msgid "Restic"
+#~ msgstr "Restic"
+
+#~ msgid "_Learn More"
+#~ msgstr "_Saiba mais"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Go back"
+#~ msgstr "Volta"
+
+# Backups é parte do nome do Déjà Dup Backups -- Rafael
+#, c-format
+#~ msgid "You first need to allow Backups to access your %s account."
+#~ msgstr "Primeiro, você precisa permitir que o Backups acesse sua conta %s."
 
 #~ msgid "Use _Restic instead of Duplicity"
 #~ msgstr "Usar _Restic em vez de Duplicity"
