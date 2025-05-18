@@ -3,6 +3,10 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
+# 48.2
+- Be a bit more lenient when trying to detect whether an existing backup
+  is a Duplicity one or a Restic one or something we don't understand
+
 # 48.1
 - Restic: improve the message when some source files can't be read during a
   backup by actually listing the affected files
