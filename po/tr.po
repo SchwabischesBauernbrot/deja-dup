@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-18 01:07+0000\n"
+"POT-Creation-Date: 2025-05-18 16:29+0000\n"
 "PO-Revision-Date: 2025-05-18 08:00+0300\n"
 "Last-Translator: Emin Tufan Çetin <etcetin@gmail.com>\n"
 "Language-Team: Türkçe <takim@gnome.org.tr>\n"
@@ -437,7 +437,7 @@ msgstr "Sürümü göster"
 msgid "Immediately start a backup"
 msgstr "Hemen yedekleme başlat"
 
-#: app/main.vala:301
+#: app/main.vala:303
 msgid "translator-credits"
 msgstr "Emin Tufan Çetin <etcetin@gmail.com>"
 
@@ -446,12 +446,12 @@ msgstr "Emin Tufan Çetin <etcetin@gmail.com>"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:361 data/app.metainfo.xml.in:11
+#: app/main.vala:363 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
+#: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Yedekleri"
 
-#: data/app.desktop.in:6 data/ui/MainWindow.ui:9 data/ui/OverviewPage.ui:9
-#: data/ui/SnapshotsPage.ui:9 data/ui/WelcomePage.ui:9
+#: data/app.desktop.in:6 data/ui/SnapshotsPage.ui:9
 msgid "Backups"
 msgstr "Yedekler"
 
@@ -821,10 +821,12 @@ msgid "Back up your files automatically — set it and forget it"
 msgstr "Dosyalarınızı kendiliğinden yedekleyin — ayarlayın ve unutun"
 
 #: data/app.metainfo.xml.in:100
-msgid "Restoring is a breeze — browse your files and select which to restore"
+msgid ""
+"Restoring is a breeze — choose a backup and then copy files out using your "
+"file manager"
 msgstr ""
-"Geri yüklemek çocuk oyuncağı — dosyalarınıza göz atın ve hangisinin geri "
-"yükleneceğini seçin"
+"Geri yüklemek çocuk oyuncağı — yedek seçin ve dosyaları dosya yöneticinizi kullanarak "
+"dışarı kopyalayın"
 
 #: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
@@ -1151,15 +1153,11 @@ msgstr "Bu depolama konumu boş"
 msgid "_Date"
 msgstr "_Tarih"
 
-#: data/ui/WelcomePage.ui:23
-msgid "Welcome to Backups"
-msgstr "Yedekler’e Hoş Geldiniz"
-
-#: data/ui/WelcomePage.ui:46
+#: data/ui/WelcomePage.ui:45
 msgid "Create Your First _Backup…"
 msgstr "İlk _Yedeğinizi Oluşturun…"
 
-#: data/ui/WelcomePage.ui:67
+#: data/ui/WelcomePage.ui:66
 msgid "_Restore From a Previous Backup…"
 msgstr "Önceki Yedekten _Geri Yükle…"
 
@@ -1750,3 +1748,12 @@ msgstr "Güç tutumu kipi etkin olmadığında yedekleme başlayacaktır."
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "Ölçülmemiş ağ bağlantısı olduğunda yedekleme başlayacaktır."
+
+#~ msgid ""
+#~ "Restoring is a breeze — browse your files and select which to restore"
+#~ msgstr ""
+#~ "Geri yüklemek çocuk oyuncağı — dosyalarınıza göz atın ve hangisinin geri "
+#~ "yükleneceğini seçin"
+
+#~ msgid "Welcome to Backups"
+#~ msgstr "Yedekler’e Hoş Geldiniz"
