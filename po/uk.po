@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-18 01:07+0000\n"
-"PO-Revision-Date: 2025-05-18 12:32+0300\n"
+"POT-Creation-Date: 2025-05-18 12:13+0000\n"
+"PO-Revision-Date: 2025-05-18 18:21+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -248,7 +248,6 @@ msgid "There's already an ongoing operation"
 msgstr "Програма вже виконує якусь дію"
 
 #: app/OperationLauncher.vala:183
-#| msgid "Failed to back up"
 msgid "Failed to Open URL"
 msgstr "Не вдалося відкрити адресу"
 
@@ -428,7 +427,6 @@ msgstr ""
 "Спробуйте закрити усі відкриті вікна керування файлами і повторіть спробу."
 
 #: app/SnapshotsPage.vala:128
-#| msgid "Failed to back up"
 msgid "Failed to Open Backup"
 msgstr "Не вдалося відкрити резервну копію"
 
@@ -478,12 +476,12 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:361 data/app.metainfo.xml.in:11
+#: app/main.vala:361 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
+#: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
 msgid "Déjà Dup Backups"
 msgstr "«Резервні копії» Déjà Dup"
 
-#: data/app.desktop.in:6 data/ui/MainWindow.ui:9 data/ui/OverviewPage.ui:9
-#: data/ui/SnapshotsPage.ui:9 data/ui/WelcomePage.ui:9
+#: data/app.desktop.in:6 data/ui/SnapshotsPage.ui:9
 msgid "Backups"
 msgstr "Резервні копії"
 
@@ -864,10 +862,12 @@ msgstr ""
 "позбудьтеся клопоту."
 
 #: data/app.metainfo.xml.in:100
-msgid "Restoring is a breeze — browse your files and select which to restore"
+msgid ""
+"Restoring is a breeze — choose a backup and then copy files out using your "
+"file manager"
 msgstr ""
-"Відновлення даних є надзвичайно простим. Достатньо вибрати файли і каталог "
-"для відновлення."
+"Відновити дані дуже просто — виберіть резервну копію і скопіюйте файли з неї"
+" за допомогою вашої програми для керування файлами"
 
 #: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
@@ -1197,15 +1197,11 @@ msgstr "Це місце для зберігання даних є порожні
 msgid "_Date"
 msgstr "_Дата"
 
-#: data/ui/WelcomePage.ui:23
-msgid "Welcome to Backups"
-msgstr "Вітаємо у «Резервних копіях»"
-
-#: data/ui/WelcomePage.ui:46
+#: data/ui/WelcomePage.ui:45
 msgid "Create Your First _Backup…"
 msgstr "Створити першу _резервну копію…"
 
-#: data/ui/WelcomePage.ui:67
+#: data/ui/WelcomePage.ui:66
 msgid "_Restore From a Previous Backup…"
 msgstr "_Відновити дані зі створеної резервної копії…"
 
@@ -1769,7 +1765,6 @@ msgid "Could not find storage location ‘%s’."
 msgstr "Не вдалося знайти місце зберігання «%s»."
 
 #: libdeja/restic/ResticJob.vala:519
-#| msgid "This storage location is not yet supported."
 msgid "The storage location is out of space but busy."
 msgstr "Сховище файлів не має вільного місця, але є зайнятим."
 
@@ -1817,6 +1812,15 @@ msgid ""
 msgstr ""
 "Резервне копіювання почнеться, коли стане доступним нелімітоване мережеве "
 "з'єднання."
+
+#~ msgid ""
+#~ "Restoring is a breeze — browse your files and select which to restore"
+#~ msgstr ""
+#~ "Відновлення даних є надзвичайно простим. Достатньо вибрати файли і "
+#~ "каталог для відновлення."
+
+#~ msgid "Welcome to Backups"
+#~ msgstr "Вітаємо у «Резервних копіях»"
 
 #~ msgctxt "verb"
 #~ msgid "_Test"
