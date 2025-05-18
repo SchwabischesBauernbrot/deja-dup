@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-11 23:56+0000\n"
-"PO-Revision-Date: 2025-05-13 15:34+0300\n"
+"POT-Creation-Date: 2025-05-18 01:07+0000\n"
+"PO-Revision-Date: 2025-05-18 12:32+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -247,27 +247,32 @@ msgstr "Не вдалося відновити дані; програма вже
 msgid "There's already an ongoing operation"
 msgstr "Програма вже виконує якусь дію"
 
-#: app/OperationLauncher.vala:223 app/OperationWrapper.vala:187
+#: app/OperationLauncher.vala:183
+#| msgid "Failed to back up"
+msgid "Failed to Open URL"
+msgstr "Не вдалося відкрити адресу"
+
+#: app/OperationLauncher.vala:232 app/OperationWrapper.vala:187
 msgid "Backup completed"
 msgstr "Резервне копіювання завершено"
 
-#: app/OperationLauncher.vala:225
+#: app/OperationLauncher.vala:234
 msgid "But not all files were successfully backed up"
 msgstr "Але резервні копії успішно створено не для усіх файлів"
 
-#: app/OperationLauncher.vala:228 app/OperationWrapper.vala:189
+#: app/OperationLauncher.vala:237 app/OperationWrapper.vala:189
 msgid "Restore completed"
 msgstr "Відновлення завершено"
 
-#: app/OperationLauncher.vala:230
+#: app/OperationLauncher.vala:239
 msgid "But not all files were successfully restored"
 msgstr "Але відновлено не усі файли"
 
-#: app/OperationLauncher.vala:246
+#: app/OperationLauncher.vala:255
 msgid "Backup in progress"
 msgstr "Виконуємо резервне копіювання"
 
-#: app/OperationLauncher.vala:257
+#: app/OperationLauncher.vala:266
 msgid "Restore in progress"
 msgstr "Виконуємо відновлення"
 
@@ -417,6 +422,16 @@ msgid "Your desktop session does not support saving passwords."
 msgstr ""
 "У вашому стільничному сеансі не передбачено підтримки збереження паролів."
 
+#: app/SnapshotsPage.vala:127
+msgid "Try closing any open file manager windows and trying again."
+msgstr ""
+"Спробуйте закрити усі відкриті вікна керування файлами і повторіть спробу."
+
+#: app/SnapshotsPage.vala:128
+#| msgid "Failed to back up"
+msgid "Failed to Open Backup"
+msgstr "Не вдалося відкрити резервну копію"
+
 #. Translators: %x is the current date, %X is the current time.
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
@@ -438,7 +453,7 @@ msgstr "Версія програми"
 msgid "Immediately start a backup"
 msgstr "Негайно розпочати резервування"
 
-#: app/main.vala:299
+#: app/main.vala:301
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -463,7 +478,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:359 data/app.metainfo.xml.in:11
+#: app/main.vala:361 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "«Резервні копії» Déjà Dup"
 
@@ -478,13 +493,13 @@ msgstr "Захистіть себе від втрати даних"
 
 #. These keywords are used when searching for applications in dashes, etc.
 #. Keep the English keywords and add your own keywords in your language, separated by semicolons.
-#: data/app.desktop.in:29
+#: data/app.desktop.in:27
 msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 msgstr ""
 "déjà;deja;dup;archive;archiving;backup;backups;back up;дежа;дап;архів;"
 "архівування;резервне;копіювання;"
 
-#: data/app.desktop.in:37
+#: data/app.desktop.in:35
 msgid "Back Up"
 msgstr "Резервна копія"
 
@@ -604,7 +619,8 @@ msgstr ""
 #: data/app.gschema.xml.in:65
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
-msgstr "Коли Déjà Dup останній раз перевіряв необхідність запиту вашого паролю"
+msgstr ""
+"Коли Déjà Dup останній раз перевіряв необхідність запиту вашого паролю"
 
 #: data/app.gschema.xml.in:66
 msgid ""
@@ -1169,11 +1185,11 @@ msgstr "sftp:// або ssh://"
 msgid "dav:// or davs://"
 msgstr "dav:// або davs://"
 
-#: data/ui/SnapshotsPage.ui:52
+#: data/ui/SnapshotsPage.ui:59
 msgid "No Backups Found"
 msgstr "Резервних копій не знайдено"
 
-#: data/ui/SnapshotsPage.ui:53
+#: data/ui/SnapshotsPage.ui:60
 msgid "This storage location is empty"
 msgstr "Це місце для зберігання даних є порожнім"
 
@@ -1290,7 +1306,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s на Microsoft OneDrive"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:95
+#: libdeja/BackendMicrosoft.vala:100
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "Вам слід вказати теку Microsoft OneDrive."
 
@@ -1327,24 +1343,24 @@ msgstr "Надати доступ до %s"
 msgid "%s with Rclone"
 msgstr "%s з Rclone"
 
-#: libdeja/BackendRclone.vala:77
+#: libdeja/BackendRclone.vala:84
 msgid "An Rclone remote needs to be set."
 msgstr "Слід встановити віддалене сховище Rclone."
 
-#: libdeja/BackendRclone.vala:142
+#: libdeja/BackendRclone.vala:149
 msgid "Rclone config encryption password"
 msgstr "Пароль шифрування налаштувань Rclone"
 
-#: libdeja/BackendRclone.vala:174
+#: libdeja/BackendRclone.vala:181
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr ""
 "Ваш файл налаштувань Rclone зашифровано. Будь ласка, надайте пароль до нього."
 
-#: libdeja/BackendRclone.vala:175
+#: libdeja/BackendRclone.vala:182
 msgid "Rclone Config Encryption _Password"
 msgstr "_Пароль шифрування налаштувань Rclone"
 
-#: libdeja/BackendRclone.vala:176
+#: libdeja/BackendRclone.vala:183
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "Помилковий пароль шифрування налаштувань Rclone. Повторіть спробу."
 
@@ -1464,21 +1480,21 @@ msgstr "Перевірка резервних копій..."
 msgid "Listing files…"
 msgstr "Перелік файлів..."
 
-#: libdeja/Operation.vala:69 libdeja/duplicity/DuplicityJob.vala:317
-#: libdeja/duplicity/DuplicityJob.vala:328
-#: libdeja/duplicity/DuplicityJob.vala:364
+#: libdeja/Operation.vala:69 libdeja/duplicity/DuplicityJob.vala:305
+#: libdeja/duplicity/DuplicityJob.vala:316
+#: libdeja/duplicity/DuplicityJob.vala:352
 msgid "Preparing…"
 msgstr "Підготовка..."
 
-#: libdeja/Operation.vala:135
+#: libdeja/Operation.vala:138
 msgid "Custom tool setup failed."
 msgstr "Не вдалося скористатися налаштуваннями нетипового засобу."
 
-#: libdeja/Operation.vala:260
+#: libdeja/Operation.vala:253
 msgid "Once granted, Backups will automatically continue"
 msgstr "Після надання доступу «Резервні копії» автоматично продовжать обробку"
 
-#: libdeja/Operation.vala:263
+#: libdeja/Operation.vala:256
 msgid ""
 "Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials"
@@ -1486,28 +1502,28 @@ msgstr ""
 "Зауважте, що вам доведеться надавати доступ кожного разу, оскільки у вашому "
 "стільничному сеансі не передбачено підтримки збереження реєстраційних даних"
 
-#: libdeja/Operation.vala:268
+#: libdeja/Operation.vala:261
 msgid "_Grant Access…"
 msgstr "_Надати доступ…"
 
-#: libdeja/Operation.vala:602
+#: libdeja/Operation.vala:595
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "Щоб продовжити, потрібно встановити наступні пакунки:"
 
-#: libdeja/Operation.vala:606
+#: libdeja/Operation.vala:599
 msgid "Required packages need to be installed."
 msgstr "Слід встановити потрібні програмі пакунки."
 
-#: libdeja/Operation.vala:607
+#: libdeja/Operation.vala:600
 msgid "Required Packages"
 msgstr "Потрібні пакунки"
 
-#: libdeja/Operation.vala:607
+#: libdeja/Operation.vala:600
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Встановити"
 
-#: libdeja/Operation.vala:629
+#: libdeja/Operation.vala:622
 msgid "Installing packages…"
 msgstr "Встановлення пакунків…"
 
@@ -1556,8 +1572,6 @@ msgstr ""
 #. Error case (unrecognized files)
 #: libdeja/ToolSupport.vala:125
 #, c-format
-#| msgid ""
-#| "Unrecognized files in storage location. Choose an empty folder instead."
 msgid ""
 "Unrecognized file in storage location: '%s'. Choose an empty folder instead."
 msgstr "Нерозпізнаний файл у місці сховища даних «%s». Виберіть порожню теку."
@@ -1571,21 +1585,21 @@ msgstr "Призупинено (мережа відсутня)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:332
+#: libdeja/duplicity/DuplicityJob.vala:477 libdeja/restic/ResticJob.vala:312
 msgid "Backup location is too small."
 msgstr "Місця для резервних копій замало."
 
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:333
+#: libdeja/duplicity/DuplicityJob.vala:478 libdeja/restic/ResticJob.vala:313
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Спробуйте скористатися місцем, де вільно принаймні %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:491
+#: libdeja/duplicity/DuplicityJob.vala:479
 msgid "(Space for two full backups is required.)"
 msgstr "(Потрібне місце для двох повних резервних копій.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:512
+#: libdeja/duplicity/DuplicityJob.vala:500
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
@@ -1593,7 +1607,7 @@ msgstr ""
 "Місце резервного копіювання не має достатньо вільного місця. Будь ласка, "
 "звільніть принаймні %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:514
+#: libdeja/duplicity/DuplicityJob.vala:502
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1602,8 +1616,8 @@ msgstr ""
 "Місце резервного копіювання не має достатньо вільного місця. Спробуйте "
 "скористатися місцем, де вільно принаймні %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:534
-#: libdeja/duplicity/DuplicityJob.vala:548
+#: libdeja/duplicity/DuplicityJob.vala:522
+#: libdeja/duplicity/DuplicityJob.vala:536
 msgid "Cleaning up…"
 msgstr "Очищення..."
 
@@ -1614,26 +1628,26 @@ msgstr "Очищення..."
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:640
-#: libdeja/duplicity/DuplicityJob.vala:1038 libdeja/libtool/ToolJoblet.vala:114
-#: libdeja/restic/ResticInstance.vala:165
+#: libdeja/duplicity/DuplicityJob.vala:628
+#: libdeja/duplicity/DuplicityJob.vala:1026 libdeja/libtool/ToolJoblet.vala:102
+#: libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "Невдача з невідомою помилкою"
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:849
+#: libdeja/duplicity/DuplicityJob.vala:837
 msgid "Bad encryption password."
 msgstr "Хибний пароль шифрування."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:898
+#: libdeja/duplicity/DuplicityJob.vala:886
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Неможливо відновити ‘%s’: Файл не знайдено в резервній копії"
 
-#: libdeja/duplicity/DuplicityJob.vala:909
+#: libdeja/duplicity/DuplicityJob.vala:897
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1644,65 +1658,65 @@ msgstr ""
 "уникнення непередбачуваних наслідків рекомендується створити резервну копію "
 "на іншому носії."
 
-#: libdeja/duplicity/DuplicityJob.vala:912
+#: libdeja/duplicity/DuplicityJob.vala:900
 msgid "Unexpected computer name encountered"
 msgstr "Виявлено неочікувану назву комп'ютера"
 
-#: libdeja/duplicity/DuplicityJob.vala:913
+#: libdeja/duplicity/DuplicityJob.vala:901
 msgid "Computer Name Changed"
 msgstr "Змінено назву комп’ютера"
 
-#: libdeja/duplicity/DuplicityJob.vala:951
+#: libdeja/duplicity/DuplicityJob.vala:939
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "В доступі відмовлено при спробі створити ‘%s’."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:955
-#: libdeja/duplicity/DuplicityJob.vala:959
+#: libdeja/duplicity/DuplicityJob.vala:943
+#: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "В доступі відмовлено при спробі прочитати ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:963
+#: libdeja/duplicity/DuplicityJob.vala:951
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "В доступі відмовлено при спробі вилучити ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:970
+#: libdeja/duplicity/DuplicityJob.vala:958
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "Сховище ‘%s’ не існує."
 
-#: libdeja/duplicity/DuplicityJob.vala:976
-#: libdeja/duplicity/DuplicityJob.vala:1009
+#: libdeja/duplicity/DuplicityJob.vala:964
+#: libdeja/duplicity/DuplicityJob.vala:997
 msgid "No space left."
 msgstr "Не залишилося вільного місця."
 
-#: libdeja/duplicity/DuplicityJob.vala:998
+#: libdeja/duplicity/DuplicityJob.vala:986
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Помилка читання файлу ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1000
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Помилка запису файлу ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1011
+#: libdeja/duplicity/DuplicityJob.vala:999
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Не лишилось вільного місця в ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1019
+#: libdeja/duplicity/DuplicityJob.vala:1007
 msgid "No backup files found"
 msgstr "Резервних копій не знайдено"
 
-#: libdeja/duplicity/DuplicityJob.vala:1069
+#: libdeja/duplicity/DuplicityJob.vala:1057
 msgid "Uploading…"
 msgstr "Вивантаження..."
 
-#: libdeja/duplicity/DuplicityJob.vala:1530
+#: libdeja/duplicity/DuplicityJob.vala:1518
 msgid "could not restore test file"
 msgstr "не вдалося відновити тестовий файл"
 
@@ -1733,18 +1747,18 @@ msgstr ""
 "скористатися duplicity безпосередньо, щоб створити або відновити резервну "
 "копію."
 
-#: libdeja/libtool/ToolJoblet.vala:124
+#: libdeja/libtool/ToolJoblet.vala:112
 #, c-format
 msgid "An error occurred while validating your backup: ‘%s’."
 msgstr ""
 "Під час спроби перевірити чинність вашої резервної копії сталася помилка: "
 "«%s»."
 
-#: libdeja/libtool/ToolJoblet.vala:126
+#: libdeja/libtool/ToolJoblet.vala:114
 msgid "The backup might be corrupted."
 msgstr "Можливо, резервну копію пошкоджено."
 
-#: libdeja/libtool/ToolJoblet.vala:128
+#: libdeja/libtool/ToolJoblet.vala:116
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr ""
 "Будь ласка, розв'яжіть проблему або створіть нову окрему резервну копію."
@@ -1754,8 +1768,18 @@ msgstr ""
 msgid "Could not find storage location ‘%s’."
 msgstr "Не вдалося знайти місце зберігання «%s»."
 
+#: libdeja/restic/ResticJob.vala:519
+#| msgid "This storage location is not yet supported."
+msgid "The storage location is out of space but busy."
+msgstr "Сховище файлів не має вільного місця, але є зайнятим."
+
+#: libdeja/restic/ResticJob.vala:520
+msgid "Try closing any open file manager windows and try again."
+msgstr ""
+"Спробуйте закрити усі відриті вікна керування файлами і повторіть спробу."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:585
+#: libdeja/restic/ResticJob.vala:599
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "зовнішня"
