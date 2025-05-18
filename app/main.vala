@@ -368,6 +368,11 @@ public class DejaDupApp : Adw.Application
     var restic = "";
 #endif
     dialog.release_notes = """
+      <p>48.2</p>
+      <ul>
+        <li>Be a bit more lenient when trying to detect whether an existing backup
+            is a Duplicity one or a Restic one or something we don't understand</li>
+      </ul>
       <p>48.1</p>
       <ul>
         <li>Restic: improve the message when some source files can't be read
