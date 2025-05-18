@@ -6,7 +6,7 @@ SPDX-FileCopyrightText: Michael Terry
 
 <interface>
   <template class="OverviewPage" parent="AdwNavigationPage">
-    <property name="title" translatable="yes">Backups</property>
+    <property name="title" translatable="yes">Déjà Dup Backups</property>
 
     <property name="child">
       <object class="AdwToolbarView">
