@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-14 23:23+0000\n"
-"PO-Revision-Date: 2025-05-15 05:32+0200\n"
+"POT-Creation-Date: 2025-05-18 16:29+0000\n"
+"PO-Revision-Date: 2025-05-19 01:12+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <ka@li.org>\n"
 "Language: ka\n"
@@ -234,27 +234,31 @@ msgstr "აღდგენა ჩავარდა. ოპერაცია �
 msgid "There's already an ongoing operation"
 msgstr "არსებობს უკვე მიმდინარე ოპერაცია"
 
-#: app/OperationLauncher.vala:223 app/OperationWrapper.vala:187
+#: app/OperationLauncher.vala:183
+msgid "Failed to Open URL"
+msgstr "URL-ის გახსნა ჩავარდა"
+
+#: app/OperationLauncher.vala:232 app/OperationWrapper.vala:187
 msgid "Backup completed"
 msgstr "მარქაფი დასრულდა"
 
-#: app/OperationLauncher.vala:225
+#: app/OperationLauncher.vala:234
 msgid "But not all files were successfully backed up"
 msgstr "მაგრამ ყველა ფაილი არ დამარქაფებულა"
 
-#: app/OperationLauncher.vala:228 app/OperationWrapper.vala:189
+#: app/OperationLauncher.vala:237 app/OperationWrapper.vala:189
 msgid "Restore completed"
 msgstr "აღდგენა დასრულდა"
 
-#: app/OperationLauncher.vala:230
+#: app/OperationLauncher.vala:239
 msgid "But not all files were successfully restored"
 msgstr "მაგრამ ყველა ფაილი არ აღდგენილა"
 
-#: app/OperationLauncher.vala:246
+#: app/OperationLauncher.vala:255
 msgid "Backup in progress"
 msgstr "მარქაფი მიმდინარეობს"
 
-#: app/OperationLauncher.vala:257
+#: app/OperationLauncher.vala:266
 msgid "Restore in progress"
 msgstr "აღდგენა მიმდინარეობს"
 
@@ -398,6 +402,14 @@ msgstr "პაროლის დამახსოვრება შეუძ�
 msgid "Your desktop session does not support saving passwords."
 msgstr "თქვენი სამუშაო მაგიდის სესიას პაროლები შენახვის მხარდაჭერა არ გააჩნია."
 
+#: app/SnapshotsPage.vala:127
+msgid "Try closing any open file manager windows and trying again."
+msgstr "სცადეთ, დახუროთ ყველა ღია ფაილის მმართველის ფანჯარა და თავიდან სცადეთ."
+
+#: app/SnapshotsPage.vala:128
+msgid "Failed to Open Backup"
+msgstr "მარქაფის გახსნა ჩავარდა"
+
 #. Translators: %x is the current date, %X is the current time.
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
@@ -419,7 +431,7 @@ msgstr "ვერსიის ჩვენება"
 msgid "Immediately start a backup"
 msgstr "მარქაფის ახლავე დაწყება"
 
-#: app/main.vala:299
+#: app/main.vala:303
 msgid "translator-credits"
 msgstr "მთარგმნელის შესახებ"
 
@@ -428,12 +440,12 @@ msgstr "მთარგმნელის შესახებ"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:359 data/app.metainfo.xml.in:11
+#: app/main.vala:363 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
+#: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup მარქაფები"
 
-#: data/app.desktop.in:6 data/ui/MainWindow.ui:9 data/ui/OverviewPage.ui:9
-#: data/ui/SnapshotsPage.ui:9 data/ui/WelcomePage.ui:9
+#: data/app.desktop.in:6 data/ui/SnapshotsPage.ui:9
 msgid "Backups"
 msgstr "მარქაფები"
 
@@ -808,10 +820,12 @@ msgid "Back up your files automatically — set it and forget it"
 msgstr "დაამარქაფეთ თქვენი ფაილები ავტომატურად — დააყენეთ და დაივიწყეთ"
 
 #: data/app.metainfo.xml.in:100
-msgid "Restoring is a breeze — browse your files and select which to restore"
+msgid ""
+"Restoring is a breeze — choose a backup and then copy files out using your "
+"file manager"
 msgstr ""
-"აღდგენა ნიავივითაა - დაათვალიერეთ თქვენი ფაილები და აირჩიეთ, რისი აღდგენა "
-"გსურთ"
+"აღდგენა ნიავია -- აირჩიეთ მარქაფი და დააკოპირეთ ფაილები თქვენი ფაილების "
+"მმართველით"
 
 #: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
@@ -1125,11 +1139,11 @@ msgstr "sftp:// or ssh://"
 msgid "dav:// or davs://"
 msgstr "dav:// ან davs://"
 
-#: data/ui/SnapshotsPage.ui:52
+#: data/ui/SnapshotsPage.ui:59
 msgid "No Backups Found"
 msgstr "მარქაფები აღმოჩენილი არაა"
 
-#: data/ui/SnapshotsPage.ui:53
+#: data/ui/SnapshotsPage.ui:60
 msgid "This storage location is empty"
 msgstr "ეს საცავის მდებარეობა ცარიელია"
 
@@ -1137,15 +1151,11 @@ msgstr "ეს საცავის მდებარეობა ცარი
 msgid "_Date"
 msgstr "_თარიღი"
 
-#: data/ui/WelcomePage.ui:23
-msgid "Welcome to Backups"
-msgstr "მოგესალმებით მარქაფებში"
-
-#: data/ui/WelcomePage.ui:46
+#: data/ui/WelcomePage.ui:45
 msgid "Create Your First _Backup…"
 msgstr "შექმენით თქვენი პირველი _მარქაფი…"
 
-#: data/ui/WelcomePage.ui:67
+#: data/ui/WelcomePage.ui:66
 msgid "_Restore From a Previous Backup…"
 msgstr "აღდგენა _წინა მარქაფიდან…"
 
@@ -1246,7 +1256,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s-ი Microsoft OneDrive-ზე"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:95
+#: libdeja/BackendMicrosoft.vala:100
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "Microsoft OneDrive-ის საქაღალდის მითითება აუცილებელია."
 
@@ -1283,24 +1293,24 @@ msgstr "წვდომის მინიჭება %s-ზე"
 msgid "%s with Rclone"
 msgstr "%s Rclone-ით"
 
-#: libdeja/BackendRclone.vala:77
+#: libdeja/BackendRclone.vala:84
 msgid "An Rclone remote needs to be set."
 msgstr "Rclone remote-ის დაყენება აუცილებელია."
 
-#: libdeja/BackendRclone.vala:142
+#: libdeja/BackendRclone.vala:149
 msgid "Rclone config encryption password"
 msgstr "Rclone-ის კონფიგურაციის დაშიფვრის პაროლი"
 
-#: libdeja/BackendRclone.vala:174
+#: libdeja/BackendRclone.vala:181
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr ""
 "თქვენი Rclone-ის კონფიგურაციის ფაილი დაშიფრულია. შეიყვანეთ მისი პაროლი."
 
-#: libdeja/BackendRclone.vala:175
+#: libdeja/BackendRclone.vala:182
 msgid "Rclone Config Encryption _Password"
 msgstr "Rclone-ის კონფიგურაციის დაშიფვრის _პაროლი"
 
-#: libdeja/BackendRclone.vala:176
+#: libdeja/BackendRclone.vala:183
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "არასწორი Rclone-ის კონფიგურაციის დაშიფვრის პაროლი. თავიდან სცადეთ."
 
@@ -1423,15 +1433,15 @@ msgstr "ფაილების სია…"
 msgid "Preparing…"
 msgstr "მომზადება…"
 
-#: libdeja/Operation.vala:135
+#: libdeja/Operation.vala:138
 msgid "Custom tool setup failed."
 msgstr "მომხმარებლის პროგრამის მორგება ჩავარდა."
 
-#: libdeja/Operation.vala:250
+#: libdeja/Operation.vala:253
 msgid "Once granted, Backups will automatically continue"
 msgstr "მინიჭების შემდეგ მარქაფები ავტომატურად გაგრძელდება"
 
-#: libdeja/Operation.vala:253
+#: libdeja/Operation.vala:256
 msgid ""
 "Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials"
@@ -1440,28 +1450,28 @@ msgstr ""
 "თქვენი სამუშაო მაგიდის სესიას ავტორიზაციის დეტალების შენახვის მხარდაჭერა არ "
 "გააჩნია"
 
-#: libdeja/Operation.vala:258
+#: libdeja/Operation.vala:261
 msgid "_Grant Access…"
 msgstr "წვდომის _მინიჭება…"
 
-#: libdeja/Operation.vala:592
+#: libdeja/Operation.vala:595
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "გასაგრძელებლად აუცილებელია შემდეგი პაკეტების დაყენება:"
 
-#: libdeja/Operation.vala:596
+#: libdeja/Operation.vala:599
 msgid "Required packages need to be installed."
 msgstr "აუცილებელია საჭირო პაკეტების დაყენება."
 
-#: libdeja/Operation.vala:597
+#: libdeja/Operation.vala:600
 msgid "Required Packages"
 msgstr "საჭირო პაკეტები"
 
-#: libdeja/Operation.vala:597
+#: libdeja/Operation.vala:600
 msgctxt "verb"
 msgid "_Install"
 msgstr "_დაყენება"
 
-#: libdeja/Operation.vala:619
+#: libdeja/Operation.vala:622
 msgid "Installing packages…"
 msgstr "პაკეტების დაყენება…"
 
@@ -1568,7 +1578,7 @@ msgstr "მოსუფთავება…"
 #. Should emit some sort of error...
 #: libdeja/duplicity/DuplicityJob.vala:628
 #: libdeja/duplicity/DuplicityJob.vala:1026 libdeja/libtool/ToolJoblet.vala:102
-#: libdeja/restic/ResticInstance.vala:165
+#: libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "ავარიული დასასრული უცნობი მიზეზით."
 
@@ -1702,8 +1712,16 @@ msgstr "გამოიძიეთ პრობლემა, ან ახა�
 msgid "Could not find storage location ‘%s’."
 msgstr "საცავის მდებარეობის ('%s') პოვნა შეუძლებელია."
 
+#: libdeja/restic/ResticJob.vala:519
+msgid "The storage location is out of space but busy."
+msgstr "საცავის მდებარეობა სავსეა და არა დაკავებული."
+
+#: libdeja/restic/ResticJob.vala:520
+msgid "Try closing any open file manager windows and try again."
+msgstr "სცადეთ, დახუროთ ყველა ღია ფაილის მმართველის ფანჯარა და თავიდან სცადეთ."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:565
+#: libdeja/restic/ResticJob.vala:599
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "გარე"
@@ -1740,6 +1758,15 @@ msgstr ""
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "მარქაფი მაშინ დაიწყება, როცა ქსელი გაზომვადი არ იქნება."
+
+#~ msgid ""
+#~ "Restoring is a breeze — browse your files and select which to restore"
+#~ msgstr ""
+#~ "აღდგენა ნიავივითაა - დაათვალიერეთ თქვენი ფაილები და აირჩიეთ, რისი აღდგენა "
+#~ "გსურთ"
+
+#~ msgid "Welcome to Backups"
+#~ msgstr "მოგესალმებით მარქაფებში"
 
 #~ msgctxt "verb"
 #~ msgid "_Test"
