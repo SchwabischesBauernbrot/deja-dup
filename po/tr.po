@@ -13,8 +13,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-13 22:42+0000\n"
-"PO-Revision-Date: 2025-05-15 08:00+0300\n"
+"POT-Creation-Date: 2025-05-18 01:07+0000\n"
+"PO-Revision-Date: 2025-05-18 08:00+0300\n"
 "Last-Translator: Emin Tufan Çetin <etcetin@gmail.com>\n"
 "Language-Team: Türkçe <takim@gnome.org.tr>\n"
 "Language: tr\n"
@@ -238,27 +238,31 @@ msgstr "Geri yüklenemedi; şu anda süren işlem var"
 msgid "There's already an ongoing operation"
 msgstr "Şu anda süren işlem var"
 
-#: app/OperationLauncher.vala:223 app/OperationWrapper.vala:187
+#: app/OperationLauncher.vala:183
+msgid "Failed to Open URL"
+msgstr "URL açılamadı"
+
+#: app/OperationLauncher.vala:232 app/OperationWrapper.vala:187
 msgid "Backup completed"
 msgstr "Yedekleme tamamlandı"
 
-#: app/OperationLauncher.vala:225
+#: app/OperationLauncher.vala:234
 msgid "But not all files were successfully backed up"
 msgstr "Ama tüm dosyalar başarıyla yedeklenmedi"
 
-#: app/OperationLauncher.vala:228 app/OperationWrapper.vala:189
+#: app/OperationLauncher.vala:237 app/OperationWrapper.vala:189
 msgid "Restore completed"
 msgstr "Geri yükleme tamamlandı"
 
-#: app/OperationLauncher.vala:230
+#: app/OperationLauncher.vala:239
 msgid "But not all files were successfully restored"
 msgstr "Ama tüm dosyalar başarıyla geri yüklenmedi"
 
-#: app/OperationLauncher.vala:246
+#: app/OperationLauncher.vala:255
 msgid "Backup in progress"
 msgstr "Yedekleme sürüyor"
 
-#: app/OperationLauncher.vala:257
+#: app/OperationLauncher.vala:266
 msgid "Restore in progress"
 msgstr "Geri yükleme sürüyor"
 
@@ -404,6 +408,14 @@ msgstr "Parola anımsanmıyor"
 msgid "Your desktop session does not support saving passwords."
 msgstr "Masaüstü oturumunuz parolaları kaydetmeyi desteklemiyor."
 
+#: app/SnapshotsPage.vala:127
+msgid "Try closing any open file manager windows and trying again."
+msgstr "Tüm açık dosya yönetici pencerelerini kapatın ve yeniden deneyin."
+
+#: app/SnapshotsPage.vala:128
+msgid "Failed to Open Backup"
+msgstr "Yedek açılamadı"
+
 #. Translators: %x is the current date, %X is the current time.
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
@@ -425,7 +437,7 @@ msgstr "Sürümü göster"
 msgid "Immediately start a backup"
 msgstr "Hemen yedekleme başlat"
 
-#: app/main.vala:299
+#: app/main.vala:301
 msgid "translator-credits"
 msgstr "Emin Tufan Çetin <etcetin@gmail.com>"
 
@@ -434,7 +446,7 @@ msgstr "Emin Tufan Çetin <etcetin@gmail.com>"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:359 data/app.metainfo.xml.in:11
+#: app/main.vala:361 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Yedekleri"
 
@@ -449,13 +461,13 @@ msgstr "Kendinizi veri yitiminden koruyun"
 
 #. These keywords are used when searching for applications in dashes, etc.
 #. Keep the English keywords and add your own keywords in your language, separated by semicolons.
-#: data/app.desktop.in:29
+#: data/app.desktop.in:27
 msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 msgstr ""
 "déjà;deja;dup;archive;archiving;backup;backups;back up;arşiv;arşivleme;yedek;"
 "yedekle;yedekleme;"
 
-#: data/app.desktop.in:37
+#: data/app.desktop.in:35
 msgid "Back Up"
 msgstr "Yedekle"
 
@@ -1127,11 +1139,11 @@ msgstr "sftp:// veya ssh://"
 msgid "dav:// or davs://"
 msgstr "dav:// veya davs://"
 
-#: data/ui/SnapshotsPage.ui:52
+#: data/ui/SnapshotsPage.ui:59
 msgid "No Backups Found"
 msgstr "Yedek Bulunamadı"
 
-#: data/ui/SnapshotsPage.ui:53
+#: data/ui/SnapshotsPage.ui:60
 msgid "This storage location is empty"
 msgstr "Bu depolama konumu boş"
 
@@ -1248,7 +1260,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "Microsoft OneDrive’daki %s dizini"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:95
+#: libdeja/BackendMicrosoft.vala:100
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "Microsoft OneDrive klasörü belirtmelisiniz."
 
@@ -1285,23 +1297,23 @@ msgstr "%s Erişimine İzin Ver"
 msgid "%s with Rclone"
 msgstr "Rclone ile %s"
 
-#: libdeja/BackendRclone.vala:77
+#: libdeja/BackendRclone.vala:84
 msgid "An Rclone remote needs to be set."
 msgstr "Rclone uzağı ayarlanmalıdır."
 
-#: libdeja/BackendRclone.vala:142
+#: libdeja/BackendRclone.vala:149
 msgid "Rclone config encryption password"
 msgstr "Rclone yapılandırma şifreleme parolası"
 
-#: libdeja/BackendRclone.vala:174
+#: libdeja/BackendRclone.vala:181
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr "Rclone yapılandırma dosyanız şifrelidir. Lütfen parolasını sağlayın."
 
-#: libdeja/BackendRclone.vala:175
+#: libdeja/BackendRclone.vala:182
 msgid "Rclone Config Encryption _Password"
 msgstr "Rclone Yapılandırma Şifreleme _Parolası"
 
-#: libdeja/BackendRclone.vala:176
+#: libdeja/BackendRclone.vala:183
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "Yanlış Rclone yapılandırma şifreleme parolası. Yeniden deneyin."
 
@@ -1420,15 +1432,15 @@ msgstr "Dosyalar listeleniyor…"
 msgid "Preparing…"
 msgstr "Hazırlanıyor…"
 
-#: libdeja/Operation.vala:135
+#: libdeja/Operation.vala:138
 msgid "Custom tool setup failed."
 msgstr "Özel araç kurulumu başarısız."
 
-#: libdeja/Operation.vala:250
+#: libdeja/Operation.vala:253
 msgid "Once granted, Backups will automatically continue"
 msgstr "Verildiğinde yedeklemeler kendiliğinden sürecek"
 
-#: libdeja/Operation.vala:253
+#: libdeja/Operation.vala:256
 msgid ""
 "Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials"
@@ -1436,28 +1448,28 @@ msgstr ""
 "Masaüstü oturumunuz kimlik bilgilerini kaydetmeyi desteklemediğinden her "
 "defasında erişim izni vermeniz gerekecektir"
 
-#: libdeja/Operation.vala:258
+#: libdeja/Operation.vala:261
 msgid "_Grant Access…"
 msgstr "_Erişime İzin Ver…"
 
-#: libdeja/Operation.vala:592
+#: libdeja/Operation.vala:595
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "Sürdürmek için şu paketler kurulmalıdır:"
 
-#: libdeja/Operation.vala:596
+#: libdeja/Operation.vala:599
 msgid "Required packages need to be installed."
 msgstr "Gerekli paketler kurulmalıdır."
 
-#: libdeja/Operation.vala:597
+#: libdeja/Operation.vala:600
 msgid "Required Packages"
 msgstr "Gerekli Paketler"
 
-#: libdeja/Operation.vala:597
+#: libdeja/Operation.vala:600
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Kur"
 
-#: libdeja/Operation.vala:619
+#: libdeja/Operation.vala:622
 msgid "Installing packages…"
 msgstr "Paketler kuruluyor…"
 
@@ -1560,7 +1572,7 @@ msgstr "Temizleniyor…"
 #. Should emit some sort of error...
 #: libdeja/duplicity/DuplicityJob.vala:628
 #: libdeja/duplicity/DuplicityJob.vala:1026 libdeja/libtool/ToolJoblet.vala:102
-#: libdeja/restic/ResticInstance.vala:165
+#: libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "Bilinmeyen nedenden dolayı başarısız."
 
@@ -1693,8 +1705,17 @@ msgstr "Lütfen sorunu araştırın ya da yeni, ayrı bir yedekleme başlatın."
 msgid "Could not find storage location ‘%s’."
 msgstr "‘%s’ depolama konumu bulunamadı."
 
+#: libdeja/restic/ResticJob.vala:519
+#, fuzzy
+msgid "The storage location is out of space but busy."
+msgstr "Depolama konumunda boşluk yok ve meşgul."
+
+#: libdeja/restic/ResticJob.vala:520
+msgid "Try closing any open file manager windows and try again."
+msgstr "Tüm açık dosya yönetici pencerelerini kapatın ve yeniden deneyin."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:565
+#: libdeja/restic/ResticJob.vala:599
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "dış"
