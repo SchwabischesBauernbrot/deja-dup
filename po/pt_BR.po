@@ -41,18 +41,18 @@
 # GNOME Contributions:
 # Enrico Nicoletto <hiko@duck.com>, 2020-2022.
 # Leônidas Araújo <leorusvellt@hotmail.com>, 2022-2023.
-# Juliano de Souza Camargo <julianosc@pm.me>, 2024.
 # Rafael Fontenelle <rafaelff@gnome.org>, 2020-2025.
 # Álvaro Burns <>, 2025.
+# Juliano de Souza Camargo <julianosc@pm.me>, 2024-2025.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-14 23:23+0000\n"
-"PO-Revision-Date: 2025-05-13 19:55-0300\n"
-"Last-Translator: Álvaro Burns <>\n"
-"Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
+"POT-Creation-Date: 2025-05-18 12:13+0000\n"
+"PO-Revision-Date: 2025-05-18 10:30-0300\n"
+"Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
+"Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -286,28 +286,32 @@ msgstr "Falha ao restaurar; já há uma operação em andamento"
 msgid "There's already an ongoing operation"
 msgstr "Já há uma operação em andamento"
 
-#: app/OperationLauncher.vala:223 app/OperationWrapper.vala:187
+#: app/OperationLauncher.vala:183
+msgid "Failed to Open URL"
+msgstr "Falha ao abrir URL"
+
+#: app/OperationLauncher.vala:232 app/OperationWrapper.vala:187
 msgid "Backup completed"
 msgstr "O backup foi concluído"
 
-#: app/OperationLauncher.vala:225
+#: app/OperationLauncher.vala:234
 msgid "But not all files were successfully backed up"
 msgstr "Mas nem todos os arquivos foram adicionados ao backup com sucesso"
 
-#: app/OperationLauncher.vala:228 app/OperationWrapper.vala:189
+#: app/OperationLauncher.vala:237 app/OperationWrapper.vala:189
 msgid "Restore completed"
 msgstr "Restauração completa"
 
-#: app/OperationLauncher.vala:230
+#: app/OperationLauncher.vala:239
 msgid "But not all files were successfully restored"
 msgstr "Mas nem todos os arquivos foram restaurados com sucesso"
 
-#: app/OperationLauncher.vala:246
+#: app/OperationLauncher.vala:255
 msgid "Backup in progress"
 msgstr "Backup em progresso"
 
 # Opção de linha de comando -- Rafael
-#: app/OperationLauncher.vala:257
+#: app/OperationLauncher.vala:266
 msgid "Restore in progress"
 msgstr "Restauração em progresso"
 
@@ -456,6 +460,16 @@ msgstr "Não pode lembrar a senha"
 msgid "Your desktop session does not support saving passwords."
 msgstr "A sessão de sua área de trabalho não suporta salvar senhas."
 
+#: app/SnapshotsPage.vala:127
+msgid "Try closing any open file manager windows and trying again."
+msgstr ""
+"Tente fechar quaisquer janelas abertas do gerenciador de arquivos e tente "
+"novamente."
+
+#: app/SnapshotsPage.vala:128
+msgid "Failed to Open Backup"
+msgstr "Falha ao abrir backup"
+
 #. Translators: %x is the current date, %X is the current time.
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
@@ -479,7 +493,7 @@ msgstr "Mostra a versão"
 msgid "Immediately start a backup"
 msgstr "Inicia um backup imediatamente"
 
-#: app/main.vala:299
+#: app/main.vala:301
 msgid "translator-credits"
 msgstr ""
 "Contribuições do GNOME:\n"
@@ -529,12 +543,12 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:359 data/app.metainfo.xml.in:11
+#: app/main.vala:361 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
+#: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Backups"
 
-#: data/app.desktop.in:6 data/ui/MainWindow.ui:9 data/ui/OverviewPage.ui:9
-#: data/ui/SnapshotsPage.ui:9 data/ui/WelcomePage.ui:9
+#: data/app.desktop.in:6 data/ui/SnapshotsPage.ui:9
 msgid "Backups"
 msgstr "Backups"
 
@@ -908,9 +922,12 @@ msgid "Back up your files automatically — set it and forget it"
 msgstr "Backup automático de seus arquivos — configure e não se preocupe"
 
 #: data/app.metainfo.xml.in:100
-msgid "Restoring is a breeze — browse your files and select which to restore"
+msgid ""
+"Restoring is a breeze — choose a backup and then copy files out using your "
+"file manager"
 msgstr ""
-"Restaurar é moleza — navegue por seus arquivos e selecione quais restaurar"
+"Restaurar é moleza - escolha o backup e copie os arquivos usando um "
+"gerenciador de arquivos"
 
 #: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
@@ -1227,11 +1244,11 @@ msgstr "sftp:// ou ssh://"
 msgid "dav:// or davs://"
 msgstr "dav:// ou davs://"
 
-#: data/ui/SnapshotsPage.ui:52
+#: data/ui/SnapshotsPage.ui:59
 msgid "No Backups Found"
 msgstr "Nenhum backup encontrado"
 
-#: data/ui/SnapshotsPage.ui:53
+#: data/ui/SnapshotsPage.ui:60
 msgid "This storage location is empty"
 msgstr "Este local de armazenamento está vazio"
 
@@ -1239,15 +1256,11 @@ msgstr "Este local de armazenamento está vazio"
 msgid "_Date"
 msgstr "_Data"
 
-#: data/ui/WelcomePage.ui:23
-msgid "Welcome to Backups"
-msgstr "Boas vindas ao Backups"
-
-#: data/ui/WelcomePage.ui:46
+#: data/ui/WelcomePage.ui:45
 msgid "Create Your First _Backup…"
 msgstr "Criar seu primeiro _backup…"
 
-#: data/ui/WelcomePage.ui:67
+#: data/ui/WelcomePage.ui:66
 msgid "_Restore From a Previous Backup…"
 msgstr "_Restaurar de um backup anterior…"
 
@@ -1348,7 +1361,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s no Microsoft OneDrive"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:95
+#: libdeja/BackendMicrosoft.vala:100
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "Você deve fornecer uma pasta do Microsoft OneDrive."
 
@@ -1385,25 +1398,25 @@ msgstr "Conceder acesso a %s"
 msgid "%s with Rclone"
 msgstr "%s com Rclone"
 
-#: libdeja/BackendRclone.vala:77
+#: libdeja/BackendRclone.vala:84
 msgid "An Rclone remote needs to be set."
 msgstr "Um remoto de Rclone precisa ser definido."
 
-#: libdeja/BackendRclone.vala:142
+#: libdeja/BackendRclone.vala:149
 msgid "Rclone config encryption password"
 msgstr "Senha de criptografia de configuração do Rclone"
 
-#: libdeja/BackendRclone.vala:174
+#: libdeja/BackendRclone.vala:181
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr ""
 "Seu arquivo de configuração do Rclone está criptografado. Por favor, forneça "
 "sua senha."
 
-#: libdeja/BackendRclone.vala:175
+#: libdeja/BackendRclone.vala:182
 msgid "Rclone Config Encryption _Password"
 msgstr "_Senha de criptografia de configuração do Rclone"
 
-#: libdeja/BackendRclone.vala:176
+#: libdeja/BackendRclone.vala:183
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr ""
 "Senha incorreta de criptografia de configuração do Rclone. Tente novamente."
@@ -1527,15 +1540,15 @@ msgstr "Listando arquivos…"
 msgid "Preparing…"
 msgstr "Preparando…"
 
-#: libdeja/Operation.vala:135
+#: libdeja/Operation.vala:138
 msgid "Custom tool setup failed."
 msgstr "Configuração da ferramenta personalizada falhou."
 
-#: libdeja/Operation.vala:250
+#: libdeja/Operation.vala:253
 msgid "Once granted, Backups will automatically continue"
 msgstr "Assim que concedido, backups continuarão automaticamente"
 
-#: libdeja/Operation.vala:253
+#: libdeja/Operation.vala:256
 msgid ""
 "Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials"
@@ -1543,28 +1556,28 @@ msgstr ""
 "Note que você deve conceder acesso sempre porque sua sessão de área de "
 "trabalho não suporta salvar credenciais"
 
-#: libdeja/Operation.vala:258
+#: libdeja/Operation.vala:261
 msgid "_Grant Access…"
 msgstr "_Conceder acesso…"
 
-#: libdeja/Operation.vala:592
+#: libdeja/Operation.vala:595
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "Para continuar, os seguintes pacotes precisam ser instalados:"
 
-#: libdeja/Operation.vala:596
+#: libdeja/Operation.vala:599
 msgid "Required packages need to be installed."
 msgstr "Pacotes necessários precisam estar instalados."
 
-#: libdeja/Operation.vala:597
+#: libdeja/Operation.vala:600
 msgid "Required Packages"
 msgstr "Pacotes necessários"
 
-#: libdeja/Operation.vala:597
+#: libdeja/Operation.vala:600
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Instalar"
 
-#: libdeja/Operation.vala:619
+#: libdeja/Operation.vala:622
 msgid "Installing packages…"
 msgstr "Instalando pacotes…"
 
@@ -1673,7 +1686,7 @@ msgstr "Limpando…"
 #. Should emit some sort of error...
 #: libdeja/duplicity/DuplicityJob.vala:628
 #: libdeja/duplicity/DuplicityJob.vala:1026 libdeja/libtool/ToolJoblet.vala:102
-#: libdeja/restic/ResticInstance.vala:165
+#: libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "Falhou devido a um erro desconhecido."
 
@@ -1809,8 +1822,18 @@ msgstr "Investigue o problema ou inicie um novo backup separado."
 msgid "Could not find storage location ‘%s’."
 msgstr "Impossível encontrar o local de armazenamento ‘%s’."
 
+#: libdeja/restic/ResticJob.vala:519
+msgid "The storage location is out of space but busy."
+msgstr "O local de armazenamento está sem espaço mas está ocupado."
+
+#: libdeja/restic/ResticJob.vala:520
+msgid "Try closing any open file manager windows and try again."
+msgstr ""
+"Tente fechar quaisquer janelas abertas do gerenciador de arquivos e tente "
+"novamente."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:565
+#: libdeja/restic/ResticJob.vala:599
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "externo"
@@ -1850,6 +1873,14 @@ msgid ""
 msgstr ""
 "O backup será iniciado quando uma conexão de rede não limitada ficar "
 "disponível."
+
+#~ msgid ""
+#~ "Restoring is a breeze — browse your files and select which to restore"
+#~ msgstr ""
+#~ "Restaurar é moleza — navegue por seus arquivos e selecione quais restaurar"
+
+#~ msgid "Welcome to Backups"
+#~ msgstr "Boas vindas ao Backups"
 
 #~ msgctxt "verb"
 #~ msgid "_Test"
