@@ -8,6 +8,7 @@ SPDX-FileCopyrightText: Michael Terry
   "name": "rclone",
   "buildsystem": "simple",
   "build-commands": [
+    "mkdir -p /app/bin",
     "cp rclone /app/bin/rclone"
   ],
   "sources": [

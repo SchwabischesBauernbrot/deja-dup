@@ -18,21 +18,7 @@ SPDX-FileCopyrightText: Michael Terry
   ],
 
   "modules": [
-    {
-      "name": "librsync",
-      "buildsystem": "cmake-ninja",
-      "sources": [
-        {
-          "type": "git",
-          "url": "https://github.com/librsync/librsync.git",
-          "tag": "v2.3.4",
-          "commit": "e364852674780e43d578e4239128ff7014190ed3"
-        }
-      ]
-    },
-
-    "./duplicity.json",
-    "./fasteners.json",
+    "./restic.json",
 
     {
       "name": "fake-env",
@@ -55,9 +41,13 @@ SPDX-FileCopyrightText: Michael Terry
             "touch budget.ods 'lorem ipsum.txt' 'cute_cats.ogv'",
             "touch 'Week1 Report.txt' 'Week2 Report.txt' 'Week3 Report.txt'",
 
-            "rm -r ~/.deja-demo/dest",
+            "rm -rf ~/.deja-demo/dest",
             "mkdir -p ~/.deja-demo/dest",
-            "duplicity backup --no-encryption ~/.deja-demo/src file://$HOME/.deja-demo/dest",
+            "restic --repo=$HOME/.deja-demo/dest init --insecure-no-password",
+            "restic --repo=$HOME/.deja-demo/dest backup ~/.deja-demo/src --insecure-no-password --tag=deja-dup '--time=2021-03-24 10:10:33'",
+            "restic --repo=$HOME/.deja-demo/dest backup ~/.deja-demo/src --insecure-no-password --tag=deja-dup '--time=2021-04-22 15:31:14'",
+            "restic --repo=$HOME/.deja-demo/dest backup ~/.deja-demo/src --insecure-no-password --tag=deja-dup '--time=2021-05-27 13:12:47'",
+            "restic --repo=$HOME/.deja-demo/dest backup ~/.deja-demo/src --insecure-no-password --tag=deja-dup '--time=2021-06-25 11:56:32'",
 
             "gsettings set org.gnome.DejaDupScreenshot backend local",
             "gsettings set org.gnome.DejaDupScreenshot last-backup \"$(date --utc +%Y%m%dT%H%M%SZ)\"",
