@@ -65,6 +65,9 @@ public abstract class Operation : Object
       return _("Checking for backups…");
     case ToolJob.Mode.LIST_FILES:
       return _("Listing files…");
+    case ToolJob.Mode.VERIFY_BASIC:
+    case ToolJob.Mode.VERIFY_CLEAN:
+      return _("Verifying backup…");
     default:
       return _("Preparing…");
     }
@@ -283,15 +286,17 @@ public abstract class Operation : Object
     });
   }
 
-  protected virtual void connect_to_job()
+  protected virtual void connect_to_job(bool actions = true)
   {
     /*
      * Connect Deja Dup to signals
      */
     job.done.connect((d, o, c) => {operation_finished.begin(o, c);});
     job.raise_error.connect((d, s, detail) => {raise_error(s, detail);});
-    job.action_desc_changed.connect((d, s) => {action_desc_changed(s);});
-    job.action_file_changed.connect((d, f, b) => {action_file_changed(f, b);});
+    if (actions) {
+      job.action_desc_changed.connect((d, s) => {action_desc_changed(s);});
+      job.action_file_changed.connect((d, f, b) => {action_file_changed(f, b);});
+    }
     job.local_file_error.connect(note_local_file_error);
     job.progress.connect((d, p) => {progress(p);});
     job.question.connect((s, h, d, a, safe, state) => {

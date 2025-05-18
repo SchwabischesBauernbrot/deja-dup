@@ -23,10 +23,10 @@ public class DejaDup.OperationFiles : Operation
     tree = new FileTree();
   }
 
-  protected override void connect_to_job()
+  protected override void connect_to_job(bool actions = true)
   {
     job.listed_current_files.connect(handle_list_file);
-    base.connect_to_job();
+    base.connect_to_job(actions);
   }
 
   void handle_list_file(ToolJob job, string file, FileType type)

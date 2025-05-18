@@ -14,9 +14,9 @@ public class DejaDup.OperationStatus : Operation
     Object(mode: ToolJob.Mode.LIST_SNAPSHOTS, backend: backend);
   }
 
-  protected override void connect_to_job()
+  protected override void connect_to_job(bool actions = true)
   {
     job.collection_dates.connect((d, dates) => {collection_dates(dates);});
-    base.connect_to_job();
+    base.connect_to_job(actions);
   }
 }

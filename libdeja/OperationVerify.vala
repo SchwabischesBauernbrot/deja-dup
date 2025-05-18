@@ -34,14 +34,15 @@ public class DejaDup.OperationVerify : Operation
       tmp_state.passphrase = null;
       set_state(tmp_state);
     }
-    action_desc_changed(_("Verifying backup…"));
     yield base.start();
   }
 
-  protected override void connect_to_job()
+  protected override void connect_to_job(bool actions = true)
   {
     job.tag = tag;
-    base.connect_to_job();
+    // Don't connect to action_desc because we don't want Duplicity's
+    // "Restoring..." to confuse people doing a backup.
+    base.connect_to_job(false /* actions */);
   }
 
   internal async override void operation_finished(bool success, bool cancelled)
