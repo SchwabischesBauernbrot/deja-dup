@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-14 14:01+0000\n"
-"PO-Revision-Date: 2025-03-15 03:53+0330\n"
+"POT-Creation-Date: 2025-05-18 12:13+0000\n"
+"PO-Revision-Date: 2025-05-18 17:38+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <fa@li.org>\n"
 "Language: fa\n"
@@ -17,307 +17,20 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Poedit 3.5\n"
-
-#: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
-msgid "Co_ntinue"
-msgstr "_ادامه"
-
-#: app/Assistant.vala:293
-msgctxt "verb"
-msgid "_Test"
-msgstr "_آزمودن"
-
-#: app/Assistant.vala:329
-msgid "_Pause"
-msgstr "_مکث"
-
-#: app/Assistant.vala:332
-msgid "_Back"
-msgstr "_بازگشت"
-
-#: app/Assistant.vala:334
-msgid "_Close"
-msgstr "_بستن"
-
-#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26 data/ui/PassphraseDialog.ui:33
-msgid "_Cancel"
-msgstr "_لغو"
-
-#: app/Assistant.vala:350
-msgid "_Forward"
-msgstr "_پیشروی"
-
-#: app/AssistantBackup.vala:21
-msgctxt "back up is verb"
-msgid "Back Up"
-msgstr "پشتیبان‌گیری"
-
-#: app/AssistantBackup.vala:28
-msgctxt "back up is verb"
-msgid "_Back Up"
-msgstr "_پشتیبان‌گیری"
-
-#: app/AssistantBackup.vala:67
-msgid ""
-"The following folders cannot be backed up because Backups does not have access to them:"
-msgstr "از شاخه‌های زیر نمی‌توان پشتیبانی گرفت؛ چون پشتیبان‌ها به آن‌ها دسترسی ندارد:"
-
-#: app/AssistantBackup.vala:83
-msgid "Creating the first backup.  This may take a while."
-msgstr "ایجاد نخستین پشتیبان.  شاید طول بکشد."
-
-#: app/AssistantBackup.vala:84
-msgid ""
-"Creating a fresh backup to protect against backup corruption.  This will take longer than "
-"normal."
-msgstr ""
-"ایجاد یک پشتیبان جدید برای محافظت در برابر خرابی پشتیبان.  بیش‌تر از معمول طول خواهد کشید."
-
-#. Translators:  This is the phrase 'Backing up' in the larger phrase
-#. "Backing up '%s'".  %s is a filename.
-#: app/AssistantBackup.vala:99
-msgid "Backing up:"
-msgstr "پشتیبان‌گیری:"
-
-#: app/AssistantBackup.vala:108
-msgid "Backup Failed"
-msgstr "پشتیبان‌گیری شکست خورد"
-
-#: app/AssistantBackup.vala:111
-msgid "Backup Finished"
-msgstr "پشتیبان‌گیری پایان یافت"
-
-#. Also leave ourselves up if we just finished a restore test.
-#: app/AssistantBackup.vala:115
-msgid "Your files were successfully backed up and tested."
-msgstr "پرونده‌هایتان با موفقیت پشتیبان‌گیری و آزموده شدند."
-
-#: app/AssistantBackup.vala:122
-msgid "Backing Up…"
-msgstr "پشتیبان‌گیری…"
-
-#. In the unlikely event the user turned on automatic backups but never
-#. made a backup, we should tell them if we start up and need to be
-#. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:945
-msgid "Backups needs your input to continue"
-msgstr "پشتیبان‌ها برای ادامه به ورودی‌تان نیاز دارد"
-
-#: app/AssistantBackup.vala:149
-msgid "Backup in progress"
-msgstr "پشتیبان‌گیری در جریان"
-
-#: app/AssistantLocation.vala:15
-msgid "Restore From Where?"
-msgstr "بازیابی از کجا؟"
-
-#: app/AssistantLocation.vala:23
-msgid "_Search"
-msgstr "_جست‌وجو"
-
-#: app/AssistantOperation.vala:173
-msgid "Scanning:"
-msgstr "پویش:"
-
-#: app/AssistantOperation.vala:174
-msgid "Scanning…"
-msgstr "پوییدن…"
-
-#: app/AssistantOperation.vala:278
-msgid "_Details"
-msgstr "_جزییات"
-
-#: app/AssistantOperation.vala:325 app/Browser.vala:320
-msgid "In order to continue, the following packages need to be installed:"
-msgstr "برای ادامه، بسته‌های زیر باید نصب شوند:"
-
-#: app/AssistantOperation.vala:357
-msgid "Wrong encryption password. Try again."
-msgstr "گذرواژهٔ رمزنگاری اشتباه. تلاش دوباره."
-
-#. always default to encrypted
-#: app/AssistantOperation.vala:368
-msgid "You will need your password to restore your files. You might want to write it down."
-msgstr ""
-"شما به گذرواژه‌تان برای بازیابی پرونده‌هایتان نیاز خواهید داشت. شاید بخواهید جایی بنویسیدش."
-
-#: app/AssistantOperation.vala:369
-msgid "_Password-protect your backup"
-msgstr "محافظت _گذرواژه‌ای از پشتیبان‌تان"
-
-#: app/AssistantOperation.vala:376 app/AssistantOperation.vala:419 app/Browser.vala:193
-msgid "E_ncryption password"
-msgstr "گذرواژهٔ _رمزگذاری"
-
-#: app/AssistantOperation.vala:385
-msgid "Confir_m password"
-msgstr "_تأیید گذرواژه"
-
-#: app/AssistantOperation.vala:407
-msgid ""
-"In order to check that you will be able to retrieve your files in the case of an "
-"emergency, please enter your encryption password again to perform a brief restore test."
-msgstr ""
-"برای بررسی این که در شرایط اورژانسی قادر به بازیابی پرونده‌هایتان خواهید بود، لطفاً گذرواژهٔ "
-"رمزگذاری‌تان را دوباره وارد کنید تا یک آزمون بازیابی مختصر انجام شود."
-
-#: app/AssistantOperation.vala:426
-msgid "Test every two _months"
-msgstr "هر دو _ماه یک‌بار آزموده شود"
-
-#: app/AssistantOperation.vala:453
-msgid "_Grant Access"
-msgstr "_اعطای دسترسی"
-
-#: app/AssistantOperation.vala:555
-msgid "Install Packages"
-msgstr "نصب بسته‌ها"
-
-#: app/AssistantOperation.vala:570
-msgid "Summary"
-msgstr "خلاصه"
-
-#: app/AssistantOperation.vala:592
-msgid "Restore Test"
-msgstr "آزمون بازیابی"
-
-#: app/AssistantOperation.vala:600
-msgid "Grant Access"
-msgstr "اعطای دسترسی"
-
-#: app/AssistantOperation.vala:607 app/AssistantOperation.vala:859
-msgid "Encryption Password Needed"
-msgstr "گذرواژهٔ رمزگذاری نیاز است"
-
-#: app/AssistantOperation.vala:857
-msgid "Require Password?"
-msgstr "نیازمند گذرواژه باشد؟"
-
-#: app/AssistantOperation.vala:896
-msgid "Backups needs your encryption password to continue"
-msgstr "پشتیبان‌ها برای دامه به گذرواژهٔ رمزگذاری‌تان نیاز دارد"
-
-#: app/AssistantOperation.vala:987 data/ui/Browser.ui:277
-msgctxt "verb"
-msgid "_Install"
-msgstr "_نصب"
-
-#: app/AssistantOperation.vala:992 app/Browser.vala:322
-msgid "Backups needs to install packages to continue"
-msgstr "پشتیبان‌ها برای ادامه نیاز به نصب چند بسته دارد"
-
-#: app/AssistantRestore.vala:59 data/ui/MainWindow.ui:38
-msgid "Restore"
-msgstr "بازیابی"
-
-#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:43
-msgid "_Restore"
-msgstr "_بازیابی"
-
-#: app/AssistantRestore.vala:152
-msgid "Restore files to _original locations"
-msgstr "بازیابی پرونده‌ها به مکان‌های _اصلی‌شان"
-
-#: app/AssistantRestore.vala:166
-msgid "Restore to _specific folder"
-msgstr "بازیابی پرونده‌ها به شاخه‌ای _مشخص"
-
-#: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
-#: data/ui/ConfigLocationGroup.ui:50 data/ui/ConfigLocationGroup.ui:97
-#: data/ui/ConfigLocationGroup.ui:106 data/ui/ConfigLocationGroup.ui:115
-#: data/ui/ConfigLocationGroup.ui:168
-msgid "_Folder"
-msgstr "_شاخه"
-
-#: app/AssistantRestore.vala:201
-msgid "Backups does not have permission to restore the following files:"
-msgstr "پشتیبان‌ها اجازهٔ بازیابی پرونده‌های زیر را ندارد:"
-
-#: app/AssistantRestore.vala:264
-msgid "Backup location"
-msgstr "مکان پشتیبان"
-
-#. Translators: label for the date from which we are restoring
-#: app/AssistantRestore.vala:279
-msgid "Restore date"
-msgstr "تاریخ بازیابی"
-
-#. Translators: label for the folder into which we putting restored files
-#: app/AssistantRestore.vala:288
-msgid "Restore folder"
-msgstr "شاخهٔ بازیابی"
-
-#: app/AssistantRestore.vala:312
-msgid "Checking for Backups…"
-msgstr "بررسی کردن پشتیبان‌ها…"
-
-#: app/AssistantRestore.vala:320
-msgid "Restore From When?"
-msgstr "بازیابی از کی؟"
-
-#: app/AssistantRestore.vala:331
-msgid "Restore to Where?"
-msgstr "بازیابی به کجا؟"
-
-#. Translators:  This is the word 'Restoring' in the phrase
-#. "Restoring '%s'".  %s is a filename.
-#: app/AssistantRestore.vala:364
-msgid "Restoring:"
-msgstr "بازیابی:"
-
-#: app/AssistantRestore.vala:376
-msgid "No backups to restore"
-msgstr "پشتیبانی برای بازیابی نیست"
-
-#: app/AssistantRestore.vala:454
-msgid "Original location"
-msgstr "مکان اصلی"
-
-#: app/AssistantRestore.vala:468
-msgid "File to restore"
-msgid_plural "Files to restore"
-msgstr[0] "پرونده برای بازگردانی"
-msgstr[1] "پرونده برای بازیابی"
-
-#: app/AssistantRestore.vala:493
-msgid "Restore Failed"
-msgstr "بازیابی شکست خورد"
-
-#: app/AssistantRestore.vala:495
-msgid "Restore Finished"
-msgstr "بازیابی پایان یافت"
-
-#. if it *is* visible, a header will be set already
-#: app/AssistantRestore.vala:498
-msgid "Your files were successfully restored."
-msgstr "پرونده‌هایتان با موفقیت بازیابی شدند."
-
-#: app/AssistantRestore.vala:501
-msgid "Your file was successfully restored."
-msgid_plural "Your files were successfully restored."
-msgstr[0] "پرونده‌هایتان با موفقیت بازیابی شدند."
-msgstr[1] "پرونده‌تان با موفقیت بازیابی شد."
-
-#: app/AssistantRestore.vala:508 libdeja/Operation.vala:49
-msgid "Restoring…"
-msgstr "بازیابی…"
-
-#: app/AssistantRestore.vala:578
-msgid "Restore in progress"
-msgstr "بازیابی در جریان"
+"X-Generator: Poedit 3.6\n"
 
 #: app/Background.vala:79
 msgid "Cannot back up automatically"
 msgstr "نمی‌توان خودکار پشتیبان‌گیری کرد"
 
-#: app/Browser.vala:250
-msgid "Authentication needed"
-msgstr "نیاز به تأیید هویت"
+#: app/BrowserPage.vala:130
+msgctxt "noun"
+msgid "Search"
+msgstr "جست‌وجو"
 
-#: app/Browser.vala:430 libdeja/duplicity/DuplicityJob.vala:1012
-msgid "No backup files found"
-msgstr "هیچ پروندهٔ پشتیبانی پیدا نشد"
+#: app/BrowserPage.vala:134 data/ui/Browser.ui:25 data/ui/Browser.ui:76
+msgid "Files"
+msgstr "پرونده‌ها"
 
 #: app/ConfigAutoBackupRow.vala:21
 msgid "Back Up _Automatically"
@@ -382,15 +95,20 @@ msgid_plural "At least %d days"
 msgstr[0] "دست کم %Id روز"
 msgstr[1] "دست کم %Id روز"
 
-#: app/ConfigFolderPage.vala:23
+#: app/ConfigFolderPage.vala:21
 msgid "Reset All Folders?"
 msgstr "بازنشانی همهٔ شاخه‌ها؟"
 
-#: app/ConfigFolderPage.vala:24
+#: app/ConfigFolderPage.vala:22
 msgid "All changes to backed up and ignored folders will be lost."
 msgstr "همهٔ تغییرات در شاخه‌های پشتیبان گرفته و چشم‌پوشیده از دست خواهند رفت."
 
-#: app/ConfigFolderPage.vala:27
+#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:379 data/ui/ActionDialog.ui:20
+#: data/ui/PassphraseDialog.ui:61
+msgid "_Cancel"
+msgstr "_لغو"
+
+#: app/ConfigFolderPage.vala:25
 msgid "Rese_t"
 msgstr "_بازنشانی"
 
@@ -461,25 +179,21 @@ msgstr[1] "هر %Id روز"
 msgid "Use _Restic for new backups"
 msgstr "استفاده از _رستیک برای پشتیبان‌های جدید"
 
-#: app/FileStore.vala:196
+#: app/FileStore.vala:193
 msgid "File"
 msgstr "پرونده"
 
-#: app/FileStore.vala:198
+#: app/FileStore.vala:195
 msgid "Link"
 msgstr "پیوند"
 
-#: app/FileStore.vala:200
+#: app/FileStore.vala:197
 msgid "Folder"
 msgstr "شاخه"
 
 #: app/FolderChooserButton.vala:21
 msgid "Choose Folder"
 msgstr "گزینش شاخه"
-
-#: app/MountOperationAssistant.vala:68
-msgid "Location not available"
-msgstr "مکان موجود نیست"
 
 #: app/Notifications.vala:24
 msgid "Starting scheduled backup"
@@ -489,35 +203,11 @@ msgstr "شروع پشتیبان‌گیری زمان‌بسته"
 msgid "Scheduled backup delayed"
 msgstr "پشتیبان‌گیری زمان‌بسته تأخیر خورد"
 
-#: app/Notifications.vala:36
-msgid "Backup completed"
-msgstr "پشتیبان‌گیری کامل شد"
-
-#: app/Notifications.vala:41
-msgid "Backup finished"
-msgstr "پشتیبان‌گیری پایان یافت"
-
-#: app/Notifications.vala:42
-msgid "But not all files were successfully backed up."
-msgstr "ولی تمامی پرونده‌ها با موفّقیت پشتیبان گرفته نشدند."
-
-#: app/Notifications.vala:46 data/ui/SnapBanner.ui:12
-msgid "This snap release is deprecated and might not receive updates."
-msgstr "این ارائه اسنپ منسوخ شده و به‌روز نمی‌شود."
-
-#: app/Notifications.vala:58
-msgid "Backup failed"
-msgstr "پشتیبان‌گیری شکست خورد"
-
-#: app/Notifications.vala:70
-msgid "Restore failed"
-msgstr "بازیابی شکست خورد"
-
-#: app/Notifications.vala:96
+#: app/Notifications.vala:60
 msgid "Keep your files safe by backing up regularly"
 msgstr "پرونده‌هایتان را با پشتیبان‌گیری‌ منظّم، حفظ کنید"
 
-#: app/Notifications.vala:97
+#: app/Notifications.vala:61
 msgid ""
 "Important documents, data, and settings can be protected by storing them in a backup. In "
 "the case of a disaster, you would be able to recover them from that backup."
@@ -525,36 +215,157 @@ msgstr ""
 "سندها، داده‌ها و تنظیمات مهم می‌توانند به پشتیبان‌گیری در امان باشند. در صورت وقوع حادثه، "
 "می‌توانید آن‌ها را از آن پشتیبان، بازیابی کنید."
 
-#: app/Notifications.vala:102
+#: app/Notifications.vala:66
 msgid "Don’t Show Again"
 msgstr "دوباره نشان داده نشود"
 
-#: app/Notifications.vala:103
+#: app/Notifications.vala:67
 msgid "Open Backups"
 msgstr "گشودن پشتیبان‌ها"
 
-#: app/PreferencesDialog.vala:28
+#: app/OperationLauncher.vala:60
+msgid "Failed to start backup; there's already an ongoing operation"
+msgstr "شکست در آغاز پشتیبان. عملیاتی از پیش در حال انجام است"
+
+#: app/OperationLauncher.vala:82
+msgid "Failed to restore; there's already an ongoing operation"
+msgstr "شکست در بازگردانی. عملیاتی از پیش در حال انجام است"
+
+#: app/OperationLauncher.vala:101 app/OperationLauncher.vala:118
+msgid "There's already an ongoing operation"
+msgstr "عملیاتی از پیش در حال انجام است"
+
+#: app/OperationLauncher.vala:183
+msgid "Failed to Open URL"
+msgstr "شکست در گشودن نشانی"
+
+#: app/OperationLauncher.vala:232 app/OperationWrapper.vala:187
+msgid "Backup completed"
+msgstr "پشتیبان‌گیری کامل شد"
+
+#: app/OperationLauncher.vala:234
+msgid "But not all files were successfully backed up"
+msgstr "ولی تمامی پرونده‌ها با موفّقیت پشتیبان گرفته نشدند"
+
+#: app/OperationLauncher.vala:237 app/OperationWrapper.vala:189
+msgid "Restore completed"
+msgstr "بازگردانی کامل شد"
+
+#: app/OperationLauncher.vala:239
+msgid "But not all files were successfully restored"
+msgstr "ولی تمامی پرونده‌ها با موفّقیت بازگردانده نشدند"
+
+#: app/OperationLauncher.vala:255
+msgid "Backup in progress"
+msgstr "پشتیبان‌گیری در جریان"
+
+#: app/OperationLauncher.vala:266
+msgid "Restore in progress"
+msgstr "بازگردانی در جریان"
+
+#. Note: keep this language in sync with notification sent from OperationLauncher
+#: app/OperationWrapper.vala:170
+msgid "Backup completed, but not all files were successfully backed up"
+msgstr "پشتیبان کامل شد؛ ولی تمامی پرونده‌ها با موفّقیت پشتیبان گرفته نشدند"
+
+#: app/OperationWrapper.vala:172
+msgid "Restore completed, but not all files were successfully restored"
+msgstr "بازگردانی کامل شد؛ ولی تمامی پرونده‌ها با موفّقیت بازگردانده نشدند"
+
+#: app/OperationWrapper.vala:174 app/OperationWrapper.vala:245 app/OperationWrapper.vala:292
+#: app/OperationWrapper.vala:375
+msgid "_Details"
+msgstr "_جزییات"
+
+#: app/OperationWrapper.vala:177 app/OperationWrapper.vala:250
+msgid "_Close"
+msgstr "_بستن"
+
+#: app/OperationWrapper.vala:212
+msgid "_Pause"
+msgstr "_مکث"
+
+#: app/OperationWrapper.vala:214
+msgid "_Stop"
+msgstr "_توقّف"
+
+#: app/OperationWrapper.vala:236
+msgid "Failed to back up"
+msgstr "شکست در پشتیبان‌گیری"
+
+#: app/OperationWrapper.vala:241
+msgid "Failed to list files"
+msgstr "شکست در سیاهه کردن پرونده‌ها"
+
+#: app/OperationWrapper.vala:243
+msgid "Failed to restore"
+msgstr "شکست در بازگردانی"
+
+#: app/OperationWrapper.vala:263
+msgid "E_ncryption password"
+msgstr "گذرواژهٔ _رمزگذاری"
+
+#: app/OperationWrapper.vala:282 app/OperationWrapper.vala:337
+msgid "_Enter Password…"
+msgstr "_ورود گذرواژه…"
+
+#: app/OperationWrapper.vala:286
+msgid "Wrong encryption password, try again"
+msgstr "گذرواژهٔ رمزنگاری اشتباه. تلاش دوباره"
+
+#: app/OperationWrapper.vala:287
+msgid "Wrong Encryption Password"
+msgstr "گذرواژهٔ رمزنگاری اشتباه"
+
+#: app/OperationWrapper.vala:288
+msgid "Try again."
+msgstr "تلاش دوباره."
+
+#: app/OperationWrapper.vala:291
+msgid "Encryption setup needed"
+msgstr "نیازمند برپایی رمزنگاری"
+
+#: app/OperationWrapper.vala:293
+msgid "Require Password?"
+msgstr "نیازمند گذرواژه باشد؟"
+
+#: app/OperationWrapper.vala:294
+msgid "You will need your password to restore your files. You might want to write it down."
+msgstr ""
+"شما به گذرواژه‌تان برای بازگردانی پرونده‌هایتان نیاز خواهید داشت. شاید بخواهید جایی "
+"بنویسیدش."
+
+#: app/OperationWrapper.vala:297
+msgid "Encryption password needed"
+msgstr "گذرواژهٔ رمزگذاری لازم است"
+
+#: app/OperationWrapper.vala:298
+msgid "Encryption Password Needed"
+msgstr "گذرواژهٔ رمزگذاری نیاز است"
+
+#: app/OperationWrapper.vala:303
 msgid ""
-"Restic is a another backup tool that can be used under the hood instead of Duplicity."
-msgstr "رستیک ابزار پشتیبان گیری دیگری است که می‌تواند به‌جای داپلیسیتی استفاده شود."
+"In order to check that you will be able to retrieve your files in the case of an "
+"emergency, please enter your encryption password again to perform a brief restore test."
+msgstr ""
+"برای بررسی این که در شرایط اضطراری قادر به بازیابی پرونده‌هایتان خواهید بود، لطفاً گذرواژهٔ "
+"رمزگذاری‌تان را دوباره وارد کنید تا یک آزمون بازیابی مختصر انجام شود."
 
-#: app/PreferencesDialog.vala:29
-msgid "It is hoped that Restic will enable new features more easily in the future."
-msgstr "امید است در آینده رستیک ویژگی‌های جدید را آسان‌تر به کار بیندازد."
+#: app/OperationWrapper.vala:317
+msgid "Enter Password"
+msgstr "ورود گذرواژه"
 
-#: app/PreferencesDialog.vala:31
-msgid "This is an experimental feature and may be removed at any time."
-msgstr "این ویژگی آزمایشی است و ممکن است در هر زمانی برداشته شود."
+#: app/OperationWrapper.vala:353
+msgid "Authentication needed"
+msgstr "نیاز به تأیید هویت"
 
-#: app/PreferencesDialog.vala:32
-msgid "Use caution, but any testing you can manage is appreciated."
-msgstr "توجّه به خرج دهید؛ ولی از هر آزمونی قدردانی می‌شود."
+#: app/OperationWrapper.vala:354
+msgid "_Connect…"
+msgstr "_وصل شدن…"
 
-#. Translators: the %s formatting is a link start and end.
-#: app/PreferencesDialog.vala:35
-#, c-format
-msgid "Please %sreport%s successes or failures when enabled."
-msgstr "لطفاً هنگام به کار انداختن، موفّقیت یا شکست را %sگزارش دهید%s."
+#: app/OperationWrapper.vala:380
+msgid "Co_ntinue"
+msgstr "_ادامه"
 
 #. Check for some really simple/common friendly names
 #: app/RecentBackupRow.vala:39
@@ -579,15 +390,6 @@ msgctxt "backups"
 msgid "None"
 msgstr "هیچ‌کدام"
 
-#: app/RestoreHeaderBar.vala:19 app/RestoreHeaderBar.vala:20
-msgid "Back"
-msgstr "بازگشت"
-
-#: app/RestoreHeaderBar.vala:26 app/RestoreHeaderBar.vala:27
-#: data/ui/RestoreToolbarView.ui:22
-msgid "Search"
-msgstr "جست‌وجو"
-
 #: app/SavePasswordRow.vala:14
 msgid "_Remember password"
 msgstr "_به‌خاطرسپاری گذرواژه"
@@ -599,6 +401,14 @@ msgstr "نمی‌توان گذرواژه را به یاد سپرد"
 #: app/SavePasswordRow.vala:34
 msgid "Your desktop session does not support saving passwords."
 msgstr "نشست میزکارتان از ذخیرهٔ گذرواژه‌ها پشتیبانی نمی‌کند."
+
+#: app/SnapshotsPage.vala:127
+msgid "Try closing any open file manager windows and trying again."
+msgstr "پنجره‌های مدیر پروندهٔ باز را بسته و دوباره تلاش کنید."
+
+#: app/SnapshotsPage.vala:128
+msgid "Failed to Open Backup"
+msgstr "شکست در گشودن پشتیبان‌ها"
 
 #. Translators: %x is the current date, %X is the current time.
 #. This will be in a list with other strings that just have %x (the
@@ -613,35 +423,15 @@ msgstr "%x %X"
 msgid "_OK"
 msgstr "_تأیید"
 
-#: app/WidgetUtils.vala:22
-msgid ""
-"(Note that you will have to grant access every time because your desktop session does not "
-"support saving credentials.)"
-msgstr ""
-"(توجّه داشته باشید که به دلیل پشتیبانی نکردن نشست میزکارتان از ذخیرهٔ گواهی‌ها باید هر بار "
-"دسترسی بدهید)"
-
-#: app/main.vala:22 monitor/monitor.vala:19
+#: app/main.vala:18 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "نمایش نگارش"
 
-#: app/main.vala:23
-msgid "Restore given files"
-msgstr "بازیابی پرونده‌های داده شده"
-
-#: app/main.vala:24
+#: app/main.vala:19
 msgid "Immediately start a backup"
 msgstr "شروع فوری یک پشتیبان‌گیری"
 
-#: app/main.vala:90
-msgid "Please list files to restore"
-msgstr "لطفاً پرونده‌ها را برای بازیابی فهرست کنید"
-
-#: app/main.vala:95 app/main.vala:107
-msgid "An operation is already in progress"
-msgstr "هم‌اکنون فرایندی در حال اجراست"
-
-#: app/main.vala:377
+#: app/main.vala:301
 msgid "translator-credits"
 msgstr ""
 "دانیال بهزادی <dani.behzi@ubuntu.com>\n"
@@ -652,11 +442,12 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:482 data/app.metainfo.xml.in:11
+#: app/main.vala:361 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
+#: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
 msgid "Déjà Dup Backups"
 msgstr "پشتیبان‌های دژا داپ"
 
-#: data/app.desktop.in:6 data/ui/MainWindow.ui:9
+#: data/app.desktop.in:6 data/ui/SnapshotsPage.ui:9
 msgid "Backups"
 msgstr "پشتیبان‌ها"
 
@@ -666,12 +457,12 @@ msgstr "خود را از خطر از دست دادن پرونده‌هایتان
 
 #. These keywords are used when searching for applications in dashes, etc.
 #. Keep the English keywords and add your own keywords in your language, separated by semicolons.
-#: data/app.desktop.in:29
+#: data/app.desktop.in:27
 msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 msgstr ""
 "déjà;deja;dup;archive;archiving;backup;backups;back up;دژا;داپ;بایگانی;پشتیبان;بکاپ;بک‌آپ;"
 
-#: data/app.desktop.in:37
+#: data/app.desktop.in:35
 msgid "Back Up"
 msgstr "پشتیبان‌گیری"
 
@@ -732,13 +523,14 @@ msgstr ""
 
 #: data/app.gschema.xml.in:45
 msgid "The last time Déjà Dup restored"
-msgstr "آخرین باری که دژا داپ بازیابی کرد"
+msgstr "آخرین باری که دژا داپ بازگردانی کرد"
 
 #: data/app.gschema.xml.in:46
 msgid ""
 "The last time Déjà Dup successfully completed a restore. This time should be in ISO 8601 "
 "format."
-msgstr "آخرین باری که دژا داپ با موفقیت بازیابی کرد. این زمان باید در قالب ایزوی ۸۶۰۱ باشد."
+msgstr ""
+"آخرین باری که دژا داپ با موفقیت بازگردانی کرد. این زمان باید در قالب ایزوی ۸۶۰۱ باشد."
 
 #: data/app.gschema.xml.in:50
 msgid "Whether to periodically back up"
@@ -891,7 +683,7 @@ msgid ""
 msgstr ""
 "شناساگر سامانه پروندهٔ یکتای گرداننده. استفاده شده برای شناخت گرداننده هنگام وصل شدنش."
 
-#: data/app.gschema.xml.in:168 data/ui/Browser.ui:350
+#: data/app.gschema.xml.in:168 data/ui/Browser.ui:83
 msgid "Name"
 msgstr "نام"
 
@@ -938,10 +730,10 @@ msgstr "نام دوردست از پیش پیکربندی شدهٔ آرکلون.
 #: data/app.metainfo.xml.in:14
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the Right Way "
-"(encrypted, off-site, and regular) and uses Restic &amp; Duplicity behind the scenes."
+"(encrypted, off-site, and regular) and uses Restic behind the scenes."
 msgstr ""
 "دژا داپ ابزاری ساده برای پشتیبان گیری است. این برنامه پیچیدگی پشتیبان گیری را به صورت "
-"درست (رمزگذاری شده، خارج از پایگاه و دوره‌ای) پنهان کرده و از رستیک به عنوان پسانه استفاده "
+"درست (رمزگذاری شده، خارج از پایگاه و دوره‌ای) پنهان کرده و در پشت صحنه از رستیک استفاده "
 "می‌کند."
 
 #: data/app.metainfo.xml.in:16
@@ -978,9 +770,11 @@ msgid "Back up your files automatically — set it and forget it"
 msgstr "پشتیبان گیری خودکار از پرونده‌هایتان — تنظیمش کرده و فراموشش کنید"
 
 #: data/app.metainfo.xml.in:100
-msgid "Restoring is a breeze — browse your files and select which to restore"
+msgid ""
+"Restoring is a breeze — choose a backup and then copy files out using your file manager"
 msgstr ""
-"بازگردانی آب خوردن است — پرونده‌هایتان را مرور کرده و آنچه می‌خواهید بازگردانید را برگزینید"
+"بازگردانی مثل آب خوردن است — پشتیبانی را گزیده و پرونده‌ها را با استفاده از مدیر پرونده‌تان "
+"رونوشت کنید"
 
 #: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
@@ -1001,76 +795,39 @@ msgstr "پایشگر پشتیبان‌گیری"
 msgid "Schedules backups at regular intervals"
 msgstr "پشتیبان‌گیری را در فواصلی منظم زمان‌بندی می‌کند"
 
-#: data/ui/Browser.ui:27 data/ui/Browser.ui:343
-msgid "Files"
-msgstr "پرونده‌ها"
-
-#. Translators: this means scanning the storage location data files, not the source folders
-#: data/ui/Browser.ui:72
-msgid "Scanning backup files…"
-msgstr "پویش پرونده‌های پشتیبان…"
-
-#: data/ui/Browser.ui:89
+#: data/ui/Browser.ui:41
 msgid "Folder is Empty"
 msgstr "شاخه‌ خالی است"
 
-#: data/ui/Browser.ui:100
+#: data/ui/Browser.ui:52
 msgid "No Results Found"
 msgstr "نتیجه‌ای پیدا نشد"
 
-#: data/ui/Browser.ui:101
+#: data/ui/Browser.ui:53
 msgid "Try a different search"
 msgstr "جست‌وجویی دیگر را بیازمایید"
 
-#: data/ui/Browser.ui:128
-msgid "_Retry"
-msgstr "_تلاش دوباره"
-
-#: data/ui/Browser.ui:165
-msgid "_Connect"
-msgstr "_اتّصال"
-
-#: data/ui/Browser.ui:190
-msgid "Encryption password needed"
-msgstr "گذرواژهٔ رمزگذاری لازم است"
-
-#: data/ui/Browser.ui:204 data/ui/Browser.ui:241
-msgid "_Enter Password"
-msgstr "_ورود گذرواژه"
-
-#: data/ui/Browser.ui:314
-msgid "Installing packages…"
-msgstr "نصب کردن بسته‌ها…"
-
-#: data/ui/Browser.ui:429
+#: data/ui/Browser.ui:162
 msgid "Location"
 msgstr "مکان"
+
+#: data/ui/ConfigExcludeFolderGroup.ui:9
+msgid "Add I_gnored Folder…"
+msgstr "افزودن شاخهٔ چشم _پوشیده…"
+
+#: data/ui/ConfigExcludeFolderGroup.ui:11
+msgid "Folders to Ignore"
+msgstr "شاخه‌ها برای چشم‌پوشی"
+
+#: data/ui/ConfigExcludeFolderGroup.ui:16
+msgid "These folders are always ignored:"
+msgstr "این شاخه‌ها همیشه چشم‌پوشی می‌شوند:"
 
 #: data/ui/ConfigFolderPage.ui:10
 msgid "Folders"
 msgstr "شاخه‌‌ها"
 
-#: data/ui/ConfigFolderPage.ui:13
-msgid "Add Backed _Up Folder…"
-msgstr "افزودن شاخهٔ پشتیبان _گرفته…"
-
-#: data/ui/ConfigFolderPage.ui:16
-msgid "Folders to Back Up"
-msgstr "شاخه‌ها برای پشتیبان‌گیری"
-
 #: data/ui/ConfigFolderPage.ui:21
-msgid "Add I_gnored Folder…"
-msgstr "افزودن شاخهٔ چشم _پوشیده…"
-
-#: data/ui/ConfigFolderPage.ui:23
-msgid "Folders to Ignore"
-msgstr "شاخه‌ها برای چشم‌پوشی"
-
-#: data/ui/ConfigFolderPage.ui:28
-msgid "These folders are always ignored:"
-msgstr "این شاخه‌ها همیشه چشم‌پوشی می‌شوند:"
-
-#: data/ui/ConfigFolderPage.ui:73
 msgid "Re_set All Folders…"
 msgstr "باز_نشانی همهٔ شاخه‌ها…"
 
@@ -1078,23 +835,38 @@ msgstr "باز_نشانی همهٔ شاخه‌ها…"
 msgid "Remove"
 msgstr "برداشتن"
 
+#: data/ui/ConfigIncludeFolderGroup.ui:9
+msgid "Add Backed _Up Folder…"
+msgstr "افزودن شاخهٔ پشتیبان _گرفته…"
+
+#: data/ui/ConfigIncludeFolderGroup.ui:12
+msgid "Folders to Back Up"
+msgstr "شاخه‌ها برای پشتیبان‌گیری"
+
 #: data/ui/ConfigLocationGroup.ui:9
 msgid "Storage"
 msgstr "ذخیره‌گاه"
 
-#: data/ui/ConfigLocationGroup.ui:31 data/ui/ConfigLocationGroup.ui:62
+#: data/ui/ConfigLocationGroup.ui:20 data/ui/ConfigLocationGroup.ui:52
+#: data/ui/ConfigLocationGroup.ui:99 data/ui/ConfigLocationGroup.ui:108
+#: data/ui/ConfigLocationGroup.ui:118 data/ui/ConfigLocationGroup.ui:171
+#: data/ui/RestoreTargetDialog.ui:64
+msgid "_Folder"
+msgstr "_شاخه"
+
+#: data/ui/ConfigLocationGroup.ui:32 data/ui/ConfigLocationGroup.ui:64
 msgid "_Reset Account Access"
 msgstr "_بازنشانی دسترسی حساب"
 
-#: data/ui/ConfigLocationGroup.ui:82
+#: data/ui/ConfigLocationGroup.ui:84
 msgid "Ser_ver Address"
 msgstr "نشانی _کارساز"
 
-#: data/ui/ConfigLocationGroup.ui:147
+#: data/ui/ConfigLocationGroup.ui:150
 msgid "_Remote"
 msgstr "_دوردست"
 
-#: data/ui/ConfigLocationGroup.ui:158
+#: data/ui/ConfigLocationGroup.ui:161
 msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/\">its "
 "documentation</a> for how to configure a remote."
@@ -1102,7 +874,7 @@ msgstr ""
 "آرکلون ابزار ذخیره‌سازی ابری است. خواندن <a href=\"https://rclone.org/\">مستنداتش</a> برای "
 "چگونگی پیکربندی دوردست."
 
-#: data/ui/ConfigLocationGroup.ui:180
+#: data/ui/ConfigLocationGroup.ui:183
 msgid "_Reset Config Encryption Password"
 msgstr "_بازنشانی گذرواژهٔ رمزگذاری پیکربندی"
 
@@ -1110,23 +882,48 @@ msgstr "_بازنشانی گذرواژهٔ رمزگذاری پیکربندی"
 msgid "_Location"
 msgstr "_مکان"
 
+#: data/ui/FirstBackupDialog.ui:9
+msgctxt "back up is verb"
+msgid "_Back Up"
+msgstr "_پشتیبان‌گیری"
+
+#: data/ui/FirstBackupDialog.ui:12
+msgid "New Backup"
+msgstr "پشتیبان جدید"
+
 #: data/ui/HelpButton.ui:28
 msgid "Help"
 msgstr "راهنما"
 
-#: data/ui/MainWindow.ui:27
-msgid "Overview"
-msgstr "نمای کلّی"
-
-#: data/ui/OverviewPage.ui:37
+#: data/ui/OverviewPage.ui:50
 msgid "Storage Location"
 msgstr "مکان ذخیره"
 
-#: data/ui/OverviewPage.ui:64
+#: data/ui/OverviewPage.ui:74
+msgid "Browse _Latest Backup Files"
+msgstr "مرور _جدیدترین پرونده‌های پشتیبان‌گرفته"
+
+#: data/ui/OverviewPage.ui:83
+msgid "Bro_wse Backups"
+msgstr "_مرور پشتیبان‌ها"
+
+#: data/ui/OverviewPage.ui:94
 msgid "_Back Up Now"
 msgstr "_اکنون پشتیبان گرفته شود"
 
-#: data/ui/PassphraseDialog.ui:34
+#: data/ui/PassphraseDialog.ui:22
+msgid "_Password-protect your backup"
+msgstr "محافظت _گذرواژه‌ای از پشتیبان‌تان"
+
+#: data/ui/PassphraseDialog.ui:39
+msgid "Confir_m password"
+msgstr "_تأیید گذرواژه"
+
+#: data/ui/PassphraseDialog.ui:54
+msgid "Test every two _months"
+msgstr "هر دو _ماه یک‌بار آزموده شود"
+
+#: data/ui/PassphraseDialog.ui:62
 msgid "Con_tinue"
 msgstr "_ادامه"
 
@@ -1153,14 +950,6 @@ msgid ""
 msgstr ""
 "قدیمی‌ترین پشتیبان‌ها همچنان در صورت کم شدن فضای مکان زودتر حذف شده یا برای پیشگیری از حذف "
 "پشتیبان‌های مرتبط تا سه ماه بیش‌تر نگه‌داری می‌شوند."
-
-#: data/ui/PreferencesDialog.ui:60
-msgid "Labs"
-msgstr "آزمایشگاه‌ها"
-
-#: data/ui/PreferencesDialog.ui:64
-msgid "Restic"
-msgstr "رستیک"
 
 #: data/ui/PrimaryMenuButton.ui:15
 msgid "Main Menu"
@@ -1189,6 +978,49 @@ msgstr "_دربارهٔ پشتیبان‌ها"
 #: data/ui/RecentBackupRow.ui:10
 msgid "Most Recent Backup"
 msgstr "جدیدترین پشتیبان"
+
+#: data/ui/RestoreLocationDialog.ui:9
+msgctxt "verb"
+msgid "_Search"
+msgstr "_جست‌وجو"
+
+#: data/ui/RestoreLocationDialog.ui:12
+msgid "Restore From Where?"
+msgstr "بازگردانی از کجا؟"
+
+#: data/ui/RestoreTargetDialog.ui:9
+msgid "_Restore"
+msgstr "_بازگردانی"
+
+#: data/ui/RestoreTargetDialog.ui:12
+msgid "Restore to Where?"
+msgstr "بازگردانی به کجا؟"
+
+#: data/ui/RestoreTargetDialog.ui:19
+msgid "Restore files to their _original locations"
+msgstr "بازگردانی پرونده‌ها به مکان‌های _اصلی"
+
+#: data/ui/RestoreTargetDialog.ui:40
+msgid "Restore files to a _specific folder"
+msgstr "بازگردانی پرونده‌ها به شاخه‌ای _مشخّص"
+
+#: data/ui/RestoreTargetWarningButton.ui:20
+msgid "Backups does not have permission to restore the following files:"
+msgstr "پشتیبان‌ها اجازهٔ بازگردانی پرونده‌های زیر را ندارد:"
+
+#: data/ui/RestoreToolbarView.ui:24 data/ui/RestoreToolbarView.ui:26
+msgid "Up"
+msgstr "بالا"
+
+#: data/ui/RestoreToolbarView.ui:37 data/ui/RestoreToolbarView.ui:99
+msgid "_Restore…"
+msgstr "_بازگردانی…"
+
+#: data/ui/RestoreToolbarView.ui:54 data/ui/RestoreToolbarView.ui:56
+#: data/ui/RestoreToolbarView.ui:88 data/ui/RestoreToolbarView.ui:118
+#: data/ui/RestoreToolbarView.ui:120
+msgid "Search"
+msgstr "جست‌وجو"
 
 #: data/ui/ServerAddressHelp.ui:15
 msgid "Server Addresses"
@@ -1254,25 +1086,25 @@ msgstr "sftp:// یا ssh://"
 msgid "dav:// or davs://"
 msgstr "dav:// یا davs://"
 
-#: data/ui/SnapBanner.ui:11
-msgid "_Learn More"
-msgstr "_دانستن بیش‌تر"
+#: data/ui/SnapshotsPage.ui:59
+msgid "No Backups Found"
+msgstr "هیچ پشتیبانی پیدا نشد"
+
+#: data/ui/SnapshotsPage.ui:60
+msgid "This storage location is empty"
+msgstr "این مکان ذخیره خالی است."
 
 #: data/ui/TimeCombo.ui:15
 msgid "_Date"
 msgstr "_تاریخ"
 
-#: data/ui/WelcomePage.ui:17
-msgid "Welcome to Backups"
-msgstr "به پشتیبان‌ها خوش‌آمدید"
+#: data/ui/WelcomePage.ui:45
+msgid "Create Your First _Backup…"
+msgstr "ایجاد نخستین _پشتیبانتان…"
 
-#: data/ui/WelcomePage.ui:40
-msgid "Create Your First _Backup"
-msgstr "ن_خستین پشتیبان‌تان را ایجاد کنید"
-
-#: data/ui/WelcomePage.ui:61
-msgid "_Restore From a Previous Backup"
-msgstr "با_زیابی از پشتیبانی قدیمی"
+#: data/ui/WelcomePage.ui:66
+msgid "_Restore From a Previous Backup…"
+msgstr "_بازگردانی از پشتیبانی قدیمی…"
 
 #: data/ui/help-overlay.ui:16
 msgctxt "shortcut window"
@@ -1316,8 +1148,8 @@ msgstr "جست‌وجو"
 
 #: data/ui/help-overlay.ui:61
 msgctxt "shortcut window"
-msgid "Go back"
-msgstr "عقب رفتن"
+msgid "Go up"
+msgstr "بالا رفتن"
 
 #: data/ui/help-overlay.ui:67
 msgctxt "shortcut window"
@@ -1336,11 +1168,11 @@ msgstr "%1$s روی %2$s"
 msgid "Backup will begin when %s is connected."
 msgstr "پشتیبان هنگام وصل شدن %s آغاز خواهد شد."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
+#: libdeja/BackendDrive.vala:251 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
 msgstr "مکان ذخیره‌گاه در دسترس نیست"
 
-#: libdeja/BackendDrive.vala:250
+#: libdeja/BackendDrive.vala:251
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
 msgstr "منتظر وصل شدن «%s»…"
@@ -1370,7 +1202,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s روی وان‌درایو مایکروسافت"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:95
+#: libdeja/BackendMicrosoft.vala:100
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "باید یک شاخهٔ وان‌درایو مایکروسافت ارائه دهید."
 
@@ -1392,8 +1224,14 @@ msgstr "اعتبارهای %s برای دژا داپ"
 #. Translators: %s is a brand name like Google or Microsoft
 #: libdeja/BackendOAuth.vala:260
 #, c-format
-msgid "You first need to allow Backups to access your %s account."
-msgstr "نخست باید بگذارید پشتیبان‌ها به حساب %sتان دسترسی یابد."
+msgid "Access to your %s account is required"
+msgstr "نیازمند دسترسی به حساب %sتان"
+
+#. Translators: %s is a brand name like Google or Microsoft
+#: libdeja/BackendOAuth.vala:262
+#, c-format
+msgid "Grant Access to %s"
+msgstr "اعطای دسترسی به %s"
 
 #. Translators: %s is a folder.
 #: libdeja/BackendRclone.vala:69
@@ -1401,23 +1239,23 @@ msgstr "نخست باید بگذارید پشتیبان‌ها به حساب %s�
 msgid "%s with Rclone"
 msgstr "%s با آرکلون"
 
-#: libdeja/BackendRclone.vala:77
+#: libdeja/BackendRclone.vala:84
 msgid "An Rclone remote needs to be set."
 msgstr "باید دوردستی برای آرکلون تنظیم شود."
 
-#: libdeja/BackendRclone.vala:145
+#: libdeja/BackendRclone.vala:149
 msgid "Rclone config encryption password"
 msgstr "گذرواژهٔ رمزگذاری پیکربندی آرکلون"
 
-#: libdeja/BackendRclone.vala:176
+#: libdeja/BackendRclone.vala:181
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr "پروندهٔ پیکربندی آرکلونتان رمز شده است. لطفاً گذرواژه‌اش را بدهید."
 
-#: libdeja/BackendRclone.vala:177
+#: libdeja/BackendRclone.vala:182
 msgid "Rclone Config Encryption _Password"
 msgstr "_گذرواژهٔ رمزگذاری پیکربندی آرکلون"
 
-#: libdeja/BackendRclone.vala:178
+#: libdeja/BackendRclone.vala:183
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "گذرواژهٔ رمزنگاری پیکربنید آرکلون اشتباه. تلاش دوباره."
 
@@ -1488,7 +1326,7 @@ msgstr "خانه"
 msgid "Trash"
 msgstr "زباله‌دان"
 
-#: libdeja/CommonUtils.vala:623
+#: libdeja/CommonUtils.vala:625
 msgid "Backup encryption password"
 msgstr "گذرواژهٔ رمزگذاری پشتیبان"
 
@@ -1505,39 +1343,84 @@ msgstr ""
 msgid "Your desktop session does not support automatically starting Flatpak apps."
 msgstr "نشست میزکارتان از آغاز خودکار کاره‌های فلت‌پک پشتیبانی نمی‌کند."
 
-#: libdeja/Operation.vala:47
+#: libdeja/Operation.vala:61
 msgid "Backing up…"
 msgstr "پشتیبان‌گیری…"
 
-#: libdeja/Operation.vala:51
+#: libdeja/Operation.vala:63
+msgid "Restoring…"
+msgstr "بازگردانی…"
+
+#: libdeja/Operation.vala:65
 msgid "Checking for backups…"
 msgstr "بررسی برای پشتیبان‌ها…"
 
-#: libdeja/Operation.vala:53
+#: libdeja/Operation.vala:67
 msgid "Listing files…"
 msgstr "سیاهه کردن پرونده‌ها…"
 
-#: libdeja/Operation.vala:55 libdeja/Operation.vala:86
-#: libdeja/duplicity/DuplicityJob.vala:313 libdeja/duplicity/DuplicityJob.vala:324
-#: libdeja/duplicity/DuplicityJob.vala:360
+#: libdeja/Operation.vala:69 libdeja/duplicity/DuplicityJob.vala:305
+#: libdeja/duplicity/DuplicityJob.vala:316 libdeja/duplicity/DuplicityJob.vala:352
 msgid "Preparing…"
 msgstr "آماده‌سازی…"
 
-#: libdeja/Operation.vala:106
+#: libdeja/Operation.vala:138
 msgid "Custom tool setup failed."
 msgstr "برپایی ابزار سفارشی شکست خورد."
 
-#: libdeja/OperationBackup.vala:27
+#: libdeja/Operation.vala:253
+msgid "Once granted, Backups will automatically continue"
+msgstr "پس از اعطا، پشتیبان‌ها به صورت خودکار ادامه خواهند یافت"
+
+#: libdeja/Operation.vala:256
+msgid ""
+"Note that you will have to grant access every time because your desktop session does not "
+"support saving credentials"
+msgstr ""
+"توجّه داشته باشید که به دلیل پشتیبانی نکردن نشست میزکارتان از ذخیرهٔ گواهی‌ها باید هر بار "
+"دسترسی بدهید"
+
+#: libdeja/Operation.vala:261
+msgid "_Grant Access…"
+msgstr "_اعطای دسترسی…"
+
+#: libdeja/Operation.vala:595
+msgid "In order to continue, the following packages need to be installed:"
+msgstr "برای ادامه، بسته‌های زیر باید نصب شوند:"
+
+#: libdeja/Operation.vala:599
+msgid "Required packages need to be installed."
+msgstr "باید بسته‌های لازم نصب باشند."
+
+#: libdeja/Operation.vala:600
+msgid "Required Packages"
+msgstr "بسته‌های لازم"
+
+#: libdeja/Operation.vala:600
+msgctxt "verb"
+msgid "_Install"
+msgstr "_نصب"
+
+#: libdeja/Operation.vala:622
+msgid "Installing packages…"
+msgstr "نصب کردن بسته‌ها…"
+
+#: libdeja/OperationBackup.vala:29
 msgid "Could not back up the following files.  Please make sure you are able to open them."
 msgstr "نمی‌توان از پرونده‌های زیر پشتیبان گرفت.  لطفاً مطمئن شوید می‌توانید بگشاییدشان."
 
-#: libdeja/OperationBackup.vala:44 libdeja/OperationVerify.vala:39
+#: libdeja/OperationBackup.vala:46 libdeja/OperationVerify.vala:37
 msgid "Verifying backup…"
 msgstr "تأیید پشتیبان…"
 
+#: libdeja/OperationBackup.vala:70
+msgid ""
+"The following folders cannot be backed up because Backups does not have access to them:"
+msgstr "از شاخه‌های زیر نمی‌توان پشتیبانی گرفت؛ چون پشتیبان‌ها به آن‌ها دسترسی ندارد:"
+
 #: libdeja/OperationRestore.vala:35
 msgid "Restoring files…"
-msgstr "بازیابی پرونده‌ها…"
+msgstr "بازگردانی پرونده‌ها…"
 
 #: libdeja/OperationRestore.vala:54
 msgid ""
@@ -1551,11 +1434,12 @@ msgid "%s backups are not supported in this release. Try using another storage l
 msgstr "پشتیبان‌های %s در این ارائه پشتیبانی نمی‌شوند. استفاده از مکان ذخیره‌ای دیگر."
 
 #. Error case (unrecognized files)
-#: libdeja/ToolSupport.vala:127
-msgid "Unrecognized files in storage location. Choose an empty folder instead."
-msgstr "پرونده‌های دسته‌بندی نشده در مکان ذخیره. گزینش شاخه‌ای خالی به جایش."
+#: libdeja/ToolSupport.vala:125
+#, c-format
+msgid "Unrecognized file in storage location: '%s'. Choose an empty folder instead."
+msgstr "پرونده‌های شناخته نشده در مکان ذخیره: «%s». گزینش شاخه‌ای خالی به جایش."
 
-#: libdeja/duplicity/DuplicityJob.vala:75 libdeja/duplicity/DuplicityJob.vala:136
+#: libdeja/duplicity/DuplicityJob.vala:75 libdeja/duplicity/DuplicityJob.vala:140
 msgid "Paused (no network)"
 msgstr "مکث شده (بدون شبکه)"
 
@@ -1563,33 +1447,33 @@ msgstr "مکث شده (بدون شبکه)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:329
+#: libdeja/duplicity/DuplicityJob.vala:477 libdeja/restic/ResticJob.vala:312
 msgid "Backup location is too small."
 msgstr "مکان پشتیبان بیش از حد کوچک است."
 
-#: libdeja/duplicity/DuplicityJob.vala:486 libdeja/restic/ResticJob.vala:330
+#: libdeja/duplicity/DuplicityJob.vala:478 libdeja/restic/ResticJob.vala:313
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "استفاده از مکانی با کمینهٔ %s را بیازمایید."
 
-#: libdeja/duplicity/DuplicityJob.vala:487
+#: libdeja/duplicity/DuplicityJob.vala:479
 msgid "(Space for two full backups is required.)"
 msgstr "(برای برای دو پشتیبان کامل لازم است.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:508
+#: libdeja/duplicity/DuplicityJob.vala:500
 #, c-format
 msgid "Backup location does not have enough free space. Please free up at least %s."
 msgstr "مکان پشتیبان فضای آزاد کافی ندارد. لطفاُ کمینه %s آزاد کنید."
 
-#: libdeja/duplicity/DuplicityJob.vala:510
+#: libdeja/duplicity/DuplicityJob.vala:502
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with at least %s "
 "free."
 msgstr "مکان پشتیبان فضای آزاد کافی ندارد. لطفاُ از مکانی با کمینه %s آزاد استفاده کنید."
 
-#: libdeja/duplicity/DuplicityJob.vala:530 libdeja/duplicity/DuplicityJob.vala:544
+#: libdeja/duplicity/DuplicityJob.vala:522 libdeja/duplicity/DuplicityJob.vala:536
 msgid "Cleaning up…"
 msgstr "پاک‌سازی…"
 
@@ -1600,30 +1484,25 @@ msgstr "پاک‌سازی…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#. Sometimes Restic doesn't emit an exit_error message like it should.
-#. So we insert an error message here. And sometimes we caught a stray
-#. "Fatal:" message being printed to the console (--json didn't kick in).
-#. A stray fatal can happen, for example, when calling "snapshots" on a
-#. non-existent folder.
-#: libdeja/duplicity/DuplicityJob.vala:636 libdeja/duplicity/DuplicityJob.vala:1031
-#: libdeja/libtool/ToolJoblet.vala:114 libdeja/restic/ResticInstance.vala:145
+#: libdeja/duplicity/DuplicityJob.vala:628 libdeja/duplicity/DuplicityJob.vala:1026
+#: libdeja/libtool/ToolJoblet.vala:102 libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "شکست با خطایی نامعلوم."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:846
+#: libdeja/duplicity/DuplicityJob.vala:837
 msgid "Bad encryption password."
 msgstr "گذرواژهٔ رمزنگاری نادرست."
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:895
+#: libdeja/duplicity/DuplicityJob.vala:886
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "نتوانست «%s» را بازگرداند: پرونده در پشتیبان پیدا نشد"
 
-#: libdeja/duplicity/DuplicityJob.vala:906
+#: libdeja/duplicity/DuplicityJob.vala:897
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s name is %s.  If "
@@ -1632,55 +1511,63 @@ msgstr ""
 "پشتیبان موجود از رایانه‌ای با نام %s بوده ولی نام این رایانه %s است. در صورت نامنتظره بودن "
 "باید در مکانی دیگر پشتیبان بگیرید."
 
-#: libdeja/duplicity/DuplicityJob.vala:909
-msgid "Computer name changed"
-msgstr "نام رایانه عوض شده"
+#: libdeja/duplicity/DuplicityJob.vala:900
+msgid "Unexpected computer name encountered"
+msgstr "با نام رایانهٔ غیرمنتظره‌ای برخورد شد"
 
-#: libdeja/duplicity/DuplicityJob.vala:944
+#: libdeja/duplicity/DuplicityJob.vala:901
+msgid "Computer Name Changed"
+msgstr "نام رایانه عوض شد"
+
+#: libdeja/duplicity/DuplicityJob.vala:939
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "هنگام تلاش برای ایجاد «%s» اجازه رد شد."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:948 libdeja/duplicity/DuplicityJob.vala:952
+#: libdeja/duplicity/DuplicityJob.vala:943 libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "هنگام تلاش برای خواندن «%s» اجازه رد شد."
 
-#: libdeja/duplicity/DuplicityJob.vala:956
+#: libdeja/duplicity/DuplicityJob.vala:951
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "هنگام تلاش برای حذف «%s» اجازه رد شد."
 
-#: libdeja/duplicity/DuplicityJob.vala:963
+#: libdeja/duplicity/DuplicityJob.vala:958
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "مکان پشتیبان «%s» وجود ندارد."
 
-#: libdeja/duplicity/DuplicityJob.vala:969 libdeja/duplicity/DuplicityJob.vala:1002
+#: libdeja/duplicity/DuplicityJob.vala:964 libdeja/duplicity/DuplicityJob.vala:997
 msgid "No space left."
 msgstr "هیچ فضایی نمانده."
 
-#: libdeja/duplicity/DuplicityJob.vala:991
+#: libdeja/duplicity/DuplicityJob.vala:986
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "خطا در خواندن پروندهٔ «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:993
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "خطا در نوشتن پروندهٔ «%s»."
 
-#: libdeja/duplicity/DuplicityJob.vala:1004
+#: libdeja/duplicity/DuplicityJob.vala:999
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "فضایی در «%s» باقی نمانده."
 
-#: libdeja/duplicity/DuplicityJob.vala:1062
+#: libdeja/duplicity/DuplicityJob.vala:1007
+msgid "No backup files found"
+msgstr "هیچ پروندهٔ پشتیبانی پیدا نشد"
+
+#: libdeja/duplicity/DuplicityJob.vala:1057
 msgid "Uploading…"
 msgstr "بارگذاری…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1523
+#: libdeja/duplicity/DuplicityJob.vala:1518
 msgid "could not restore test file"
 msgstr "نتوانست پروندهٔ آزمون را بازگرداند"
 
@@ -1702,7 +1589,7 @@ msgstr ""
 msgid "Could not understand duplicity version."
 msgstr "نتوانست نگارش داپلیسیتی را بفهمد."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:107
+#: libdeja/duplicity/DuplicityPlugin.vala:100
 msgid ""
 "This storage location is no longer supported. You can still use duplicity directly to "
 "back up or restore your files."
@@ -1710,26 +1597,34 @@ msgstr ""
 "مکان ذخیره دیگر پشتیبانی نمی‌شود. هنوز می‌توانید برای پشتیبان گیری یا بازگردانی "
 "پرونده‌هایتان مستقیماً از داپلیسیتی استفاده کنید."
 
-#: libdeja/libtool/ToolJoblet.vala:124
+#: libdeja/libtool/ToolJoblet.vala:112
 #, c-format
 msgid "An error occurred while validating your backup: ‘%s’."
 msgstr "هنگام صحت‌سنجی پشتیبانتان خطایی رخ داد: «%s»."
 
-#: libdeja/libtool/ToolJoblet.vala:126
+#: libdeja/libtool/ToolJoblet.vala:114
 msgid "The backup might be corrupted."
 msgstr "ممکن است پشتیبان خراب شده باشد."
 
-#: libdeja/libtool/ToolJoblet.vala:128
+#: libdeja/libtool/ToolJoblet.vala:116
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "لطفاً مشکل را بررسی کرده تا پشتیبان جدید جداگانه‌ای آغاز کنید."
 
-#: libdeja/restic/ResticJob.vala:177
+#: libdeja/restic/ResticJob.vala:180
 #, c-format
 msgid "Could not find storage location ‘%s’."
 msgstr "نتوانست مکان ذخیرهٔ «%s» را بیابد."
 
+#: libdeja/restic/ResticJob.vala:519
+msgid "The storage location is out of space but busy."
+msgstr "مکان ذخیره بدون فضا ولی مشغول است."
+
+#: libdeja/restic/ResticJob.vala:520
+msgid "Try closing any open file manager windows and try again."
+msgstr "پنجره‌های مدیر پروندهٔ باز را بسته و دوباره تلاش کنید."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:583
+#: libdeja/restic/ResticJob.vala:599
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "خارجی"
@@ -1749,7 +1644,7 @@ msgstr "پشتیبان‌ها نیاز به کمینهٔ نگارش %Id.%Id.%Id 
 msgid "Could not understand restic version."
 msgstr "نتوانست نگارش رستیک را بفهمد."
 
-#: libdeja/restic/ResticPlugin.vala:122
+#: libdeja/restic/ResticPlugin.vala:115
 msgid "This storage location is not yet supported."
 msgstr "مکان ذخیره هنوز پشتیبانی نمی‌شود."
 
@@ -1760,6 +1655,182 @@ msgstr "پشتیبان‌گیری هنگامی که دیگر حالت ذخیره
 #: monitor/ReadyWatcher.vala:169
 msgid "Backup will begin when an unmetered network connection becomes available."
 msgstr "پشتیبان گیری هنگامی که اتّصال شبکه‌ای اندازه‌گیری نشده‌ای موجود باشد آغاز خواهد شد."
+
+#~ msgctxt "verb"
+#~ msgid "_Test"
+#~ msgstr "_آزمودن"
+
+#~ msgid "_Back"
+#~ msgstr "_بازگشت"
+
+#~ msgid "_Forward"
+#~ msgstr "_پیشروی"
+
+#~ msgctxt "back up is verb"
+#~ msgid "Back Up"
+#~ msgstr "پشتیبان‌گیری"
+
+#~ msgid "Creating the first backup.  This may take a while."
+#~ msgstr "ایجاد نخستین پشتیبان.  شاید طول بکشد."
+
+#~ msgid ""
+#~ "Creating a fresh backup to protect against backup corruption.  This will take longer "
+#~ "than normal."
+#~ msgstr ""
+#~ "ایجاد یک پشتیبان جدید برای محافظت در برابر خرابی پشتیبان.  بیش‌تر از معمول طول خواهد "
+#~ "کشید."
+
+#~ msgid "Backing up:"
+#~ msgstr "پشتیبان‌گیری:"
+
+#~ msgid "Backup Failed"
+#~ msgstr "پشتیبان‌گیری شکست خورد"
+
+#~ msgid "Backup Finished"
+#~ msgstr "پشتیبان‌گیری پایان یافت"
+
+#~ msgid "Your files were successfully backed up and tested."
+#~ msgstr "پرونده‌هایتان با موفقیت پشتیبان‌گیری و آزموده شدند."
+
+#~ msgid "Backing Up…"
+#~ msgstr "پشتیبان‌گیری…"
+
+#~ msgid "Backups needs your input to continue"
+#~ msgstr "پشتیبان‌ها برای ادامه به ورودی‌تان نیاز دارد"
+
+#~ msgid "Scanning:"
+#~ msgstr "پویش:"
+
+#~ msgid "Scanning…"
+#~ msgstr "پوییدن…"
+
+#~ msgid "Install Packages"
+#~ msgstr "نصب بسته‌ها"
+
+#~ msgid "Summary"
+#~ msgstr "خلاصه"
+
+#~ msgid "Restore Test"
+#~ msgstr "آزمون بازیابی"
+
+#~ msgid "Backups needs your encryption password to continue"
+#~ msgstr "پشتیبان‌ها برای دامه به گذرواژهٔ رمزگذاری‌تان نیاز دارد"
+
+#~ msgid "Backups needs to install packages to continue"
+#~ msgstr "پشتیبان‌ها برای ادامه نیاز به نصب چند بسته دارد"
+
+#~ msgid "Restore"
+#~ msgstr "بازیابی"
+
+#~ msgid "Backup location"
+#~ msgstr "مکان پشتیبان"
+
+#~ msgid "Restore date"
+#~ msgstr "تاریخ بازیابی"
+
+#~ msgid "Checking for Backups…"
+#~ msgstr "بررسی کردن پشتیبان‌ها…"
+
+#~ msgid "Restore From When?"
+#~ msgstr "بازیابی از کی؟"
+
+#~ msgid "Restoring:"
+#~ msgstr "بازیابی:"
+
+#~ msgid "No backups to restore"
+#~ msgstr "پشتیبانی برای بازیابی نیست"
+
+#~ msgid "Original location"
+#~ msgstr "مکان اصلی"
+
+#~ msgid "Restore Failed"
+#~ msgstr "بازیابی شکست خورد"
+
+#~ msgid "Restore Finished"
+#~ msgstr "بازیابی پایان یافت"
+
+#~ msgid "Your file was successfully restored."
+#~ msgid_plural "Your files were successfully restored."
+#~ msgstr[0] "پرونده‌هایتان با موفقیت بازیابی شدند."
+#~ msgstr[1] "پرونده‌تان با موفقیت بازیابی شد."
+
+#~ msgid "Location not available"
+#~ msgstr "مکان موجود نیست"
+
+#~ msgid "Backup finished"
+#~ msgstr "پشتیبان‌گیری پایان یافت"
+
+#~ msgid "This snap release is deprecated and might not receive updates."
+#~ msgstr "این ارائه اسنپ منسوخ شده و به‌روز نمی‌شود."
+
+#~ msgid "Backup failed"
+#~ msgstr "پشتیبان‌گیری شکست خورد"
+
+#~ msgid "Restore failed"
+#~ msgstr "بازیابی شکست خورد"
+
+#~ msgid ""
+#~ "Restic is a another backup tool that can be used under the hood instead of Duplicity."
+#~ msgstr "رستیک ابزار پشتیبان گیری دیگری است که می‌تواند به‌جای داپلیسیتی استفاده شود."
+
+#~ msgid "It is hoped that Restic will enable new features more easily in the future."
+#~ msgstr "امید است در آینده رستیک ویژگی‌های جدید را آسان‌تر به کار بیندازد."
+
+#~ msgid "This is an experimental feature and may be removed at any time."
+#~ msgstr "این ویژگی آزمایشی است و ممکن است در هر زمانی برداشته شود."
+
+#~ msgid "Use caution, but any testing you can manage is appreciated."
+#~ msgstr "توجّه به خرج دهید؛ ولی از هر آزمونی قدردانی می‌شود."
+
+#, c-format
+#~ msgid "Please %sreport%s successes or failures when enabled."
+#~ msgstr "لطفاً هنگام به کار انداختن، موفّقیت یا شکست را %sگزارش دهید%s."
+
+#~ msgid "Back"
+#~ msgstr "بازگشت"
+
+#~ msgid "Restore given files"
+#~ msgstr "بازیابی پرونده‌های داده شده"
+
+#~ msgid "Please list files to restore"
+#~ msgstr "لطفاً پرونده‌ها را برای بازیابی فهرست کنید"
+
+#~ msgid "An operation is already in progress"
+#~ msgstr "هم‌اکنون فرایندی در حال اجراست"
+
+#~ msgid "Restoring is a breeze — browse your files and select which to restore"
+#~ msgstr ""
+#~ "بازگردانی آب خوردن است — پرونده‌هایتان را مرور کرده و آنچه می‌خواهید بازگردانید را "
+#~ "برگزینید"
+
+#~ msgid "Scanning backup files…"
+#~ msgstr "پویش پرونده‌های پشتیبان…"
+
+#~ msgid "_Retry"
+#~ msgstr "_تلاش دوباره"
+
+#~ msgid "Overview"
+#~ msgstr "نمای کلّی"
+
+#~ msgid "Labs"
+#~ msgstr "آزمایشگاه‌ها"
+
+#~ msgid "Restic"
+#~ msgstr "رستیک"
+
+#~ msgid "_Learn More"
+#~ msgstr "_دانستن بیش‌تر"
+
+#~ msgid "Welcome to Backups"
+#~ msgstr "به پشتیبان‌ها خوش‌آمدید"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Go back"
+#~ msgstr "عقب رفتن"
+
+#, c-format
+#~ msgid "You first need to allow Backups to access your %s account."
+#~ msgstr "نخست باید بگذارید پشتیبان‌ها به حساب %sتان دسترسی یابد."
 
 #~ msgid "Use _Restic instead of Duplicity"
 #~ msgstr "استفاده از _رستیک به جای داپلیسیتی"
