@@ -3,6 +3,25 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
+# 49.alpha
+- Enable Restic by default in all builds
+- Redesign the UI to be a bit more modern
+- Restic: use the file manager instead of our custom browser when
+  restoring
+
+##### Packaging
+- The `enable_restic` and `restic_by_default` meson options are now ignored
+  and Restic support is now required. You should add a runtime dependency on
+  Restic and optionally set the related options `restic_pkgs` (if using
+  PackageKit) and `restic_command` (if Restic isn't installed in PATH).
+- You should keep a runtime dependency on Duplicity. Existing Duplicity backups
+  are still supported and are not converted to Restic. If depending on two
+  backup programs feels bloated or is difficult, turn on PackageKit support
+  and let Deja Dup install Duplicity on-demand.
+- You should add a runtime dependency on fusermount (or fusermount3) - likely
+  provided by a fuse2 or fuse3 package. Use the new `fusermount_command`
+  meson option if it is installed outside of PATH.
+
 # 48.2
 - Be a bit more lenient when trying to detect whether an existing backup
   is a Duplicity one or a Restic one or something we don't understand
