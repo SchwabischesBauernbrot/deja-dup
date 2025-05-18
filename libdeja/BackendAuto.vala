@@ -25,6 +25,10 @@ public class DejaDup.BackendAuto : Backend
     return "";
   }
 
+  protected override string get_unique_location() {
+    return "auto:";
+  }
+
   construct {
     // The intent here is that changing gsettings defaults won't
     // change the user's backup (i.e. ensuring that the storage location

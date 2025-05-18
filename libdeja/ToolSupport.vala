@@ -32,7 +32,7 @@ ToolPlugin make_borg_tool() throws OptionError
 }
 
 ToolPlugin restic_tool = null;
-ToolPlugin make_restic_tool() throws OptionError
+internal ToolPlugin make_restic_tool()
 {
   if (restic_tool == null)
     restic_tool = new ResticPlugin();

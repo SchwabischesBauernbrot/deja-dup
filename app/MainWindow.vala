@@ -69,8 +69,20 @@ public class MainWindow : Adw.ApplicationWindow
 
   void maybe_destroy()
   {
-    if (!wrapper.active && !visible)
+    var open_mounts = !DejaDup.MountManager.get_instance().has_mounts();
+    if (!wrapper.active && !visible && !open_mounts)
       destroy();
+  }
+
+  public override bool close_request()
+  {
+    if (!DejaDup.MountManager.get_instance().unmount_all()) {
+      // Couldn't unmount - the mounts must still be in use.
+      // Let's merely hide, so that the mounts can still be active.
+      hide();
+      return true;
+    }
+    return false;
   }
 
   [GtkCallback]

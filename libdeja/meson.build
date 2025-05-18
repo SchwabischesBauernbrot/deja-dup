@@ -25,10 +25,12 @@ libdeja = shared_library(
   'InstallEnvFlatpak.vala',
   'InstallEnvSnap.vala',
   'LogObscurer.vala',
+  'MountManager.vala',
   'Network.vala',
   'Operation.vala',
   'OperationBackup.vala',
   'OperationFiles.vala',
+  'OperationMount.vala',
   'OperationRestore.vala',
   'OperationStatus.vala',
   'OperationVerify.vala',
@@ -68,5 +70,15 @@ libdeja = shared_library(
 )
 
 libdeja_inc = include_directories('.')
+
+# See comments in ./fusermount for why we install a fusermount wrapper
+configure_file(
+  configuration: {'FUSERMOUNT_CMD': get_option('fusermount_command')},
+  input: 'fusermount',
+  install: true,
+  install_dir: pkglibexecdir,
+  install_mode: 'rwxr-xr-x',
+  output: 'fusermount',
+)
 
 subdir('tests')

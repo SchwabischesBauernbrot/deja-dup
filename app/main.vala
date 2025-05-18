@@ -160,6 +160,7 @@ public class DejaDupApp : Adw.Application
 
   bool exit_cleanly() // used for signal handlers
   {
+    shutdown();
     quit();
     return Source.REMOVE;
   }
@@ -236,6 +237,7 @@ public class DejaDupApp : Adw.Application
     var current_op = OperationLauncher.get_instance().operation;
     if (current_op != null)
       current_op.stop();
+    DejaDup.MountManager.get_instance().unmount_all();
     Notifications.withdraw();
     base.shutdown();
   }

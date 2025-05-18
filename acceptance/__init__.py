@@ -19,7 +19,7 @@ config.logDebugToFile = False
 config.searchShowingOnly = True
 
 from dogtail import tree
-from dogtail.predicate import GenericPredicate
+from dogtail.predicate import GenericPredicate, IsAnApplicationNamed
 from dogtail.utils import run
 from gi.repository import Gio, GLib
 
@@ -33,6 +33,9 @@ class BaseTest(unittest.TestCase):
         self.dbus = None
         self.reset_gsettings(self.get_settings())
         self.set_string("tool-when-new", "duplicity")
+
+        # Kill nautilus, because some of our tests open windows
+        subprocess.run(["killall", "-q", "nautilus"])
 
         # Clean any previous cache files
         self.clean_cache()
@@ -200,6 +203,12 @@ class BaseTest(unittest.TestCase):
         dlg.child(roleName="panel").click()
 
         return dlg
+
+    def wait_for_file_manager(self):
+        self.wait_for(
+            lambda: "org.gnome.Nautilus" in {x.name for x in tree.root.children},
+            timeout=300,
+        )
 
     def get_alert(self, app):
         return app.child(roleName="alert")

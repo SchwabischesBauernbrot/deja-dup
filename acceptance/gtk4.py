@@ -7,7 +7,7 @@
 from subprocess import check_output
 
 import pyatspi
-from dogtail import rawinput
+from dogtail import rawinput, tree
 from dogtail.config import config
 from dogtail.predicate import GenericPredicate
 from dogtail.tree import Node, SearchError
@@ -29,6 +29,7 @@ class Gtk4Node:
         try:
             c = func(*args, **kwargs, showingOnly=False)
         except SearchError:
+            tree.root.dump()
             self.node.dump()  # a little debugging help
             raise
         if c is None:

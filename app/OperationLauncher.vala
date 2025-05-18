@@ -170,9 +170,18 @@ public class OperationLauncher : Object
 
   void handle_open_url(string url)
   {
+    handle_open_url_async.begin(url);
+  }
+
+  async void handle_open_url_async(string url)
+  {
     var launcher = new Gtk.UriLauncher(url);
     var app = DejaDupApp.get_instance();
-    launcher.launch.begin(app.get_app_window(), null);
+    try {
+      yield launcher.launch(app.get_app_window(), null);
+    } catch (Error e) {
+      yield DejaDup.run_error_dialog(app.get_app_window(), _("Failed to Open URL"), e.message);
+    }
   }
 
   void handle_attention_needed(bool needs_input)

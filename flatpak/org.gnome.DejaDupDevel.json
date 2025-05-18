@@ -25,6 +25,10 @@ SPDX-FileCopyrightText: Michael Terry
     "--talk-name=org.gtk.MountOperationHandler", /* allows certain gvfs mount prompts on shell-side */
     "--talk-name=org.gtk.vfs.*",
 
+    /* Mounting via the host's fusermount */
+    "--filesystem=xdg-run/deja-dup:create",
+    "--talk-name=org.freedesktop.Flatpak",
+
     /* Network access */
     "--share=network",
     "--socket=ssh-auth",

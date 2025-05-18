@@ -78,6 +78,9 @@ internal abstract class ToolInstance : Object
   // true if we finished the stanza, loggable indicates if the line should be saved in the debug logs
   protected abstract bool _process_line(string stanza, string line, out bool loggable) throws Error;
 
+  // Called before we do standard stripping of env vars
+  protected virtual void _edit_envp(List<string> envp) {}
+
   uint watch_id;
   Pid child_pid;
   bool reading_done;
@@ -104,6 +107,7 @@ internal abstract class ToolInstance : Object
     if (verbose_str != null && int.parse(verbose_str) > 0)
       verbose = true;
 
+    _edit_envp(envp_in);
     var real_envp = DejaDup.copy_env(envp_in);
 
     List<string> argv = new List<string>();

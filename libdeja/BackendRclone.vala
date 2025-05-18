@@ -69,6 +69,13 @@ public class BackendRclone : Backend
       return _("%s with Rclone").printf("%s:%s".printf(remote, folder));
   }
 
+  protected override string get_unique_location()
+  {
+    var remote = get_remote();
+    var folder = get_folder();
+    return "rclone:%s:%s".printf(remote, folder);
+  }
+
   public override bool is_acceptable(out string reason)
   {
     reason = null;

@@ -69,6 +69,10 @@ class RestoreTest(BaseTest):
         # Select most recent date
         app.child(roleName="list item").click()
 
+        if self.restic:
+            self.wait_for_file_manager()
+            return
+
         # Now select all.
         search = app.child(roleName="toggle button", name="Search")
         self.wait_for(lambda: search.sensitive, timeout=300)
@@ -79,8 +83,7 @@ class RestoreTest(BaseTest):
         window = self.get_dialog(app)
         window.button("Restore").click()  # to where
 
-        if not self.restic:
-            self.enter_browser_password(app, "test-restore")
+        self.enter_browser_password(app, "test-restore")
 
         self.wait_for_banner(app, "Stop", check_first=False)
 

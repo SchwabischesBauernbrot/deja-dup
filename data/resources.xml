@@ -46,6 +46,7 @@ SPDX-FileCopyrightText: Michael Terry
     <file preprocess="xml-stripblanks" alias="gtk/help-overlay.ui">help-overlay.ui</file>
 
     <!-- icons -->
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/external-link-symbolic.svg">icons/external-link-symbolic.svg</file>
     <file preprocess="xml-stripblanks" alias="icons/scalable/places/deja-dup-google-drive.svg">icons/deja-dup-google-drive.svg</file>
     <file preprocess="xml-stripblanks" alias="icons/scalable/places/deja-dup-microsoft-onedrive.svg">icons/deja-dup-microsoft-onedrive.svg</file>
     <file preprocess="xml-stripblanks" alias="icons/scalable/places/deja-dup-rclone.svg">icons/deja-dup-rclone.svg</file>

@@ -77,6 +77,11 @@ public class BackendGoogle : BackendOAuth
       return _("%s on Google Drive").printf(folder);
   }
 
+  protected override string get_unique_location()
+  {
+    return "google:" + get_folder();
+  }
+
   public override async void get_space(out uint64 free, out uint64 total)
   {
     yield Rclone.get_space(this, out free, out total);

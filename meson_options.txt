@@ -14,6 +14,7 @@ option('enable_borg', type: 'boolean', value: false, description: 'Enable experi
 # point at them.
 option('borg_command', type: 'string', value: 'borg', description: 'Path to borg command')
 option('duplicity_command', type: 'string', value: 'duplicity', description: 'Path to duplicity command')
+option('fusermount_command', type: 'string', value: '', description: 'Path to fusermount command (defaults to looking for both fusermount and fusermount3)')
 option('rclone_command', type: 'string', value: 'rclone', description: 'Path to rclone command')
 option('restic_command', type: 'string', value: 'restic', description: 'Path to restic command')
 
