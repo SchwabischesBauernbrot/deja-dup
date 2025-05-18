@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-11 23:56+0000\n"
-"PO-Revision-Date: 2025-05-12 19:21+0800\n"
+"POT-Creation-Date: 2025-05-18 01:07+0000\n"
+"PO-Revision-Date: 2025-05-18 09:53+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -235,27 +235,31 @@ msgstr "恢复失败；已经有一个正在执行的操作"
 msgid "There's already an ongoing operation"
 msgstr "已经有一个正在执行的操作"
 
-#: app/OperationLauncher.vala:223 app/OperationWrapper.vala:187
+#: app/OperationLauncher.vala:183
+msgid "Failed to Open URL"
+msgstr "打开 URL 失败"
+
+#: app/OperationLauncher.vala:232 app/OperationWrapper.vala:187
 msgid "Backup completed"
 msgstr "备份完成"
 
-#: app/OperationLauncher.vala:225
+#: app/OperationLauncher.vala:234
 msgid "But not all files were successfully backed up"
 msgstr "但不是所有文件都被成功备份"
 
-#: app/OperationLauncher.vala:228 app/OperationWrapper.vala:189
+#: app/OperationLauncher.vala:237 app/OperationWrapper.vala:189
 msgid "Restore completed"
 msgstr "恢复完成"
 
-#: app/OperationLauncher.vala:230
+#: app/OperationLauncher.vala:239
 msgid "But not all files were successfully restored"
 msgstr "但不是所有文件都被成功恢复"
 
-#: app/OperationLauncher.vala:246
+#: app/OperationLauncher.vala:255
 msgid "Backup in progress"
 msgstr "备份正在进行"
 
-#: app/OperationLauncher.vala:257
+#: app/OperationLauncher.vala:266
 msgid "Restore in progress"
 msgstr "恢复正在进行"
 
@@ -398,6 +402,14 @@ msgstr "无法记住密码"
 msgid "Your desktop session does not support saving passwords."
 msgstr "您的桌面会话不支持保存密码。"
 
+#: app/SnapshotsPage.vala:127
+msgid "Try closing any open file manager windows and trying again."
+msgstr "请尝试关闭所有打开的文件管理器窗口并重试。"
+
+#: app/SnapshotsPage.vala:128
+msgid "Failed to Open Backup"
+msgstr "打开备份失败"
+
 #. Translators: %x is the current date, %X is the current time.
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
@@ -419,7 +431,7 @@ msgstr "显示版本"
 msgid "Immediately start a backup"
 msgstr "立即开始备份"
 
-#: app/main.vala:299
+#: app/main.vala:301
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -450,7 +462,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:359 data/app.metainfo.xml.in:11
+#: app/main.vala:361 data/app.metainfo.xml.in:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup 备份"
 
@@ -465,11 +477,11 @@ msgstr "保护您免受数据丢失困扰"
 
 #. These keywords are used when searching for applications in dashes, etc.
 #. Keep the English keywords and add your own keywords in your language, separated by semicolons.
-#: data/app.desktop.in:29
+#: data/app.desktop.in:27
 msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 msgstr "déjà;deja;dup;archive;archiving;backup;backups;back up;归档;备份;"
 
-#: data/app.desktop.in:37
+#: data/app.desktop.in:35
 msgid "Back Up"
 msgstr "备份"
 
@@ -1097,11 +1109,11 @@ msgstr "sftp:// 或 ssh://"
 msgid "dav:// or davs://"
 msgstr "dav:// 或 davs://"
 
-#: data/ui/SnapshotsPage.ui:52
+#: data/ui/SnapshotsPage.ui:59
 msgid "No Backups Found"
 msgstr "未找到备份"
 
-#: data/ui/SnapshotsPage.ui:53
+#: data/ui/SnapshotsPage.ui:60
 msgid "This storage location is empty"
 msgstr "此存储位置是空的"
 
@@ -1216,7 +1228,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "Microsoft OneDrive 上的 %s"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:95
+#: libdeja/BackendMicrosoft.vala:100
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "您必须提供一个 Microsoft OneDrive 文件夹。"
 
@@ -1253,23 +1265,23 @@ msgstr "授权访问 %s"
 msgid "%s with Rclone"
 msgstr "带有 Rclone 的 %s"
 
-#: libdeja/BackendRclone.vala:77
+#: libdeja/BackendRclone.vala:84
 msgid "An Rclone remote needs to be set."
 msgstr "需要设定一个 Rclone 远程备份。"
 
-#: libdeja/BackendRclone.vala:142
+#: libdeja/BackendRclone.vala:149
 msgid "Rclone config encryption password"
 msgstr "Rclone 配置加密密码"
 
-#: libdeja/BackendRclone.vala:174
+#: libdeja/BackendRclone.vala:181
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr "您的 Rclone 配置文件已加密。请提供其密码。"
 
-#: libdeja/BackendRclone.vala:175
+#: libdeja/BackendRclone.vala:182
 msgid "Rclone Config Encryption _Password"
 msgstr "Rclone 配置加密密码(_P)"
 
-#: libdeja/BackendRclone.vala:176
+#: libdeja/BackendRclone.vala:183
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "Rclone 配置加密密码错误。请重试。"
 
@@ -1376,48 +1388,48 @@ msgstr "正在检查备份…"
 msgid "Listing files…"
 msgstr "正在列出文件…"
 
-#: libdeja/Operation.vala:69 libdeja/duplicity/DuplicityJob.vala:317
-#: libdeja/duplicity/DuplicityJob.vala:328
-#: libdeja/duplicity/DuplicityJob.vala:364
+#: libdeja/Operation.vala:69 libdeja/duplicity/DuplicityJob.vala:305
+#: libdeja/duplicity/DuplicityJob.vala:316
+#: libdeja/duplicity/DuplicityJob.vala:352
 msgid "Preparing…"
 msgstr "正在准备…"
 
-#: libdeja/Operation.vala:135
+#: libdeja/Operation.vala:138
 msgid "Custom tool setup failed."
 msgstr "自定义工具创建失败。"
 
-#: libdeja/Operation.vala:260
+#: libdeja/Operation.vala:253
 msgid "Once granted, Backups will automatically continue"
 msgstr "一旦授权，备份将自动继续"
 
-#: libdeja/Operation.vala:263
+#: libdeja/Operation.vala:256
 msgid ""
 "Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials"
 msgstr "请注意由于您的桌面会话不支持保存凭证您将需要每次授权访问"
 
-#: libdeja/Operation.vala:268
+#: libdeja/Operation.vala:261
 msgid "_Grant Access…"
 msgstr "授权访问(_G)…"
 
-#: libdeja/Operation.vala:602
+#: libdeja/Operation.vala:595
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "要继续，需要安装下列软件包："
 
-#: libdeja/Operation.vala:606
+#: libdeja/Operation.vala:599
 msgid "Required packages need to be installed."
 msgstr "需要安装必需的软件包。"
 
-#: libdeja/Operation.vala:607
+#: libdeja/Operation.vala:600
 msgid "Required Packages"
 msgstr "需要的软件包"
 
-#: libdeja/Operation.vala:607
+#: libdeja/Operation.vala:600
 msgctxt "verb"
 msgid "_Install"
 msgstr "安装(_I)"
 
-#: libdeja/Operation.vala:629
+#: libdeja/Operation.vala:622
 msgid "Installing packages…"
 msgstr "正在安装软件包…"
 
@@ -1471,35 +1483,35 @@ msgstr "已暂停（无网络）"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:332
+#: libdeja/duplicity/DuplicityJob.vala:477 libdeja/restic/ResticJob.vala:312
 msgid "Backup location is too small."
 msgstr "备份位置过小。"
 
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:333
+#: libdeja/duplicity/DuplicityJob.vala:478 libdeja/restic/ResticJob.vala:313
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "尝试使用一个至少有 %s 的备份位置。"
 
-#: libdeja/duplicity/DuplicityJob.vala:491
+#: libdeja/duplicity/DuplicityJob.vala:479
 msgid "(Space for two full backups is required.)"
 msgstr "（需要至少可存放两个完整备份的空间。）"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:512
+#: libdeja/duplicity/DuplicityJob.vala:500
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr "备份位置没有足够的可用空间。请清空至少 %s 的空间。"
 
-#: libdeja/duplicity/DuplicityJob.vala:514
+#: libdeja/duplicity/DuplicityJob.vala:502
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
 "at least %s free."
 msgstr "备份位置没有足够的可用空间。尝试使用一个至少有 %s 空间的备份位置。"
 
-#: libdeja/duplicity/DuplicityJob.vala:534
-#: libdeja/duplicity/DuplicityJob.vala:548
+#: libdeja/duplicity/DuplicityJob.vala:522
+#: libdeja/duplicity/DuplicityJob.vala:536
 msgid "Cleaning up…"
 msgstr "正在清理…"
 
@@ -1510,26 +1522,26 @@ msgstr "正在清理…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:640
-#: libdeja/duplicity/DuplicityJob.vala:1038 libdeja/libtool/ToolJoblet.vala:114
-#: libdeja/restic/ResticInstance.vala:165
+#: libdeja/duplicity/DuplicityJob.vala:628
+#: libdeja/duplicity/DuplicityJob.vala:1026 libdeja/libtool/ToolJoblet.vala:102
+#: libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "因出现未知错误而失败。"
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:849
+#: libdeja/duplicity/DuplicityJob.vala:837
 msgid "Bad encryption password."
 msgstr "无效的加密密码。"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:898
+#: libdeja/duplicity/DuplicityJob.vala:886
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "无法恢复“%s”：在备份中未找到该文件"
 
-#: libdeja/duplicity/DuplicityJob.vala:909
+#: libdeja/duplicity/DuplicityJob.vala:897
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1539,65 +1551,65 @@ msgstr ""
 "现有备份属于名为 %s 的计算机，但当前计算机的名称却是 %s。如果这在意料之外，则"
 "您应该备份到其他位置。"
 
-#: libdeja/duplicity/DuplicityJob.vala:912
+#: libdeja/duplicity/DuplicityJob.vala:900
 msgid "Unexpected computer name encountered"
 msgstr "遇到了意外的计算机名称"
 
-#: libdeja/duplicity/DuplicityJob.vala:913
+#: libdeja/duplicity/DuplicityJob.vala:901
 msgid "Computer Name Changed"
 msgstr "计算机名称已更改"
 
-#: libdeja/duplicity/DuplicityJob.vala:951
+#: libdeja/duplicity/DuplicityJob.vala:939
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "尝试创建“%s”时权限不足。"
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:955
-#: libdeja/duplicity/DuplicityJob.vala:959
+#: libdeja/duplicity/DuplicityJob.vala:943
+#: libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "尝试读取“%s”时权限不足。"
 
-#: libdeja/duplicity/DuplicityJob.vala:963
+#: libdeja/duplicity/DuplicityJob.vala:951
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "尝试删除“%s”时权限不足。"
 
-#: libdeja/duplicity/DuplicityJob.vala:970
+#: libdeja/duplicity/DuplicityJob.vala:958
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "备份位置“%s”不存在。"
 
-#: libdeja/duplicity/DuplicityJob.vala:976
-#: libdeja/duplicity/DuplicityJob.vala:1009
+#: libdeja/duplicity/DuplicityJob.vala:964
+#: libdeja/duplicity/DuplicityJob.vala:997
 msgid "No space left."
 msgstr "无剩余空间。"
 
-#: libdeja/duplicity/DuplicityJob.vala:998
+#: libdeja/duplicity/DuplicityJob.vala:986
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "读取文件“%s”时出错。"
 
-#: libdeja/duplicity/DuplicityJob.vala:1000
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "写入文件“%s”时出错。"
 
-#: libdeja/duplicity/DuplicityJob.vala:1011
+#: libdeja/duplicity/DuplicityJob.vala:999
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "“%s”中没有剩余空间。"
 
-#: libdeja/duplicity/DuplicityJob.vala:1019
+#: libdeja/duplicity/DuplicityJob.vala:1007
 msgid "No backup files found"
 msgstr "未找到备份文件"
 
-#: libdeja/duplicity/DuplicityJob.vala:1069
+#: libdeja/duplicity/DuplicityJob.vala:1057
 msgid "Uploading…"
 msgstr "正在上传…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1530
+#: libdeja/duplicity/DuplicityJob.vala:1518
 msgid "could not restore test file"
 msgstr "无法恢复测试文件"
 
@@ -1624,16 +1636,16 @@ msgid ""
 msgstr ""
 "该存储位置不再受支持。您仍可以直接使用 duplicity 来备份或恢复您的文件。"
 
-#: libdeja/libtool/ToolJoblet.vala:124
+#: libdeja/libtool/ToolJoblet.vala:112
 #, c-format
 msgid "An error occurred while validating your backup: ‘%s’."
 msgstr "校验您的备份时发生了错误：“%s”。"
 
-#: libdeja/libtool/ToolJoblet.vala:126
+#: libdeja/libtool/ToolJoblet.vala:114
 msgid "The backup might be corrupted."
 msgstr "该备份可能已损坏。"
 
-#: libdeja/libtool/ToolJoblet.vala:128
+#: libdeja/libtool/ToolJoblet.vala:116
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "请调查该问题或开始一个新的独立备份。"
 
@@ -1642,8 +1654,16 @@ msgstr "请调查该问题或开始一个新的独立备份。"
 msgid "Could not find storage location ‘%s’."
 msgstr "无法找到存储位置“%s”。"
 
+#: libdeja/restic/ResticJob.vala:519
+msgid "The storage location is out of space but busy."
+msgstr "存储位置空间不足但现在繁忙中。"
+
+#: libdeja/restic/ResticJob.vala:520
+msgid "Try closing any open file manager windows and try again."
+msgstr "请尝试关闭所有打开的文件管理器窗口并重试。"
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:585
+#: libdeja/restic/ResticJob.vala:599
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "外部备份"
