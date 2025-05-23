@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-18 01:07+0000\n"
-"PO-Revision-Date: 2025-05-18 09:53+0800\n"
+"POT-Creation-Date: 2025-05-19 19:58+0000\n"
+"PO-Revision-Date: 2025-05-23 19:07+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -431,7 +431,7 @@ msgstr "显示版本"
 msgid "Immediately start a backup"
 msgstr "立即开始备份"
 
-#: app/main.vala:301
+#: app/main.vala:303
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -462,12 +462,12 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:361 data/app.metainfo.xml.in:11
+#: app/main.vala:363 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
+#: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup 备份"
 
-#: data/app.desktop.in:6 data/ui/MainWindow.ui:9 data/ui/OverviewPage.ui:9
-#: data/ui/SnapshotsPage.ui:9 data/ui/WelcomePage.ui:9
+#: data/app.desktop.in:6 data/ui/SnapshotsPage.ui:9
 msgid "Backups"
 msgstr "备份"
 
@@ -797,8 +797,10 @@ msgid "Back up your files automatically — set it and forget it"
 msgstr "自动备份您的文件——设置好，然后抛之脑后"
 
 #: data/app.metainfo.xml.in:100
-msgid "Restoring is a breeze — browse your files and select which to restore"
-msgstr "轻松恢复——浏览您的文件，选择要恢复的部分"
+msgid ""
+"Restoring is a breeze — choose a backup and then copy files out using your "
+"file manager"
+msgstr "恢复轻而易举——选择备份然后使用您的文件管理器将文件复制出来"
 
 #: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
@@ -1121,15 +1123,11 @@ msgstr "此存储位置是空的"
 msgid "_Date"
 msgstr "日期(_D)"
 
-#: data/ui/WelcomePage.ui:23
-msgid "Welcome to Backups"
-msgstr "欢迎使用备份工具"
-
-#: data/ui/WelcomePage.ui:46
+#: data/ui/WelcomePage.ui:45
 msgid "Create Your First _Backup…"
 msgstr "创建您的第一个备份(_B)…"
 
-#: data/ui/WelcomePage.ui:67
+#: data/ui/WelcomePage.ui:66
 msgid "_Restore From a Previous Backup…"
 msgstr "从以前的备份中恢复(_R)…"
 
@@ -1388,48 +1386,52 @@ msgstr "正在检查备份…"
 msgid "Listing files…"
 msgstr "正在列出文件…"
 
-#: libdeja/Operation.vala:69 libdeja/duplicity/DuplicityJob.vala:305
+#: libdeja/Operation.vala:70 libdeja/OperationBackup.vala:46
+msgid "Verifying backup…"
+msgstr "正在验证备份…"
+
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:305
 #: libdeja/duplicity/DuplicityJob.vala:316
 #: libdeja/duplicity/DuplicityJob.vala:352
 msgid "Preparing…"
 msgstr "正在准备…"
 
-#: libdeja/Operation.vala:138
+#: libdeja/Operation.vala:141
 msgid "Custom tool setup failed."
 msgstr "自定义工具创建失败。"
 
-#: libdeja/Operation.vala:253
+#: libdeja/Operation.vala:256
 msgid "Once granted, Backups will automatically continue"
 msgstr "一旦授权，备份将自动继续"
 
-#: libdeja/Operation.vala:256
+#: libdeja/Operation.vala:259
 msgid ""
 "Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials"
 msgstr "请注意由于您的桌面会话不支持保存凭证您将需要每次授权访问"
 
-#: libdeja/Operation.vala:261
+#: libdeja/Operation.vala:264
 msgid "_Grant Access…"
 msgstr "授权访问(_G)…"
 
-#: libdeja/Operation.vala:595
+#: libdeja/Operation.vala:600
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "要继续，需要安装下列软件包："
 
-#: libdeja/Operation.vala:599
+#: libdeja/Operation.vala:604
 msgid "Required packages need to be installed."
 msgstr "需要安装必需的软件包。"
 
-#: libdeja/Operation.vala:600
+#: libdeja/Operation.vala:605
 msgid "Required Packages"
 msgstr "需要的软件包"
 
-#: libdeja/Operation.vala:600
+#: libdeja/Operation.vala:605
 msgctxt "verb"
 msgid "_Install"
 msgstr "安装(_I)"
 
-#: libdeja/Operation.vala:622
+#: libdeja/Operation.vala:627
 msgid "Installing packages…"
 msgstr "正在安装软件包…"
 
@@ -1438,10 +1440,6 @@ msgid ""
 "Could not back up the following files.  Please make sure you are able to "
 "open them."
 msgstr "无法备份下列文件。请确认您可以打开这些文件。"
-
-#: libdeja/OperationBackup.vala:46 libdeja/OperationVerify.vala:37
-msgid "Verifying backup…"
-msgstr "正在验证备份…"
 
 #: libdeja/OperationBackup.vala:70
 msgid ""
@@ -1696,6 +1694,13 @@ msgstr "备份将在退出省电模式时开始。"
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "备份将在不按流量计费的网络连接可用时开始。"
+
+#~ msgid ""
+#~ "Restoring is a breeze — browse your files and select which to restore"
+#~ msgstr "轻松恢复——浏览您的文件，选择要恢复的部分"
+
+#~ msgid "Welcome to Backups"
+#~ msgstr "欢迎使用备份工具"
 
 #~ msgctxt "verb"
 #~ msgid "_Test"
