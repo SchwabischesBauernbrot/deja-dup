@@ -22,7 +22,7 @@ public class ConfigAutoBackupRow : SwitchRow
     update_label();
   }
 
-  bool is_same_day(DateTime one, DateTime two)
+  static bool is_same_day(DateTime one, DateTime two)
   {
     int ny, nm, nd, dy, dm, dd;
     one.get_ymd(out ny, out nm, out nd);
@@ -30,39 +30,39 @@ public class ConfigAutoBackupRow : SwitchRow
     return (ny == dy && nm == dm && nd == dd);
   }
 
-  string today_message(bool periodic)
+  static string today_message(bool periodic)
   {
     return periodic ?
       // Translators: this is used when automatic updates are enabled
-      _("Next backup is today.") :
+      _("Next backup is today") :
       // Translators: this is used when automatic updates are disabled
-      _("Next backup would be today.");
+      _("Next backup would be today");
   }
 
-  string tomorrow_message(bool periodic)
+  static string tomorrow_message(bool periodic)
   {
     return periodic ?
       // Translators: this is used when automatic updates are enabled
-      _("Next backup is tomorrow.") :
+      _("Next backup is tomorrow") :
       // Translators: this is used when automatic updates are disabled
-      _("Next backup would be tomorrow.");
+      _("Next backup would be tomorrow");
   }
 
-  string future_message(int days, bool periodic)
+  static string future_message(int days, bool periodic)
   {
     if (periodic)
       // Translators: this is used when automatic updates are enabled
       return dngettext(Config.GETTEXT_PACKAGE,
-                       "Next backup is %d day from now.",
-                       "Next backup is %d days from now.", days).printf(days);
+                       "Next backup is %d day from now",
+                       "Next backup is %d days from now", days).printf(days);
     else
       // Translators: this is used when automatic updates are disabled
       return dngettext(Config.GETTEXT_PACKAGE,
-                       "Next backup would be %d day from now.",
-                       "Next backup would be %d days from now.", days).printf(days);
+                       "Next backup would be %d day from now",
+                       "Next backup would be %d days from now", days).printf(days);
   }
 
-  string pretty_next_name(DateTime date, bool periodic)
+  static string pretty_next_name(DateTime date, bool periodic)
   {
     var now = new DateTime.now_local();
 
@@ -85,14 +85,19 @@ public class ConfigAutoBackupRow : SwitchRow
     }
   }
 
-  void update_label()
+  public static string get_next_backup_desc()
   {
     var settings = DejaDup.get_settings();
     var periodic = settings.get_boolean(DejaDup.PERIODIC_KEY);
     var next = DejaDup.next_possible_run_date();
     if (DejaDup.in_demo_mode())
       next = new DateTime.now_local().add(DejaDup.get_day() * 7);
-    subtitle = pretty_next_name(next, periodic);
+    return pretty_next_name(next, periodic);
+  }
+
+  void update_label()
+  {
+    subtitle = get_next_backup_desc();
   }
 
   bool on_state_set(bool state)

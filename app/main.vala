@@ -10,8 +10,6 @@ using GLib;
 public class DejaDupApp : Adw.Application
 {
   WeakRef main_window;
-  WeakRef preferences_window;
-  SimpleAction preferences_action = null;
   SimpleAction quit_action = null;
 
   const OptionEntry[] OPTIONS = {
@@ -31,7 +29,6 @@ public class DejaDupApp : Adw.Application
     {"prompt-ok", prompt_ok},
     {"prompt-cancel", prompt_cancel},
     {"delay", delay, "s"},
-    {"preferences", preferences},
     {"help", help},
     {"about", about},
     {"close", close_window},
@@ -194,14 +191,12 @@ public class DejaDupApp : Adw.Application
     DejaDup.gui_initialize();
 
     set_accels_for_action("app.help", {"F1"});
-    set_accels_for_action("app.preferences", {"<Control>comma"});
     set_accels_for_action("app.close", {"<Control>w", "<Control>q"});
     set_accels_for_action("restore.select-all", {"<Control>a"});
     set_accels_for_action("restore.go-up", {"<Alt>Up"});
     set_accels_for_action("restore.search", {"<Control>f"});
 
     add_action_entries(ACTIONS, this);
-    preferences_action = lookup_action("preferences") as SimpleAction;
     quit_action = lookup_action("close") as SimpleAction;
 
     // Cleanly exit (shutting down duplicity as we go)
@@ -247,16 +242,6 @@ public class DejaDupApp : Adw.Application
     string reason = null;
     parameter.get("s", ref reason);
     Notifications.automatic_backup_delayed(reason);
-  }
-
-  void preferences()
-  {
-    if (preferences_window.get() != null)
-      return;
-
-    var dlg = new PreferencesDialog();
-    dlg.present(get_app_window());
-    preferences_window.set(dlg);
   }
 
   void help()
@@ -373,6 +358,7 @@ int main(string[] args)
 
   // FIXME: there must be a better way than this?
   typeof(ActionDialog).ensure();
+  typeof(BasicNavigationPage).ensure();
   typeof(Browser).ensure();
   typeof(BrowserPage).ensure();
   typeof(ConfigAutoBackupRow).ensure();

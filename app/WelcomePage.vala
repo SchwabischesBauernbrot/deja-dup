@@ -7,7 +7,7 @@
 using GLib;
 
 [GtkTemplate (ui = "/org/gnome/DejaDup/WelcomePage.ui")]
-public class WelcomePage : Adw.NavigationPage
+public class WelcomePage : BasicNavigationPage
 {
   signal void back_up();
   signal void browse(DejaDup.Backend backend);
