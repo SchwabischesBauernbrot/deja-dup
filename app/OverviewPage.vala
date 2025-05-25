@@ -26,6 +26,7 @@ public class OverviewPage : BasicNavigationPage
   unowned Gtk.Label storage_warning_label;
 
   DejaDup.FilteredSettings settings;
+  uint timeout_id;
   construct {
     var backend_watcher = DejaDup.BackendWatcher.get_instance();
     backend_watcher.changed.connect(() => {update_storage_row.begin();});
@@ -39,6 +40,14 @@ public class OverviewPage : BasicNavigationPage
     settings.changed[DejaDup.PERIODIC_PERIOD_KEY].connect(update_schedule_row);
     settings.changed[DejaDup.LAST_BACKUP_KEY].connect(update_schedule_row);
     update_schedule_row();
+
+    // Update the label every hour to lazily catch cross-day boundaries
+    timeout_id = Timeout.add_seconds(60*60, update_schedule_row_timer);
+  }
+
+  ~OverviewPage()
+  {
+    Source.remove(timeout_id);
   }
 
   async void update_storage_row()
@@ -80,6 +89,12 @@ public class OverviewPage : BasicNavigationPage
   void on_storage_activated()
   {
     show_storage();
+  }
+
+  bool update_schedule_row_timer()
+  {
+    update_schedule_row();
+    return Source.CONTINUE;
   }
 
   void update_schedule_row()

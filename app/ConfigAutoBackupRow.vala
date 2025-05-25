@@ -9,6 +9,7 @@ using GLib;
 public class ConfigAutoBackupRow : SwitchRow
 {
   Settings settings;
+  uint timeout_id;
   construct {
     settings = DejaDup.get_settings();
     settings.changed[DejaDup.PERIODIC_KEY].connect(update_label);
@@ -20,6 +21,14 @@ public class ConfigAutoBackupRow : SwitchRow
 
     title = _("Back Up _Automatically");
     update_label();
+
+    // Update the label every hour to lazily catch cross-day boundaries
+    timeout_id = Timeout.add_seconds(60*60, update_label_timer);
+  }
+
+  ~ConfigAutoBackupRow()
+  {
+    Source.remove(timeout_id);
   }
 
   static bool is_same_day(DateTime one, DateTime two)
@@ -93,6 +102,12 @@ public class ConfigAutoBackupRow : SwitchRow
     if (DejaDup.in_demo_mode())
       next = new DateTime.now_local().add(DejaDup.get_day() * 7);
     return pretty_next_name(next, periodic);
+  }
+
+  bool update_label_timer()
+  {
+    update_label();
+    return Source.CONTINUE;
   }
 
   void update_label()

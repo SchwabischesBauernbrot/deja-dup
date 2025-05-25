@@ -9,11 +9,21 @@ using GLib;
 [GtkTemplate (ui = "/org/gnome/DejaDup/RecentBackupRow.ui")]
 public class RecentBackupRow : Adw.ActionRow
 {
+  uint timeout_id;
+
   construct {
     var watcher = DejaDup.BackendWatcher.get_instance();
     watcher.new_backup.connect(update_label);
 
     update_label();
+
+    // Update the label every hour to lazily catch cross-day boundaries
+    timeout_id = Timeout.add_seconds(60*60, update_label_timer);
+  }
+
+  ~RecentBackupRow()
+  {
+    Source.remove(timeout_id);
   }
 
   bool is_same_day(DateTime one, DateTime two)
@@ -50,6 +60,12 @@ public class RecentBackupRow : Adw.ActionRow
                        "%d day ago",
                        "%d days ago", diff).printf(diff);
     }
+  }
+
+  bool update_label_timer()
+  {
+    update_label();
+    return Source.CONTINUE;
   }
 
   void update_label()
