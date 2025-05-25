@@ -63,7 +63,7 @@ public class Background : Object
 #if HAS_WAYLAND
     var wayland_surface = surface as Gdk.Wayland.Toplevel;
     if (wayland_surface != null)
-      wayland_drop_exported_handle(wayland_surface, handle);
+      wayland_drop_exported_handle(wayland_surface, handle.substring("wayland:".length));
 #endif
   }
 

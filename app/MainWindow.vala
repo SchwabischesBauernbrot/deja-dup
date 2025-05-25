@@ -19,8 +19,6 @@ public class MainWindow : Adw.ApplicationWindow
   [GtkChild]
   unowned Adw.NavigationView nav_view;
   [GtkChild]
-  unowned Adw.NavigationPage overview_page;
-  [GtkChild]
   unowned SnapshotsPage snapshots_page;
   [GtkChild]
   unowned BrowserPage browser_page;
@@ -42,9 +40,6 @@ public class MainWindow : Adw.ApplicationWindow
     update_visible_child();
 
     var watcher = DejaDup.OperationWatcher.get_instance();
-    watcher.notify["active"].connect(update_preferences);
-    update_preferences();
-
     watcher.bind_property("active", this, "hide-on-close", BindingFlags.SYNC_CREATE);
 
     // Use a wrapper to tell whether to close when hidden, because it has the
@@ -86,17 +81,6 @@ public class MainWindow : Adw.ApplicationWindow
   }
 
   [GtkCallback]
-  void update_preferences()
-  {
-    // Only enable preferences on the base views - not during any restore views.
-    // And only if an operation isn't active
-    var is_basic_page = nav_view.visible_page == overview_page;
-    var enabled = !DejaDup.OperationWatcher.get_instance().active && is_basic_page;
-    var action = DejaDupApp.get_instance().lookup_action("preferences") as SimpleAction;
-    action.set_enabled(enabled);
-  }
-
-  [GtkCallback]
   void on_welcome_backup()
   {
     DejaDupApp.get_instance().lookup_action("backup").activate(null);
@@ -127,5 +111,23 @@ public class MainWindow : Adw.ApplicationWindow
   {
     browser_page.scan(tag, state);
     nav_view.push_by_tag("browser");
+  }
+
+  [GtkCallback]
+  void on_show_schedule()
+  {
+    nav_view.push_by_tag("schedule");
+  }
+
+  [GtkCallback]
+  void on_show_folders()
+  {
+    nav_view.push_by_tag("folders");
+  }
+
+  [GtkCallback]
+  void on_show_storage()
+  {
+    nav_view.push_by_tag("storage");
   }
 }

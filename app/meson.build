@@ -13,6 +13,7 @@ endif
 deja_dup = executable(
   'deja-dup',
   'ActionDialog.vala',
+  'BasicNavigationPage.vala',
   'Background.vala',
   'Browser.vala',
   'BrowserPage.vala',
@@ -45,7 +46,6 @@ deja_dup = executable(
   'OverviewPage.vala',
   'OverviewToolbarView.vala',
   'PassphraseDialog.vala',
-  'PreferencesDialog.vala',
   'PrimaryMenuButton.vala',
   'RecentBackupRow.vala',
   'RestoreFileTester.vala',

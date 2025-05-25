@@ -6,7 +6,7 @@ SPDX-FileCopyrightText: Michael Terry
 
 <interface>
   <object class="GtkShortcutsWindow" id="help_overlay">
-    <property name="modal">1</property>
+    <property name="modal">true</property>
     <child>
       <object class="GtkShortcutsSection">
         <property name="section-name">shortcuts</property>
@@ -30,12 +30,6 @@ SPDX-FileCopyrightText: Michael Terry
               <object class="GtkShortcutsShortcut">
                 <property name="accelerator">&lt;Control&gt;Q</property>
                 <property name="title" translatable="yes" context="shortcut window">Quit</property>
-              </object>
-            </child>
-            <child>
-              <object class="GtkShortcutsShortcut">
-                <property name="action-name">app.preferences</property>
-                <property name="title" translatable="yes" context="shortcut window">Preferences</property>
               </object>
             </child>
             <child>

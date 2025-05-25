@@ -8,6 +8,7 @@ SPDX-FileCopyrightText: Michael Terry
   <!-- intentionally not using profile, to make it easier to reference from vala -->
   <gresource prefix="/org/gnome/DejaDup">
     <file preprocess="xml-stripblanks">ActionDialog.ui</file>
+    <file preprocess="xml-stripblanks">BasicNavigationPage.ui</file>
     <file preprocess="xml-stripblanks">Browser.ui</file>
     <file preprocess="xml-stripblanks">BrowserGridItem.ui</file>
     <file preprocess="xml-stripblanks">BrowserPage.ui</file>
@@ -27,7 +28,6 @@ SPDX-FileCopyrightText: Michael Terry
     <file preprocess="xml-stripblanks">OverviewPage.ui</file>
     <file preprocess="xml-stripblanks">OverviewToolbarView.ui</file>
     <file preprocess="xml-stripblanks">PassphraseDialog.ui</file>
-    <file preprocess="xml-stripblanks">PreferencesDialog.ui</file>
     <file preprocess="xml-stripblanks">PrimaryMenuButton.ui</file>
     <file preprocess="xml-stripblanks">RecentBackupRow.ui</file>
     <file preprocess="xml-stripblanks">RestoreLocationDialog.ui</file>

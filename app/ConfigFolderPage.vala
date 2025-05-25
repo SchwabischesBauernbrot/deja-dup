@@ -7,7 +7,7 @@
 using GLib;
 
 [GtkTemplate (ui = "/org/gnome/DejaDup/ConfigFolderPage.ui")]
-public class ConfigFolderPage : Adw.PreferencesPage
+public class ConfigFolderPage : BasicNavigationPage
 {
   [GtkCallback]
   void on_reset_clicked()

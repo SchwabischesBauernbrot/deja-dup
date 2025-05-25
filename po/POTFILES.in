@@ -3,6 +3,7 @@
 
 app/ActionDialog.vala
 app/Background.vala
+app/BasicNavigationPage.vala
 app/Browser.vala
 app/BrowserPage.vala
 app/ConfigAutoBackupRow.vala
@@ -33,7 +34,6 @@ app/OperationWrapper.vala
 app/OverviewPage.vala
 app/OverviewToolbarView.vala
 app/PassphraseDialog.vala
-app/PreferencesDialog.vala
 app/PrimaryMenuButton.vala
 app/RecentBackupRow.vala
 app/RestoreFileTester.vala
@@ -56,6 +56,7 @@ data/app.metainfo.xml.in
 data/app.service.in
 data/monitor.desktop.in
 data/ui/ActionDialog.ui
+data/ui/BasicNavigationPage.ui
 data/ui/Browser.ui
 data/ui/BrowserGridItem.ui
 data/ui/BrowserPage.ui
@@ -75,7 +76,6 @@ data/ui/OperationStatusPage.ui
 data/ui/OverviewPage.ui
 data/ui/OverviewToolbarView.ui
 data/ui/PassphraseDialog.ui
-data/ui/PreferencesDialog.ui
 data/ui/PrimaryMenuButton.ui
 data/ui/RecentBackupRow.ui
 data/ui/RestoreLocationDialog.ui

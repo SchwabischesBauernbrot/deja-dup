@@ -5,78 +5,67 @@ SPDX-FileCopyrightText: Michael Terry
 -->
 
 <interface>
-  <template class="WelcomePage" parent="AdwNavigationPage">
+  <template class="WelcomePage" parent="BasicNavigationPage">
     <property name="title" translatable="yes">Déjà Dup Backups</property>
-    <property name="child">
-      <object class="AdwToolbarView">
-        <child type="top">
-          <object class="AdwHeaderBar">
-            <child type="end">
-              <object class="PrimaryMenuButton"/>
-            </child>
-          </object>
-        </child>
-        <property name="content">
-          <object class="AdwStatusPage" id="status_page">
-            <property name="hexpand">true</property>
-            <property name="icon-name">org.gnome.DejaDup</property>
-            <property name="vexpand">true</property>
-            <style>
-              <class name="icon-dropshadow"/>
-            </style>
+    <property name="content">
+      <object class="AdwStatusPage" id="status_page">
+        <property name="hexpand">true</property>
+        <property name="icon-name">org.gnome.DejaDup</property>
+        <property name="vexpand">true</property>
+        <style>
+          <class name="icon-dropshadow"/>
+        </style>
+        <child>
+          <object class="GtkBox">
+            <property name="homogeneous">true</property>
+            <property name="orientation">vertical</property>
+            <property name="spacing">18</property>
+            <property name="halign">center</property>
             <child>
-              <object class="GtkBox">
-                <property name="homogeneous">true</property>
-                <property name="orientation">vertical</property>
-                <property name="spacing">18</property>
-                <property name="halign">center</property>
+              <object class="GtkButton" id="initial-backup-button">
+                <property name="receives_default">true</property>
+                <signal name="clicked" handler="on_initial_backup"/>
+                <style>
+                  <class name="suggested-action"/>
+                  <class name="pill"/>
+                  <class name="text-button"/>
+                </style>
                 <child>
-                  <object class="GtkButton" id="initial-backup-button">
-                    <property name="receives_default">true</property>
-                    <signal name="clicked" handler="on_initial_backup"/>
-                    <style>
-                      <class name="suggested-action"/>
-                      <class name="pill"/>
-                      <class name="text-button"/>
-                    </style>
-                    <child>
-                      <object class="GtkLabel" id="backup-label">
-                        <property name="justify">center</property>
-                        <property name="label" translatable="yes">Create Your First _Backup…</property>
-                        <property name="use-underline">true</property>
-                        <property name="wrap">true</property>
-                      </object>
-                    </child>
-                    <accessibility>
-                      <relation name="labelled-by">backup-label</relation>
-                    </accessibility>
+                  <object class="GtkLabel" id="backup-label">
+                    <property name="justify">center</property>
+                    <property name="label" translatable="yes">Create Your First _Backup…</property>
+                    <property name="use-underline">true</property>
+                    <property name="wrap">true</property>
                   </object>
                 </child>
+                <accessibility>
+                  <relation name="labelled-by">backup-label</relation>
+                </accessibility>
+              </object>
+            </child>
+            <child>
+              <object class="GtkButton" id="initial-restore-button">
+                <property name="receives_default">true</property>
+                <signal name="clicked" handler="on_initial_restore"/>
+                <style>
+                  <class name="pill"/>
+                  <class name="text-button"/>
+                </style>
                 <child>
-                  <object class="GtkButton" id="initial-restore-button">
-                    <property name="receives_default">true</property>
-                    <signal name="clicked" handler="on_initial_restore"/>
-                    <style>
-                      <class name="pill"/>
-                      <class name="text-button"/>
-                    </style>
-                    <child>
-                      <object class="GtkLabel" id="restore-label">
-                        <property name="justify">center</property>
-                        <property name="label" translatable="yes">_Restore From a Previous Backup…</property>
-                        <property name="use-underline">true</property>
-                        <property name="wrap">true</property>
-                      </object>
-                    </child>
-                    <accessibility>
-                      <relation name="labelled-by">restore-label</relation>
-                    </accessibility>
+                  <object class="GtkLabel" id="restore-label">
+                    <property name="justify">center</property>
+                    <property name="label" translatable="yes">_Restore From a Previous Backup…</property>
+                    <property name="use-underline">true</property>
+                    <property name="wrap">true</property>
                   </object>
                 </child>
+                <accessibility>
+                  <relation name="labelled-by">restore-label</relation>
+                </accessibility>
               </object>
             </child>
           </object>
-        </property>
+        </child>
       </object>
     </property>
   </template>
