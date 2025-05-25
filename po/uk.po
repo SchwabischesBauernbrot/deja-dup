@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-18 12:13+0000\n"
-"PO-Revision-Date: 2025-05-18 18:21+0300\n"
+"POT-Creation-Date: 2025-05-25 15:19+0000\n"
+"PO-Revision-Date: 2025-05-25 20:43+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -33,47 +33,55 @@ msgstr "Пошук"
 msgid "Files"
 msgstr "Файли"
 
-#: app/ConfigAutoBackupRow.vala:21
+#: app/ConfigAutoBackupRow.vala:22
 msgid "Back Up _Automatically"
 msgstr "Створювати резервні копії _автоматично"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:37
-msgid "Next backup is today."
-msgstr "Чергове резервне копіювання - сьогодні."
-
-#. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:39
-msgid "Next backup would be today."
-msgstr "Наступне резервне копіювання заплановано на сьогодні."
-
-#. Translators: this is used when automatic updates are enabled
 #: app/ConfigAutoBackupRow.vala:46
-msgid "Next backup is tomorrow."
-msgstr "Чергове резервне копіювання - завтра."
+#| msgid "Next backup is today."
+msgid "Next backup is today"
+msgstr "Чергове резервне копіювання - сьогодні"
 
 #. Translators: this is used when automatic updates are disabled
 #: app/ConfigAutoBackupRow.vala:48
-msgid "Next backup would be tomorrow."
-msgstr "Наступне резервне копіювання заплановано на завтра."
+#| msgid "Next backup would be today."
+msgid "Next backup would be today"
+msgstr "Наступне резервне копіювання заплановано на сьогодні"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:56
-#, c-format
-msgid "Next backup is %d day from now."
-msgid_plural "Next backup is %d days from now."
-msgstr[0] "Чергове резервне копіювання через %d день."
-msgstr[1] "Чергове резервне копіювання через %d дні."
-msgstr[2] "Чергове резервне копіювання через %d днів."
+#: app/ConfigAutoBackupRow.vala:55
+#| msgid "Next backup is tomorrow."
+msgid "Next backup is tomorrow"
+msgstr "Чергове резервне копіювання - завтра"
 
 #. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:61
+#: app/ConfigAutoBackupRow.vala:57
+#| msgid "Next backup would be tomorrow."
+msgid "Next backup would be tomorrow"
+msgstr "Наступне резервне копіювання заплановано на завтра"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:65
 #, c-format
-msgid "Next backup would be %d day from now."
-msgid_plural "Next backup would be %d days from now."
-msgstr[0] "Наступне резервне копіювання заплановано за %d день."
-msgstr[1] "Наступне резервне копіювання заплановано за %d дні."
-msgstr[2] "Наступне резервне копіювання заплановано за %d днів."
+#| msgid "Next backup is %d day from now."
+#| msgid_plural "Next backup is %d days from now."
+msgid "Next backup is %d day from now"
+msgid_plural "Next backup is %d days from now"
+msgstr[0] "Чергове резервне копіювання через %d день"
+msgstr[1] "Чергове резервне копіювання через %d дні"
+msgstr[2] "Чергове резервне копіювання через %d днів"
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:70
+#, c-format
+#| msgid "Next backup would be %d day from now."
+#| msgid_plural "Next backup would be %d days from now."
+msgid "Next backup would be %d day from now"
+msgid_plural "Next backup would be %d days from now"
+msgstr[0] "Наступне резервне копіювання заплановано за %d день"
+msgstr[1] "Наступне резервне копіювання заплановано за %d дні"
+msgstr[2] "Наступне резервне копіювання заплановано за %d днів"
 
 #: app/ConfigDeleteRow.vala:12
 msgid "At least three months"
@@ -384,17 +392,28 @@ msgstr "З'_єднатись…"
 msgid "Co_ntinue"
 msgstr "Про_довжити"
 
+#: app/OverviewPage.vala:106
+#| msgid "Automatic backup"
+msgid "Automatic backups disabled"
+msgstr "Автоматичні резервні копії вимкнено"
+
+#: app/OverviewPage.vala:128
+#| msgctxt "backups"
+#| msgid "None"
+msgid "None"
+msgstr "Немає"
+
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:39
+#: app/RecentBackupRow.vala:49
 msgid "Today"
 msgstr "Сьогодні"
 
-#: app/RecentBackupRow.vala:41
+#: app/RecentBackupRow.vala:51
 msgid "Yesterday"
 msgstr "Вчора"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:50
+#: app/RecentBackupRow.vala:60
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
@@ -403,7 +422,7 @@ msgstr[1] "%d дні тому"
 msgstr[2] "%d днів тому"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:62
+#: app/RecentBackupRow.vala:78
 msgctxt "backups"
 msgid "None"
 msgstr "Немає"
@@ -443,15 +462,15 @@ msgstr "%x %X"
 msgid "_OK"
 msgstr "_Гаразд"
 
-#: app/main.vala:18 monitor/monitor.vala:19
+#: app/main.vala:16 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "Версія програми"
 
-#: app/main.vala:19
+#: app/main.vala:17
 msgid "Immediately start a backup"
 msgstr "Негайно розпочати резервування"
 
-#: app/main.vala:301
+#: app/main.vala:288
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -476,7 +495,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:361 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
+#: app/main.vala:348 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
 #: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
 msgid "Déjà Dup Backups"
 msgstr "«Резервні копії» Déjà Dup"
@@ -866,8 +885,8 @@ msgid ""
 "Restoring is a breeze — choose a backup and then copy files out using your "
 "file manager"
 msgstr ""
-"Відновити дані дуже просто — виберіть резервну копію і скопіюйте файли з неї"
-" за допомогою вашої програми для керування файлами"
+"Відновити дані дуже просто — виберіть резервну копію і скопіюйте файли з неї "
+"за допомогою вашої програми для керування файлами"
 
 #: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
@@ -920,11 +939,11 @@ msgstr "Теки, які буде проігноровано"
 msgid "These folders are always ignored:"
 msgstr "Ці теки завжди буде проігноровано:"
 
-#: data/ui/ConfigFolderPage.ui:10
+#: data/ui/ConfigFolderPage.ui:9
 msgid "Folders"
 msgstr "Теки"
 
-#: data/ui/ConfigFolderPage.ui:21
+#: data/ui/ConfigFolderPage.ui:25
 msgid "Re_set All Folders…"
 msgstr "С_кинути усі теки…"
 
@@ -940,30 +959,26 @@ msgstr "Додати теку р_езервного копіювання…"
 msgid "Folders to Back Up"
 msgstr "Теки резервного копіювання"
 
-#: data/ui/ConfigLocationGroup.ui:9
-msgid "Storage"
-msgstr "Сховище"
-
-#: data/ui/ConfigLocationGroup.ui:20 data/ui/ConfigLocationGroup.ui:52
-#: data/ui/ConfigLocationGroup.ui:99 data/ui/ConfigLocationGroup.ui:108
-#: data/ui/ConfigLocationGroup.ui:118 data/ui/ConfigLocationGroup.ui:171
+#: data/ui/ConfigLocationGroup.ui:18 data/ui/ConfigLocationGroup.ui:50
+#: data/ui/ConfigLocationGroup.ui:97 data/ui/ConfigLocationGroup.ui:106
+#: data/ui/ConfigLocationGroup.ui:116 data/ui/ConfigLocationGroup.ui:169
 #: data/ui/RestoreTargetDialog.ui:64
 msgid "_Folder"
 msgstr "_Каталог"
 
-#: data/ui/ConfigLocationGroup.ui:32 data/ui/ConfigLocationGroup.ui:64
+#: data/ui/ConfigLocationGroup.ui:30 data/ui/ConfigLocationGroup.ui:62
 msgid "_Reset Account Access"
 msgstr "С_кинути доступ до облікового запису"
 
-#: data/ui/ConfigLocationGroup.ui:84
+#: data/ui/ConfigLocationGroup.ui:82
 msgid "Ser_ver Address"
 msgstr "Адреса с_ервера"
 
-#: data/ui/ConfigLocationGroup.ui:150
+#: data/ui/ConfigLocationGroup.ui:148
 msgid "_Remote"
 msgstr "_Віддалене"
 
-#: data/ui/ConfigLocationGroup.ui:161
+#: data/ui/ConfigLocationGroup.ui:159
 msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
 "\">its documentation</a> for how to configure a remote."
@@ -972,7 +987,7 @@ msgstr ""
 "можливостями. Ознайомтеся із <a href=\"https://rclone.org/\">документацією "
 "до програми</a>, щоб дізнатися про те, як налаштувати віддалене сховище."
 
-#: data/ui/ConfigLocationGroup.ui:183
+#: data/ui/ConfigLocationGroup.ui:181
 msgid "_Reset Config Encryption Password"
 msgstr "С_кинути пароль шифрування налаштувань"
 
@@ -993,19 +1008,51 @@ msgstr "Нова резервна копія"
 msgid "Help"
 msgstr "Довідка"
 
-#: data/ui/OverviewPage.ui:50
-msgid "Storage Location"
-msgstr "Місце сховища"
+#: data/ui/MainWindow.ui:36
+msgid "Schedule"
+msgstr "Розклад"
 
-#: data/ui/OverviewPage.ui:74
-msgid "Browse _Latest Backup Files"
-msgstr "Навігація н_айсвіжішими файлами резервних копій"
+#: data/ui/MainWindow.ui:44
+msgid "Automatic Backup _Frequency"
+msgstr "_Частота автоматичного резервного копіювання"
 
-#: data/ui/OverviewPage.ui:83
+#: data/ui/MainWindow.ui:50
+msgid "_Keep Backups"
+msgstr "З_берігати резервні копії"
+
+#: data/ui/MainWindow.ui:57
+msgid ""
+"The oldest backups will still be deleted earlier if the location is low on "
+"space or kept up to three months longer to avoid deleting related backups."
+msgstr ""
+"Найдавніші резервні копії усе одно буде вилучено, якщо на диску лишиться "
+"надто мало місця, або зберігатимуться до трьох місяців довше, щоб уникнути "
+"вилучення пов'язаних резервних копій."
+
+#: data/ui/MainWindow.ui:79
+msgid "Storage"
+msgstr "Сховище"
+
+#: data/ui/OverviewPage.ui:20
+#| msgid "Schedule"
+msgid "_Schedule"
+msgstr "_Розклад"
+
+#: data/ui/OverviewPage.ui:40
+#| msgid "Folders"
+msgid "_Folders"
+msgstr "_Теки"
+
+#: data/ui/OverviewPage.ui:56
+#| msgid "Storage Location"
+msgid "Storage _Location"
+msgstr "_Місце сховища"
+
+#: data/ui/OverviewPage.ui:86
 msgid "Bro_wse Backups"
 msgstr "_Навігація резервними копіями"
 
-#: data/ui/OverviewPage.ui:94
+#: data/ui/OverviewPage.ui:97
 msgid "_Back Up Now"
 msgstr "Створити _резервну копію зараз"
 
@@ -1025,31 +1072,6 @@ msgstr "Перевіряти кожні два _місяці"
 msgid "Con_tinue"
 msgstr "П_родовжити"
 
-#: data/ui/PreferencesDialog.ui:12
-msgid "General"
-msgstr "Загальні"
-
-#: data/ui/PreferencesDialog.ui:18
-msgid "Schedule"
-msgstr "Розклад"
-
-#: data/ui/PreferencesDialog.ui:24
-msgid "Automatic Backup _Frequency"
-msgstr "_Частота автоматичного резервного копіювання"
-
-#: data/ui/PreferencesDialog.ui:30
-msgid "_Keep Backups"
-msgstr "З_берігати резервні копії"
-
-#: data/ui/PreferencesDialog.ui:37
-msgid ""
-"The oldest backups will still be deleted earlier if the location is low on "
-"space or kept up to three months longer to avoid deleting related backups."
-msgstr ""
-"Найдавніші резервні копії усе одно буде вилучено, якщо на диску лишиться "
-"надто мало місця, або зберігатимуться до трьох місяців довше, щоб уникнути "
-"вилучення пов'язаних резервних копій."
-
 #: data/ui/PrimaryMenuButton.ui:15
 msgid "Main Menu"
 msgstr "Головне меню"
@@ -1059,20 +1081,17 @@ msgid "_Select All"
 msgstr "Позна_чити все"
 
 #: data/ui/PrimaryMenuButton.ui:29
-msgid "_Preferences"
-msgstr "_Налаштування"
-
-#: data/ui/PrimaryMenuButton.ui:33
 msgid "_Keyboard Shortcuts"
 msgstr "_Сполучення клавіш"
 
-#: data/ui/PrimaryMenuButton.ui:37
+#: data/ui/PrimaryMenuButton.ui:33
 msgid "_Help"
 msgstr "_Довідка"
 
-#: data/ui/PrimaryMenuButton.ui:41
-msgid "_About Backups"
-msgstr "_Про Резервні копії"
+#: data/ui/PrimaryMenuButton.ui:37
+#| msgid "Déjà Dup Backups"
+msgid "_About Déjà Dup Backups"
+msgstr "Про «Резервні копії Déjà Dup»"
 
 #: data/ui/RecentBackupRow.ui:10
 msgid "Most Recent Backup"
@@ -1197,11 +1216,11 @@ msgstr "Це місце для зберігання даних є порожні
 msgid "_Date"
 msgstr "_Дата"
 
-#: data/ui/WelcomePage.ui:45
+#: data/ui/WelcomePage.ui:36
 msgid "Create Your First _Backup…"
 msgstr "Створити першу _резервну копію…"
 
-#: data/ui/WelcomePage.ui:66
+#: data/ui/WelcomePage.ui:57
 msgid "_Restore From a Previous Backup…"
 msgstr "_Відновити дані зі створеної резервної копії…"
 
@@ -1227,30 +1246,25 @@ msgstr "Вихід"
 
 #: data/ui/help-overlay.ui:38
 msgctxt "shortcut window"
-msgid "Preferences"
-msgstr "Налаштування"
-
-#: data/ui/help-overlay.ui:44
-msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "Клавіатурні скорочення"
 
-#: data/ui/help-overlay.ui:51
+#: data/ui/help-overlay.ui:45
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "Навігація файлами із резервними копіями"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/help-overlay.ui:49
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "Шукати"
 
-#: data/ui/help-overlay.ui:61
+#: data/ui/help-overlay.ui:55
 msgctxt "shortcut window"
 msgid "Go up"
 msgstr "Догори"
 
-#: data/ui/help-overlay.ui:67
+#: data/ui/help-overlay.ui:61
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "Позначити все"
@@ -1476,21 +1490,25 @@ msgstr "Перевірка резервних копій..."
 msgid "Listing files…"
 msgstr "Перелік файлів..."
 
-#: libdeja/Operation.vala:69 libdeja/duplicity/DuplicityJob.vala:305
+#: libdeja/Operation.vala:70 libdeja/OperationBackup.vala:46
+msgid "Verifying backup…"
+msgstr "Перевірка резервних копій..."
+
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:305
 #: libdeja/duplicity/DuplicityJob.vala:316
 #: libdeja/duplicity/DuplicityJob.vala:352
 msgid "Preparing…"
 msgstr "Підготовка..."
 
-#: libdeja/Operation.vala:138
+#: libdeja/Operation.vala:141
 msgid "Custom tool setup failed."
 msgstr "Не вдалося скористатися налаштуваннями нетипового засобу."
 
-#: libdeja/Operation.vala:253
+#: libdeja/Operation.vala:256
 msgid "Once granted, Backups will automatically continue"
 msgstr "Після надання доступу «Резервні копії» автоматично продовжать обробку"
 
-#: libdeja/Operation.vala:256
+#: libdeja/Operation.vala:259
 msgid ""
 "Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials"
@@ -1498,28 +1516,28 @@ msgstr ""
 "Зауважте, що вам доведеться надавати доступ кожного разу, оскільки у вашому "
 "стільничному сеансі не передбачено підтримки збереження реєстраційних даних"
 
-#: libdeja/Operation.vala:261
+#: libdeja/Operation.vala:264
 msgid "_Grant Access…"
 msgstr "_Надати доступ…"
 
-#: libdeja/Operation.vala:595
+#: libdeja/Operation.vala:600
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "Щоб продовжити, потрібно встановити наступні пакунки:"
 
-#: libdeja/Operation.vala:599
+#: libdeja/Operation.vala:604
 msgid "Required packages need to be installed."
 msgstr "Слід встановити потрібні програмі пакунки."
 
-#: libdeja/Operation.vala:600
+#: libdeja/Operation.vala:605
 msgid "Required Packages"
 msgstr "Потрібні пакунки"
 
-#: libdeja/Operation.vala:600
+#: libdeja/Operation.vala:605
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Встановити"
 
-#: libdeja/Operation.vala:622
+#: libdeja/Operation.vala:627
 msgid "Installing packages…"
 msgstr "Встановлення пакунків…"
 
@@ -1530,10 +1548,6 @@ msgid ""
 msgstr ""
 "Не вдається зарезервувати такі файли. Будь ласка, переконайтеся чи Ви "
 "взагалі маєте право їх відкривати."
-
-#: libdeja/OperationBackup.vala:46 libdeja/OperationVerify.vala:37
-msgid "Verifying backup…"
-msgstr "Перевірка резервних копій..."
 
 #: libdeja/OperationBackup.vala:70
 msgid ""
@@ -1812,6 +1826,22 @@ msgid ""
 msgstr ""
 "Резервне копіювання почнеться, коли стане доступним нелімітоване мережеве "
 "з'єднання."
+
+#~ msgid "Browse _Latest Backup Files"
+#~ msgstr "Навігація н_айсвіжішими файлами резервних копій"
+
+#~ msgid "General"
+#~ msgstr "Загальні"
+
+#~ msgid "_Preferences"
+#~ msgstr "_Налаштування"
+
+#~ msgid "_About Backups"
+#~ msgstr "_Про Резервні копії"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Preferences"
+#~ msgstr "Налаштування"
 
 #~ msgid ""
 #~ "Restoring is a breeze — browse your files and select which to restore"
@@ -2144,9 +2174,6 @@ msgstr ""
 
 #~ msgid "All identifying information has been obscured."
 #~ msgstr "Усі ідентифікаційні дані було приховано."
-
-#~ msgid "Automatic backup"
-#~ msgstr "Автоматичні резервні копії"
 
 #~ msgid "_Show password"
 #~ msgstr "_Показати пароль"
