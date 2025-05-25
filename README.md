@@ -32,6 +32,7 @@ Or if you are packaging Déjà Dup for a distribution, see
 
  * [Homepage](https://apps.gnome.org/DejaDup/)
  * [Get involved](https://welcome.gnome.org/app/DejaDup/)
+ * [Wiki](https://gitlab.gnome.org/World/deja-dup/-/wikis/home)
  * [Chat room](https://matrix.to/#/#deja-dup:gnome.org)
  * [Forums](https://discourse.gnome.org/tags/c/applications/7/deja-dup)
 
