@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-18 12:13+0000\n"
-"PO-Revision-Date: 2025-05-18 17:53+0200\n"
+"POT-Creation-Date: 2025-05-25 15:19+0000\n"
+"PO-Revision-Date: 2025-05-26 11:52+0200\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <sl@li.org>\n"
 "Language: sl\n"
@@ -35,49 +35,49 @@ msgstr "Iskanje"
 msgid "Files"
 msgstr "Datoteke"
 
-#: app/ConfigAutoBackupRow.vala:21
+#: app/ConfigAutoBackupRow.vala:22
 msgid "Back Up _Automatically"
 msgstr "Varnostne kopije ustvarjaj s_amodejno"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:37
-msgid "Next backup is today."
-msgstr "Naslednja varnostna kopija bo pripravljena danes."
-
-#. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:39
-msgid "Next backup would be today."
-msgstr "Naslednja varnostna kopija bo pripravljena danes."
-
-#. Translators: this is used when automatic updates are enabled
 #: app/ConfigAutoBackupRow.vala:46
-msgid "Next backup is tomorrow."
-msgstr "Naslednja varnostna kopija bo pripravljena jutri."
+msgid "Next backup is today"
+msgstr "Naslednje varnostno kopiranje bo danes"
 
 #. Translators: this is used when automatic updates are disabled
 #: app/ConfigAutoBackupRow.vala:48
-msgid "Next backup would be tomorrow."
-msgstr "Naslednja varnostna kopija bo pripravljena jutri."
+msgid "Next backup would be today"
+msgstr "Naslednje varnostno kopiranje bi lahko bilo danes"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:56
-#, c-format
-msgid "Next backup is %d day from now."
-msgid_plural "Next backup is %d days from now."
-msgstr[0] "Naslednja varnostna kopija bo pripravljena čez %d dni."
-msgstr[1] "Naslednja varnostna kopija bo pripravljena čez %d dan."
-msgstr[2] "Naslednja varnostna kopija bo pripravljena čez %d dneva."
-msgstr[3] "Naslednja varnostna kopija bo pripravljena čez %d dni."
+#: app/ConfigAutoBackupRow.vala:55
+msgid "Next backup is tomorrow"
+msgstr "Naslednje varnostno kopiranje bo jutri"
 
 #. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:61
+#: app/ConfigAutoBackupRow.vala:57
+msgid "Next backup would be tomorrow"
+msgstr "Naslednje varnostno kopiranje bi lahko bilo jutri"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:65
 #, c-format
-msgid "Next backup would be %d day from now."
-msgid_plural "Next backup would be %d days from now."
-msgstr[0] "Naslednja varnostna kopija bo pripravljena čez %d dni."
-msgstr[1] "Naslednja varnostna kopija bo pripravljena čez %d dan."
-msgstr[2] "Naslednja varnostna kopija bo pripravljena čez %d dneva."
-msgstr[3] "Naslednja varnostna kopija bo pripravljena čez %d dni."
+msgid "Next backup is %d day from now"
+msgid_plural "Next backup is %d days from now"
+msgstr[0] "Naslednja varnostna kopija bo izdelana čez %d dni"
+msgstr[1] "Naslednja varnostna kopija bo izdelana čez %d dan"
+msgstr[2] "Naslednja varnostna kopija bo izdelana čez %d dneva"
+msgstr[3] "Naslednja varnostna kopija bo izdelana čez %d dni"
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:70
+#, c-format
+msgid "Next backup would be %d day from now"
+msgid_plural "Next backup would be %d days from now"
+msgstr[0] "Naslednja varnostna kopija bi lahko bila izdelana čez %d dni"
+msgstr[1] "Naslednja varnostna kopija bi lahko bila izdelana čez %d dan"
+msgstr[2] "Naslednja varnostna kopija bi lahko bila izdelana čez %d dneva"
+msgstr[3] "Naslednja varnostna kopija bi lahko bila izdelana čez %d dni"
 
 #: app/ConfigDeleteRow.vala:12
 msgid "At least three months"
@@ -389,17 +389,25 @@ msgstr "_Vzpostavi povezavo …"
 msgid "Co_ntinue"
 msgstr "Na_daljuj"
 
+#: app/OverviewPage.vala:106
+msgid "Automatic backups disabled"
+msgstr "Samodejno ustvarjanje varnostnih kopij onemogočeno"
+
+#: app/OverviewPage.vala:128
+msgid "None"
+msgstr "Brez"
+
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:39
+#: app/RecentBackupRow.vala:49
 msgid "Today"
 msgstr "Danes"
 
-#: app/RecentBackupRow.vala:41
+#: app/RecentBackupRow.vala:51
 msgid "Yesterday"
 msgstr "Včeraj"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:50
+#: app/RecentBackupRow.vala:60
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
@@ -409,7 +417,7 @@ msgstr[2] "%d dneva"
 msgstr[3] "%d dni"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:62
+#: app/RecentBackupRow.vala:78
 msgctxt "backups"
 msgid "None"
 msgstr "Ni podatka"
@@ -448,15 +456,15 @@ msgstr "%x %X"
 msgid "_OK"
 msgstr "V _redu"
 
-#: app/main.vala:18 monitor/monitor.vala:19
+#: app/main.vala:16 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "Prikaži različico"
 
-#: app/main.vala:19
+#: app/main.vala:17
 msgid "Immediately start a backup"
 msgstr "Takoj začni z ustvarjanjem varnostne kopije"
 
-#: app/main.vala:301
+#: app/main.vala:288
 msgid "translator-credits"
 msgstr ""
 "Matej Urbančič <mateju@src.gnome.org>\n"
@@ -481,7 +489,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:361 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
+#: app/main.vala:348 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
 #: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
 msgid "Déjà Dup Backups"
 msgstr "Varnostne kopije Déjà Dup"
@@ -919,11 +927,11 @@ msgstr "Prezrte mape"
 msgid "These folders are always ignored:"
 msgstr "Te mape so vedno prezrte:"
 
-#: data/ui/ConfigFolderPage.ui:10
+#: data/ui/ConfigFolderPage.ui:9
 msgid "Folders"
 msgstr "Mape"
 
-#: data/ui/ConfigFolderPage.ui:21
+#: data/ui/ConfigFolderPage.ui:25
 msgid "Re_set All Folders…"
 msgstr "Pona_stavi vse mape …"
 
@@ -939,30 +947,26 @@ msgstr "Dodaj mapo za _varnostno kopiranje …"
 msgid "Folders to Back Up"
 msgstr "Mape za varnostne kopije"
 
-#: data/ui/ConfigLocationGroup.ui:9
-msgid "Storage"
-msgstr "Mesta za shranjevanje"
-
-#: data/ui/ConfigLocationGroup.ui:20 data/ui/ConfigLocationGroup.ui:52
-#: data/ui/ConfigLocationGroup.ui:99 data/ui/ConfigLocationGroup.ui:108
-#: data/ui/ConfigLocationGroup.ui:118 data/ui/ConfigLocationGroup.ui:171
+#: data/ui/ConfigLocationGroup.ui:18 data/ui/ConfigLocationGroup.ui:50
+#: data/ui/ConfigLocationGroup.ui:97 data/ui/ConfigLocationGroup.ui:106
+#: data/ui/ConfigLocationGroup.ui:116 data/ui/ConfigLocationGroup.ui:169
 #: data/ui/RestoreTargetDialog.ui:64
 msgid "_Folder"
 msgstr "_Mapa"
 
-#: data/ui/ConfigLocationGroup.ui:32 data/ui/ConfigLocationGroup.ui:64
+#: data/ui/ConfigLocationGroup.ui:30 data/ui/ConfigLocationGroup.ui:62
 msgid "_Reset Account Access"
 msgstr "_Ponastavi dostop do računa"
 
-#: data/ui/ConfigLocationGroup.ui:84
+#: data/ui/ConfigLocationGroup.ui:82
 msgid "Ser_ver Address"
 msgstr "Naslo_v strežnika"
 
-#: data/ui/ConfigLocationGroup.ui:150
+#: data/ui/ConfigLocationGroup.ui:148
 msgid "_Remote"
 msgstr "_Oddaljeni"
 
-#: data/ui/ConfigLocationGroup.ui:161
+#: data/ui/ConfigLocationGroup.ui:159
 msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
 "\">its documentation</a> for how to configure a remote."
@@ -971,7 +975,7 @@ msgstr ""
 "\"https://rclone.org/\">dokumentacijo</a> o tem, kako prilagoditi oddaljeni "
 "sistem."
 
-#: data/ui/ConfigLocationGroup.ui:183
+#: data/ui/ConfigLocationGroup.ui:181
 msgid "_Reset Config Encryption Password"
 msgstr "_Ponastavi šifrirno geslo prilagoditve"
 
@@ -992,19 +996,48 @@ msgstr "Nova varnostna kopija"
 msgid "Help"
 msgstr "Pomoč"
 
-#: data/ui/OverviewPage.ui:50
-msgid "Storage Location"
-msgstr "Mesto shranjevanja"
+#: data/ui/MainWindow.ui:36
+msgid "Schedule"
+msgstr "Urnik"
 
-#: data/ui/OverviewPage.ui:74
-msgid "Browse _Latest Backup Files"
-msgstr "Prebrskaj _zadnje datoteke varnostnih kopij"
+#: data/ui/MainWindow.ui:44
+msgid "Automatic Backup _Frequency"
+msgstr "Pogostost samodejnega ustvarjanja varnostnih kopij"
 
-#: data/ui/OverviewPage.ui:83
+#: data/ui/MainWindow.ui:50
+msgid "_Keep Backups"
+msgstr "_Varnostne kopije ohrani"
+
+#: data/ui/MainWindow.ui:57
+msgid ""
+"The oldest backups will still be deleted earlier if the location is low on "
+"space or kept up to three months longer to avoid deleting related backups."
+msgstr ""
+"Najstarejše varnostne kopije bodo še vedno izbrisane prej, če na dodeljenem "
+"mestu ni dovolj prostora oziroma shranjene do tri mesece dlje, če obstaja "
+"problem brisanja povezanih varnostnih kopij."
+
+#: data/ui/MainWindow.ui:79
+msgid "Storage"
+msgstr "Mesta za shranjevanje"
+
+#: data/ui/OverviewPage.ui:20
+msgid "_Schedule"
+msgstr "_Urnik"
+
+#: data/ui/OverviewPage.ui:40
+msgid "_Folders"
+msgstr "_Mape"
+
+#: data/ui/OverviewPage.ui:56
+msgid "Storage _Location"
+msgstr "Mesto _shranjevanja"
+
+#: data/ui/OverviewPage.ui:86
 msgid "Bro_wse Backups"
 msgstr "Pre_brskaj _varnostne kopije"
 
-#: data/ui/OverviewPage.ui:94
+#: data/ui/OverviewPage.ui:97
 msgid "_Back Up Now"
 msgstr "Ustvari _varnostno kopijo"
 
@@ -1024,31 +1057,6 @@ msgstr "Preizkusi vsake dva _meseca"
 msgid "Con_tinue"
 msgstr "_Nadaljuj"
 
-#: data/ui/PreferencesDialog.ui:12
-msgid "General"
-msgstr "Splošno"
-
-#: data/ui/PreferencesDialog.ui:18
-msgid "Schedule"
-msgstr "Urnik"
-
-#: data/ui/PreferencesDialog.ui:24
-msgid "Automatic Backup _Frequency"
-msgstr "Pogostost samodejnega ustvarjanja varnostnih kopij"
-
-#: data/ui/PreferencesDialog.ui:30
-msgid "_Keep Backups"
-msgstr "_Varnostne kopije ohrani"
-
-#: data/ui/PreferencesDialog.ui:37
-msgid ""
-"The oldest backups will still be deleted earlier if the location is low on "
-"space or kept up to three months longer to avoid deleting related backups."
-msgstr ""
-"Najstarejše varnostne kopije bodo še vedno izbrisane prej, če na dodeljenem "
-"mestu ni dovolj prostora oziroma shranjene do tri mesece dlje, če obstaja "
-"problem brisanja povezanih varnostnih kopij."
-
 #: data/ui/PrimaryMenuButton.ui:15
 msgid "Main Menu"
 msgstr "Glavni meni"
@@ -1058,20 +1066,16 @@ msgid "_Select All"
 msgstr "Izberi _vse"
 
 #: data/ui/PrimaryMenuButton.ui:29
-msgid "_Preferences"
-msgstr "_Nastavitve"
-
-#: data/ui/PrimaryMenuButton.ui:33
 msgid "_Keyboard Shortcuts"
 msgstr "_Tipkovne bližnjice"
 
-#: data/ui/PrimaryMenuButton.ui:37
+#: data/ui/PrimaryMenuButton.ui:33
 msgid "_Help"
 msgstr "_Pomoč"
 
-#: data/ui/PrimaryMenuButton.ui:41
-msgid "_About Backups"
-msgstr "_O programu"
+#: data/ui/PrimaryMenuButton.ui:37
+msgid "_About Déjà Dup Backups"
+msgstr "_O Varnostnih kopijah Déjà Dup"
 
 #: data/ui/RecentBackupRow.ui:10
 msgid "Most Recent Backup"
@@ -1196,11 +1200,11 @@ msgstr "To mesto shranjevanja je prazno"
 msgid "_Date"
 msgstr "_Datum"
 
-#: data/ui/WelcomePage.ui:45
+#: data/ui/WelcomePage.ui:36
 msgid "Create Your First _Backup…"
 msgstr "Ustvari prvo _varnostno kopijo …"
 
-#: data/ui/WelcomePage.ui:66
+#: data/ui/WelcomePage.ui:57
 msgid "_Restore From a Previous Backup…"
 msgstr "_Obnovi iz predhodne varnostne kopije …"
 
@@ -1226,30 +1230,25 @@ msgstr "Konča program"
 
 #: data/ui/help-overlay.ui:38
 msgctxt "shortcut window"
-msgid "Preferences"
-msgstr "Nastavitve"
-
-#: data/ui/help-overlay.ui:44
-msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "Tipkovne bližnjice‫"
 
-#: data/ui/help-overlay.ui:51
+#: data/ui/help-overlay.ui:45
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "Brskanje med datotekami varnostne kopije"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/help-overlay.ui:49
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "Omogoči iskanje"
 
-#: data/ui/help-overlay.ui:61
+#: data/ui/help-overlay.ui:55
 msgctxt "shortcut window"
 msgid "Go up"
 msgstr "Pojdi navzgor"
 
-#: data/ui/help-overlay.ui:67
+#: data/ui/help-overlay.ui:61
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "Izberi vse"
@@ -1468,21 +1467,25 @@ msgstr "Poteka preverjanje za varnostne kopije …"
 msgid "Listing files…"
 msgstr "Izpisovanje seznama datotek …"
 
-#: libdeja/Operation.vala:69 libdeja/duplicity/DuplicityJob.vala:305
+#: libdeja/Operation.vala:70 libdeja/OperationBackup.vala:46
+msgid "Verifying backup…"
+msgstr "Poteka preverjanje zapisa varnostne kopije …"
+
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:305
 #: libdeja/duplicity/DuplicityJob.vala:316
 #: libdeja/duplicity/DuplicityJob.vala:352
 msgid "Preparing…"
 msgstr "Poteka priprava …"
 
-#: libdeja/Operation.vala:138
+#: libdeja/Operation.vala:141
 msgid "Custom tool setup failed."
 msgstr "Nastavitev orodja po meri ni uspela."
 
-#: libdeja/Operation.vala:253
+#: libdeja/Operation.vala:256
 msgid "Once granted, Backups will automatically continue"
 msgstr "Ko je varnostno kopiranje odobreno, se bo samodejno nadaljevalo"
 
-#: libdeja/Operation.vala:256
+#: libdeja/Operation.vala:259
 msgid ""
 "Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials"
@@ -1490,28 +1493,28 @@ msgstr ""
 "Upoštevajte, da boste morali dostop odobriti vsakič, ker vaša seja na "
 "namizju ne podpira shranjevanja poverilnic"
 
-#: libdeja/Operation.vala:261
+#: libdeja/Operation.vala:264
 msgid "_Grant Access…"
 msgstr "_Dovoli dostop …"
 
-#: libdeja/Operation.vala:595
+#: libdeja/Operation.vala:600
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "Za nadaljevanje je treba namestiti navedene pakete:"
 
-#: libdeja/Operation.vala:599
+#: libdeja/Operation.vala:604
 msgid "Required packages need to be installed."
 msgstr "Navedeni paketi morajo biti nameščeni."
 
-#: libdeja/Operation.vala:600
+#: libdeja/Operation.vala:605
 msgid "Required Packages"
 msgstr "Zahtevani paketi"
 
-#: libdeja/Operation.vala:600
+#: libdeja/Operation.vala:605
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Namesti"
 
-#: libdeja/Operation.vala:622
+#: libdeja/Operation.vala:627
 msgid "Installing packages…"
 msgstr "Nameščanje paketov ..."
 
@@ -1522,10 +1525,6 @@ msgid ""
 msgstr ""
 "Varnostne kopije navedenih datotek ni bilo mogoče ustvariti. Preverite, ali "
 "so omogočena dovoljenja za odpiranje."
-
-#: libdeja/OperationBackup.vala:46 libdeja/OperationVerify.vala:37
-msgid "Verifying backup…"
-msgstr "Poteka preverjanje zapisa varnostne kopije …"
 
 #: libdeja/OperationBackup.vala:70
 msgid ""
