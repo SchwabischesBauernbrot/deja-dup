@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-18 16:29+0000\n"
-"PO-Revision-Date: 2025-05-19 01:12+0200\n"
+"POT-Creation-Date: 2025-05-25 15:19+0000\n"
+"PO-Revision-Date: 2025-05-26 03:28+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <ka@li.org>\n"
 "Language: ka\n"
@@ -31,43 +31,43 @@ msgstr "ძებნა"
 msgid "Files"
 msgstr "ფაილები"
 
-#: app/ConfigAutoBackupRow.vala:21
+#: app/ConfigAutoBackupRow.vala:22
 msgid "Back Up _Automatically"
 msgstr "_ავტომატური მარქაფი"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:37
-msgid "Next backup is today."
-msgstr "შემდეგი მარქაფი დღესაა."
-
-#. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:39
-msgid "Next backup would be today."
-msgstr "შემდეგი მარქაფი დღეს იქნებოდა."
-
-#. Translators: this is used when automatic updates are enabled
 #: app/ConfigAutoBackupRow.vala:46
-msgid "Next backup is tomorrow."
-msgstr "შემდეგი მარქაფი ხვალაა."
+msgid "Next backup is today"
+msgstr "შემდეგი მარქაფი დღესაა"
 
 #. Translators: this is used when automatic updates are disabled
 #: app/ConfigAutoBackupRow.vala:48
-msgid "Next backup would be tomorrow."
-msgstr "შემდეგი მარქაფი ხვალ იქნებოდა."
+msgid "Next backup would be today"
+msgstr "შემდეგი მარქაფი დღეს იქნებოდა"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:56
-#, c-format
-msgid "Next backup is %d day from now."
-msgid_plural "Next backup is %d days from now."
-msgstr[0] "შემდეგი მარქაფი დღეიდან %d დღეშია."
+#: app/ConfigAutoBackupRow.vala:55
+msgid "Next backup is tomorrow"
+msgstr "შემდეგი მარქაფი ხვალაა"
 
 #. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:61
+#: app/ConfigAutoBackupRow.vala:57
+msgid "Next backup would be tomorrow"
+msgstr "შემდეგი მარქაფი ხვალ იქნებოდა"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:65
 #, c-format
-msgid "Next backup would be %d day from now."
-msgid_plural "Next backup would be %d days from now."
-msgstr[0] "შემდეგი მარქაფი დღეიდან %d დღეში იქნებოდა."
+msgid "Next backup is %d day from now"
+msgid_plural "Next backup is %d days from now"
+msgstr[0] "შემდეგი მარქაფი დღეიდან %d დღეშია"
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:70
+#, c-format
+msgid "Next backup would be %d day from now"
+msgid_plural "Next backup would be %d days from now"
+msgstr[0] "შემდეგი მარქაფი დღეიდან %d დღეში იქნებოდა"
 
 #: app/ConfigDeleteRow.vala:12
 msgid "At least three months"
@@ -368,24 +368,32 @@ msgstr "_დაკავშირება…"
 msgid "Co_ntinue"
 msgstr "_გაგრძელება"
 
+#: app/OverviewPage.vala:106
+msgid "Automatic backups disabled"
+msgstr "ავტომატური მარქაფები გამორთულია"
+
+#: app/OverviewPage.vala:128
+msgid "None"
+msgstr "არცერთი"
+
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:39
+#: app/RecentBackupRow.vala:49
 msgid "Today"
 msgstr "დღეს"
 
-#: app/RecentBackupRow.vala:41
+#: app/RecentBackupRow.vala:51
 msgid "Yesterday"
 msgstr "გუშინ"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:50
+#: app/RecentBackupRow.vala:60
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
 msgstr[0] "%d დღის წინ"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:62
+#: app/RecentBackupRow.vala:78
 msgctxt "backups"
 msgid "None"
 msgstr "არაფერი"
@@ -423,15 +431,15 @@ msgstr "%x %X"
 msgid "_OK"
 msgstr "_OK"
 
-#: app/main.vala:18 monitor/monitor.vala:19
+#: app/main.vala:16 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "ვერსიის ჩვენება"
 
-#: app/main.vala:19
+#: app/main.vala:17
 msgid "Immediately start a backup"
 msgstr "მარქაფის ახლავე დაწყება"
 
-#: app/main.vala:303
+#: app/main.vala:288
 msgid "translator-credits"
 msgstr "მთარგმნელის შესახებ"
 
@@ -440,7 +448,7 @@ msgstr "მთარგმნელის შესახებ"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:363 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
+#: app/main.vala:348 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
 #: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup მარქაფები"
@@ -876,11 +884,11 @@ msgstr "გამოსატოვებელი საქაღალდე�
 msgid "These folders are always ignored:"
 msgstr "ეს საქაღალდეები ყოველთვის გამოტოვებული იქნება:"
 
-#: data/ui/ConfigFolderPage.ui:10
+#: data/ui/ConfigFolderPage.ui:9
 msgid "Folders"
 msgstr "საქაღალდეები"
 
-#: data/ui/ConfigFolderPage.ui:21
+#: data/ui/ConfigFolderPage.ui:25
 msgid "Re_set All Folders…"
 msgstr "ყველა _საქაღალდის ჩამოყრა…"
 
@@ -896,30 +904,26 @@ msgstr "დამარქაფებ_ული საქაღალდის 
 msgid "Folders to Back Up"
 msgstr "დასამარქაფებელი საქაღლდეები"
 
-#: data/ui/ConfigLocationGroup.ui:9
-msgid "Storage"
-msgstr "საცავი"
-
-#: data/ui/ConfigLocationGroup.ui:20 data/ui/ConfigLocationGroup.ui:52
-#: data/ui/ConfigLocationGroup.ui:99 data/ui/ConfigLocationGroup.ui:108
-#: data/ui/ConfigLocationGroup.ui:118 data/ui/ConfigLocationGroup.ui:171
+#: data/ui/ConfigLocationGroup.ui:18 data/ui/ConfigLocationGroup.ui:50
+#: data/ui/ConfigLocationGroup.ui:97 data/ui/ConfigLocationGroup.ui:106
+#: data/ui/ConfigLocationGroup.ui:116 data/ui/ConfigLocationGroup.ui:169
 #: data/ui/RestoreTargetDialog.ui:64
 msgid "_Folder"
 msgstr "_საქაღალდე"
 
-#: data/ui/ConfigLocationGroup.ui:32 data/ui/ConfigLocationGroup.ui:64
+#: data/ui/ConfigLocationGroup.ui:30 data/ui/ConfigLocationGroup.ui:62
 msgid "_Reset Account Access"
 msgstr "_ანგარიშის წვდომების საწყის მნიშვნელობებზე _დაბრუნება"
 
-#: data/ui/ConfigLocationGroup.ui:84
+#: data/ui/ConfigLocationGroup.ui:82
 msgid "Ser_ver Address"
 msgstr "_სერვერის მისამართი"
 
-#: data/ui/ConfigLocationGroup.ui:150
+#: data/ui/ConfigLocationGroup.ui:148
 msgid "_Remote"
 msgstr "_დაშორებული"
 
-#: data/ui/ConfigLocationGroup.ui:161
+#: data/ui/ConfigLocationGroup.ui:159
 msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
 "\">its documentation</a> for how to configure a remote."
@@ -927,7 +931,7 @@ msgstr ""
 "Rclone მოწინავე ღრუბლოვანი საცავთან მუშაობის პრობლემაა. მეტი დეტალებისთვის "
 "იხილეთ <a href=\"https://rclone.org/\">მისი დოკუმენტაცია</a>."
 
-#: data/ui/ConfigLocationGroup.ui:183
+#: data/ui/ConfigLocationGroup.ui:181
 msgid "_Reset Config Encryption Password"
 msgstr "კონფიგურაციის დაშიფვრის პაროლის ჩამოყ_რა"
 
@@ -948,19 +952,47 @@ msgstr "ახალი მარქაფი"
 msgid "Help"
 msgstr "დახმარება"
 
-#: data/ui/OverviewPage.ui:50
-msgid "Storage Location"
-msgstr "საცავის მდებარეობა"
+#: data/ui/MainWindow.ui:36
+msgid "Schedule"
+msgstr "განრიგი"
 
-#: data/ui/OverviewPage.ui:74
-msgid "Browse _Latest Backup Files"
-msgstr "უახ_კლესი დამარქაფებული ფაილების დათვალიერება"
+#: data/ui/MainWindow.ui:44
+msgid "Automatic Backup _Frequency"
+msgstr "ავტომატური მარქაფის _სიხშირე"
 
-#: data/ui/OverviewPage.ui:83
+#: data/ui/MainWindow.ui:50
+msgid "_Keep Backups"
+msgstr "მარქაფების _დატოვება"
+
+#: data/ui/MainWindow.ui:57
+msgid ""
+"The oldest backups will still be deleted earlier if the location is low on "
+"space or kept up to three months longer to avoid deleting related backups."
+msgstr ""
+"უძველესი მარქაფები წაიშლება, როცა მდებარეობაზე ადგილი ცოტა დარჩება, ან "
+"მარქაფები 3 თვეზე ძველია."
+
+#: data/ui/MainWindow.ui:79
+msgid "Storage"
+msgstr "საცავი"
+
+#: data/ui/OverviewPage.ui:20
+msgid "_Schedule"
+msgstr "_დაგეგმვა"
+
+#: data/ui/OverviewPage.ui:40
+msgid "_Folders"
+msgstr "სა_ქაღალდეები"
+
+#: data/ui/OverviewPage.ui:56
+msgid "Storage _Location"
+msgstr "საცა_ვის მდებარეობა"
+
+#: data/ui/OverviewPage.ui:86
 msgid "Bro_wse Backups"
 msgstr "მარქაფების და_თვალიერება"
 
-#: data/ui/OverviewPage.ui:94
+#: data/ui/OverviewPage.ui:97
 msgid "_Back Up Now"
 msgstr "ახლა _დამარქაფება"
 
@@ -980,30 +1012,6 @@ msgstr "ტესტირება _ყოველ ორ თვეში"
 msgid "Con_tinue"
 msgstr "_გაგრძელება"
 
-#: data/ui/PreferencesDialog.ui:12
-msgid "General"
-msgstr "საერთო"
-
-#: data/ui/PreferencesDialog.ui:18
-msgid "Schedule"
-msgstr "განრიგი"
-
-#: data/ui/PreferencesDialog.ui:24
-msgid "Automatic Backup _Frequency"
-msgstr "ავტომატური მარქაფის _სიხშირე"
-
-#: data/ui/PreferencesDialog.ui:30
-msgid "_Keep Backups"
-msgstr "მარქაფების _დატოვება"
-
-#: data/ui/PreferencesDialog.ui:37
-msgid ""
-"The oldest backups will still be deleted earlier if the location is low on "
-"space or kept up to three months longer to avoid deleting related backups."
-msgstr ""
-"უძველესი მარქაფები წაიშლება, როცა მდებარეობაზე ადგილი ცოტა დარჩება, ან "
-"მარქაფები 3 თვეზე ძველია."
-
 #: data/ui/PrimaryMenuButton.ui:15
 msgid "Main Menu"
 msgstr "მთავარი მენიუ"
@@ -1013,20 +1021,16 @@ msgid "_Select All"
 msgstr "ყველაფრის _მონიშვნა"
 
 #: data/ui/PrimaryMenuButton.ui:29
-msgid "_Preferences"
-msgstr "_პარამეტრები"
-
-#: data/ui/PrimaryMenuButton.ui:33
 msgid "_Keyboard Shortcuts"
 msgstr "_კლავიატურის მალსახმობები"
 
-#: data/ui/PrimaryMenuButton.ui:37
+#: data/ui/PrimaryMenuButton.ui:33
 msgid "_Help"
 msgstr "_დახმარება"
 
-#: data/ui/PrimaryMenuButton.ui:41
-msgid "_About Backups"
-msgstr "მარქაფების შესახებ"
+#: data/ui/PrimaryMenuButton.ui:37
+msgid "_About Déjà Dup Backups"
+msgstr "Déjà Dup-ის მარქაფების შესახებ"
 
 #: data/ui/RecentBackupRow.ui:10
 msgid "Most Recent Backup"
@@ -1151,11 +1155,11 @@ msgstr "ეს საცავის მდებარეობა ცარი
 msgid "_Date"
 msgstr "_თარიღი"
 
-#: data/ui/WelcomePage.ui:45
+#: data/ui/WelcomePage.ui:36
 msgid "Create Your First _Backup…"
 msgstr "შექმენით თქვენი პირველი _მარქაფი…"
 
-#: data/ui/WelcomePage.ui:66
+#: data/ui/WelcomePage.ui:57
 msgid "_Restore From a Previous Backup…"
 msgstr "აღდგენა _წინა მარქაფიდან…"
 
@@ -1181,30 +1185,25 @@ msgstr "დასრულება"
 
 #: data/ui/help-overlay.ui:38
 msgctxt "shortcut window"
-msgid "Preferences"
-msgstr "პარამეტრები"
-
-#: data/ui/help-overlay.ui:44
-msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "კლავიატურის მალსახმობები"
 
-#: data/ui/help-overlay.ui:51
+#: data/ui/help-overlay.ui:45
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "დამარქაფებული ფაილების მოძებნა"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/help-overlay.ui:49
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "ძებნა"
 
-#: data/ui/help-overlay.ui:61
+#: data/ui/help-overlay.ui:55
 msgctxt "shortcut window"
 msgid "Go up"
 msgstr "მაღლა ასვლა"
 
-#: data/ui/help-overlay.ui:67
+#: data/ui/help-overlay.ui:61
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "ყველაფრის მონიშვნა"
@@ -1427,21 +1426,25 @@ msgstr "მარქაფების შემოწმება…"
 msgid "Listing files…"
 msgstr "ფაილების სია…"
 
-#: libdeja/Operation.vala:69 libdeja/duplicity/DuplicityJob.vala:305
+#: libdeja/Operation.vala:70 libdeja/OperationBackup.vala:46
+msgid "Verifying backup…"
+msgstr "მარქაფის გადამოწმება…"
+
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:305
 #: libdeja/duplicity/DuplicityJob.vala:316
 #: libdeja/duplicity/DuplicityJob.vala:352
 msgid "Preparing…"
 msgstr "მომზადება…"
 
-#: libdeja/Operation.vala:138
+#: libdeja/Operation.vala:141
 msgid "Custom tool setup failed."
 msgstr "მომხმარებლის პროგრამის მორგება ჩავარდა."
 
-#: libdeja/Operation.vala:253
+#: libdeja/Operation.vala:256
 msgid "Once granted, Backups will automatically continue"
 msgstr "მინიჭების შემდეგ მარქაფები ავტომატურად გაგრძელდება"
 
-#: libdeja/Operation.vala:256
+#: libdeja/Operation.vala:259
 msgid ""
 "Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials"
@@ -1450,28 +1453,28 @@ msgstr ""
 "თქვენი სამუშაო მაგიდის სესიას ავტორიზაციის დეტალების შენახვის მხარდაჭერა არ "
 "გააჩნია"
 
-#: libdeja/Operation.vala:261
+#: libdeja/Operation.vala:264
 msgid "_Grant Access…"
 msgstr "წვდომის _მინიჭება…"
 
-#: libdeja/Operation.vala:595
+#: libdeja/Operation.vala:600
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "გასაგრძელებლად აუცილებელია შემდეგი პაკეტების დაყენება:"
 
-#: libdeja/Operation.vala:599
+#: libdeja/Operation.vala:604
 msgid "Required packages need to be installed."
 msgstr "აუცილებელია საჭირო პაკეტების დაყენება."
 
-#: libdeja/Operation.vala:600
+#: libdeja/Operation.vala:605
 msgid "Required Packages"
 msgstr "საჭირო პაკეტები"
 
-#: libdeja/Operation.vala:600
+#: libdeja/Operation.vala:605
 msgctxt "verb"
 msgid "_Install"
 msgstr "_დაყენება"
 
-#: libdeja/Operation.vala:622
+#: libdeja/Operation.vala:627
 msgid "Installing packages…"
 msgstr "პაკეტების დაყენება…"
 
@@ -1482,10 +1485,6 @@ msgid ""
 msgstr ""
 "შეუძლებელია შემდეგი ფაილების მარქაფი.  დარწმუნდით, რომ შეგიძლიათ, გახსნათ "
 "ისინი."
-
-#: libdeja/OperationBackup.vala:46 libdeja/OperationVerify.vala:37
-msgid "Verifying backup…"
-msgstr "მარქაფის გადამოწმება…"
 
 #: libdeja/OperationBackup.vala:70
 msgid ""
@@ -1758,6 +1757,22 @@ msgstr ""
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "მარქაფი მაშინ დაიწყება, როცა ქსელი გაზომვადი არ იქნება."
+
+#~ msgid "Browse _Latest Backup Files"
+#~ msgstr "უახ_კლესი დამარქაფებული ფაილების დათვალიერება"
+
+#~ msgid "General"
+#~ msgstr "საერთო"
+
+#~ msgid "_Preferences"
+#~ msgstr "_პარამეტრები"
+
+#~ msgid "_About Backups"
+#~ msgstr "მარქაფების შესახებ"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Preferences"
+#~ msgstr "პარამეტრები"
 
 #~ msgid ""
 #~ "Restoring is a breeze — browse your files and select which to restore"
