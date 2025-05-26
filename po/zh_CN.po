@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-19 19:58+0000\n"
-"PO-Revision-Date: 2025-05-23 19:07+0800\n"
+"POT-Creation-Date: 2025-05-25 15:19+0000\n"
+"PO-Revision-Date: 2025-05-26 17:10+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -34,43 +34,43 @@ msgstr "搜索"
 msgid "Files"
 msgstr "文件"
 
-#: app/ConfigAutoBackupRow.vala:21
+#: app/ConfigAutoBackupRow.vala:22
 msgid "Back Up _Automatically"
 msgstr "自动备份(_A)"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:37
-msgid "Next backup is today."
-msgstr "下一次备份在今天。"
-
-#. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:39
-msgid "Next backup would be today."
-msgstr "下一次备份将在今天。"
-
-#. Translators: this is used when automatic updates are enabled
 #: app/ConfigAutoBackupRow.vala:46
-msgid "Next backup is tomorrow."
-msgstr "下一次备份在明天。"
+msgid "Next backup is today"
+msgstr "下一次备份在今天"
 
 #. Translators: this is used when automatic updates are disabled
 #: app/ConfigAutoBackupRow.vala:48
-msgid "Next backup would be tomorrow."
-msgstr "下一次备份将在明天。"
+msgid "Next backup would be today"
+msgstr "下一次备份将在今天"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:56
-#, c-format
-msgid "Next backup is %d day from now."
-msgid_plural "Next backup is %d days from now."
-msgstr[0] "下一次备份在 %d 天之后。"
+#: app/ConfigAutoBackupRow.vala:55
+msgid "Next backup is tomorrow"
+msgstr "下一次备份在明天"
 
 #. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:61
+#: app/ConfigAutoBackupRow.vala:57
+msgid "Next backup would be tomorrow"
+msgstr "下一次备份将在明天"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:65
 #, c-format
-msgid "Next backup would be %d day from now."
-msgid_plural "Next backup would be %d days from now."
-msgstr[0] "下一次备份将在 %d 天之后。"
+msgid "Next backup is %d day from now"
+msgid_plural "Next backup is %d days from now"
+msgstr[0] "下一次备份在 %d 天之后"
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:70
+#, c-format
+msgid "Next backup would be %d day from now"
+msgid_plural "Next backup would be %d days from now"
+msgstr[0] "下一次备份将在 %d 天之后"
 
 #: app/ConfigDeleteRow.vala:12
 msgid "At least three months"
@@ -368,24 +368,32 @@ msgstr "连接(_C)…"
 msgid "Co_ntinue"
 msgstr "继续(_N)"
 
+#: app/OverviewPage.vala:106
+msgid "Automatic backups disabled"
+msgstr "自动备份已禁用"
+
+#: app/OverviewPage.vala:128
+msgid "None"
+msgstr "无"
+
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:39
+#: app/RecentBackupRow.vala:49
 msgid "Today"
 msgstr "今天"
 
-#: app/RecentBackupRow.vala:41
+#: app/RecentBackupRow.vala:51
 msgid "Yesterday"
 msgstr "昨天"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:50
+#: app/RecentBackupRow.vala:60
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
 msgstr[0] "%d 天前"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:62
+#: app/RecentBackupRow.vala:78
 msgctxt "backups"
 msgid "None"
 msgstr "无"
@@ -423,15 +431,15 @@ msgstr "%x %X"
 msgid "_OK"
 msgstr "确定(_O)"
 
-#: app/main.vala:18 monitor/monitor.vala:19
+#: app/main.vala:16 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "显示版本"
 
-#: app/main.vala:19
+#: app/main.vala:17
 msgid "Immediately start a backup"
 msgstr "立即开始备份"
 
-#: app/main.vala:303
+#: app/main.vala:288
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -462,7 +470,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:363 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
+#: app/main.vala:348 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
 #: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup 备份"
@@ -850,11 +858,11 @@ msgstr "要忽略的文件夹"
 msgid "These folders are always ignored:"
 msgstr "这些文件夹总是被忽略："
 
-#: data/ui/ConfigFolderPage.ui:10
+#: data/ui/ConfigFolderPage.ui:9
 msgid "Folders"
 msgstr "文件夹"
 
-#: data/ui/ConfigFolderPage.ui:21
+#: data/ui/ConfigFolderPage.ui:25
 msgid "Re_set All Folders…"
 msgstr "重置所有文件夹(_S)…"
 
@@ -870,30 +878,26 @@ msgstr "添加备份文件夹(_U)…"
 msgid "Folders to Back Up"
 msgstr "要备份的文件夹"
 
-#: data/ui/ConfigLocationGroup.ui:9
-msgid "Storage"
-msgstr "存储"
-
-#: data/ui/ConfigLocationGroup.ui:20 data/ui/ConfigLocationGroup.ui:52
-#: data/ui/ConfigLocationGroup.ui:99 data/ui/ConfigLocationGroup.ui:108
-#: data/ui/ConfigLocationGroup.ui:118 data/ui/ConfigLocationGroup.ui:171
+#: data/ui/ConfigLocationGroup.ui:18 data/ui/ConfigLocationGroup.ui:50
+#: data/ui/ConfigLocationGroup.ui:97 data/ui/ConfigLocationGroup.ui:106
+#: data/ui/ConfigLocationGroup.ui:116 data/ui/ConfigLocationGroup.ui:169
 #: data/ui/RestoreTargetDialog.ui:64
 msgid "_Folder"
 msgstr "文件夹(_F)"
 
-#: data/ui/ConfigLocationGroup.ui:32 data/ui/ConfigLocationGroup.ui:64
+#: data/ui/ConfigLocationGroup.ui:30 data/ui/ConfigLocationGroup.ui:62
 msgid "_Reset Account Access"
 msgstr "重置帐户访问(_R)"
 
-#: data/ui/ConfigLocationGroup.ui:84
+#: data/ui/ConfigLocationGroup.ui:82
 msgid "Ser_ver Address"
 msgstr "服务器地址(_V)"
 
-#: data/ui/ConfigLocationGroup.ui:150
+#: data/ui/ConfigLocationGroup.ui:148
 msgid "_Remote"
 msgstr "远程(_R)"
 
-#: data/ui/ConfigLocationGroup.ui:161
+#: data/ui/ConfigLocationGroup.ui:159
 msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
 "\">its documentation</a> for how to configure a remote."
@@ -901,7 +905,7 @@ msgstr ""
 "Rclone 是一个高级云存储工具。查阅<a href=\"https://rclone.org/\">文档</a>了解"
 "如何配置远程备份。"
 
-#: data/ui/ConfigLocationGroup.ui:183
+#: data/ui/ConfigLocationGroup.ui:181
 msgid "_Reset Config Encryption Password"
 msgstr "重置配置加密密码(_R)"
 
@@ -922,19 +926,47 @@ msgstr "新建备份"
 msgid "Help"
 msgstr "帮助"
 
-#: data/ui/OverviewPage.ui:50
-msgid "Storage Location"
-msgstr "存储位置"
+#: data/ui/MainWindow.ui:36
+msgid "Schedule"
+msgstr "计划"
 
-#: data/ui/OverviewPage.ui:74
-msgid "Browse _Latest Backup Files"
-msgstr "浏览最新备份的文件(_L)"
+#: data/ui/MainWindow.ui:44
+msgid "Automatic Backup _Frequency"
+msgstr "自动备份频率(_F)"
 
-#: data/ui/OverviewPage.ui:83
+#: data/ui/MainWindow.ui:50
+msgid "_Keep Backups"
+msgstr "保留备份(_K)"
+
+#: data/ui/MainWindow.ui:57
+msgid ""
+"The oldest backups will still be deleted earlier if the location is low on "
+"space or kept up to three months longer to avoid deleting related backups."
+msgstr ""
+"如果存储位置的空间不足，仍会提前删除最旧的备份。可以选择保留三个月以上的时间"
+"来避免删除相关备份。"
+
+#: data/ui/MainWindow.ui:79
+msgid "Storage"
+msgstr "存储"
+
+#: data/ui/OverviewPage.ui:20
+msgid "_Schedule"
+msgstr "计划(_S)"
+
+#: data/ui/OverviewPage.ui:40
+msgid "_Folders"
+msgstr "文件夹(_F)"
+
+#: data/ui/OverviewPage.ui:56
+msgid "Storage _Location"
+msgstr "存储位置(_L)"
+
+#: data/ui/OverviewPage.ui:86
 msgid "Bro_wse Backups"
 msgstr "浏览备份(_W)"
 
-#: data/ui/OverviewPage.ui:94
+#: data/ui/OverviewPage.ui:97
 msgid "_Back Up Now"
 msgstr "立即备份(_B)"
 
@@ -954,30 +986,6 @@ msgstr "每两个月测试一次(_M)"
 msgid "Con_tinue"
 msgstr "继续(_T)"
 
-#: data/ui/PreferencesDialog.ui:12
-msgid "General"
-msgstr "常规"
-
-#: data/ui/PreferencesDialog.ui:18
-msgid "Schedule"
-msgstr "计划"
-
-#: data/ui/PreferencesDialog.ui:24
-msgid "Automatic Backup _Frequency"
-msgstr "自动备份频率(_F)"
-
-#: data/ui/PreferencesDialog.ui:30
-msgid "_Keep Backups"
-msgstr "保留备份(_K)"
-
-#: data/ui/PreferencesDialog.ui:37
-msgid ""
-"The oldest backups will still be deleted earlier if the location is low on "
-"space or kept up to three months longer to avoid deleting related backups."
-msgstr ""
-"如果存储位置的空间不足，仍会提前删除最旧的备份。可以选择保留三个月以上的时间"
-"来避免删除相关备份。"
-
 #: data/ui/PrimaryMenuButton.ui:15
 msgid "Main Menu"
 msgstr "主菜单"
@@ -987,20 +995,16 @@ msgid "_Select All"
 msgstr "全选(_S)"
 
 #: data/ui/PrimaryMenuButton.ui:29
-msgid "_Preferences"
-msgstr "首选项(_P)"
-
-#: data/ui/PrimaryMenuButton.ui:33
 msgid "_Keyboard Shortcuts"
 msgstr "快捷键(_K)"
 
-#: data/ui/PrimaryMenuButton.ui:37
+#: data/ui/PrimaryMenuButton.ui:33
 msgid "_Help"
 msgstr "帮助(_H)"
 
-#: data/ui/PrimaryMenuButton.ui:41
-msgid "_About Backups"
-msgstr "关于备份(_A)"
+#: data/ui/PrimaryMenuButton.ui:37
+msgid "_About Déjà Dup Backups"
+msgstr "关于 Déjà Dup 备份(_A)"
 
 #: data/ui/RecentBackupRow.ui:10
 msgid "Most Recent Backup"
@@ -1123,11 +1127,11 @@ msgstr "此存储位置是空的"
 msgid "_Date"
 msgstr "日期(_D)"
 
-#: data/ui/WelcomePage.ui:45
+#: data/ui/WelcomePage.ui:36
 msgid "Create Your First _Backup…"
 msgstr "创建您的第一个备份(_B)…"
 
-#: data/ui/WelcomePage.ui:66
+#: data/ui/WelcomePage.ui:57
 msgid "_Restore From a Previous Backup…"
 msgstr "从以前的备份中恢复(_R)…"
 
@@ -1153,30 +1157,25 @@ msgstr "退出"
 
 #: data/ui/help-overlay.ui:38
 msgctxt "shortcut window"
-msgid "Preferences"
-msgstr "首选项"
-
-#: data/ui/help-overlay.ui:44
-msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "快捷键"
 
-#: data/ui/help-overlay.ui:51
+#: data/ui/help-overlay.ui:45
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "浏览已备份的文件"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/help-overlay.ui:49
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "搜索"
 
-#: data/ui/help-overlay.ui:61
+#: data/ui/help-overlay.ui:55
 msgctxt "shortcut window"
 msgid "Go up"
 msgstr "向上"
 
-#: data/ui/help-overlay.ui:67
+#: data/ui/help-overlay.ui:61
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "全选"
@@ -1695,6 +1694,22 @@ msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "备份将在不按流量计费的网络连接可用时开始。"
 
+#~ msgid "Browse _Latest Backup Files"
+#~ msgstr "浏览最新备份的文件(_L)"
+
+#~ msgid "General"
+#~ msgstr "常规"
+
+#~ msgid "_Preferences"
+#~ msgstr "首选项(_P)"
+
+#~ msgid "_About Backups"
+#~ msgstr "关于备份(_A)"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Preferences"
+#~ msgstr "首选项"
+
 #~ msgid ""
 #~ "Restoring is a breeze — browse your files and select which to restore"
 #~ msgstr "轻松恢复——浏览您的文件，选择要恢复的部分"
@@ -1973,9 +1988,6 @@ msgstr "备份将在不按流量计费的网络连接可用时开始。"
 
 #~ msgid "Select"
 #~ msgstr "选择"
-
-#~ msgid "Automatic backup"
-#~ msgstr "自动备份"
 
 #~ msgid "_Show password"
 #~ msgstr "显示密码(_S)"
