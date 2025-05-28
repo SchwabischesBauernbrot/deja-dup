@@ -49,8 +49,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-18 12:13+0000\n"
-"PO-Revision-Date: 2025-05-18 10:30-0300\n"
+"POT-Creation-Date: 2025-05-25 15:19+0000\n"
+"PO-Revision-Date: 2025-05-28 08:05-0300\n"
 "Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao>\n"
 "Language: pt_BR\n"
@@ -79,45 +79,45 @@ msgstr "Pesquisar"
 msgid "Files"
 msgstr "Arquivos"
 
-#: app/ConfigAutoBackupRow.vala:21
+#: app/ConfigAutoBackupRow.vala:22
 msgid "Back Up _Automatically"
 msgstr "Fazer backup _automaticamente"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:37
-msgid "Next backup is today."
-msgstr "O próximo backup é hoje."
-
-#. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:39
-msgid "Next backup would be today."
-msgstr "O próximo backup será hoje."
-
-#. Translators: this is used when automatic updates are enabled
 #: app/ConfigAutoBackupRow.vala:46
-msgid "Next backup is tomorrow."
-msgstr "O próximo backup é amanhã."
+msgid "Next backup is today"
+msgstr "O próximo backup é hoje"
 
 #. Translators: this is used when automatic updates are disabled
 #: app/ConfigAutoBackupRow.vala:48
-msgid "Next backup would be tomorrow."
-msgstr "O próximo backup será amanhã."
+msgid "Next backup would be today"
+msgstr "O próximo backup será hoje"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:56
-#, c-format
-msgid "Next backup is %d day from now."
-msgid_plural "Next backup is %d days from now."
-msgstr[0] "O próximo backup será daqui %d dia."
-msgstr[1] "O próximo backup será daqui %d dias."
+#: app/ConfigAutoBackupRow.vala:55
+msgid "Next backup is tomorrow"
+msgstr "O próximo backup é amanhã"
 
 #. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:61
+#: app/ConfigAutoBackupRow.vala:57
+msgid "Next backup would be tomorrow"
+msgstr "O próximo backup será amanhã"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:65
 #, c-format
-msgid "Next backup would be %d day from now."
-msgid_plural "Next backup would be %d days from now."
-msgstr[0] "O próximo backup será daqui %d dia a partir de agora."
-msgstr[1] "O próximo backup será daqui %d dias a partir de agora."
+msgid "Next backup is %d day from now"
+msgid_plural "Next backup is %d days from now"
+msgstr[0] "O próximo backup será daqui %d dia"
+msgstr[1] "O próximo backup será daqui %d dias"
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:70
+#, c-format
+msgid "Next backup would be %d day from now"
+msgid_plural "Next backup would be %d days from now"
+msgstr[0] "O próximo backup será daqui %d dia a partir de agora"
+msgstr[1] "O próximo backup será daqui %d dias a partir de agora"
 
 #: app/ConfigDeleteRow.vala:12
 msgid "At least three months"
@@ -425,17 +425,25 @@ msgstr "_Conectar…"
 msgid "Co_ntinue"
 msgstr "Co_ntinuar"
 
+#: app/OverviewPage.vala:106
+msgid "Automatic backups disabled"
+msgstr "Backup automático desativado"
+
+#: app/OverviewPage.vala:128
+msgid "None"
+msgstr "Nenhum"
+
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:39
+#: app/RecentBackupRow.vala:49
 msgid "Today"
 msgstr "Hoje"
 
-#: app/RecentBackupRow.vala:41
+#: app/RecentBackupRow.vala:51
 msgid "Yesterday"
 msgstr "Ontem"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:50
+#: app/RecentBackupRow.vala:60
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
@@ -443,7 +451,7 @@ msgstr[0] "%d dia atrás"
 msgstr[1] "%d dias atrás"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:62
+#: app/RecentBackupRow.vala:78
 msgctxt "backups"
 msgid "None"
 msgstr "Nenhum"
@@ -484,16 +492,16 @@ msgid "_OK"
 msgstr "_OK"
 
 # Opção de linha de comando -- Rafael
-#: app/main.vala:18 monitor/monitor.vala:19
+#: app/main.vala:16 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "Mostra a versão"
 
 # Opção de linha de comando -- Rafael
-#: app/main.vala:19
+#: app/main.vala:17
 msgid "Immediately start a backup"
 msgstr "Inicia um backup imediatamente"
 
-#: app/main.vala:301
+#: app/main.vala:288
 msgid "translator-credits"
 msgstr ""
 "Contribuições do GNOME:\n"
@@ -543,7 +551,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:361 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
+#: app/main.vala:348 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
 #: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Backups"
@@ -979,11 +987,11 @@ msgstr "Pastas para ignorar"
 msgid "These folders are always ignored:"
 msgstr "Estas pastas são sempre ignoradas:"
 
-#: data/ui/ConfigFolderPage.ui:10
+#: data/ui/ConfigFolderPage.ui:9
 msgid "Folders"
 msgstr "Pastas"
 
-#: data/ui/ConfigFolderPage.ui:21
+#: data/ui/ConfigFolderPage.ui:25
 msgid "Re_set All Folders…"
 msgstr "Re_definir todas as pastas…"
 
@@ -999,30 +1007,26 @@ msgstr "Adicionar pasta de back_up…"
 msgid "Folders to Back Up"
 msgstr "Pastas para fazer backup"
 
-#: data/ui/ConfigLocationGroup.ui:9
-msgid "Storage"
-msgstr "Armazenamento"
-
-#: data/ui/ConfigLocationGroup.ui:20 data/ui/ConfigLocationGroup.ui:52
-#: data/ui/ConfigLocationGroup.ui:99 data/ui/ConfigLocationGroup.ui:108
-#: data/ui/ConfigLocationGroup.ui:118 data/ui/ConfigLocationGroup.ui:171
+#: data/ui/ConfigLocationGroup.ui:18 data/ui/ConfigLocationGroup.ui:50
+#: data/ui/ConfigLocationGroup.ui:97 data/ui/ConfigLocationGroup.ui:106
+#: data/ui/ConfigLocationGroup.ui:116 data/ui/ConfigLocationGroup.ui:169
 #: data/ui/RestoreTargetDialog.ui:64
 msgid "_Folder"
 msgstr "_Pasta"
 
-#: data/ui/ConfigLocationGroup.ui:32 data/ui/ConfigLocationGroup.ui:64
+#: data/ui/ConfigLocationGroup.ui:30 data/ui/ConfigLocationGroup.ui:62
 msgid "_Reset Account Access"
 msgstr "_Redefinir acesso da conta"
 
-#: data/ui/ConfigLocationGroup.ui:84
+#: data/ui/ConfigLocationGroup.ui:82
 msgid "Ser_ver Address"
 msgstr "Endereço do ser_vidor"
 
-#: data/ui/ConfigLocationGroup.ui:150
+#: data/ui/ConfigLocationGroup.ui:148
 msgid "_Remote"
 msgstr "_Remoto"
 
-#: data/ui/ConfigLocationGroup.ui:161
+#: data/ui/ConfigLocationGroup.ui:159
 msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
 "\">its documentation</a> for how to configure a remote."
@@ -1031,7 +1035,7 @@ msgstr ""
 "href=\"https://rclone.org/\">sua documentação</a> para saber como configurar "
 "um remoto."
 
-#: data/ui/ConfigLocationGroup.ui:183
+#: data/ui/ConfigLocationGroup.ui:181
 msgid "_Reset Config Encryption Password"
 msgstr "_Redefinir configuração de senha de criptografia"
 
@@ -1052,19 +1056,48 @@ msgstr "Novo backup"
 msgid "Help"
 msgstr "Ajuda"
 
-#: data/ui/OverviewPage.ui:50
-msgid "Storage Location"
-msgstr "Local de armazenamento"
+#: data/ui/MainWindow.ui:36
+msgid "Schedule"
+msgstr "Agendar"
 
-#: data/ui/OverviewPage.ui:74
-msgid "Browse _Latest Backup Files"
-msgstr "Navegar ú_ltimos arquivos do backup"
+#: data/ui/MainWindow.ui:44
+msgid "Automatic Backup _Frequency"
+msgstr "_Frequência do backup automático"
 
-#: data/ui/OverviewPage.ui:83
+#: data/ui/MainWindow.ui:50
+msgid "_Keep Backups"
+msgstr "_Manter backups"
+
+#: data/ui/MainWindow.ui:57
+msgid ""
+"The oldest backups will still be deleted earlier if the location is low on "
+"space or kept up to three months longer to avoid deleting related backups."
+msgstr ""
+"Os backups mais antigos ainda serão excluídos anteriormente se o local "
+"estiver com pouco espaço ou mantidos por até mais três meses para evitar a "
+"exclusão de backups relacionados."
+
+#: data/ui/MainWindow.ui:79
+msgid "Storage"
+msgstr "Armazenamento"
+
+#: data/ui/OverviewPage.ui:20
+msgid "_Schedule"
+msgstr "_Agendar"
+
+#: data/ui/OverviewPage.ui:40
+msgid "_Folders"
+msgstr "_Pastas"
+
+#: data/ui/OverviewPage.ui:56
+msgid "Storage _Location"
+msgstr "_Local de armazenamento"
+
+#: data/ui/OverviewPage.ui:86
 msgid "Bro_wse Backups"
 msgstr "Nav_egar backups"
 
-#: data/ui/OverviewPage.ui:94
+#: data/ui/OverviewPage.ui:97
 msgid "_Back Up Now"
 msgstr "Fazer _backup agora"
 
@@ -1084,31 +1117,6 @@ msgstr "Testar a cada dois _meses"
 msgid "Con_tinue"
 msgstr "Con_tinuar"
 
-#: data/ui/PreferencesDialog.ui:12
-msgid "General"
-msgstr "Geral"
-
-#: data/ui/PreferencesDialog.ui:18
-msgid "Schedule"
-msgstr "Agendar"
-
-#: data/ui/PreferencesDialog.ui:24
-msgid "Automatic Backup _Frequency"
-msgstr "_Frequência do backup automático"
-
-#: data/ui/PreferencesDialog.ui:30
-msgid "_Keep Backups"
-msgstr "_Manter backups"
-
-#: data/ui/PreferencesDialog.ui:37
-msgid ""
-"The oldest backups will still be deleted earlier if the location is low on "
-"space or kept up to three months longer to avoid deleting related backups."
-msgstr ""
-"Os backups mais antigos ainda serão excluídos anteriormente se o local "
-"estiver com pouco espaço ou mantidos por até mais três meses para evitar a "
-"exclusão de backups relacionados."
-
 #: data/ui/PrimaryMenuButton.ui:15
 msgid "Main Menu"
 msgstr "Menu principal"
@@ -1118,20 +1126,16 @@ msgid "_Select All"
 msgstr "Selecionar _todos"
 
 #: data/ui/PrimaryMenuButton.ui:29
-msgid "_Preferences"
-msgstr "_Preferências"
-
-#: data/ui/PrimaryMenuButton.ui:33
 msgid "_Keyboard Shortcuts"
 msgstr "A_talhos de teclado"
 
-#: data/ui/PrimaryMenuButton.ui:37
+#: data/ui/PrimaryMenuButton.ui:33
 msgid "_Help"
 msgstr "Aj_uda"
 
-#: data/ui/PrimaryMenuButton.ui:41
-msgid "_About Backups"
-msgstr "_Sobre o Backups"
+#: data/ui/PrimaryMenuButton.ui:37
+msgid "_About Déjà Dup Backups"
+msgstr "_Sobre o Déjà Dup Backups"
 
 #: data/ui/RecentBackupRow.ui:10
 msgid "Most Recent Backup"
@@ -1256,11 +1260,11 @@ msgstr "Este local de armazenamento está vazio"
 msgid "_Date"
 msgstr "_Data"
 
-#: data/ui/WelcomePage.ui:45
+#: data/ui/WelcomePage.ui:36
 msgid "Create Your First _Backup…"
 msgstr "Criar seu primeiro _backup…"
 
-#: data/ui/WelcomePage.ui:66
+#: data/ui/WelcomePage.ui:57
 msgid "_Restore From a Previous Backup…"
 msgstr "_Restaurar de um backup anterior…"
 
@@ -1286,30 +1290,25 @@ msgstr "Sai"
 
 #: data/ui/help-overlay.ui:38
 msgctxt "shortcut window"
-msgid "Preferences"
-msgstr "Preferências"
-
-#: data/ui/help-overlay.ui:44
-msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "Atalhos de teclado"
 
-#: data/ui/help-overlay.ui:51
+#: data/ui/help-overlay.ui:45
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "Navegação de arquivos backup"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/help-overlay.ui:49
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "Pesquisa"
 
-#: data/ui/help-overlay.ui:61
+#: data/ui/help-overlay.ui:55
 msgctxt "shortcut window"
 msgid "Go up"
 msgstr "Para cima"
 
-#: data/ui/help-overlay.ui:67
+#: data/ui/help-overlay.ui:61
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "Seleciona tudo"
@@ -1534,21 +1533,25 @@ msgstr "Verificando por backups…"
 msgid "Listing files…"
 msgstr "Listando arquivos…"
 
-#: libdeja/Operation.vala:69 libdeja/duplicity/DuplicityJob.vala:305
+#: libdeja/Operation.vala:70 libdeja/OperationBackup.vala:46
+msgid "Verifying backup…"
+msgstr "Verificando backup…"
+
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:305
 #: libdeja/duplicity/DuplicityJob.vala:316
 #: libdeja/duplicity/DuplicityJob.vala:352
 msgid "Preparing…"
 msgstr "Preparando…"
 
-#: libdeja/Operation.vala:138
+#: libdeja/Operation.vala:141
 msgid "Custom tool setup failed."
 msgstr "Configuração da ferramenta personalizada falhou."
 
-#: libdeja/Operation.vala:253
+#: libdeja/Operation.vala:256
 msgid "Once granted, Backups will automatically continue"
 msgstr "Assim que concedido, backups continuarão automaticamente"
 
-#: libdeja/Operation.vala:256
+#: libdeja/Operation.vala:259
 msgid ""
 "Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials"
@@ -1556,28 +1559,28 @@ msgstr ""
 "Note que você deve conceder acesso sempre porque sua sessão de área de "
 "trabalho não suporta salvar credenciais"
 
-#: libdeja/Operation.vala:261
+#: libdeja/Operation.vala:264
 msgid "_Grant Access…"
 msgstr "_Conceder acesso…"
 
-#: libdeja/Operation.vala:595
+#: libdeja/Operation.vala:600
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "Para continuar, os seguintes pacotes precisam ser instalados:"
 
-#: libdeja/Operation.vala:599
+#: libdeja/Operation.vala:604
 msgid "Required packages need to be installed."
 msgstr "Pacotes necessários precisam estar instalados."
 
-#: libdeja/Operation.vala:600
+#: libdeja/Operation.vala:605
 msgid "Required Packages"
 msgstr "Pacotes necessários"
 
-#: libdeja/Operation.vala:600
+#: libdeja/Operation.vala:605
 msgctxt "verb"
 msgid "_Install"
 msgstr "_Instalar"
 
-#: libdeja/Operation.vala:622
+#: libdeja/Operation.vala:627
 msgid "Installing packages…"
 msgstr "Instalando pacotes…"
 
@@ -1588,10 +1591,6 @@ msgid ""
 msgstr ""
 "Não foi possível fazer backup dos seguintes arquivos. Por favor, certifique-"
 "se que é capaz de abri-los."
-
-#: libdeja/OperationBackup.vala:46 libdeja/OperationVerify.vala:37
-msgid "Verifying backup…"
-msgstr "Verificando backup…"
 
 #: libdeja/OperationBackup.vala:70
 msgid ""
@@ -1873,6 +1872,22 @@ msgid ""
 msgstr ""
 "O backup será iniciado quando uma conexão de rede não limitada ficar "
 "disponível."
+
+#~ msgid "Browse _Latest Backup Files"
+#~ msgstr "Navegar ú_ltimos arquivos do backup"
+
+#~ msgid "General"
+#~ msgstr "Geral"
+
+#~ msgid "_Preferences"
+#~ msgstr "_Preferências"
+
+#~ msgid "_About Backups"
+#~ msgstr "_Sobre o Backups"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Preferences"
+#~ msgstr "Preferências"
 
 #~ msgid ""
 #~ "Restoring is a breeze — browse your files and select which to restore"
