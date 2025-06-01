@@ -16,7 +16,9 @@ SPDX-FileCopyrightText: Michael Terry
         <property name="orientation">vertical</property>
         <property name="spacing">12</property>
         <child>
-          <object class="ConfigLocationGroup" id="location_group"/>
+          <object class="ConfigLocationGroup" id="location_group">
+            <property name="title" translatable="yes">Storage</property>
+          </object>
         </child>
         <child>
           <object class="ConfigIncludeFolderGroup" id="includes"/>
