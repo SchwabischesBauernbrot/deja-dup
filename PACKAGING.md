@@ -48,7 +48,7 @@ Because of this, it is still necessary to depend on Duplicity.
 
 Over time, it may be less and less necessary.
 If you want to avoid a hard-dependency on it,
-you can enable PackageKit support.
+you can enable PackageKit support (see below).
 
 ## Optional Dependencies
 
@@ -64,17 +64,22 @@ However, if you enable PackageKit support, Déjà Dup can prompt the user to
 install missing dependencies on the fly, relatively seamlessly as part of the
 backup or restore process.
 
-This is disabled by default because it is not the preferred user experience.
+This is optional because it is not the preferred user experience.
 Users may reasonably get weirded out by apps that are "missing" dependencies or
 that ask for permission to install "arbitrary" packages.
 That's not a typical thing for a user to see and might make them distrust their
 backup software (which is normally supposed to be a secure and trustworthy
 guardian of their data).
 
-But if you need this, it's easy to enable:
+So while it's recommended that most runtime dependencies should be hard
+dependencies, PackageKit can help in the "soft-depend on Duplicity" case or
+if other programs are annoying to hard-depend on.
+
+It's easy to enable:
 
 - Add `libpackagekit-glib2` as a build dependency
-- Set `-Dpackagekit=enabled` when building
+- Set `-Dpackagekit=enabled` when building (may not be needed, as `auto` is the
+  default)
 - Set any or all of the following option flags. If you need multiple packages
   for a single option, separate their names with commas.
     - `duplicity_pkgs`: defaults to `duplicity`
