@@ -23,7 +23,7 @@ public class ConfigAutoBackupRow : SwitchRow
     update_label();
 
     // Update the label every hour to lazily catch cross-day boundaries
-    timeout_id = Timeout.add_seconds(60*60, update_label_timer);
+    timeout_id = Timeout.add_seconds(60 * 60, update_label_timer);
   }
 
   ~ConfigAutoBackupRow()
