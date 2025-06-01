@@ -3,7 +3,9 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: Michael Terry
 ---
-include: https://gitlab.gnome.org/GNOME/citemplates/raw/master/flatpak/flatpak_ci_initiative.yml
+include:
+  - project: GNOME/citemplates
+    file: /flatpak/flatpak_ci_initiative.yml
 
 reuse_lint:
   image:
@@ -15,16 +17,23 @@ vala_lint:
   image: valalang/lint
   script: io.elementary.vala-lint -c vala-lint.conf .
 
-flatpak:
-  extends: .flatpak
+.vars-devel:
   variables:
     APP_ID: org.gnome.DejaDupDevel
     BUNDLE: org.gnome.DejaDupDevel.flatpak
     FLATPAK_MODULE: deja-dup
     MANIFEST_PATH: flatpak/org.gnome.DejaDupDevel.json
-    RUNTIME_REPO: https://nightly.gnome.org/gnome-nightly.flatpakrepo
 
-nightly:
+flatpak@aarch64:
+  extends: [.flatpak@aarch64, .vars-devel]
+
+flatpak@x86_64:
+  extends: [.flatpak@x86_64, .vars-devel]
+
+nightly@aarch64:
   extends: .publish_nightly
-  dependencies:
-    - flatpak
+  needs: [flatpak@aarch64]
+
+nightly@x86_64:
+  extends: .publish_nightly
+  needs: [flatpak@x86_64]

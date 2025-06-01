@@ -42,7 +42,7 @@ public class OverviewPage : BasicNavigationPage
     update_schedule_row();
 
     // Update the label every hour to lazily catch cross-day boundaries
-    timeout_id = Timeout.add_seconds(60*60, update_schedule_row_timer);
+    timeout_id = Timeout.add_seconds(60 * 60, update_schedule_row_timer);
   }
 
   ~OverviewPage()
