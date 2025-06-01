@@ -54,6 +54,7 @@ public class DejaDupApp : Adw.Application
              // oauth2 workflow).
              ApplicationFlags.HANDLES_OPEN
     );
+    register_session = true;
     add_main_option_entries(OPTIONS);
   }
 
