@@ -59,7 +59,6 @@ libdeja = shared_library(
   dependencies: [
     gio_dep,
     gio_unix_dep,
-    gpg_error_dep,
     json_dep,
     packagekit_dep,
     secret_dep,

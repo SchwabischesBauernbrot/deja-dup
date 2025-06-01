@@ -27,7 +27,6 @@ convenience:
 - GLib 2.80
 - GTK 4.18
 - JSON-GLib 1.2
-- libgpg-error 1.33
 - libsecret 0.18.6
 - libsoup 3.0
 
