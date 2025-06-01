@@ -10,7 +10,6 @@ gnome.yelp(
     'index.page',
     'prefs.page',
     'restore-full.page',
-    'restore-revert.page',
     'restore-worst-case.page',
     'support.page',
   ],
