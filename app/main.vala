@@ -1,7 +1,6 @@
 /* -*- Mode: Vala; indent-tabs-mode: nil; tab-width: 2 -*-
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * SPDX-FileCopyrightText: Canonical Ltd
  * SPDX-FileCopyrightText: Michael Terry
  */
 
