@@ -70,14 +70,32 @@ libdeja = shared_library(
 
 libdeja_inc = include_directories('.')
 
+
+# FUSE SUPPORT
+
 # See comments in ./fusermount for why we install a fusermount wrapper
 configure_file(
   configuration: {'FUSERMOUNT_CMD': get_option('fusermount_command')},
-  input: 'fusermount',
+  input: 'find-fusermount',
   install: true,
   install_dir: pkglibexecdir,
   install_mode: 'rwxr-xr-x',
-  output: 'fusermount',
+  output: 'deja-dup-find-fusermount',
 )
+
+install_data(
+  'fusermount',
+  install_dir: pkglibexecdir,
+  install_mode: 'rwxr-xr-x',
+)
+
+# And because restic might one day call fusermount3 instead of fusermount,
+# we install a symlink for that eventuality.
+install_symlink(
+  'fusermount3',
+  install_dir: pkglibexecdir,
+  pointing_to: 'fusermount',
+)
+
 
 subdir('tests')

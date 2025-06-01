@@ -119,12 +119,13 @@ public class SnapshotsPage : Adw.NavigationPage
       }
     } catch (IOError.CANCELLED e) {
       // ignore
-    } catch (Error e) {
+    } catch (DejaDup.MountError e) {
       error_msg = e.message;
+    } catch (Error e) {
+      error_msg = e.message + "\n\n" + _("Try closing any open file manager windows and trying again.");
     }
 
     if (error_msg != null) {
-      error_msg += "\n\n" + _("Try closing any open file manager windows and trying again.");
       yield DejaDup.run_error_dialog(this, _("Failed to Open Backup"), error_msg);
     }
 

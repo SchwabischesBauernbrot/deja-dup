@@ -6,6 +6,10 @@
 
 using GLib;
 
+public errordomain DejaDup.MountError {
+  NO_FUSERMOUNT
+}
+
 public class DejaDup.MountManager : Object
 {
   static MountManager instance;
@@ -21,8 +25,24 @@ public class DejaDup.MountManager : Object
     return operations.length > 0;
   }
 
+  // Checks if fusermount is installed, to offer a nicer user message.
+  async void confirm_fusermount() throws MountError
+  {
+    try {
+      var process = new Subprocess(
+        SubprocessFlags.STDOUT_SILENCE | SubprocessFlags.STDERR_SILENCE,
+        Path.build_filename(Config.PKG_LIBEXEC_DIR, "deja-dup-find-fusermount")
+      );
+      yield process.wait_check_async(null);
+    } catch (Error e) {
+      throw new MountError.NO_FUSERMOUNT(_("The fusermount command is required, but was not found. Please install FUSE."));
+    }
+  }
+
   public async string? mount(DejaDup.Operation.State state, string tag, Cancellable cancellable) throws Error
   {
+    yield confirm_fusermount();
+
     var dir = get_mount_dir(state.tool, state.backend);
 
     yield fix_stale_mountpoint(dir);
