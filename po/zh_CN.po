@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-25 15:19+0000\n"
-"PO-Revision-Date: 2025-05-26 17:10+0800\n"
+"POT-Creation-Date: 2025-06-01 17:10+0000\n"
+"PO-Revision-Date: 2025-06-02 08:11+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -427,15 +427,15 @@ msgstr "打开备份失败"
 msgid "%x %X"
 msgstr "%x %X"
 
-#: app/WidgetUtils.vala:15
+#: app/WidgetUtils.vala:14
 msgid "_OK"
 msgstr "确定(_O)"
 
-#: app/main.vala:16 monitor/monitor.vala:19
+#: app/main.vala:15 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "显示版本"
 
-#: app/main.vala:17
+#: app/main.vala:16
 msgid "Immediately start a backup"
 msgstr "立即开始备份"
 
@@ -922,6 +922,10 @@ msgstr "备份(_B)"
 msgid "New Backup"
 msgstr "新建备份"
 
+#: data/ui/FirstBackupDialog.ui:20 data/ui/MainWindow.ui:79
+msgid "Storage"
+msgstr "存储"
+
 #: data/ui/HelpButton.ui:28
 msgid "Help"
 msgstr "帮助"
@@ -945,10 +949,6 @@ msgid ""
 msgstr ""
 "如果存储位置的空间不足，仍会提前删除最旧的备份。可以选择保留三个月以上的时间"
 "来避免删除相关备份。"
-
-#: data/ui/MainWindow.ui:79
-msgid "Storage"
-msgstr "存储"
 
 #: data/ui/OverviewPage.ui:20
 msgid "_Schedule"
@@ -1389,9 +1389,9 @@ msgstr "正在列出文件…"
 msgid "Verifying backup…"
 msgstr "正在验证备份…"
 
-#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:305
-#: libdeja/duplicity/DuplicityJob.vala:316
-#: libdeja/duplicity/DuplicityJob.vala:352
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:308
+#: libdeja/duplicity/DuplicityJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:355
 msgid "Preparing…"
 msgstr "正在准备…"
 
@@ -1471,8 +1471,8 @@ msgid ""
 "Unrecognized file in storage location: '%s'. Choose an empty folder instead."
 msgstr "存储位置中有未识别文件：“%s”。请选择空文件夹。"
 
-#: libdeja/duplicity/DuplicityJob.vala:75
-#: libdeja/duplicity/DuplicityJob.vala:140
+#: libdeja/duplicity/DuplicityJob.vala:78
+#: libdeja/duplicity/DuplicityJob.vala:143
 msgid "Paused (no network)"
 msgstr "已暂停（无网络）"
 
@@ -1480,35 +1480,35 @@ msgstr "已暂停（无网络）"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:477 libdeja/restic/ResticJob.vala:312
+#: libdeja/duplicity/DuplicityJob.vala:480 libdeja/restic/ResticJob.vala:312
 msgid "Backup location is too small."
 msgstr "备份位置过小。"
 
-#: libdeja/duplicity/DuplicityJob.vala:478 libdeja/restic/ResticJob.vala:313
+#: libdeja/duplicity/DuplicityJob.vala:481 libdeja/restic/ResticJob.vala:313
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "尝试使用一个至少有 %s 的备份位置。"
 
-#: libdeja/duplicity/DuplicityJob.vala:479
+#: libdeja/duplicity/DuplicityJob.vala:482
 msgid "(Space for two full backups is required.)"
 msgstr "（需要至少可存放两个完整备份的空间。）"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:500
+#: libdeja/duplicity/DuplicityJob.vala:503
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr "备份位置没有足够的可用空间。请清空至少 %s 的空间。"
 
-#: libdeja/duplicity/DuplicityJob.vala:502
+#: libdeja/duplicity/DuplicityJob.vala:505
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
 "at least %s free."
 msgstr "备份位置没有足够的可用空间。尝试使用一个至少有 %s 空间的备份位置。"
 
-#: libdeja/duplicity/DuplicityJob.vala:522
-#: libdeja/duplicity/DuplicityJob.vala:536
+#: libdeja/duplicity/DuplicityJob.vala:525
+#: libdeja/duplicity/DuplicityJob.vala:539
 msgid "Cleaning up…"
 msgstr "正在清理…"
 
@@ -1519,26 +1519,41 @@ msgstr "正在清理…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:628
-#: libdeja/duplicity/DuplicityJob.vala:1026 libdeja/libtool/ToolJoblet.vala:102
+#: libdeja/duplicity/DuplicityJob.vala:631
+#: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:102
 #: libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "因出现未知错误而失败。"
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:837
+#: libdeja/duplicity/DuplicityJob.vala:840
 msgid "Bad encryption password."
 msgstr "无效的加密密码。"
+
+#. GPG does not expose the true reason in a machine-readable way for duplicity
+#. to pass on.  So we try to find out why it failed by looking for the
+#. "bad session key" error message that is given if the password was incorrect.
+#. Any other error should be presented to the user so they can maybe fix it
+#. (bad configuration files or something).
+#. We also check the English string in case there's a language misconfig
+#. and gpg isn't giving us the translated strings.
+#: libdeja/duplicity/DuplicityJob.vala:853
+msgid "No secret key"
+msgstr "无保密密钥"
+
+#: libdeja/duplicity/DuplicityJob.vala:855
+msgid "Bad session key"
+msgstr "坏的会话密钥"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:886
+#: libdeja/duplicity/DuplicityJob.vala:891
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "无法恢复“%s”：在备份中未找到该文件"
 
-#: libdeja/duplicity/DuplicityJob.vala:897
+#: libdeja/duplicity/DuplicityJob.vala:902
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1548,65 +1563,65 @@ msgstr ""
 "现有备份属于名为 %s 的计算机，但当前计算机的名称却是 %s。如果这在意料之外，则"
 "您应该备份到其他位置。"
 
-#: libdeja/duplicity/DuplicityJob.vala:900
+#: libdeja/duplicity/DuplicityJob.vala:905
 msgid "Unexpected computer name encountered"
 msgstr "遇到了意外的计算机名称"
 
-#: libdeja/duplicity/DuplicityJob.vala:901
+#: libdeja/duplicity/DuplicityJob.vala:906
 msgid "Computer Name Changed"
 msgstr "计算机名称已更改"
 
-#: libdeja/duplicity/DuplicityJob.vala:939
+#: libdeja/duplicity/DuplicityJob.vala:944
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "尝试创建“%s”时权限不足。"
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:943
-#: libdeja/duplicity/DuplicityJob.vala:947
+#: libdeja/duplicity/DuplicityJob.vala:948
+#: libdeja/duplicity/DuplicityJob.vala:952
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "尝试读取“%s”时权限不足。"
 
-#: libdeja/duplicity/DuplicityJob.vala:951
+#: libdeja/duplicity/DuplicityJob.vala:956
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "尝试删除“%s”时权限不足。"
 
-#: libdeja/duplicity/DuplicityJob.vala:958
+#: libdeja/duplicity/DuplicityJob.vala:963
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "备份位置“%s”不存在。"
 
-#: libdeja/duplicity/DuplicityJob.vala:964
-#: libdeja/duplicity/DuplicityJob.vala:997
+#: libdeja/duplicity/DuplicityJob.vala:969
+#: libdeja/duplicity/DuplicityJob.vala:1002
 msgid "No space left."
 msgstr "无剩余空间。"
 
-#: libdeja/duplicity/DuplicityJob.vala:986
+#: libdeja/duplicity/DuplicityJob.vala:991
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "读取文件“%s”时出错。"
 
-#: libdeja/duplicity/DuplicityJob.vala:988
+#: libdeja/duplicity/DuplicityJob.vala:993
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "写入文件“%s”时出错。"
 
-#: libdeja/duplicity/DuplicityJob.vala:999
+#: libdeja/duplicity/DuplicityJob.vala:1004
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "“%s”中没有剩余空间。"
 
-#: libdeja/duplicity/DuplicityJob.vala:1007
+#: libdeja/duplicity/DuplicityJob.vala:1012
 msgid "No backup files found"
 msgstr "未找到备份文件"
 
-#: libdeja/duplicity/DuplicityJob.vala:1057
+#: libdeja/duplicity/DuplicityJob.vala:1062
 msgid "Uploading…"
 msgstr "正在上传…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1518
+#: libdeja/duplicity/DuplicityJob.vala:1523
 msgid "could not restore test file"
 msgstr "无法恢复测试文件"
 
@@ -2310,9 +2325,6 @@ msgstr "备份将在不按流量计费的网络连接可用时开始。"
 
 #~ msgid "Invalid ID."
 #~ msgstr "无效的 ID。"
-
-#~ msgid "Invalid secret key."
-#~ msgstr "无效的私钥。"
 
 #~ msgid ""
 #~ "Your Amazon Web Services account is not signed up for the S3 service."
