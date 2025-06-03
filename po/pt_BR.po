@@ -42,17 +42,17 @@
 # Enrico Nicoletto <hiko@duck.com>, 2020-2022.
 # Leônidas Araújo <leorusvellt@hotmail.com>, 2022-2023.
 # Rafael Fontenelle <rafaelff@gnome.org>, 2020-2025.
-# Álvaro Burns <>, 2025.
 # Juliano de Souza Camargo <julianosc@pm.me>, 2024-2025.
+# Álvaro Burns <>, 2025.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-25 15:19+0000\n"
-"PO-Revision-Date: 2025-05-28 08:05-0300\n"
-"Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
-"Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao>\n"
+"POT-Creation-Date: 2025-06-01 17:10+0000\n"
+"PO-Revision-Date: 2025-06-02 19:40-0300\n"
+"Last-Translator: Álvaro Burns <>\n"
+"Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -487,17 +487,17 @@ msgstr "Falha ao abrir backup"
 msgid "%x %X"
 msgstr "%x %X"
 
-#: app/WidgetUtils.vala:15
+#: app/WidgetUtils.vala:14
 msgid "_OK"
 msgstr "_OK"
 
 # Opção de linha de comando -- Rafael
-#: app/main.vala:16 monitor/monitor.vala:19
+#: app/main.vala:15 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "Mostra a versão"
 
 # Opção de linha de comando -- Rafael
-#: app/main.vala:17
+#: app/main.vala:16
 msgid "Immediately start a backup"
 msgstr "Inicia um backup imediatamente"
 
@@ -1052,6 +1052,10 @@ msgstr "Fazer _backup"
 msgid "New Backup"
 msgstr "Novo backup"
 
+#: data/ui/FirstBackupDialog.ui:20 data/ui/MainWindow.ui:79
+msgid "Storage"
+msgstr "Armazenamento"
+
 #: data/ui/HelpButton.ui:28
 msgid "Help"
 msgstr "Ajuda"
@@ -1076,10 +1080,6 @@ msgstr ""
 "Os backups mais antigos ainda serão excluídos anteriormente se o local "
 "estiver com pouco espaço ou mantidos por até mais três meses para evitar a "
 "exclusão de backups relacionados."
-
-#: data/ui/MainWindow.ui:79
-msgid "Storage"
-msgstr "Armazenamento"
 
 #: data/ui/OverviewPage.ui:20
 msgid "_Schedule"
@@ -1537,9 +1537,9 @@ msgstr "Listando arquivos…"
 msgid "Verifying backup…"
 msgstr "Verificando backup…"
 
-#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:305
-#: libdeja/duplicity/DuplicityJob.vala:316
-#: libdeja/duplicity/DuplicityJob.vala:352
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:308
+#: libdeja/duplicity/DuplicityJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:355
 msgid "Preparing…"
 msgstr "Preparando…"
 
@@ -1631,8 +1631,8 @@ msgstr ""
 "Arquivos não reconhecidos no local de armazenamento: '%s'. Escolha uma pasta "
 "vazia."
 
-#: libdeja/duplicity/DuplicityJob.vala:75
-#: libdeja/duplicity/DuplicityJob.vala:140
+#: libdeja/duplicity/DuplicityJob.vala:78
+#: libdeja/duplicity/DuplicityJob.vala:143
 msgid "Paused (no network)"
 msgstr "Pausado (sem conexão)"
 
@@ -1640,21 +1640,21 @@ msgstr "Pausado (sem conexão)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:477 libdeja/restic/ResticJob.vala:312
+#: libdeja/duplicity/DuplicityJob.vala:480 libdeja/restic/ResticJob.vala:312
 msgid "Backup location is too small."
 msgstr "O local de backup é muito pequeno."
 
-#: libdeja/duplicity/DuplicityJob.vala:478 libdeja/restic/ResticJob.vala:313
+#: libdeja/duplicity/DuplicityJob.vala:481 libdeja/restic/ResticJob.vala:313
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Tente usar um local com pelo menos %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:479
+#: libdeja/duplicity/DuplicityJob.vala:482
 msgid "(Space for two full backups is required.)"
 msgstr "(É necessário espaço para dois backups completos.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:500
+#: libdeja/duplicity/DuplicityJob.vala:503
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
@@ -1662,7 +1662,7 @@ msgstr ""
 "O local de backup não tem espaço livre suficiente. Por favor, libere pelo "
 "menos %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:502
+#: libdeja/duplicity/DuplicityJob.vala:505
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1671,8 +1671,8 @@ msgstr ""
 "O local de backup não tem espaço livre suficiente. Tente usar um local com "
 "pelo menos %s livre."
 
-#: libdeja/duplicity/DuplicityJob.vala:522
-#: libdeja/duplicity/DuplicityJob.vala:536
+#: libdeja/duplicity/DuplicityJob.vala:525
+#: libdeja/duplicity/DuplicityJob.vala:539
 msgid "Cleaning up…"
 msgstr "Limpando…"
 
@@ -1683,26 +1683,41 @@ msgstr "Limpando…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:628
-#: libdeja/duplicity/DuplicityJob.vala:1026 libdeja/libtool/ToolJoblet.vala:102
+#: libdeja/duplicity/DuplicityJob.vala:631
+#: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:102
 #: libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "Falhou devido a um erro desconhecido."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:837
+#: libdeja/duplicity/DuplicityJob.vala:840
 msgid "Bad encryption password."
 msgstr "Senha de criptografia errada."
+
+#. GPG does not expose the true reason in a machine-readable way for duplicity
+#. to pass on.  So we try to find out why it failed by looking for the
+#. "bad session key" error message that is given if the password was incorrect.
+#. Any other error should be presented to the user so they can maybe fix it
+#. (bad configuration files or something).
+#. We also check the English string in case there's a language misconfig
+#. and gpg isn't giving us the translated strings.
+#: libdeja/duplicity/DuplicityJob.vala:853
+msgid "No secret key"
+msgstr "Nenhuma chave secreta"
+
+#: libdeja/duplicity/DuplicityJob.vala:855
+msgid "Bad session key"
+msgstr "Chave de sessão ruim"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:886
+#: libdeja/duplicity/DuplicityJob.vala:891
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Não foi possível restaurar “%s”: Arquivo não encontrado no backup"
 
-#: libdeja/duplicity/DuplicityJob.vala:897
+#: libdeja/duplicity/DuplicityJob.vala:902
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1713,65 +1728,65 @@ msgstr ""
 "atual é %s. Se isso não era esperado, você deveria fazer o backup em um "
 "local diferente."
 
-#: libdeja/duplicity/DuplicityJob.vala:900
+#: libdeja/duplicity/DuplicityJob.vala:905
 msgid "Unexpected computer name encountered"
 msgstr "Nome de computador inesperado encontrado"
 
-#: libdeja/duplicity/DuplicityJob.vala:901
+#: libdeja/duplicity/DuplicityJob.vala:906
 msgid "Computer Name Changed"
 msgstr "O nome do computador mudou"
 
-#: libdeja/duplicity/DuplicityJob.vala:939
+#: libdeja/duplicity/DuplicityJob.vala:944
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Permissão negada ao tentar criar “%s”."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:943
-#: libdeja/duplicity/DuplicityJob.vala:947
+#: libdeja/duplicity/DuplicityJob.vala:948
+#: libdeja/duplicity/DuplicityJob.vala:952
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Permissão negada ao tentar ler “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:951
+#: libdeja/duplicity/DuplicityJob.vala:956
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Permissão negada ao tentar excluir “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:958
+#: libdeja/duplicity/DuplicityJob.vala:963
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "O local de backup “%s” não existe."
 
-#: libdeja/duplicity/DuplicityJob.vala:964
-#: libdeja/duplicity/DuplicityJob.vala:997
+#: libdeja/duplicity/DuplicityJob.vala:969
+#: libdeja/duplicity/DuplicityJob.vala:1002
 msgid "No space left."
 msgstr "Não há espaço restante."
 
-#: libdeja/duplicity/DuplicityJob.vala:986
+#: libdeja/duplicity/DuplicityJob.vala:991
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Erro ao ler o arquivo “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:988
+#: libdeja/duplicity/DuplicityJob.vala:993
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Erro ao gravar o arquivo “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:999
+#: libdeja/duplicity/DuplicityJob.vala:1004
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Não há espaço restante em “%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1007
+#: libdeja/duplicity/DuplicityJob.vala:1012
 msgid "No backup files found"
 msgstr "Nenhum arquivo de backup encontrado"
 
-#: libdeja/duplicity/DuplicityJob.vala:1057
+#: libdeja/duplicity/DuplicityJob.vala:1062
 msgid "Uploading…"
 msgstr "Enviando…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1518
+#: libdeja/duplicity/DuplicityJob.vala:1523
 msgid "could not restore test file"
 msgstr "não foi possível restaurar o arquivo de teste"
 
