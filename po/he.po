@@ -10,9 +10,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-05-11 23:56+0000\n"
-"PO-Revision-Date: 2025-05-13 10:22+0300\n"
-"Last-Translator: Yosef Or Boczko <yoseforb@gmail.com>\n"
+"POT-Creation-Date: 2025-06-01 17:10+0000\n"
+"PO-Revision-Date: 2025-06-10 08:28+0300\n"
+"Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <yoseforb@gmail.com>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
@@ -24,7 +24,7 @@ msgstr ""
 
 #: app/Background.vala:79
 msgid "Cannot back up automatically"
-msgstr "לא ניתן לגבות באופן אוטומטי"
+msgstr "לא ניתן לגבות אוטומטית"
 
 #: app/BrowserPage.vala:130
 msgctxt "noun"
@@ -35,49 +35,49 @@ msgstr "חיפוש"
 msgid "Files"
 msgstr "קבצים"
 
-#: app/ConfigAutoBackupRow.vala:21
+#: app/ConfigAutoBackupRow.vala:22
 msgid "Back Up _Automatically"
 msgstr "גיבוי _אוטומטי"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:37
-msgid "Next backup is today."
-msgstr "הגיבוי הבא הוא היום."
-
-#. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:39
-msgid "Next backup would be today."
-msgstr "הגיבוי הבא יהיה היום."
-
-#. Translators: this is used when automatic updates are enabled
 #: app/ConfigAutoBackupRow.vala:46
-msgid "Next backup is tomorrow."
-msgstr "הגיבוי הבא הוא מחר."
+msgid "Next backup is today"
+msgstr "הגיבוי הבא הוא היום"
 
 #. Translators: this is used when automatic updates are disabled
 #: app/ConfigAutoBackupRow.vala:48
-msgid "Next backup would be tomorrow."
-msgstr "הגיבוי הבא יהיה מחר."
+msgid "Next backup would be today"
+msgstr "הגיבוי הבא יהיה היום"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:56
-#, c-format
-msgid "Next backup is %d day from now."
-msgid_plural "Next backup is %d days from now."
-msgstr[0] "הגיבוי הבא בעוד יום מעכשיו."
-msgstr[1] "הגיבוי הבא בעוד יומיים מעכשיו."
-msgstr[2] "הגיבוי הבא בעוד %d ימים מעכשיו."
-msgstr[3] "הגיבוי הבא בעוד %d ימים מעכשיו."
+#: app/ConfigAutoBackupRow.vala:55
+msgid "Next backup is tomorrow"
+msgstr "הגיבוי הבא הוא מחר"
 
 #. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:61
+#: app/ConfigAutoBackupRow.vala:57
+msgid "Next backup would be tomorrow"
+msgstr "הגיבוי הבא יהיה מחר"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:65
 #, c-format
-msgid "Next backup would be %d day from now."
-msgid_plural "Next backup would be %d days from now."
-msgstr[0] "הגיבוי הבא יהיה מחר."
-msgstr[1] "הגיבוי הבא בעוד יומיים."
-msgstr[2] "הגיבוי הבא בעוד %d ימים."
-msgstr[3] "הגיבוי הבא בעוד %d ימים."
+msgid "Next backup is %d day from now"
+msgid_plural "Next backup is %d days from now"
+msgstr[0] "הגיבוי הבא בעוד יום מעכשיו"
+msgstr[1] "הגיבוי הבא בעוד יומיים מעכשיו"
+msgstr[2] "הגיבוי הבא בעוד %d ימים מעכשיו"
+msgstr[3] "הגיבוי הבא בעוד %d ימים מעכשיו"
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:70
+#, c-format
+msgid "Next backup would be %d day from now"
+msgid_plural "Next backup would be %d days from now"
+msgstr[0] "הגיבוי הבא יהיה מחר"
+msgstr[1] "הגיבוי הבא בעוד יומיים"
+msgstr[2] "הגיבוי הבא בעוד %d ימים"
+msgstr[3] "הגיבוי הבא בעוד %d ימים"
 
 #: app/ConfigDeleteRow.vala:12
 msgid "At least three months"
@@ -246,27 +246,31 @@ msgstr "השחזור נכשל, כבר מתבצעת פעולה ברקע"
 msgid "There's already an ongoing operation"
 msgstr "כבר מתבצעת פעולה ברקע"
 
-#: app/OperationLauncher.vala:223 app/OperationWrapper.vala:187
+#: app/OperationLauncher.vala:183
+msgid "Failed to Open URL"
+msgstr "פתיחת הכתובת נכשלה"
+
+#: app/OperationLauncher.vala:232 app/OperationWrapper.vala:187
 msgid "Backup completed"
 msgstr "הגיבוי הושלם"
 
-#: app/OperationLauncher.vala:225
+#: app/OperationLauncher.vala:234
 msgid "But not all files were successfully backed up"
 msgstr "אבל לא כל הקבצים גובו בהצלחה"
 
-#: app/OperationLauncher.vala:228 app/OperationWrapper.vala:189
+#: app/OperationLauncher.vala:237 app/OperationWrapper.vala:189
 msgid "Restore completed"
 msgstr "השחזור הושלם"
 
-#: app/OperationLauncher.vala:230
+#: app/OperationLauncher.vala:239
 msgid "But not all files were successfully restored"
 msgstr "אבל לא כל הקבצים שוחזרו בהצלחה"
 
-#: app/OperationLauncher.vala:246
+#: app/OperationLauncher.vala:255
 msgid "Backup in progress"
 msgstr "מתבצע גיבוי"
 
-#: app/OperationLauncher.vala:257
+#: app/OperationLauncher.vala:266
 msgid "Restore in progress"
 msgstr "מתבצע שחזור"
 
@@ -374,17 +378,25 @@ msgstr "ה_תחברות…"
 msgid "Co_ntinue"
 msgstr "_להמשיך"
 
+#: app/OverviewPage.vala:106
+msgid "Automatic backups disabled"
+msgstr "גיבויים אוטומטיים מושבתים"
+
+#: app/OverviewPage.vala:128
+msgid "None"
+msgstr "אין"
+
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:39
+#: app/RecentBackupRow.vala:49
 msgid "Today"
 msgstr "היום"
 
-#: app/RecentBackupRow.vala:41
+#: app/RecentBackupRow.vala:51
 msgid "Yesterday"
 msgstr "אתמול"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:50
+#: app/RecentBackupRow.vala:60
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
@@ -394,7 +406,7 @@ msgstr[2] "לפני %d ימים"
 msgstr[3] "לפני %d ימים"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:62
+#: app/RecentBackupRow.vala:78
 msgctxt "backups"
 msgid "None"
 msgstr "אין"
@@ -411,6 +423,14 @@ msgstr "לא ניתן לשמור ססמה"
 msgid "Your desktop session does not support saving passwords."
 msgstr "הפעלת שולחן העבודה שלך לא תומכת בשמירת סיסמאות."
 
+#: app/SnapshotsPage.vala:127
+msgid "Try closing any open file manager windows and trying again."
+msgstr "כדאי לנסות לסגור חלונות מנהלי קבצים פתוחים כלשהם ולנסות שוב."
+
+#: app/SnapshotsPage.vala:128
+msgid "Failed to Open Backup"
+msgstr "פתיחת הגיבוי נכשלה"
+
 #. Translators: %x is the current date, %X is the current time.
 #. This will be in a list with other strings that just have %x (the
 #. current date).  So make sure if you change this, it still makes
@@ -420,19 +440,19 @@ msgstr "הפעלת שולחן העבודה שלך לא תומכת בשמירת �
 msgid "%x %X"
 msgstr "%x %X"
 
-#: app/WidgetUtils.vala:15
+#: app/WidgetUtils.vala:14
 msgid "_OK"
 msgstr "_אישור"
 
-#: app/main.vala:18 monitor/monitor.vala:19
+#: app/main.vala:15 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "הצגת הגירסה"
 
-#: app/main.vala:19
+#: app/main.vala:16
 msgid "Immediately start a backup"
 msgstr "להתחיל גיבוי מיידית"
 
-#: app/main.vala:299
+#: app/main.vala:288
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -451,12 +471,12 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:359 data/app.metainfo.xml.in:11
+#: app/main.vala:348 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
+#: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
 msgid "Déjà Dup Backups"
 msgstr "‏Déjà Dup גיבויים"
 
-#: data/app.desktop.in:6 data/ui/MainWindow.ui:9 data/ui/OverviewPage.ui:9
-#: data/ui/SnapshotsPage.ui:9 data/ui/WelcomePage.ui:9
+#: data/app.desktop.in:6 data/ui/SnapshotsPage.ui:9
 msgid "Backups"
 msgstr "גיבויים"
 
@@ -466,11 +486,11 @@ msgstr "הגנה מאיבוד המידע שלך"
 
 #. These keywords are used when searching for applications in dashes, etc.
 #. Keep the English keywords and add your own keywords in your language, separated by semicolons.
-#: data/app.desktop.in:29
+#: data/app.desktop.in:27
 msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 msgstr "déjà;deja;dup;גיבויים;ארכיון;גיבוי;לגבות;"
 
-#: data/app.desktop.in:37
+#: data/app.desktop.in:35
 msgid "Back Up"
 msgstr "גיבוי"
 
@@ -797,8 +817,11 @@ msgid "Back up your files automatically — set it and forget it"
 msgstr "גיבוי הקבצים שלך באופן אוטומטי - הגדרה אחת בלבד"
 
 #: data/app.metainfo.xml.in:100
-msgid "Restoring is a breeze — browse your files and select which to restore"
-msgstr "השחזרו הוא קל - עיון בקבצים שלך ובחירת הקבצים לשחזור"
+msgid ""
+"Restoring is a breeze — choose a backup and then copy files out using your file "
+"manager"
+msgstr ""
+"שחזור זה קלי קלות - בוחרים גיבוי ואז מעתיקים ממנו את הקבצים באמצעות מנהל הקבצים שלך"
 
 #: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
@@ -847,11 +870,11 @@ msgstr "לתיקיות לא לגיבוי"
 msgid "These folders are always ignored:"
 msgstr "תיקיות אלה לא תעבורנה גיבוי:"
 
-#: data/ui/ConfigFolderPage.ui:10
+#: data/ui/ConfigFolderPage.ui:9
 msgid "Folders"
 msgstr "תיקיות"
 
-#: data/ui/ConfigFolderPage.ui:21
+#: data/ui/ConfigFolderPage.ui:25
 msgid "Re_set All Folders…"
 msgstr "_איפוס כל התיקיות…"
 
@@ -867,30 +890,26 @@ msgstr "הוספת תיקיית _גיבוי…"
 msgid "Folders to Back Up"
 msgstr "תיקיות לגיבוי"
 
-#: data/ui/ConfigLocationGroup.ui:9
-msgid "Storage"
-msgstr "אחסון"
-
-#: data/ui/ConfigLocationGroup.ui:20 data/ui/ConfigLocationGroup.ui:52
-#: data/ui/ConfigLocationGroup.ui:99 data/ui/ConfigLocationGroup.ui:108
-#: data/ui/ConfigLocationGroup.ui:118 data/ui/ConfigLocationGroup.ui:171
+#: data/ui/ConfigLocationGroup.ui:18 data/ui/ConfigLocationGroup.ui:50
+#: data/ui/ConfigLocationGroup.ui:97 data/ui/ConfigLocationGroup.ui:106
+#: data/ui/ConfigLocationGroup.ui:116 data/ui/ConfigLocationGroup.ui:169
 #: data/ui/RestoreTargetDialog.ui:64
 msgid "_Folder"
 msgstr "_תיקייה"
 
-#: data/ui/ConfigLocationGroup.ui:32 data/ui/ConfigLocationGroup.ui:64
+#: data/ui/ConfigLocationGroup.ui:30 data/ui/ConfigLocationGroup.ui:62
 msgid "_Reset Account Access"
 msgstr "_איפוס גישה לחשבון"
 
-#: data/ui/ConfigLocationGroup.ui:84
+#: data/ui/ConfigLocationGroup.ui:82
 msgid "Ser_ver Address"
 msgstr "כתובת ה_שרת"
 
-#: data/ui/ConfigLocationGroup.ui:150
+#: data/ui/ConfigLocationGroup.ui:148
 msgid "_Remote"
 msgstr "מ_רוחק"
 
-#: data/ui/ConfigLocationGroup.ui:161
+#: data/ui/ConfigLocationGroup.ui:159
 msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/\">its "
 "documentation</a> for how to configure a remote."
@@ -898,7 +917,7 @@ msgstr ""
 "Rclone הוא כלי מתקדם לאחסון ענן. ב<a href=\"https://rclone.org/\">תיעוד שלו</a> יש "
 "הסבר על הגדרת הצד המרוחק (באנגלית)."
 
-#: data/ui/ConfigLocationGroup.ui:183
+#: data/ui/ConfigLocationGroup.ui:181
 msgid "_Reset Config Encryption Password"
 msgstr "_איפוס סיסמת הצפנת ההגדרות"
 
@@ -915,24 +934,52 @@ msgstr "_גיבוי"
 msgid "New Backup"
 msgstr "גיבוי חדש"
 
+#: data/ui/FirstBackupDialog.ui:20 data/ui/MainWindow.ui:79
+msgid "Storage"
+msgstr "אחסון"
+
 # msgctxt "shortcut window"
 #: data/ui/HelpButton.ui:28
 msgid "Help"
 msgstr "עזרה"
 
-#: data/ui/OverviewPage.ui:50
-msgid "Storage Location"
+#: data/ui/MainWindow.ui:36
+msgid "Schedule"
+msgstr "תזמון"
+
+#: data/ui/MainWindow.ui:44
+msgid "Automatic Backup _Frequency"
+msgstr "_תדירות גיבוי אוטומטי"
+
+#: data/ui/MainWindow.ui:50
+msgid "_Keep Backups"
+msgstr "ה_משך גיבוי"
+
+#: data/ui/MainWindow.ui:57
+msgid ""
+"The oldest backups will still be deleted earlier if the location is low on space or "
+"kept up to three months longer to avoid deleting related backups."
+msgstr ""
+"הגיבויים הישנים ביותר עדיין יימחקו מוקדם יותר אם אין מקום ביעד או שנשאר לשלושה חודשים "
+"מעבר כדי להימנע ממחיקת גיבויים קשורים."
+
+#: data/ui/OverviewPage.ui:20
+msgid "_Schedule"
+msgstr "ת_זמון"
+
+#: data/ui/OverviewPage.ui:40
+msgid "_Folders"
+msgstr "_תיקיות"
+
+#: data/ui/OverviewPage.ui:56
+msgid "Storage _Location"
 msgstr "מקום _אחסון"
 
-#: data/ui/OverviewPage.ui:74
-msgid "Browse _Latest Backup Files"
-msgstr "עיון בקובצי הגיבוי ה_עדכניים"
-
-#: data/ui/OverviewPage.ui:83
+#: data/ui/OverviewPage.ui:86
 msgid "Bro_wse Backups"
 msgstr "עיון ב_גיבויים"
 
-#: data/ui/OverviewPage.ui:94
+#: data/ui/OverviewPage.ui:97
 msgid "_Back Up Now"
 msgstr "_גיבוי כעת"
 
@@ -952,30 +999,6 @@ msgstr "לבדוק כל _חודשיים"
 msgid "Con_tinue"
 msgstr "המ_שך"
 
-#: data/ui/PreferencesDialog.ui:12
-msgid "General"
-msgstr "כללי"
-
-#: data/ui/PreferencesDialog.ui:18
-msgid "Schedule"
-msgstr "תזמון"
-
-#: data/ui/PreferencesDialog.ui:24
-msgid "Automatic Backup _Frequency"
-msgstr "_תדירות גיבוי אוטומטי"
-
-#: data/ui/PreferencesDialog.ui:30
-msgid "_Keep Backups"
-msgstr "ה_משך גיבוי"
-
-#: data/ui/PreferencesDialog.ui:37
-msgid ""
-"The oldest backups will still be deleted earlier if the location is low on space or "
-"kept up to three months longer to avoid deleting related backups."
-msgstr ""
-"הגיבויים הישנים ביותר עדיין יימחקו מוקדם יותר אם אין מקום ביעד או שנשאר לשלושה חודשים "
-"מעבר כדי להימנע ממחיקת גיבויים קשורים."
-
 #: data/ui/PrimaryMenuButton.ui:15
 msgid "Main Menu"
 msgstr "תפריט ראשי"
@@ -985,20 +1008,16 @@ msgid "_Select All"
 msgstr "בחירת ה_כול"
 
 #: data/ui/PrimaryMenuButton.ui:29
-msgid "_Preferences"
-msgstr "_העדפות"
-
-#: data/ui/PrimaryMenuButton.ui:33
 msgid "_Keyboard Shortcuts"
 msgstr "קי_צורי מקלדת"
 
-#: data/ui/PrimaryMenuButton.ui:37
+#: data/ui/PrimaryMenuButton.ui:33
 msgid "_Help"
 msgstr "ע_זרה"
 
-#: data/ui/PrimaryMenuButton.ui:41
-msgid "_About Backups"
-msgstr "_על אודות גיבויים"
+#: data/ui/PrimaryMenuButton.ui:37
+msgid "_About Déjà Dup Backups"
+msgstr "_על ‏Déjà Dup גיבויים"
 
 #: data/ui/RecentBackupRow.ui:10
 msgid "Most Recent Backup"
@@ -1109,11 +1128,11 @@ msgstr "sftp://‎ או ssh://‎"
 msgid "dav:// or davs://"
 msgstr "dav://‎ או davs://‎"
 
-#: data/ui/SnapshotsPage.ui:52
+#: data/ui/SnapshotsPage.ui:59
 msgid "No Backups Found"
 msgstr "לא נמצאו גיבויים"
 
-#: data/ui/SnapshotsPage.ui:53
+#: data/ui/SnapshotsPage.ui:60
 msgid "This storage location is empty"
 msgstr "מקום הגיבוי הזה ריק"
 
@@ -1121,15 +1140,11 @@ msgstr "מקום הגיבוי הזה ריק"
 msgid "_Date"
 msgstr "_תאריך"
 
-#: data/ui/WelcomePage.ui:23
-msgid "Welcome to Backups"
-msgstr "ברוך בואך אל גיבויים"
-
-#: data/ui/WelcomePage.ui:46
+#: data/ui/WelcomePage.ui:36
 msgid "Create Your First _Backup…"
 msgstr "יצירת הגיבוי ה_ראשון שלך…"
 
-#: data/ui/WelcomePage.ui:67
+#: data/ui/WelcomePage.ui:57
 msgid "_Restore From a Previous Backup…"
 msgstr "שחזור מגיבוי _קודם…"
 
@@ -1155,30 +1170,25 @@ msgstr "יציאה"
 
 #: data/ui/help-overlay.ui:38
 msgctxt "shortcut window"
-msgid "Preferences"
-msgstr "העדפות"
-
-#: data/ui/help-overlay.ui:44
-msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "צירופי מקשים"
 
-#: data/ui/help-overlay.ui:51
+#: data/ui/help-overlay.ui:45
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "עיון בקבצים מגובים"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/help-overlay.ui:49
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "חיפוש"
 
-#: data/ui/help-overlay.ui:61
+#: data/ui/help-overlay.ui:55
 msgctxt "shortcut window"
 msgid "Go up"
 msgstr "לעלות למעלה"
 
-#: data/ui/help-overlay.ui:67
+#: data/ui/help-overlay.ui:61
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "בחירת הכול"
@@ -1228,7 +1238,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "‏%s ב־Microsoft OneDrive"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:95
+#: libdeja/BackendMicrosoft.vala:100
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "עליך לספק תיקייה עבור Microsoft OneDrive."
 
@@ -1265,23 +1275,23 @@ msgstr "הענקת גישה אל %s"
 msgid "%s with Rclone"
 msgstr "%s עם Rclone"
 
-#: libdeja/BackendRclone.vala:77
+#: libdeja/BackendRclone.vala:84
 msgid "An Rclone remote needs to be set."
 msgstr "יש להגדיר צד Rclone מרוחק."
 
-#: libdeja/BackendRclone.vala:142
+#: libdeja/BackendRclone.vala:149
 msgid "Rclone config encryption password"
 msgstr "ססמת הצפנת ההגדרות של Rclone"
 
-#: libdeja/BackendRclone.vala:174
+#: libdeja/BackendRclone.vala:181
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr "קובץ ההגדרות של ה־Rclone שלך מוצפן. נא לספק את הססמה שלו."
 
-#: libdeja/BackendRclone.vala:175
+#: libdeja/BackendRclone.vala:182
 msgid "Rclone Config Encryption _Password"
 msgstr "_ססמת הצפנת הגדרות Rclone"
 
-#: libdeja/BackendRclone.vala:176
+#: libdeja/BackendRclone.vala:183
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "ססמת ההצפנה של הגדרות Rclone שגויה. נא לנסות שוב."
 
@@ -1388,20 +1398,24 @@ msgstr "מתבצע חיפוש אחר גיבויים…"
 msgid "Listing files…"
 msgstr "הקבצים נמנים…"
 
-#: libdeja/Operation.vala:69 libdeja/duplicity/DuplicityJob.vala:317
-#: libdeja/duplicity/DuplicityJob.vala:328 libdeja/duplicity/DuplicityJob.vala:364
+#: libdeja/Operation.vala:70 libdeja/OperationBackup.vala:46
+msgid "Verifying backup…"
+msgstr "הגיבוי מאומת…"
+
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:308
+#: libdeja/duplicity/DuplicityJob.vala:319 libdeja/duplicity/DuplicityJob.vala:355
 msgid "Preparing…"
 msgstr "בהכנות…"
 
-#: libdeja/Operation.vala:135
+#: libdeja/Operation.vala:141
 msgid "Custom tool setup failed."
 msgstr "הקמת כלי מותאם אישית נכשל."
 
-#: libdeja/Operation.vala:260
+#: libdeja/Operation.vala:256
 msgid "Once granted, Backups will automatically continue"
 msgstr "לאחר הענקת הגישה, הגיבויים ימשיכו אוטומטית"
 
-#: libdeja/Operation.vala:263
+#: libdeja/Operation.vala:259
 msgid ""
 "Note that you will have to grant access every time because your desktop session does "
 "not support saving credentials"
@@ -1409,28 +1423,28 @@ msgstr ""
 "נא לשים לב שיש להעניק גישה בכל פעם מחדש כיוון שהפעלת שולחן העבודה שלך לא תומכת בשמירת "
 "פרטי גישה"
 
-#: libdeja/Operation.vala:268
+#: libdeja/Operation.vala:264
 msgid "_Grant Access…"
 msgstr "ה_ענקת גישה…"
 
-#: libdeja/Operation.vala:602
+#: libdeja/Operation.vala:600
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "כדי להמשיך, יש להתקין את החבילות הבאות:"
 
-#: libdeja/Operation.vala:606
+#: libdeja/Operation.vala:604
 msgid "Required packages need to be installed."
 msgstr "יש להתקין את החבילות הנחוצות."
 
-#: libdeja/Operation.vala:607
+#: libdeja/Operation.vala:605
 msgid "Required Packages"
 msgstr "חבילות נחוצות"
 
-#: libdeja/Operation.vala:607
+#: libdeja/Operation.vala:605
 msgctxt "verb"
 msgid "_Install"
 msgstr "ה_תקנה"
 
-#: libdeja/Operation.vala:629
+#: libdeja/Operation.vala:627
 msgid "Installing packages…"
 msgstr "מתקין חבילות…"
 
@@ -1438,10 +1452,6 @@ msgstr "מתקין חבילות…"
 msgid ""
 "Could not back up the following files.  Please make sure you are able to open them."
 msgstr "לא ניתן לגבות את הקבצים הבאים. נא לוודא שיש לך אפשרות לפתוח אותם."
-
-#: libdeja/OperationBackup.vala:46 libdeja/OperationVerify.vala:37
-msgid "Verifying backup…"
-msgstr "הגיבוי מאומת…"
 
 #: libdeja/OperationBackup.vala:70
 msgid ""
@@ -1472,7 +1482,7 @@ msgstr "אין תמיכה בגיבויי %s במהדורה הזאת. נא לנס
 msgid "Unrecognized file in storage location: '%s'. Choose an empty folder instead."
 msgstr "קבצים לא מזוהים במקום האחסון ‚%s’. נא לבחור תיקייה ריקה במקום."
 
-#: libdeja/duplicity/DuplicityJob.vala:75 libdeja/duplicity/DuplicityJob.vala:140
+#: libdeja/duplicity/DuplicityJob.vala:78 libdeja/duplicity/DuplicityJob.vala:143
 msgid "Paused (no network)"
 msgstr "בהשהיה (אין רשת)"
 
@@ -1480,33 +1490,33 @@ msgstr "בהשהיה (אין רשת)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:332
+#: libdeja/duplicity/DuplicityJob.vala:480 libdeja/restic/ResticJob.vala:312
 msgid "Backup location is too small."
 msgstr "מיקום הגיבוי קטן מדי."
 
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:333
+#: libdeja/duplicity/DuplicityJob.vala:481 libdeja/restic/ResticJob.vala:313
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "כדאי לנסות להשתמש במקום עם לפחות %s פנוי."
 
-#: libdeja/duplicity/DuplicityJob.vala:491
+#: libdeja/duplicity/DuplicityJob.vala:482
 msgid "(Space for two full backups is required.)"
 msgstr "(נדרש מקום פנוי לשני גיבויים מלאים.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:512
+#: libdeja/duplicity/DuplicityJob.vala:503
 #, c-format
 msgid "Backup location does not have enough free space. Please free up at least %s."
 msgstr "במיקום הגיבוי אין מספיק מקום פנוי. יש לפנות לפחות %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:514
+#: libdeja/duplicity/DuplicityJob.vala:505
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with at least "
 "%s free."
 msgstr "במיקום הגיבוי אין מספיק מקום פנוי. כדאי לנסות להשתמש במקום עם %s לפחות."
 
-#: libdeja/duplicity/DuplicityJob.vala:534 libdeja/duplicity/DuplicityJob.vala:548
+#: libdeja/duplicity/DuplicityJob.vala:525 libdeja/duplicity/DuplicityJob.vala:539
 msgid "Cleaning up…"
 msgstr "מתבצע ניקיון…"
 
@@ -1517,25 +1527,40 @@ msgstr "מתבצע ניקיון…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:640 libdeja/duplicity/DuplicityJob.vala:1038
-#: libdeja/libtool/ToolJoblet.vala:114 libdeja/restic/ResticInstance.vala:165
+#: libdeja/duplicity/DuplicityJob.vala:631 libdeja/duplicity/DuplicityJob.vala:1031
+#: libdeja/libtool/ToolJoblet.vala:102 libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "הפעולה נכשלה עם שגיאה בלתי ידועה."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:849
+#: libdeja/duplicity/DuplicityJob.vala:840
 msgid "Bad encryption password."
 msgstr "ססמת ההצפנה שגויה."
+
+#. GPG does not expose the true reason in a machine-readable way for duplicity
+#. to pass on.  So we try to find out why it failed by looking for the
+#. "bad session key" error message that is given if the password was incorrect.
+#. Any other error should be presented to the user so they can maybe fix it
+#. (bad configuration files or something).
+#. We also check the English string in case there's a language misconfig
+#. and gpg isn't giving us the translated strings.
+#: libdeja/duplicity/DuplicityJob.vala:853
+msgid "No secret key"
+msgstr "אין מפתח סודי"
+
+#: libdeja/duplicity/DuplicityJob.vala:855
+msgid "Bad session key"
+msgstr "מפתח הפעלה שגוי"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:898
+#: libdeja/duplicity/DuplicityJob.vala:891
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "לא ניתן לשחזר את ‘%s’: הקובץ לא נמצא בגיבוי"
 
-#: libdeja/duplicity/DuplicityJob.vala:909
+#: libdeja/duplicity/DuplicityJob.vala:902
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s name is "
@@ -1544,63 +1569,63 @@ msgstr ""
 "הגיבוי הקיים הוא של מחשב בשם %s, אך שם המחשב הנוכחי הוא %s. אם זה לא המצב הרצוי, עדיף "
 "לגבות למיקום שונה."
 
-#: libdeja/duplicity/DuplicityJob.vala:912
+#: libdeja/duplicity/DuplicityJob.vala:905
 msgid "Unexpected computer name encountered"
 msgstr "נמצא שם מחשב מפתיע"
 
-#: libdeja/duplicity/DuplicityJob.vala:913
+#: libdeja/duplicity/DuplicityJob.vala:906
 msgid "Computer Name Changed"
 msgstr "שם המחשב השתנה"
 
-#: libdeja/duplicity/DuplicityJob.vala:951
+#: libdeja/duplicity/DuplicityJob.vala:944
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "הגישה נדחתה בעת הניסיון ליצירת ‘%s’."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:955 libdeja/duplicity/DuplicityJob.vala:959
+#: libdeja/duplicity/DuplicityJob.vala:948 libdeja/duplicity/DuplicityJob.vala:952
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "הגישה נדחתה בעת הניסיון לקרוא את ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:963
+#: libdeja/duplicity/DuplicityJob.vala:956
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "הגישה נדחתה בעת הניסיון למחוק את ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:970
+#: libdeja/duplicity/DuplicityJob.vala:963
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "מיקום הגיבוי ‘%s’ אינו קיים."
 
-#: libdeja/duplicity/DuplicityJob.vala:976 libdeja/duplicity/DuplicityJob.vala:1009
+#: libdeja/duplicity/DuplicityJob.vala:969 libdeja/duplicity/DuplicityJob.vala:1002
 msgid "No space left."
 msgstr "לא נותר עוד נפח פנוי."
 
-#: libdeja/duplicity/DuplicityJob.vala:998
+#: libdeja/duplicity/DuplicityJob.vala:991
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "שגיאה בקריאת הקובץ ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1000
+#: libdeja/duplicity/DuplicityJob.vala:993
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "שגיאה בכתיבת הקובץ ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1011
+#: libdeja/duplicity/DuplicityJob.vala:1004
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "לא נותר נפח פנוי תחת ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1019
+#: libdeja/duplicity/DuplicityJob.vala:1012
 msgid "No backup files found"
 msgstr "לא נמצאו קובצי גיבוי"
 
-#: libdeja/duplicity/DuplicityJob.vala:1069
+#: libdeja/duplicity/DuplicityJob.vala:1062
 msgid "Uploading…"
 msgstr "מתבצעת העלאה…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1530
+#: libdeja/duplicity/DuplicityJob.vala:1523
 msgid "could not restore test file"
 msgstr "לא ניתן לשחזר את קובץ הבדיקה"
 
@@ -1629,16 +1654,16 @@ msgstr ""
 "מיקום אחסון זה אינו נתמך עוד. עדיין ניתן להשתמש ב־duplicity ישירות כדי לגבות או לשחזר "
 "את הקבצים שלך."
 
-#: libdeja/libtool/ToolJoblet.vala:124
+#: libdeja/libtool/ToolJoblet.vala:112
 #, c-format
 msgid "An error occurred while validating your backup: ‘%s’."
 msgstr "אירעה שגיאה באימות הגיבוי שלך: ‚%s’."
 
-#: libdeja/libtool/ToolJoblet.vala:126
+#: libdeja/libtool/ToolJoblet.vala:114
 msgid "The backup might be corrupted."
 msgstr "כנראה שהגיבוי פגום."
 
-#: libdeja/libtool/ToolJoblet.vala:128
+#: libdeja/libtool/ToolJoblet.vala:116
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "נא לחקור את הבעיה או להתחיל גיבוי חדש בנפרד."
 
@@ -1647,8 +1672,16 @@ msgstr "נא לחקור את הבעיה או להתחיל גיבוי חדש בנ
 msgid "Could not find storage location ‘%s’."
 msgstr "לא ניתן למצוא את מקום האחסון ‚%s’."
 
+#: libdeja/restic/ResticJob.vala:519
+msgid "The storage location is out of space but busy."
+msgstr "מקום האחסון תפוס לגמרי אבל עסוק."
+
+#: libdeja/restic/ResticJob.vala:520
+msgid "Try closing any open file manager windows and try again."
+msgstr "נא לנסות לסגור חלונות מנהלי קבצים פתוחים כלשהם ולנסות שוב."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:585
+#: libdeja/restic/ResticJob.vala:599
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "חיצוני"
@@ -1681,6 +1714,28 @@ msgstr "הגיבוי יתחיל עם יציאה ממצב חיסכון בסולל
 #: monitor/ReadyWatcher.vala:169
 msgid "Backup will begin when an unmetered network connection becomes available."
 msgstr "הגיבוי יתחיל כאשר חיבור לרשת שאינה מוגבלת במיכסה יהיה זמין."
+
+#~ msgid "Restoring is a breeze — browse your files and select which to restore"
+#~ msgstr "השחזרו הוא קל - עיון בקבצים שלך ובחירת הקבצים לשחזור"
+
+#~ msgid "Browse _Latest Backup Files"
+#~ msgstr "עיון בקובצי הגיבוי ה_עדכניים"
+
+#~ msgid "General"
+#~ msgstr "כללי"
+
+#~ msgid "_Preferences"
+#~ msgstr "_העדפות"
+
+#~ msgid "_About Backups"
+#~ msgstr "_על אודות גיבויים"
+
+#~ msgid "Welcome to Backups"
+#~ msgstr "ברוך בואך אל גיבויים"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Preferences"
+#~ msgstr "העדפות"
 
 #~ msgctxt "verb"
 #~ msgid "_Test"
@@ -1917,9 +1972,6 @@ msgstr "הגיבוי יתחיל כאשר חיבור לרשת שאינה מוגב
 
 #~ msgid "Change your backup settings"
 #~ msgstr "שינוי הגדרות הגיבוי שלך"
-
-#~ msgid "Automatic backup"
-#~ msgstr "גיבוי אוטומטי"
 
 #~ msgid "_Show password"
 #~ msgstr "ה_צגת הססמה:"
@@ -2172,9 +2224,6 @@ msgstr "הגיבוי יתחיל כאשר חיבור לרשת שאינה מוגב
 
 #~ msgid "Invalid ID."
 #~ msgstr "המזהה שגוי."
-
-#~ msgid "Invalid secret key."
-#~ msgstr "המפתח הסודי שגוי."
 
 #~ msgid "Your Amazon Web Services account is not signed up for the S3 service."
 #~ msgstr "חשבון הגישה שלך לשרותי הרשת של Amazon אינו מנוי לשירות S3."
