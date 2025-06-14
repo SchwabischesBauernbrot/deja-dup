@@ -35,7 +35,9 @@ public class DejaDup.MountManager : Object
       );
       yield process.wait_check_async(null);
     } catch (Error e) {
-      throw new MountError.NO_FUSERMOUNT(_("The fusermount command is required, but was not found. Please install FUSE."));
+      throw new MountError.NO_FUSERMOUNT(
+        _("The fusermount command is required, but was not found. Please install FUSE.")
+      );
     }
   }
 
