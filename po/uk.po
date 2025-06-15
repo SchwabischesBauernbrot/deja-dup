@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-06-01 17:10+0000\n"
-"PO-Revision-Date: 2025-06-01 21:32+0300\n"
+"POT-Creation-Date: 2025-06-14 23:54+0000\n"
+"PO-Revision-Date: 2025-06-15 19:58+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -429,12 +429,12 @@ msgid "Your desktop session does not support saving passwords."
 msgstr ""
 "У вашому стільничному сеансі не передбачено підтримки збереження паролів."
 
-#: app/SnapshotsPage.vala:127
+#: app/SnapshotsPage.vala:125
 msgid "Try closing any open file manager windows and trying again."
 msgstr ""
 "Спробуйте закрити усі відкриті вікна керування файлами і повторіть спробу."
 
-#: app/SnapshotsPage.vala:128
+#: app/SnapshotsPage.vala:129
 msgid "Failed to Open Backup"
 msgstr "Не вдалося відкрити резервну копію"
 
@@ -1458,6 +1458,13 @@ msgid ""
 msgstr ""
 "У вашому стільничному сеансі не передбачено підтримки автоматичного запуску "
 "програм Flatpak."
+
+#: libdeja/MountManager.vala:39
+msgid ""
+"The fusermount command is required, but was not found. Please install FUSE."
+msgstr ""
+"Потрібна програма fusermount, але її не знайдено. Будь ласка, встановіть"
+" FUSE."
 
 #: libdeja/Operation.vala:61
 msgid "Backing up…"
