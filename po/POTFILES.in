@@ -23,7 +23,6 @@ app/DynamicPreferencesGroup.vala
 app/FileStore.vala
 app/FirstBackupDialog.vala
 app/FolderChooserButton.vala
-app/HeaderBar.vala
 app/HelpButton.vala
 app/MainWindow.vala
 app/Notifications.vala
@@ -32,7 +31,6 @@ app/OperationLauncher.vala
 app/OperationStatusPage.vala
 app/OperationWrapper.vala
 app/OverviewPage.vala
-app/OverviewToolbarView.vala
 app/PassphraseDialog.vala
 app/PrimaryMenuButton.vala
 app/RecentBackupRow.vala
@@ -45,7 +43,6 @@ app/SavePasswordRow.vala
 app/ServerAddressHelp.vala
 app/SnapshotsPage.vala
 app/SwitchRow.vala
-app/TimeCombo.vala
 app/TooltipBox.vala
 app/WelcomePage.vala
 app/WidgetUtils.vala
@@ -68,13 +65,11 @@ data/ui/ConfigIncludeFolderGroup.blp
 data/ui/ConfigLocationGroup.blp
 data/ui/ConfigLocationRow.blp
 data/ui/FirstBackupDialog.blp
-data/ui/HeaderBar.blp
 data/ui/HelpButton.blp
 data/ui/MainWindow.blp
 data/ui/OperationBanner.blp
 data/ui/OperationStatusPage.blp
 data/ui/OverviewPage.blp
-data/ui/OverviewToolbarView.blp
 data/ui/PassphraseDialog.blp
 data/ui/PrimaryMenuButton.blp
 data/ui/RecentBackupRow.blp
@@ -85,7 +80,6 @@ data/ui/RestoreToolbarView.blp
 data/ui/ServerAddressHelp.blp
 data/ui/SnapshotsPage.blp
 data/ui/SwitchRow.blp
-data/ui/TimeCombo.blp
 data/ui/WelcomePage.blp
 data/ui/help-overlay.blp
 libdeja/Backend.vala
