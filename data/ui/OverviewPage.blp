@@ -1,0 +1,104 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $OverviewPage: $BasicNavigationPage {
+  title: _("Déjà Dup Backups");
+
+  content: Box main_box {
+    orientation: vertical;
+    spacing: 18;
+
+    Adw.PreferencesGroup {
+      Adw.ActionRow schedule_row {
+        activatable: true;
+        title: _("_Schedule");
+        use-underline: true;
+        activated => $on_schedule_activated();
+
+        styles [
+          "property",
+        ]
+
+        [suffix]
+        Image {
+          icon-name: "go-next-symbolic";
+        }
+      }
+
+      $RecentBackupRow {}
+
+      Adw.ActionRow folders_row {
+        activatable: true;
+        subtitle-lines: 2;
+        title: _("_Folders");
+        use-underline: true;
+        activated => $on_folders_activated();
+
+        styles [
+          "property",
+        ]
+
+        [suffix]
+        Image {
+          icon-name: "go-next-symbolic";
+        }
+      }
+
+      Adw.ActionRow storage_row {
+        activatable: true;
+        title: _("Storage _Location");
+        use-underline: true;
+        activated => $on_storage_activated();
+
+        styles [
+          "property",
+        ]
+
+        [suffix]
+        $HelpButton storage_warning_button {
+          icon-name: "exclamation-mark-symbolic";
+          valign: "center";
+          visible: "false";
+
+          Label storage_warning_label {
+            max-width-chars: 35;
+            wrap: true;
+            xalign: 0;
+          }
+        }
+
+        [suffix]
+        Image {
+          icon-name: "go-next-symbolic";
+        }
+      }
+
+      Adw.ButtonRow browse_all_row {
+        end-icon-name: "go-next-symbolic";
+        title: _("Bro_wse Backups");
+        use-underline: true;
+        activated => $on_browse_all_activated();
+      }
+    }
+
+    Button backup_button {
+      action-name: "app.backup";
+      halign: center;
+      label: _("_Back Up Now");
+      receives-default: true;
+      use-underline: true;
+      valign: center;
+
+      styles [
+        "pill",
+        "suggested-action",
+      ]
+    }
+  };
+}

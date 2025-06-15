@@ -373,12 +373,10 @@ int main(string[] args)
   typeof(ConfigPeriodRow).ensure();
   typeof(ConfigResticRow).ensure();
   typeof(FolderChooserButton).ensure();
-  typeof(HeaderBar).ensure();
   typeof(HelpButton).ensure();
   typeof(OperationBanner).ensure();
   typeof(OperationStatusPage).ensure();
   typeof(OverviewPage).ensure();
-  typeof(OverviewToolbarView).ensure();
   typeof(PrimaryMenuButton).ensure();
   typeof(RecentBackupRow).ensure();
   typeof(RestoreToolbarView).ensure();
@@ -386,8 +384,6 @@ int main(string[] args)
   typeof(SavePasswordRow).ensure();
   typeof(ServerAddressHelp).ensure();
   typeof(SnapshotsPage).ensure();
-  typeof(TimeCombo).ensure();
-  typeof(TimeCombo.Item).ensure();
   typeof(TooltipBox).ensure();
   typeof(WelcomePage).ensure();
 

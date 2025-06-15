@@ -1,0 +1,37 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+
+template $RestoreTargetWarningButton: $HelpButton {
+  icon-name: "exclamation-mark-symbolic";
+
+  ScrolledWindow {
+    max-content-height: 300;
+    max-content-width: 300;
+    propagate-natural-height: true;
+    propagate-natural-width: true;
+
+    child: Box {
+      orientation: vertical;
+
+      Label {
+        label: _("Backups does not have permission to restore the following files:");
+        max-width-chars: 35;
+        wrap: true;
+        xalign: 0;
+      }
+
+      Label {
+        ellipsize: start;
+        label: bind template.label no-sync-create;
+        max-width-chars: 35;
+        wrap: true;
+        xalign: 0;
+      }
+    };
+  }
+}

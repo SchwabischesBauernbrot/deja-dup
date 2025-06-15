@@ -1,0 +1,192 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+
+template $ServerAddressHelp: Box {
+  orientation: vertical;
+  spacing: 6;
+
+  Label address_header {
+    hexpand: true;
+    label: _("Server Addresses");
+
+    styles [
+      "dimmed",
+    ]
+  }
+
+  Label {
+    hexpand: true;
+
+    /* Translators: Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1]) */
+    label: _("Server addresses are made up of a protocol prefix, an address, and sometimes a path depending on the protocol. Examples:");
+    max-width-chars: 40;
+    width-chars: 40;
+    wrap: true;
+    xalign: 0;
+  }
+
+  Label {
+    hexpand: true;
+    label: "smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1]";
+    max-width-chars: 40;
+    width-chars: 40;
+    wrap: true;
+    xalign: 0;
+  }
+
+  Grid {
+    column-spacing: 12;
+    hexpand: true;
+    row-spacing: 6;
+    margin-top: 12;
+
+    Label protocol_header {
+      hexpand: true;
+      label: _("Available Protocols");
+      xalign: 0;
+
+      layout {
+        column: "0";
+        row: "0";
+      }
+    }
+
+    Label {
+      label: _("AppleTalk");
+      xalign: 0;
+
+      layout {
+        column: "0";
+        row: "1";
+      }
+    }
+
+    Label {
+      label: _("File Transfer Protocol");
+      xalign: 0;
+
+      layout {
+        column: "0";
+        row: "2";
+      }
+    }
+
+    Label {
+      label: _("Network File System");
+      xalign: 0;
+
+      layout {
+        column: "0";
+        row: "3";
+      }
+    }
+
+    Label {
+      label: _("Samba");
+      xalign: 0;
+
+      layout {
+        column: "0";
+        row: "4";
+      }
+    }
+
+    Label {
+      label: _("SSH File Transfer Protocol");
+      xalign: 0;
+
+      layout {
+        column: "0";
+        row: "5";
+      }
+    }
+
+    Label {
+      label: _("WebDAV");
+      xalign: 0;
+
+      layout {
+        column: "0";
+        row: "6";
+      }
+    }
+
+    Label prefix_header {
+      label: _("Prefix");
+      xalign: 0;
+
+      layout {
+        column: "1";
+        row: "0";
+      }
+    }
+
+    Label {
+      label: "afp://";
+      xalign: 0;
+
+      layout {
+        column: "1";
+        row: "1";
+      }
+    }
+
+    Label {
+      /* Translators: Translators: do not translate ftp:// and ftps:// */
+      label: _("ftp:// or ftps://");
+      xalign: 0;
+
+      layout {
+        column: "1";
+        row: "2";
+      }
+    }
+
+    Label {
+      label: "nfs://";
+      xalign: 0;
+
+      layout {
+        column: "1";
+        row: "3";
+      }
+    }
+
+    Label {
+      label: _("smb://");
+      xalign: 0;
+
+      layout {
+        column: "1";
+        row: "4";
+      }
+    }
+
+    Label {
+      /* Translators: Translators: do not translate sftp:// and ssh:// */
+      label: _("sftp:// or ssh://");
+      xalign: 0;
+
+      layout {
+        column: "1";
+        row: "5";
+      }
+    }
+
+    Label {
+      /* Translators: Translators: do not translate dav:// and davs:// */
+      label: _("dav:// or davs://");
+      xalign: 0;
+
+      layout {
+        column: "1";
+        row: "6";
+      }
+    }
+  }
+}

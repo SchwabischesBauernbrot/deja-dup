@@ -1,0 +1,103 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $RestoreToolbarView: Adw.Bin {
+  notify::thin-mode => $on_thin_mode_changed();
+
+  Adw.ToolbarView view {
+    content: bind template.content;
+    reveal-bottom-bars: bind template.thin-mode;
+
+    [top]
+    Adw.HeaderBar {
+      [start]
+      Button up_button {
+        action-name: "restore.go-up";
+        icon-name: "go-up-symbolic";
+        name: _("Up");
+        receives-default: true;
+        tooltip-text: _("Up");
+        sensitive: bind template.browser as <$Browser>.can-go-up;
+        clicked => $go_up();
+      }
+
+      [start]
+      Button restore_button {
+        label: _("_Restore…");
+        receives-default: true;
+        use-underline: true;
+        visible: bind template.thin-mode inverted;
+        clicked => $emit_restore();
+
+        styles [
+          "suggested-action",
+        ]
+      }
+
+      [end]
+      $PrimaryMenuButton {}
+
+      [end]
+      ToggleButton search_button {
+        icon-name: "edit-find-symbolic";
+        name: _("Search");
+        receives-default: true;
+        tooltip-text: _("Search");
+        visible: bind template.thin-mode inverted;
+        sensitive: bind template.browser as <$Browser>.has-content;
+      }
+    }
+
+    [top]
+    SearchBar search_bar {
+      key-capture-widget: template;
+      search-mode-enabled: bind search_button.active no-sync-create bidirectional;
+      sensitive: bind template.browser as <$Browser>.has-content;
+
+      accessibility {
+        labelled-by: [
+          search_entry,
+        ];
+      }
+
+      SearchEntry search_entry {
+        search-changed => $on_search_changed();
+
+        accessibility {
+          label: _("Search");
+        }
+      }
+    }
+
+    [bottom]
+    ActionBar action_bar {
+      Button bottom_restore_button {
+        label: _("_Restore…");
+        receives-default: true;
+        use-underline: true;
+        sensitive: bind template.browser as <$Browser>.has-selection;
+        clicked => $emit_restore();
+
+        styles [
+          "suggested-action",
+        ]
+      }
+
+      [end]
+      ToggleButton bottom_search_button {
+        active: bind search_button.active no-sync-create bidirectional;
+        icon-name: "edit-find-symbolic";
+        name: _("Search");
+        receives-default: true;
+        tooltip-text: _("Search");
+        sensitive: bind template.browser as <$Browser>.has-content;
+      }
+    }
+  }
+}

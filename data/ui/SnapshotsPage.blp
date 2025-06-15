@@ -1,0 +1,82 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $SnapshotsPage: Adw.NavigationPage {
+  title: _("Backups");
+  hiding => $handle_hiding();
+
+  child: Adw.ToolbarView {
+    [top]
+    Adw.HeaderBar {
+      [end]
+      $PrimaryMenuButton {}
+    }
+
+    content: Box {
+      orientation: vertical;
+
+      $OperationBanner {}
+
+      ProgressBar progress {
+        styles [
+          "osd",
+        ]
+      }
+
+      ScrolledWindow {
+        vexpand: true;
+
+        child: Stack stack {
+          hhomogeneous: false;
+          transition-type: crossfade;
+          vhomogeneous: false;
+
+          StackPage {
+            name: "operation";
+
+            child: $OperationStatusPage status_page {};
+          }
+
+          StackPage {
+            name: "no-snapshots";
+
+            child: Adw.StatusPage {
+              icon-name: "edit-find-symbolic";
+              title: _("No Backups Found");
+              description: _("This storage location is empty");
+            };
+          }
+
+          StackPage {
+            name: "list";
+
+            child: Adw.Clamp clamp {
+              margin-bottom: 12;
+              margin-end: 12;
+              margin-start: 12;
+              margin-top: 12;
+              maximum-size: 400;
+              tightening-threshold: 300;
+
+              child: ListBox list_view {
+                row-activated => $row_activated();
+                valign: start;
+
+                styles [
+                  "boxed-list",
+                  "numeric",
+                ]
+              };
+            };
+          }
+        };
+      }
+    };
+  };
+}

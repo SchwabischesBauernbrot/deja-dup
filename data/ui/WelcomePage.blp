@@ -1,0 +1,76 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $WelcomePage: $BasicNavigationPage {
+  title: _("Déjà Dup Backups");
+
+  content: Adw.StatusPage status_page {
+    hexpand: true;
+    icon-name: "org.gnome.DejaDup";
+    vexpand: true;
+
+    styles [
+      "icon-dropshadow",
+    ]
+
+    Box {
+      homogeneous: true;
+      orientation: vertical;
+      spacing: 18;
+      halign: center;
+
+      Button initial-backup-button {
+        receives-default: true;
+        clicked => $on_initial_backup();
+
+        styles [
+          "suggested-action",
+          "pill",
+          "text-button",
+        ]
+
+        Label backup-label {
+          justify: center;
+          label: _("Create Your First _Backup…");
+          use-underline: true;
+          wrap: true;
+        }
+
+        accessibility {
+          labelled-by: [
+            backup-label,
+          ];
+        }
+      }
+
+      Button initial-restore-button {
+        receives-default: true;
+        clicked => $on_initial_restore();
+
+        styles [
+          "pill",
+          "text-button",
+        ]
+
+        Label restore-label {
+          justify: center;
+          label: _("_Restore From a Previous Backup…");
+          use-underline: true;
+          wrap: true;
+        }
+
+        accessibility {
+          labelled-by: [
+            restore-label,
+          ];
+        }
+      }
+    }
+  };
+}

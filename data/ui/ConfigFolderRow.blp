@@ -1,0 +1,38 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $ConfigFolderRow: Adw.ActionRow {
+  activatable: false;
+
+  $HelpButton warning_button {
+    icon-name: "exclamation-mark-symbolic";
+    valign: "center";
+    visible: "false";
+
+    Label warning_label {
+      max-width-chars: 35;
+      wrap: true;
+      xalign: 0;
+    }
+  }
+
+  Button {
+    icon-name: "edit-delete-symbolic";
+    valign: center;
+    clicked => $on_remove_clicked();
+
+    styles [
+      "flat",
+    ]
+
+    accessibility {
+      label: _("Remove");
+    }
+  }
+}

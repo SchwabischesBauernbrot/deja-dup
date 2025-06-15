@@ -1,0 +1,35 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $ConfigFolderPage: $BasicNavigationPage {
+  title: _("Folders");
+
+  content: Box {
+    orientation: vertical;
+    spacing: 18;
+
+    $ConfigIncludeFolderGroup {}
+
+    $ConfigExcludeFolderGroup {
+      Adw.PreferencesGroup {
+        margin-top: 32;
+
+        Adw.ButtonRow {
+          title: _("Re_set All Folders…");
+          use-underline: true;
+          activated => $on_reset_clicked();
+
+          styles [
+            "destructive-action",
+          ]
+        }
+      }
+    }
+  };
+}

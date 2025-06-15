@@ -1,0 +1,45 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $PrimaryMenuButton: Adw.Bin {
+  MenuButton {
+    icon-name: "open-menu-symbolic";
+    menu-model: primary_menu;
+    primary: true;
+    receives-default: true;
+    tooltip-text: _("Main Menu");
+  }
+}
+
+menu primary_menu {
+  section {
+    item {
+      label: _("_Select All");
+      action: "restore.select-all";
+      hidden-when: "action-missing";
+    }
+  }
+
+  section {
+    item {
+      label: _("_Keyboard Shortcuts");
+      action: "win.show-help-overlay";
+    }
+
+    item {
+      label: _("_Help");
+      action: "app.help";
+    }
+
+    item {
+      label: _("_About Déjà Dup Backups");
+      action: "app.about";
+    }
+  }
+}

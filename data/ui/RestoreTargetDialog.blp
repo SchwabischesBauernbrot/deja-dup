@@ -1,0 +1,73 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $RestoreTargetDialog: $ActionDialog {
+  accept-label: _("_Restore");
+  content-height: "250";
+  content-width: "400";
+  title: _("Restore to Where?");
+
+  content: Adw.PreferencesGroup {
+    Adw.ActionRow orig_row {
+      activatable-widget: orig_radio;
+      title: _("Restore files to their _original locations");
+      use-underline: true;
+
+      [prefix]
+      CheckButton orig_radio {
+        active: true;
+        can-focus: false;
+      }
+
+      [suffix]
+      $RestoreTargetWarningButton orig_warning {
+        valign: "center";
+        visible: "false";
+      }
+    }
+
+    Adw.ActionRow folder_row {
+      activatable-widget: folder_radio;
+      title: _("Restore files to a _specific folder");
+      use-underline: true;
+
+      [prefix]
+      CheckButton folder_radio {
+        can-focus: false;
+        group: orig_radio;
+        toggled => $update_responses();
+      }
+
+      [suffix]
+      $RestoreTargetWarningButton folder_warning {
+        valign: "center";
+        visible: "false";
+      }
+    }
+
+    Adw.EntryRow folder_entry {
+      activates-default: true;
+      input-hints: no_spellcheck;
+      title: _("_Folder");
+      use-underline: true;
+      sensitive: bind folder_radio.active;
+      changed => $update_responses();
+
+      [suffix]
+      $FolderChooserButton open_button {
+        valign: "center";
+        file-selected => $handle_file_selected();
+
+        styles [
+          "flat",
+        ]
+      }
+    }
+  };
+}

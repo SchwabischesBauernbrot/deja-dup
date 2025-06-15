@@ -1,0 +1,179 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $ConfigLocationGroup: $DynamicPreferencesGroup {
+  $ConfigLocationRow combo {}
+
+  [google]
+  Adw.EntryRow google_folder {
+    activates-default: true;
+    input-hints: no_spellcheck;
+    title: _("_Folder");
+    use-underline: true;
+  }
+
+  [google]
+  Adw.Bin {
+    Adw.PreferencesGroup google_reset {
+      margin-top: 12;
+
+      Adw.ButtonRow {
+        title: _("_Reset Account Access");
+        use-underline: true;
+        activated => $on_google_reset_clicked();
+
+        styles [
+          "destructive-action",
+        ]
+      }
+    }
+  }
+
+  [microsoft]
+  Adw.EntryRow microsoft_folder {
+    activates-default: true;
+    input-hints: no_spellcheck;
+    title: _("_Folder");
+    use-underline: true;
+  }
+
+  [microsoft]
+  Adw.Bin {
+    Adw.PreferencesGroup microsoft_reset {
+      margin-top: 12;
+
+      Adw.ButtonRow {
+        title: _("_Reset Account Access");
+        use-underline: true;
+        activated => $on_microsoft_reset_clicked();
+
+        styles [
+          "destructive-action",
+        ]
+      }
+    }
+  }
+
+  [remote]
+  Adw.EntryRow remote_address {
+    input-hints: no_spellcheck;
+    input-purpose: url;
+    title: _("Ser_ver Address");
+    use-underline: true;
+
+    [suffix]
+    $HelpButton {
+      valign: "center";
+
+      $ServerAddressHelp {}
+    }
+  }
+
+  [remote]
+  Adw.EntryRow remote_folder {
+    input-hints: no_spellcheck;
+    title: _("_Folder");
+    use-underline: true;
+  }
+
+  [drive]
+  Adw.EntryRow drive_folder {
+    input-hints: no_spellcheck;
+    title: _("_Folder");
+    use-underline: true;
+  }
+
+  [local]
+  Adw.EntryRow local_folder {
+    activates-default: true;
+    input-hints: no_spellcheck;
+    title: _("_Folder");
+    use-underline: true;
+
+    [suffix]
+    $HelpButton local_warning_button {
+      icon-name: "exclamation-mark-symbolic";
+      valign: "center";
+      visible: "false";
+
+      Label local_warning_label {
+        max-width-chars: 35;
+        wrap: true;
+        xalign: 0;
+      }
+    }
+
+    [suffix]
+    $FolderChooserButton local_browse {
+      valign: "center";
+      file-selected => $on_local_file_selected();
+
+      styles [
+        "flat",
+      ]
+    }
+  }
+
+  [rclone]
+  Adw.EntryRow rclone_remote {
+    input-hints: no_spellcheck;
+    title: _("_Remote");
+    use-underline: true;
+
+    [suffix]
+    $HelpButton {
+      valign: "center";
+
+      Label rclone_remote_help {
+        max-width-chars: 35;
+        use-markup: true;
+        wrap: true;
+        xalign: 0;
+        label: _("Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/\">its documentation</a> for how to configure a remote.");
+      }
+    }
+  }
+
+  [rclone]
+  Adw.EntryRow rclone_folder {
+    input-hints: no_spellcheck;
+    title: _("_Folder");
+    use-underline: true;
+  }
+
+  [rclone]
+  Adw.Bin {
+    Adw.PreferencesGroup rclone_reset {
+      margin-top: 12;
+
+      Adw.ButtonRow {
+        title: _("_Reset Config Encryption Password");
+        use-underline: true;
+        activated => $on_rclone_reset_clicked();
+
+        styles [
+          "destructive-action",
+        ]
+      }
+    }
+  }
+
+  [unsupported]
+  Label unsupported_label {
+    margin-end: 12;
+    margin-start: 12;
+    margin-top: 12;
+    wrap: true;
+    xalign: 0;
+
+    styles [
+      "error",
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+
+template ListItem {
+  child: $TooltipBox {
+    label: "label";
+    orientation: "vertical";
+    margin-top: "6";
+    margin-bottom: "6";
+    margin-start: "6";
+    margin-end: "6";
+    spacing: "6";
+
+    Overlay {
+      Image {
+        accessible-role: presentation;
+        pixel-size: 64;
+        use-fallback: true;
+        gicon: bind template.item as <$FileStoreItem>.icon;
+      }
+
+      [overlay]
+      Image {
+        accessible-role: presentation;
+        halign: center;
+        valign: end;
+        margin-start: 24;
+        pixel-size: 24;
+        gicon: bind template.item as <$FileStoreItem>.emblem;
+      }
+    }
+
+    Label description {
+      visible: false;
+      label: bind template.item as <$FileStoreItem>.description;
+    }
+
+    Label label {
+      ellipsize: end;
+      justify: center;
+      lines: 3;
+      width-chars: 10;
+      wrap: true;
+      wrap-mode: word_char;
+      yalign: 0;
+      label: bind template.item as <$FileStoreItem>.filename;
+
+      accessibility {
+        described-by: [
+          description,
+        ];
+      }
+    }
+  };
+}

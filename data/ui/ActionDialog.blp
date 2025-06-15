@@ -1,0 +1,52 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $ActionDialog: Adw.Dialog {
+  default-widget: accept_button;
+
+  child: Box {
+    orientation: vertical;
+
+    Adw.HeaderBar {
+      show-end-title-buttons: false;
+      show-start-title-buttons: false;
+
+      [start]
+      Button {
+        label: _("_Cancel");
+        use-underline: true;
+        clicked => $handle_cancel();
+      }
+
+      [end]
+      Button accept_button {
+        label: bind template.accept_label;
+        sensitive: bind template.accept_enabled;
+        use-underline: true;
+        clicked => $handle_accept();
+
+        styles [
+          "suggested-action",
+        ]
+      }
+    }
+
+    ScrolledWindow {
+      vexpand: true;
+
+      Adw.Clamp clamp {
+        child: bind template.content;
+        margin-bottom: 12;
+        margin-end: 12;
+        margin-start: 12;
+        margin-top: 12;
+      }
+    }
+  };
+}

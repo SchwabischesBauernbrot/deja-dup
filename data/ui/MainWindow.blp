@@ -1,0 +1,84 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $MainWindow: Adw.ApplicationWindow {
+  title: _("Déjà Dup Backups");
+  height-request: 200;
+  width-request: 360;
+
+  content: Adw.ToastOverlay toast_overlay {
+    child: Adw.NavigationView nav_view {
+      $WelcomePage welcome_page {
+        tag: "welcome";
+        back-up => $on_welcome_backup();
+        browse => $on_welcome_browse();
+      }
+
+      $OverviewPage overview_page {
+        tag: "overview";
+        browse => $on_browse_snapshots();
+        show-schedule => $on_show_schedule();
+        show-folders => $on_show_folders();
+        show-storage => $on_show_storage();
+      }
+
+      $BasicNavigationPage {
+        tag: "schedule";
+        title: _("Schedule");
+
+        content: Adw.PreferencesGroup {
+          $ConfigAutoBackupRow {}
+
+          $ConfigPeriodRow frequency {
+            title: _("Automatic Backup _Frequency");
+            use-underline: "true";
+          }
+
+          $ConfigDelete keep {
+            title: _("_Keep Backups");
+            use-underline: "true";
+
+            [suffix]
+            $HelpButton {
+              valign: "center";
+
+              Label {
+                label: _("The oldest backups will still be deleted earlier if the location is low on space or kept up to three months longer to avoid deleting related backups.");
+                max-width-chars: 35;
+                wrap: true;
+                xalign: 0;
+              }
+            }
+          }
+        };
+      }
+
+      $ConfigFolderPage {
+        tag: "folders";
+      }
+
+      $BasicNavigationPage {
+        tag: "storage";
+        title: _("Storage");
+
+        content: $ConfigLocationGroup {};
+      }
+
+      $SnapshotsPage snapshots_page {
+        tag: "snapshots";
+        browse => $on_browse_files();
+      }
+
+      $BrowserPage browser_page {
+        tag: "browser";
+        window: "MainWindow";
+      }
+    };
+  };
+}

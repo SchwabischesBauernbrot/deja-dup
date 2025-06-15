@@ -20,13 +20,11 @@ SPDX-FileCopyrightText: Michael Terry
     <file preprocess="xml-stripblanks">ConfigLocationGroup.ui</file>
     <file preprocess="xml-stripblanks">ConfigLocationRow.ui</file>
     <file preprocess="xml-stripblanks">FirstBackupDialog.ui</file>
-    <file preprocess="xml-stripblanks">HeaderBar.ui</file>
     <file preprocess="xml-stripblanks">HelpButton.ui</file>
     <file preprocess="xml-stripblanks">MainWindow.ui</file>
     <file preprocess="xml-stripblanks">OperationBanner.ui</file>
     <file preprocess="xml-stripblanks">OperationStatusPage.ui</file>
     <file preprocess="xml-stripblanks">OverviewPage.ui</file>
-    <file preprocess="xml-stripblanks">OverviewToolbarView.ui</file>
     <file preprocess="xml-stripblanks">PassphraseDialog.ui</file>
     <file preprocess="xml-stripblanks">PrimaryMenuButton.ui</file>
     <file preprocess="xml-stripblanks">RecentBackupRow.ui</file>
@@ -37,7 +35,6 @@ SPDX-FileCopyrightText: Michael Terry
     <file preprocess="xml-stripblanks">ServerAddressHelp.ui</file>
     <file preprocess="xml-stripblanks">SnapshotsPage.ui</file>
     <file preprocess="xml-stripblanks">SwitchRow.ui</file>
-    <file preprocess="xml-stripblanks">TimeCombo.ui</file>
     <file preprocess="xml-stripblanks">WelcomePage.ui</file>
   </gresource>
 

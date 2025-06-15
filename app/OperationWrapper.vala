@@ -72,10 +72,12 @@ public class OperationWrapper : Object
     ERROR_TEMPORARY, // dies with operation
   }
 
+  delegate void ButtonAction();
+
   Mode mode = Mode.PROGRESS;
   bool progress_enabled = false;
   uint pulse_id;
-  SourceOnceFunc button_action;
+  ButtonAction button_action;
   bool button_is_dialog;
 
   void connect_operation() {
