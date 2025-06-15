@@ -1,0 +1,56 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $PassphraseDialog: Adw.AlertDialog {
+  follows-content-size: false;
+  default-response: "continue";
+  passphrase: bind entry.text;
+  remember: bind remember_switch.active;
+
+  extra-child: Adw.PreferencesGroup {
+    $SwitchRow use_password {
+      active: "true";
+      title: _("_Password-protect your backup");
+      visible: bind template.first_time;
+    }
+
+    Adw.PasswordEntryRow entry {
+      activates-default: true;
+      sensitive: bind use_password.active;
+      title: bind template.label;
+      use-underline: true;
+      changed => $update_responses();
+    }
+
+    Adw.PasswordEntryRow confirm {
+      activates-default: true;
+      sensitive: bind use_password.active;
+      title: _("Confir_m password");
+      use-underline: true;
+      visible: bind template.first_time;
+      changed => $update_responses();
+    }
+
+    $SavePasswordRow remember_switch {
+      sensitive: bind use_password.active;
+      visible: bind template.nag-mode inverted;
+    }
+
+    $SwitchRow nag_switch {
+      active: "true";
+      title: _("Test every two _months");
+      visible: bind template.nag-mode;
+    }
+  };
+
+  responses [
+    close: _("_Cancel"),
+    continue: _("Con_tinue") suggested disabled,
+  ]
+}

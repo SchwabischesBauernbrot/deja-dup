@@ -1,0 +1,59 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $OperationStatusPage: Adw.Bin {
+  Stack stack {
+    halign: center;
+    margin-bottom: 12;
+    margin-end: 12;
+    margin-start: 12;
+    margin-top: 12;
+    transition-type: crossfade;
+    valign: center;
+
+    StackPage {
+      name: "spinner";
+
+      child: Box {
+        orientation: vertical;
+        spacing: 12;
+
+        Adw.Spinner {
+          height-request: 64;
+          width-request: 64;
+        }
+
+        Label spinner_label {
+          max-width-chars: 50;
+          wrap: true;
+        }
+      };
+    }
+
+    StackPage {
+      name: "action";
+
+      child: Box {
+        orientation: vertical;
+        spacing: 12;
+
+        Label summary {
+          max-width-chars: 50;
+          wrap: true;
+        }
+
+        Button button {
+          halign: center;
+          use-underline: true;
+          clicked => $on_button_clicked();
+        }
+      };
+    }
+  }
+}

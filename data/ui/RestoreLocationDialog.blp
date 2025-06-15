@@ -1,0 +1,19 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+
+template $RestoreLocationDialog: $ActionDialog {
+  accept-label: C_("verb", "_Search");
+  content-height: "250";
+  content-width: "400";
+  title: _("Restore From Where?");
+
+  content: $ConfigLocationGroup location_group {
+    read-only: "true";
+    title: "";
+  };
+}

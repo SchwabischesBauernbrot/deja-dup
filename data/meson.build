@@ -160,6 +160,53 @@ endif
 
 # GRESOURCES
 
+blueprints = custom_target(
+  'blueprints',
+  input: files(
+    'ui/ActionDialog.blp',
+    'ui/BasicNavigationPage.blp',
+    'ui/Browser.blp',
+    'ui/BrowserGridItem.blp',
+    'ui/BrowserPage.blp',
+    'ui/ConfigExcludeFolderGroup.blp',
+    'ui/ConfigFolderGroup.blp',
+    'ui/ConfigFolderPage.blp',
+    'ui/ConfigFolderRow.blp',
+    'ui/ConfigIncludeFolderGroup.blp',
+    'ui/ConfigLocationGroup.blp',
+    'ui/ConfigLocationRow.blp',
+    'ui/FirstBackupDialog.blp',
+    'ui/HeaderBar.blp',
+    'ui/HelpButton.blp',
+    'ui/MainWindow.blp',
+    'ui/OperationBanner.blp',
+    'ui/OperationStatusPage.blp',
+    'ui/OverviewPage.blp',
+    'ui/OverviewToolbarView.blp',
+    'ui/PassphraseDialog.blp',
+    'ui/PrimaryMenuButton.blp',
+    'ui/RecentBackupRow.blp',
+    'ui/RestoreLocationDialog.blp',
+    'ui/RestoreTargetDialog.blp',
+    'ui/RestoreTargetWarningButton.blp',
+    'ui/RestoreToolbarView.blp',
+    'ui/ServerAddressHelp.blp',
+    'ui/SnapshotsPage.blp',
+    'ui/SwitchRow.blp',
+    'ui/TimeCombo.blp',
+    'ui/WelcomePage.blp',
+    'ui/help-overlay.blp',
+  ),
+  output: '.',
+  command: [
+    blueprint_compiler,
+    'batch-compile',
+    '@OUTPUT@',
+    '@CURRENT_SOURCE_DIR@',
+    '@INPUT@',
+  ],
+)
+
 resources_xml = configure_file(
   configuration: conf_data,
   input: 'resources.xml',
@@ -170,7 +217,8 @@ resources = gnome.compile_resources(
   application_id,
   resources_xml,
   c_name: 'resources',
-  source_dir: ['ui', meson.current_build_dir()],
+  source_dir: [meson.current_build_dir(), meson.current_build_dir() + '/ui'],
+  dependencies: blueprints,
 )
 
 

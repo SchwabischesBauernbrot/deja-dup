@@ -1,0 +1,24 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $OperationBanner: Adw.Bin {
+  Box {
+    orientation: vertical;
+
+    Adw.Banner banner {
+      button-clicked => $on_button_clicked();
+    }
+
+    ProgressBar progress {
+      styles [
+        "osd",
+      ]
+    }
+  }
+}

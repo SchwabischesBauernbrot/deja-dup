@@ -1,0 +1,38 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $BasicNavigationPage: Adw.NavigationPage {
+  child: Adw.ToolbarView {
+    [top]
+    Adw.HeaderBar {
+      [end]
+      $PrimaryMenuButton {}
+    }
+
+    content: Box {
+      orientation: vertical;
+
+      $OperationBanner {}
+
+      ScrolledWindow {
+        vexpand: true;
+
+        child: Adw.Clamp {
+          child: bind template.content;
+          margin-bottom: 12;
+          margin-end: 12;
+          margin-start: 12;
+          margin-top: 12;
+          maximum-size: 500;
+          tightening-threshold: 400;
+        };
+      }
+    };
+  };
+}

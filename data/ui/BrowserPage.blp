@@ -1,0 +1,58 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $BrowserPage: Adw.NavigationPage {
+  title: bind $calculate_title(browser.folder-name, browser.search-filter) as <string>;
+  hiding => $handle_hiding();
+  showing => $handle_showing();
+
+  child: Adw.BreakpointBin {
+    height-request: 200;
+    width-request: 360;
+
+    Adw.Breakpoint {
+      condition ("max-width: 500sp")
+
+      setters {
+        restore_view.thin-mode: "true";
+      }
+    }
+
+    child: $RestoreToolbarView restore_view {
+      browser: "browser";
+      restore => $start_restore();
+
+      content: Box {
+        orientation: vertical;
+
+        $OperationBanner {}
+
+        Stack stack {
+          transition-type: crossfade;
+
+          StackPage {
+            name: "operation";
+
+            child: ScrolledWindow {
+              child: $OperationStatusPage status_page {};
+            };
+          }
+
+          StackPage {
+            name: "browser";
+
+            child: $Browser browser {
+              vexpand: "true";
+            };
+          }
+        }
+      };
+    };
+  };
+}

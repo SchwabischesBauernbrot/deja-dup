@@ -1,0 +1,34 @@
+/* -*- Mode: Blueprint; indent-tabs-mode: nil; tab-width: 2 -*-
+ *
+ * SPDX-License-Identifier: CC-BY-SA-4.0
+ * SPDX-FileCopyrightText: Michael Terry
+ */
+
+using Gtk 4.0;
+using Adw 1;
+
+template $ConfigLocationRow: Adw.ComboRow {
+  factory: BuilderListItemFactory {
+    template ListItem {
+      child: Box {
+        spacing: 6;
+
+        Image {
+          accessible-role: presentation;
+          icon-size: normal;
+          use-fallback: true;
+          gicon: bind template.item as <$ConfigLocationRowItem>.icon;
+        }
+
+        Label {
+          ellipsize: end;
+          xalign: 0;
+          label: bind template.item as <$ConfigLocationRowItem>.text;
+        }
+      };
+    }
+  };
+
+  title: _("_Location");
+  use-underline: true;
+}
