@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-06-01 17:10+0000\n"
-"PO-Revision-Date: 2025-06-10 08:28+0300\n"
+"POT-Creation-Date: 2025-06-15 23:11+0000\n"
+"PO-Revision-Date: 2025-06-16 15:34+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <yoseforb@gmail.com>\n"
 "Language: he\n"
@@ -31,7 +31,7 @@ msgctxt "noun"
 msgid "Search"
 msgstr "חיפוש"
 
-#: app/BrowserPage.vala:134 data/ui/Browser.ui:25 data/ui/Browser.ui:76
+#: app/BrowserPage.vala:134 data/ui/Browser.blp:25 data/ui/Browser.blp:69
 msgid "Files"
 msgstr "קבצים"
 
@@ -112,8 +112,8 @@ msgstr "איפוס כל התיקיות?"
 msgid "All changes to backed up and ignored folders will be lost."
 msgstr "כל השינויים לגיבוי ולתיקיות שמסומנות להתעלמות יאבדו."
 
-#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:379 data/ui/ActionDialog.ui:20
-#: data/ui/PassphraseDialog.ui:61
+#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:381
+#: data/ui/ActionDialog.blp:22 data/ui/PassphraseDialog.blp:53
 msgid "_Cancel"
 msgstr "_ביטול"
 
@@ -250,7 +250,7 @@ msgstr "כבר מתבצעת פעולה ברקע"
 msgid "Failed to Open URL"
 msgstr "פתיחת הכתובת נכשלה"
 
-#: app/OperationLauncher.vala:232 app/OperationWrapper.vala:187
+#: app/OperationLauncher.vala:232 app/OperationWrapper.vala:189
 msgid "Backup completed"
 msgstr "הגיבוי הושלם"
 
@@ -258,7 +258,7 @@ msgstr "הגיבוי הושלם"
 msgid "But not all files were successfully backed up"
 msgstr "אבל לא כל הקבצים גובו בהצלחה"
 
-#: app/OperationLauncher.vala:237 app/OperationWrapper.vala:189
+#: app/OperationLauncher.vala:237 app/OperationWrapper.vala:191
 msgid "Restore completed"
 msgstr "השחזור הושלם"
 
@@ -275,85 +275,85 @@ msgid "Restore in progress"
 msgstr "מתבצע שחזור"
 
 #. Note: keep this language in sync with notification sent from OperationLauncher
-#: app/OperationWrapper.vala:170
+#: app/OperationWrapper.vala:172
 msgid "Backup completed, but not all files were successfully backed up"
 msgstr "הגיבוי הושלם אבל לא כל הקבצים גובו בהצלחה"
 
-#: app/OperationWrapper.vala:172
+#: app/OperationWrapper.vala:174
 msgid "Restore completed, but not all files were successfully restored"
 msgstr "השחזור הושלם אבל לא כל הקבצים שלך שוחזרו בהצלחה"
 
-#: app/OperationWrapper.vala:174 app/OperationWrapper.vala:245
-#: app/OperationWrapper.vala:292 app/OperationWrapper.vala:375
+#: app/OperationWrapper.vala:176 app/OperationWrapper.vala:247
+#: app/OperationWrapper.vala:294 app/OperationWrapper.vala:377
 msgid "_Details"
 msgstr "_פרטים"
 
-#: app/OperationWrapper.vala:177 app/OperationWrapper.vala:250
+#: app/OperationWrapper.vala:179 app/OperationWrapper.vala:252
 msgid "_Close"
 msgstr "ס_גירה"
 
-#: app/OperationWrapper.vala:212
+#: app/OperationWrapper.vala:214
 msgid "_Pause"
 msgstr "ה_שהיה"
 
-#: app/OperationWrapper.vala:214
+#: app/OperationWrapper.vala:216
 msgid "_Stop"
 msgstr "_עצירה"
 
-#: app/OperationWrapper.vala:236
+#: app/OperationWrapper.vala:238
 msgid "Failed to back up"
 msgstr "הגיבוי נכשל"
 
-#: app/OperationWrapper.vala:241
+#: app/OperationWrapper.vala:243
 msgid "Failed to list files"
 msgstr "הצגת הקבצים נכשלה"
 
-#: app/OperationWrapper.vala:243
+#: app/OperationWrapper.vala:245
 msgid "Failed to restore"
 msgstr "השחזור נכשל"
 
-#: app/OperationWrapper.vala:263
+#: app/OperationWrapper.vala:265
 msgid "E_ncryption password"
 msgstr "ססמת הה_צפנה"
 
-#: app/OperationWrapper.vala:282 app/OperationWrapper.vala:337
+#: app/OperationWrapper.vala:284 app/OperationWrapper.vala:339
 msgid "_Enter Password…"
 msgstr "_מילוי ססמה…"
 
-#: app/OperationWrapper.vala:286
+#: app/OperationWrapper.vala:288
 msgid "Wrong encryption password, try again"
 msgstr "ססמת ההצפנה שגויה. נא לנסות שוב"
 
-#: app/OperationWrapper.vala:287
+#: app/OperationWrapper.vala:289
 msgid "Wrong Encryption Password"
 msgstr "ססמת ההצפנה שגויה"
 
-#: app/OperationWrapper.vala:288
+#: app/OperationWrapper.vala:290
 msgid "Try again."
 msgstr "לנסות שוב."
 
-#: app/OperationWrapper.vala:291
+#: app/OperationWrapper.vala:293
 msgid "Encryption setup needed"
 msgstr "נדרשת הגדרת הצפנה"
 
-#: app/OperationWrapper.vala:293
+#: app/OperationWrapper.vala:295
 msgid "Require Password?"
 msgstr "האם דרושה ססמה?"
 
-#: app/OperationWrapper.vala:294
+#: app/OperationWrapper.vala:296
 msgid ""
 "You will need your password to restore your files. You might want to write it down."
 msgstr "לשם שחזור הקבצים שלך תידרש לך ססמה. עדיף לך לכתוב אותה."
 
-#: app/OperationWrapper.vala:297
+#: app/OperationWrapper.vala:299
 msgid "Encryption password needed"
 msgstr "נדרשת סיסמת הצפנה"
 
-#: app/OperationWrapper.vala:298
+#: app/OperationWrapper.vala:300
 msgid "Encryption Password Needed"
 msgstr "נדרשת ססמת הצפנה"
 
-#: app/OperationWrapper.vala:303
+#: app/OperationWrapper.vala:305
 msgid ""
 "In order to check that you will be able to retrieve your files in the case of an "
 "emergency, please enter your encryption password again to perform a brief restore "
@@ -362,19 +362,19 @@ msgstr ""
 "כדי לבדוק שתהיה לך אפשרות לקבל את הקבצים שלך במקרה חירום, נא להזין את הססמה שלך שוב "
 "כדי לבצע בדיקת שחזור זריזה."
 
-#: app/OperationWrapper.vala:317
+#: app/OperationWrapper.vala:319
 msgid "Enter Password"
 msgstr "נא למלא ססמה"
 
-#: app/OperationWrapper.vala:353
+#: app/OperationWrapper.vala:355
 msgid "Authentication needed"
 msgstr "נדרש אימות"
 
-#: app/OperationWrapper.vala:354
+#: app/OperationWrapper.vala:356
 msgid "_Connect…"
 msgstr "ה_תחברות…"
 
-#: app/OperationWrapper.vala:380
+#: app/OperationWrapper.vala:382
 msgid "Co_ntinue"
 msgstr "_להמשיך"
 
@@ -423,22 +423,13 @@ msgstr "לא ניתן לשמור ססמה"
 msgid "Your desktop session does not support saving passwords."
 msgstr "הפעלת שולחן העבודה שלך לא תומכת בשמירת סיסמאות."
 
-#: app/SnapshotsPage.vala:127
+#: app/SnapshotsPage.vala:125
 msgid "Try closing any open file manager windows and trying again."
 msgstr "כדאי לנסות לסגור חלונות מנהלי קבצים פתוחים כלשהם ולנסות שוב."
 
-#: app/SnapshotsPage.vala:128
+#: app/SnapshotsPage.vala:129
 msgid "Failed to Open Backup"
 msgstr "פתיחת הגיבוי נכשלה"
-
-#. Translators: %x is the current date, %X is the current time.
-#. This will be in a list with other strings that just have %x (the
-#. current date).  So make sure if you change this, it still makes
-#. sense in that context.
-#: app/TimeCombo.vala:94
-#, c-format
-msgid "%x %X"
-msgstr "%x %X"
 
 #: app/WidgetUtils.vala:14
 msgid "_OK"
@@ -471,12 +462,12 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:348 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
-#: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
+#: app/main.vala:348 data/app.metainfo.xml.in:11 data/ui/MainWindow.blp:11
+#: data/ui/OverviewPage.blp:11 data/ui/WelcomePage.blp:11
 msgid "Déjà Dup Backups"
 msgstr "‏Déjà Dup גיבויים"
 
-#: data/app.desktop.in:6 data/ui/SnapshotsPage.ui:9
+#: data/app.desktop.in:6 data/ui/SnapshotsPage.blp:11
 msgid "Backups"
 msgstr "גיבויים"
 
@@ -727,7 +718,7 @@ msgstr ""
 "The unique filesystem identifier for the drive, used to recognize the drive when it "
 "is plugged in."
 
-#: data/app.gschema.xml.in:168 data/ui/Browser.ui:83
+#: data/app.gschema.xml.in:168 data/ui/Browser.blp:77
 msgid "Name"
 msgstr "שם"
 
@@ -842,74 +833,74 @@ msgstr "צג הגיבוי"
 msgid "Schedules backups at regular intervals"
 msgstr "הפעלת גיבויים בהפרשים קבועים"
 
-#: data/ui/Browser.ui:41
+#: data/ui/Browser.blp:40
 msgid "Folder is Empty"
 msgstr "תיקייה זו ריקה"
 
-#: data/ui/Browser.ui:52
+#: data/ui/Browser.blp:49
 msgid "No Results Found"
 msgstr "לא נמצאו תוצאות"
 
-#: data/ui/Browser.ui:53
+#: data/ui/Browser.blp:50
 msgid "Try a different search"
 msgstr "יש לנסות חיפוש שונה"
 
-#: data/ui/Browser.ui:162
+#: data/ui/Browser.blp:128
 msgid "Location"
 msgstr "מיקום"
 
-#: data/ui/ConfigExcludeFolderGroup.ui:9
+#: data/ui/ConfigExcludeFolderGroup.blp:10
 msgid "Add I_gnored Folder…"
 msgstr "הוספת תיקייה _לא לגיבוי…"
 
-#: data/ui/ConfigExcludeFolderGroup.ui:11
+#: data/ui/ConfigExcludeFolderGroup.blp:12
 msgid "Folders to Ignore"
 msgstr "לתיקיות לא לגיבוי"
 
-#: data/ui/ConfigExcludeFolderGroup.ui:16
+#: data/ui/ConfigExcludeFolderGroup.blp:16
 msgid "These folders are always ignored:"
 msgstr "תיקיות אלה לא תעבורנה גיבוי:"
 
-#: data/ui/ConfigFolderPage.ui:9
+#: data/ui/ConfigFolderPage.blp:11
 msgid "Folders"
 msgstr "תיקיות"
 
-#: data/ui/ConfigFolderPage.ui:25
+#: data/ui/ConfigFolderPage.blp:24
 msgid "Re_set All Folders…"
 msgstr "_איפוס כל התיקיות…"
 
-#: data/ui/ConfigFolderRow.ui:37
+#: data/ui/ConfigFolderRow.blp:35
 msgid "Remove"
 msgstr "הסרה"
 
-#: data/ui/ConfigIncludeFolderGroup.ui:9
+#: data/ui/ConfigIncludeFolderGroup.blp:10
 msgid "Add Backed _Up Folder…"
 msgstr "הוספת תיקיית _גיבוי…"
 
-#: data/ui/ConfigIncludeFolderGroup.ui:12
+#: data/ui/ConfigIncludeFolderGroup.blp:13
 msgid "Folders to Back Up"
 msgstr "תיקיות לגיבוי"
 
-#: data/ui/ConfigLocationGroup.ui:18 data/ui/ConfigLocationGroup.ui:50
-#: data/ui/ConfigLocationGroup.ui:97 data/ui/ConfigLocationGroup.ui:106
-#: data/ui/ConfigLocationGroup.ui:116 data/ui/ConfigLocationGroup.ui:169
-#: data/ui/RestoreTargetDialog.ui:64
+#: data/ui/ConfigLocationGroup.blp:17 data/ui/ConfigLocationGroup.blp:42
+#: data/ui/ConfigLocationGroup.blp:81 data/ui/ConfigLocationGroup.blp:88
+#: data/ui/ConfigLocationGroup.blp:96 data/ui/ConfigLocationGroup.blp:146
+#: data/ui/RestoreTargetDialog.blp:57
 msgid "_Folder"
 msgstr "_תיקייה"
 
-#: data/ui/ConfigLocationGroup.ui:30 data/ui/ConfigLocationGroup.ui:62
+#: data/ui/ConfigLocationGroup.blp:27 data/ui/ConfigLocationGroup.blp:52
 msgid "_Reset Account Access"
 msgstr "_איפוס גישה לחשבון"
 
-#: data/ui/ConfigLocationGroup.ui:82
+#: data/ui/ConfigLocationGroup.blp:67
 msgid "Ser_ver Address"
 msgstr "כתובת ה_שרת"
 
-#: data/ui/ConfigLocationGroup.ui:148
+#: data/ui/ConfigLocationGroup.blp:126
 msgid "_Remote"
 msgstr "מ_רוחק"
 
-#: data/ui/ConfigLocationGroup.ui:159
+#: data/ui/ConfigLocationGroup.blp:138
 msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/\">its "
 "documentation</a> for how to configure a remote."
@@ -917,45 +908,45 @@ msgstr ""
 "Rclone הוא כלי מתקדם לאחסון ענן. ב<a href=\"https://rclone.org/\">תיעוד שלו</a> יש "
 "הסבר על הגדרת הצד המרוחק (באנגלית)."
 
-#: data/ui/ConfigLocationGroup.ui:181
+#: data/ui/ConfigLocationGroup.blp:156
 msgid "_Reset Config Encryption Password"
 msgstr "_איפוס סיסמת הצפנת ההגדרות"
 
-#: data/ui/ConfigLocationRow.ui:48
+#: data/ui/ConfigLocationRow.blp:32
 msgid "_Location"
 msgstr "_מיקום"
 
-#: data/ui/FirstBackupDialog.ui:9
+#: data/ui/FirstBackupDialog.blp:10
 msgctxt "back up is verb"
 msgid "_Back Up"
 msgstr "_גיבוי"
 
-#: data/ui/FirstBackupDialog.ui:12
+#: data/ui/FirstBackupDialog.blp:13
 msgid "New Backup"
 msgstr "גיבוי חדש"
 
-#: data/ui/FirstBackupDialog.ui:20 data/ui/MainWindow.ui:79
+#: data/ui/FirstBackupDialog.blp:20 data/ui/MainWindow.blp:68
 msgid "Storage"
 msgstr "אחסון"
 
 # msgctxt "shortcut window"
-#: data/ui/HelpButton.ui:28
+#: data/ui/HelpButton.blp:26
 msgid "Help"
 msgstr "עזרה"
 
-#: data/ui/MainWindow.ui:36
+#: data/ui/MainWindow.blp:33
 msgid "Schedule"
 msgstr "תזמון"
 
-#: data/ui/MainWindow.ui:44
+#: data/ui/MainWindow.blp:39
 msgid "Automatic Backup _Frequency"
 msgstr "_תדירות גיבוי אוטומטי"
 
-#: data/ui/MainWindow.ui:50
+#: data/ui/MainWindow.blp:44
 msgid "_Keep Backups"
 msgstr "ה_משך גיבוי"
 
-#: data/ui/MainWindow.ui:57
+#: data/ui/MainWindow.blp:52
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on space or "
 "kept up to three months longer to avoid deleting related backups."
@@ -963,232 +954,228 @@ msgstr ""
 "הגיבויים הישנים ביותר עדיין יימחקו מוקדם יותר אם אין מקום ביעד או שנשאר לשלושה חודשים "
 "מעבר כדי להימנע ממחיקת גיבויים קשורים."
 
-#: data/ui/OverviewPage.ui:20
+#: data/ui/OverviewPage.blp:20
 msgid "_Schedule"
 msgstr "ת_זמון"
 
-#: data/ui/OverviewPage.ui:40
+#: data/ui/OverviewPage.blp:39
 msgid "_Folders"
 msgstr "_תיקיות"
 
-#: data/ui/OverviewPage.ui:56
+#: data/ui/OverviewPage.blp:55
 msgid "Storage _Location"
 msgstr "מקום _אחסון"
 
-#: data/ui/OverviewPage.ui:86
+#: data/ui/OverviewPage.blp:84
 msgid "Bro_wse Backups"
 msgstr "עיון ב_גיבויים"
 
-#: data/ui/OverviewPage.ui:97
+#: data/ui/OverviewPage.blp:93
 msgid "_Back Up Now"
 msgstr "_גיבוי כעת"
 
-#: data/ui/PassphraseDialog.ui:22
+#: data/ui/PassphraseDialog.blp:19
 msgid "_Password-protect your backup"
 msgstr "ה_גנה על הגיבוי שלך בססמה"
 
-#: data/ui/PassphraseDialog.ui:39
+#: data/ui/PassphraseDialog.blp:34
 msgid "Confir_m password"
 msgstr "אי_שור הססמה"
 
-#: data/ui/PassphraseDialog.ui:54
+#: data/ui/PassphraseDialog.blp:47
 msgid "Test every two _months"
 msgstr "לבדוק כל _חודשיים"
 
-#: data/ui/PassphraseDialog.ui:62
+#: data/ui/PassphraseDialog.blp:54
 msgid "Con_tinue"
 msgstr "המ_שך"
 
-#: data/ui/PrimaryMenuButton.ui:15
+#: data/ui/PrimaryMenuButton.blp:16
 msgid "Main Menu"
 msgstr "תפריט ראשי"
 
-#: data/ui/PrimaryMenuButton.ui:22
+#: data/ui/PrimaryMenuButton.blp:23
 msgid "_Select All"
 msgstr "בחירת ה_כול"
 
-#: data/ui/PrimaryMenuButton.ui:29
+#: data/ui/PrimaryMenuButton.blp:31
 msgid "_Keyboard Shortcuts"
 msgstr "קי_צורי מקלדת"
 
-#: data/ui/PrimaryMenuButton.ui:33
+#: data/ui/PrimaryMenuButton.blp:36
 msgid "_Help"
 msgstr "ע_זרה"
 
-#: data/ui/PrimaryMenuButton.ui:37
+#: data/ui/PrimaryMenuButton.blp:41
 msgid "_About Déjà Dup Backups"
 msgstr "_על ‏Déjà Dup גיבויים"
 
-#: data/ui/RecentBackupRow.ui:10
+#: data/ui/RecentBackupRow.blp:12
 msgid "Most Recent Backup"
 msgstr "גיבויים אחרונים"
 
-#: data/ui/RestoreLocationDialog.ui:9
+#: data/ui/RestoreLocationDialog.blp:10
 msgctxt "verb"
 msgid "_Search"
 msgstr "_חיפוש"
 
-#: data/ui/RestoreLocationDialog.ui:12
+#: data/ui/RestoreLocationDialog.blp:13
 msgid "Restore From Where?"
 msgstr "מהיכן לשחזר?"
 
-#: data/ui/RestoreTargetDialog.ui:9
+#: data/ui/RestoreTargetDialog.blp:11
 msgid "_Restore"
 msgstr "_שחזר"
 
-#: data/ui/RestoreTargetDialog.ui:12
+#: data/ui/RestoreTargetDialog.blp:14
 msgid "Restore to Where?"
 msgstr "להיכן לשחזר?"
 
-#: data/ui/RestoreTargetDialog.ui:19
+#: data/ui/RestoreTargetDialog.blp:19
 msgid "Restore files to their _original locations"
 msgstr "שחזור _קבצים למיקומם המקורי"
 
-#: data/ui/RestoreTargetDialog.ui:40
+#: data/ui/RestoreTargetDialog.blp:37
 msgid "Restore files to a _specific folder"
 msgstr "שחזור לתיקייה מו_גדרת"
 
-#: data/ui/RestoreTargetWarningButton.ui:20
+#: data/ui/RestoreTargetWarningButton.blp:22
 msgid "Backups does not have permission to restore the following files:"
 msgstr "לגיבויים אין את ההרשאות המתאימות לשחזור הקבצים הבאים:"
 
-#: data/ui/RestoreToolbarView.ui:24 data/ui/RestoreToolbarView.ui:26
+#: data/ui/RestoreToolbarView.blp:23 data/ui/RestoreToolbarView.blp:25
 msgid "Up"
 msgstr "למעלה"
 
-#: data/ui/RestoreToolbarView.ui:37 data/ui/RestoreToolbarView.ui:99
+#: data/ui/RestoreToolbarView.blp:32 data/ui/RestoreToolbarView.blp:81
 msgid "_Restore…"
 msgstr "_שחזור…"
 
-#: data/ui/RestoreToolbarView.ui:54 data/ui/RestoreToolbarView.ui:56
-#: data/ui/RestoreToolbarView.ui:88 data/ui/RestoreToolbarView.ui:118
-#: data/ui/RestoreToolbarView.ui:120
+#: data/ui/RestoreToolbarView.blp:49 data/ui/RestoreToolbarView.blp:51
+#: data/ui/RestoreToolbarView.blp:73 data/ui/RestoreToolbarView.blp:96
+#: data/ui/RestoreToolbarView.blp:98
 msgid "Search"
 msgstr "חיפוש"
 
-#: data/ui/ServerAddressHelp.ui:15
+#: data/ui/ServerAddressHelp.blp:15
 msgid "Server Addresses"
 msgstr "כתובות השרת"
 
-#. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
-#: data/ui/ServerAddressHelp.ui:27
+#. Translators: Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
+#: data/ui/ServerAddressHelp.blp:26
 msgid ""
 "Server addresses are made up of a protocol prefix, an address, and sometimes a path "
 "depending on the protocol. Examples:"
 msgstr "כתובות הרשת מורכבות מקידומת פרוטוקול, כתובת ולפעמים נתיב כתלות בפרוטוקול. למשל:"
 
-#: data/ui/ServerAddressHelp.ui:53
+#: data/ui/ServerAddressHelp.blp:50
 msgid "Available Protocols"
 msgstr "פרוטוקולים זמינים"
 
-#: data/ui/ServerAddressHelp.ui:66
+#: data/ui/ServerAddressHelp.blp:60
 msgid "AppleTalk"
 msgstr "AppleTalk"
 
-#: data/ui/ServerAddressHelp.ui:76
+#: data/ui/ServerAddressHelp.blp:70
 msgid "File Transfer Protocol"
 msgstr "פרוטוקול העברת קבצים (FTP)"
 
-#: data/ui/ServerAddressHelp.ui:86
+#: data/ui/ServerAddressHelp.blp:80
 msgid "Network File System"
 msgstr "מערכת קבצים ברשת (NFS)"
 
-#: data/ui/ServerAddressHelp.ui:96
+#: data/ui/ServerAddressHelp.blp:90
 msgid "Samba"
 msgstr "Samba"
 
-#: data/ui/ServerAddressHelp.ui:106
+#: data/ui/ServerAddressHelp.blp:100
 msgid "SSH File Transfer Protocol"
 msgstr "פרוטוקול העברת קבצים עם SSH"
 
-#: data/ui/ServerAddressHelp.ui:116
+#: data/ui/ServerAddressHelp.blp:110
 msgid "WebDAV"
 msgstr "WebDAV"
 
-#: data/ui/ServerAddressHelp.ui:126
+#: data/ui/ServerAddressHelp.blp:120
 msgid "Prefix"
 msgstr "קידומת"
 
-#. Translators: do not translate ftp:// and ftps://
-#: data/ui/ServerAddressHelp.ui:149
+#. Translators: Translators: do not translate ftp:// and ftps://
+#: data/ui/ServerAddressHelp.blp:141
 msgid "ftp:// or ftps://"
 msgstr "ftp://‎ או ftps://‎"
 
-#: data/ui/ServerAddressHelp.ui:169
+#: data/ui/ServerAddressHelp.blp:161
 msgid "smb://"
 msgstr "smb://‎"
 
-#. Translators: do not translate sftp:// and ssh://
-#: data/ui/ServerAddressHelp.ui:179
+#. Translators: Translators: do not translate sftp:// and ssh://
+#: data/ui/ServerAddressHelp.blp:172
 msgid "sftp:// or ssh://"
 msgstr "sftp://‎ או ssh://‎"
 
-#. Translators: do not translate dav:// and davs://
-#: data/ui/ServerAddressHelp.ui:189
+#. Translators: Translators: do not translate dav:// and davs://
+#: data/ui/ServerAddressHelp.blp:183
 msgid "dav:// or davs://"
 msgstr "dav://‎ או davs://‎"
 
-#: data/ui/SnapshotsPage.ui:59
+#: data/ui/SnapshotsPage.blp:51
 msgid "No Backups Found"
 msgstr "לא נמצאו גיבויים"
 
-#: data/ui/SnapshotsPage.ui:60
+#: data/ui/SnapshotsPage.blp:52
 msgid "This storage location is empty"
 msgstr "מקום הגיבוי הזה ריק"
 
-#: data/ui/TimeCombo.ui:15
-msgid "_Date"
-msgstr "_תאריך"
-
-#: data/ui/WelcomePage.ui:36
+#: data/ui/WelcomePage.blp:40
 msgid "Create Your First _Backup…"
 msgstr "יצירת הגיבוי ה_ראשון שלך…"
 
-#: data/ui/WelcomePage.ui:57
+#: data/ui/WelcomePage.blp:63
 msgid "_Restore From a Previous Backup…"
 msgstr "שחזור מגיבוי _קודם…"
 
-#: data/ui/help-overlay.ui:16
+#: data/ui/help-overlay.blp:17
 msgctxt "shortcut window"
 msgid "General"
 msgstr "כללי"
 
-#: data/ui/help-overlay.ui:20
+#: data/ui/help-overlay.blp:21
 msgctxt "shortcut window"
 msgid "Show help"
 msgstr "הצגת עזרה"
 
-#: data/ui/help-overlay.ui:26
+#: data/ui/help-overlay.blp:26
 msgctxt "shortcut window"
 msgid "Open menu"
 msgstr "פתיחת תפריט"
 
-#: data/ui/help-overlay.ui:32
+#: data/ui/help-overlay.blp:31
 msgctxt "shortcut window"
 msgid "Quit"
 msgstr "יציאה"
 
-#: data/ui/help-overlay.ui:38
+#: data/ui/help-overlay.blp:36
 msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "צירופי מקשים"
 
-#: data/ui/help-overlay.ui:45
+#: data/ui/help-overlay.blp:41
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "עיון בקבצים מגובים"
 
-#: data/ui/help-overlay.ui:49
+#: data/ui/help-overlay.blp:45
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "חיפוש"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/help-overlay.blp:50
 msgctxt "shortcut window"
 msgid "Go up"
 msgstr "לעלות למעלה"
 
-#: data/ui/help-overlay.ui:61
+#: data/ui/help-overlay.blp:55
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "בחירת הכול"
@@ -1381,6 +1368,10 @@ msgstr ""
 #: libdeja/InstallEnvFlatpak.vala:176
 msgid "Your desktop session does not support automatically starting Flatpak apps."
 msgstr "להפעלה של שולחן העבודה שלך אין תמיכה בהפעלה אוטומטית של יישומי Flatpak."
+
+#: libdeja/MountManager.vala:39
+msgid "The fusermount command is required, but was not found. Please install FUSE."
+msgstr "פקודת fusermount נחוצה אך לא נמצאה. נא להתקין את FUSE."
 
 #: libdeja/Operation.vala:61
 msgid "Backing up…"
@@ -1714,6 +1705,13 @@ msgstr "הגיבוי יתחיל עם יציאה ממצב חיסכון בסולל
 #: monitor/ReadyWatcher.vala:169
 msgid "Backup will begin when an unmetered network connection becomes available."
 msgstr "הגיבוי יתחיל כאשר חיבור לרשת שאינה מוגבלת במיכסה יהיה זמין."
+
+#, c-format
+#~ msgid "%x %X"
+#~ msgstr "%x %X"
+
+#~ msgid "_Date"
+#~ msgstr "_תאריך"
 
 #~ msgid "Restoring is a breeze — browse your files and select which to restore"
 #~ msgstr "השחזרו הוא קל - עיון בקבצים שלך ובחירת הקבצים לשחזור"
