@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-06-01 17:10+0000\n"
-"PO-Revision-Date: 2025-06-02 08:11+0800\n"
+"POT-Creation-Date: 2025-06-15 23:11+0000\n"
+"PO-Revision-Date: 2025-06-17 09:35+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -30,7 +30,7 @@ msgctxt "noun"
 msgid "Search"
 msgstr "搜索"
 
-#: app/BrowserPage.vala:134 data/ui/Browser.ui:25 data/ui/Browser.ui:76
+#: app/BrowserPage.vala:134 data/ui/Browser.blp:25 data/ui/Browser.blp:69
 msgid "Files"
 msgstr "文件"
 
@@ -102,8 +102,8 @@ msgstr "重置所有文件夹吗？"
 msgid "All changes to backed up and ignored folders will be lost."
 msgstr "对备份和忽略文件夹的所有更改都将丢失。"
 
-#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:379
-#: data/ui/ActionDialog.ui:20 data/ui/PassphraseDialog.ui:61
+#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:381
+#: data/ui/ActionDialog.blp:22 data/ui/PassphraseDialog.blp:53
 msgid "_Cancel"
 msgstr "取消(_C)"
 
@@ -239,7 +239,7 @@ msgstr "已经有一个正在执行的操作"
 msgid "Failed to Open URL"
 msgstr "打开 URL 失败"
 
-#: app/OperationLauncher.vala:232 app/OperationWrapper.vala:187
+#: app/OperationLauncher.vala:232 app/OperationWrapper.vala:189
 msgid "Backup completed"
 msgstr "备份完成"
 
@@ -247,7 +247,7 @@ msgstr "备份完成"
 msgid "But not all files were successfully backed up"
 msgstr "但不是所有文件都被成功备份"
 
-#: app/OperationLauncher.vala:237 app/OperationWrapper.vala:189
+#: app/OperationLauncher.vala:237 app/OperationWrapper.vala:191
 msgid "Restore completed"
 msgstr "恢复完成"
 
@@ -264,86 +264,86 @@ msgid "Restore in progress"
 msgstr "恢复正在进行"
 
 #. Note: keep this language in sync with notification sent from OperationLauncher
-#: app/OperationWrapper.vala:170
+#: app/OperationWrapper.vala:172
 msgid "Backup completed, but not all files were successfully backed up"
 msgstr "备份完成，但不是所有文件都被成功备份"
 
-#: app/OperationWrapper.vala:172
+#: app/OperationWrapper.vala:174
 msgid "Restore completed, but not all files were successfully restored"
 msgstr "恢复完成，但不是所有文件都被成功恢复"
 
-#: app/OperationWrapper.vala:174 app/OperationWrapper.vala:245
-#: app/OperationWrapper.vala:292 app/OperationWrapper.vala:375
+#: app/OperationWrapper.vala:176 app/OperationWrapper.vala:247
+#: app/OperationWrapper.vala:294 app/OperationWrapper.vala:377
 msgid "_Details"
 msgstr "详细信息(_D)"
 
-#: app/OperationWrapper.vala:177 app/OperationWrapper.vala:250
+#: app/OperationWrapper.vala:179 app/OperationWrapper.vala:252
 msgid "_Close"
 msgstr "关闭(_C)"
 
-#: app/OperationWrapper.vala:212
+#: app/OperationWrapper.vala:214
 msgid "_Pause"
 msgstr "暂停(_P)"
 
-#: app/OperationWrapper.vala:214
+#: app/OperationWrapper.vala:216
 msgid "_Stop"
 msgstr "停止(_S)"
 
-#: app/OperationWrapper.vala:236
+#: app/OperationWrapper.vala:238
 msgid "Failed to back up"
 msgstr "备份失败"
 
-#: app/OperationWrapper.vala:241
+#: app/OperationWrapper.vala:243
 msgid "Failed to list files"
 msgstr "列出文件失败"
 
-#: app/OperationWrapper.vala:243
+#: app/OperationWrapper.vala:245
 msgid "Failed to restore"
 msgstr "恢复失败"
 
-#: app/OperationWrapper.vala:263
+#: app/OperationWrapper.vala:265
 msgid "E_ncryption password"
 msgstr "加密密码(_N)"
 
-#: app/OperationWrapper.vala:282 app/OperationWrapper.vala:337
+#: app/OperationWrapper.vala:284 app/OperationWrapper.vala:339
 msgid "_Enter Password…"
 msgstr "输入密码(_E)…"
 
-#: app/OperationWrapper.vala:286
+#: app/OperationWrapper.vala:288
 msgid "Wrong encryption password, try again"
 msgstr "加密密码错误，请重试"
 
-#: app/OperationWrapper.vala:287
+#: app/OperationWrapper.vala:289
 msgid "Wrong Encryption Password"
 msgstr "加密密码错误"
 
-#: app/OperationWrapper.vala:288
+#: app/OperationWrapper.vala:290
 msgid "Try again."
 msgstr "请重试。"
 
-#: app/OperationWrapper.vala:291
+#: app/OperationWrapper.vala:293
 msgid "Encryption setup needed"
 msgstr "需要加密部署"
 
-#: app/OperationWrapper.vala:293
+#: app/OperationWrapper.vala:295
 msgid "Require Password?"
 msgstr "需要密码？"
 
-#: app/OperationWrapper.vala:294
+#: app/OperationWrapper.vala:296
 msgid ""
 "You will need your password to restore your files. You might want to write "
 "it down."
 msgstr "您将需要您的密码才能恢复文件。您可以把密码抄写下来。"
 
-#: app/OperationWrapper.vala:297
+#: app/OperationWrapper.vala:299
 msgid "Encryption password needed"
 msgstr "需要加密密码"
 
-#: app/OperationWrapper.vala:298
+#: app/OperationWrapper.vala:300
 msgid "Encryption Password Needed"
 msgstr "需要加密密码"
 
-#: app/OperationWrapper.vala:303
+#: app/OperationWrapper.vala:305
 msgid ""
 "In order to check that you will be able to retrieve your files in the case "
 "of an emergency, please enter your encryption password again to perform a "
@@ -352,19 +352,19 @@ msgstr ""
 "为了检查您在紧急情况下能够取回文件，请再次输入您的加密密码来执行一次快速的恢"
 "复测试。"
 
-#: app/OperationWrapper.vala:317
+#: app/OperationWrapper.vala:319
 msgid "Enter Password"
 msgstr "输入密码"
 
-#: app/OperationWrapper.vala:353
+#: app/OperationWrapper.vala:355
 msgid "Authentication needed"
 msgstr "需要认证"
 
-#: app/OperationWrapper.vala:354
+#: app/OperationWrapper.vala:356
 msgid "_Connect…"
 msgstr "连接(_C)…"
 
-#: app/OperationWrapper.vala:380
+#: app/OperationWrapper.vala:382
 msgid "Co_ntinue"
 msgstr "继续(_N)"
 
@@ -410,22 +410,13 @@ msgstr "无法记住密码"
 msgid "Your desktop session does not support saving passwords."
 msgstr "您的桌面会话不支持保存密码。"
 
-#: app/SnapshotsPage.vala:127
+#: app/SnapshotsPage.vala:125
 msgid "Try closing any open file manager windows and trying again."
 msgstr "请尝试关闭所有打开的文件管理器窗口并重试。"
 
-#: app/SnapshotsPage.vala:128
+#: app/SnapshotsPage.vala:129
 msgid "Failed to Open Backup"
 msgstr "打开备份失败"
-
-#. Translators: %x is the current date, %X is the current time.
-#. This will be in a list with other strings that just have %x (the
-#. current date).  So make sure if you change this, it still makes
-#. sense in that context.
-#: app/TimeCombo.vala:94
-#, c-format
-msgid "%x %X"
-msgstr "%x %X"
 
 #: app/WidgetUtils.vala:14
 msgid "_OK"
@@ -470,12 +461,12 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:348 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
-#: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
+#: app/main.vala:348 data/app.metainfo.xml.in:11 data/ui/MainWindow.blp:11
+#: data/ui/OverviewPage.blp:11 data/ui/WelcomePage.blp:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup 备份"
 
-#: data/app.desktop.in:6 data/ui/SnapshotsPage.ui:9
+#: data/app.desktop.in:6 data/ui/SnapshotsPage.blp:11
 msgid "Backups"
 msgstr "备份"
 
@@ -715,7 +706,7 @@ msgid ""
 "when it is plugged in."
 msgstr "该驱动器的唯一文件系统标识符，用于在插入该驱动器时进行识别。"
 
-#: data/app.gschema.xml.in:168 data/ui/Browser.ui:83
+#: data/app.gschema.xml.in:168 data/ui/Browser.blp:77
 msgid "Name"
 msgstr "名称"
 
@@ -830,74 +821,74 @@ msgstr "备份监视器"
 msgid "Schedules backups at regular intervals"
 msgstr "计划定期备份"
 
-#: data/ui/Browser.ui:41
+#: data/ui/Browser.blp:40
 msgid "Folder is Empty"
 msgstr "文件夹为空"
 
-#: data/ui/Browser.ui:52
+#: data/ui/Browser.blp:49
 msgid "No Results Found"
 msgstr "未找到项目"
 
-#: data/ui/Browser.ui:53
+#: data/ui/Browser.blp:50
 msgid "Try a different search"
 msgstr "尝试不同的搜索"
 
-#: data/ui/Browser.ui:162
+#: data/ui/Browser.blp:128
 msgid "Location"
 msgstr "位置"
 
-#: data/ui/ConfigExcludeFolderGroup.ui:9
+#: data/ui/ConfigExcludeFolderGroup.blp:10
 msgid "Add I_gnored Folder…"
 msgstr "添加忽略文件夹(_G)…"
 
-#: data/ui/ConfigExcludeFolderGroup.ui:11
+#: data/ui/ConfigExcludeFolderGroup.blp:12
 msgid "Folders to Ignore"
 msgstr "要忽略的文件夹"
 
-#: data/ui/ConfigExcludeFolderGroup.ui:16
+#: data/ui/ConfigExcludeFolderGroup.blp:16
 msgid "These folders are always ignored:"
 msgstr "这些文件夹总是被忽略："
 
-#: data/ui/ConfigFolderPage.ui:9
+#: data/ui/ConfigFolderPage.blp:11
 msgid "Folders"
 msgstr "文件夹"
 
-#: data/ui/ConfigFolderPage.ui:25
+#: data/ui/ConfigFolderPage.blp:24
 msgid "Re_set All Folders…"
 msgstr "重置所有文件夹(_S)…"
 
-#: data/ui/ConfigFolderRow.ui:37
+#: data/ui/ConfigFolderRow.blp:35
 msgid "Remove"
 msgstr "删除"
 
-#: data/ui/ConfigIncludeFolderGroup.ui:9
+#: data/ui/ConfigIncludeFolderGroup.blp:10
 msgid "Add Backed _Up Folder…"
 msgstr "添加备份文件夹(_U)…"
 
-#: data/ui/ConfigIncludeFolderGroup.ui:12
+#: data/ui/ConfigIncludeFolderGroup.blp:13
 msgid "Folders to Back Up"
 msgstr "要备份的文件夹"
 
-#: data/ui/ConfigLocationGroup.ui:18 data/ui/ConfigLocationGroup.ui:50
-#: data/ui/ConfigLocationGroup.ui:97 data/ui/ConfigLocationGroup.ui:106
-#: data/ui/ConfigLocationGroup.ui:116 data/ui/ConfigLocationGroup.ui:169
-#: data/ui/RestoreTargetDialog.ui:64
+#: data/ui/ConfigLocationGroup.blp:17 data/ui/ConfigLocationGroup.blp:42
+#: data/ui/ConfigLocationGroup.blp:81 data/ui/ConfigLocationGroup.blp:88
+#: data/ui/ConfigLocationGroup.blp:96 data/ui/ConfigLocationGroup.blp:146
+#: data/ui/RestoreTargetDialog.blp:57
 msgid "_Folder"
 msgstr "文件夹(_F)"
 
-#: data/ui/ConfigLocationGroup.ui:30 data/ui/ConfigLocationGroup.ui:62
+#: data/ui/ConfigLocationGroup.blp:27 data/ui/ConfigLocationGroup.blp:52
 msgid "_Reset Account Access"
 msgstr "重置帐户访问(_R)"
 
-#: data/ui/ConfigLocationGroup.ui:82
+#: data/ui/ConfigLocationGroup.blp:67
 msgid "Ser_ver Address"
 msgstr "服务器地址(_V)"
 
-#: data/ui/ConfigLocationGroup.ui:148
+#: data/ui/ConfigLocationGroup.blp:126
 msgid "_Remote"
 msgstr "远程(_R)"
 
-#: data/ui/ConfigLocationGroup.ui:159
+#: data/ui/ConfigLocationGroup.blp:138
 msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
 "\">its documentation</a> for how to configure a remote."
@@ -905,44 +896,44 @@ msgstr ""
 "Rclone 是一个高级云存储工具。查阅<a href=\"https://rclone.org/\">文档</a>了解"
 "如何配置远程备份。"
 
-#: data/ui/ConfigLocationGroup.ui:181
+#: data/ui/ConfigLocationGroup.blp:156
 msgid "_Reset Config Encryption Password"
 msgstr "重置配置加密密码(_R)"
 
-#: data/ui/ConfigLocationRow.ui:48
+#: data/ui/ConfigLocationRow.blp:32
 msgid "_Location"
 msgstr "位置(_L)"
 
-#: data/ui/FirstBackupDialog.ui:9
+#: data/ui/FirstBackupDialog.blp:10
 msgctxt "back up is verb"
 msgid "_Back Up"
 msgstr "备份(_B)"
 
-#: data/ui/FirstBackupDialog.ui:12
+#: data/ui/FirstBackupDialog.blp:13
 msgid "New Backup"
 msgstr "新建备份"
 
-#: data/ui/FirstBackupDialog.ui:20 data/ui/MainWindow.ui:79
+#: data/ui/FirstBackupDialog.blp:20 data/ui/MainWindow.blp:68
 msgid "Storage"
 msgstr "存储"
 
-#: data/ui/HelpButton.ui:28
+#: data/ui/HelpButton.blp:26
 msgid "Help"
 msgstr "帮助"
 
-#: data/ui/MainWindow.ui:36
+#: data/ui/MainWindow.blp:33
 msgid "Schedule"
 msgstr "计划"
 
-#: data/ui/MainWindow.ui:44
+#: data/ui/MainWindow.blp:39
 msgid "Automatic Backup _Frequency"
 msgstr "自动备份频率(_F)"
 
-#: data/ui/MainWindow.ui:50
+#: data/ui/MainWindow.blp:44
 msgid "_Keep Backups"
 msgstr "保留备份(_K)"
 
-#: data/ui/MainWindow.ui:57
+#: data/ui/MainWindow.blp:52
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
@@ -950,232 +941,228 @@ msgstr ""
 "如果存储位置的空间不足，仍会提前删除最旧的备份。可以选择保留三个月以上的时间"
 "来避免删除相关备份。"
 
-#: data/ui/OverviewPage.ui:20
+#: data/ui/OverviewPage.blp:20
 msgid "_Schedule"
 msgstr "计划(_S)"
 
-#: data/ui/OverviewPage.ui:40
+#: data/ui/OverviewPage.blp:39
 msgid "_Folders"
 msgstr "文件夹(_F)"
 
-#: data/ui/OverviewPage.ui:56
+#: data/ui/OverviewPage.blp:55
 msgid "Storage _Location"
 msgstr "存储位置(_L)"
 
-#: data/ui/OverviewPage.ui:86
+#: data/ui/OverviewPage.blp:84
 msgid "Bro_wse Backups"
 msgstr "浏览备份(_W)"
 
-#: data/ui/OverviewPage.ui:97
+#: data/ui/OverviewPage.blp:93
 msgid "_Back Up Now"
 msgstr "立即备份(_B)"
 
-#: data/ui/PassphraseDialog.ui:22
+#: data/ui/PassphraseDialog.blp:19
 msgid "_Password-protect your backup"
 msgstr "用密码保护您的备份(_P)"
 
-#: data/ui/PassphraseDialog.ui:39
+#: data/ui/PassphraseDialog.blp:34
 msgid "Confir_m password"
 msgstr "确认密码(_M)"
 
-#: data/ui/PassphraseDialog.ui:54
+#: data/ui/PassphraseDialog.blp:47
 msgid "Test every two _months"
 msgstr "每两个月测试一次(_M)"
 
-#: data/ui/PassphraseDialog.ui:62
+#: data/ui/PassphraseDialog.blp:54
 msgid "Con_tinue"
 msgstr "继续(_T)"
 
-#: data/ui/PrimaryMenuButton.ui:15
+#: data/ui/PrimaryMenuButton.blp:16
 msgid "Main Menu"
 msgstr "主菜单"
 
-#: data/ui/PrimaryMenuButton.ui:22
+#: data/ui/PrimaryMenuButton.blp:23
 msgid "_Select All"
 msgstr "全选(_S)"
 
-#: data/ui/PrimaryMenuButton.ui:29
+#: data/ui/PrimaryMenuButton.blp:31
 msgid "_Keyboard Shortcuts"
 msgstr "快捷键(_K)"
 
-#: data/ui/PrimaryMenuButton.ui:33
+#: data/ui/PrimaryMenuButton.blp:36
 msgid "_Help"
 msgstr "帮助(_H)"
 
-#: data/ui/PrimaryMenuButton.ui:37
+#: data/ui/PrimaryMenuButton.blp:41
 msgid "_About Déjà Dup Backups"
 msgstr "关于 Déjà Dup 备份(_A)"
 
-#: data/ui/RecentBackupRow.ui:10
+#: data/ui/RecentBackupRow.blp:12
 msgid "Most Recent Backup"
 msgstr "最近的备份"
 
-#: data/ui/RestoreLocationDialog.ui:9
+#: data/ui/RestoreLocationDialog.blp:10
 msgctxt "verb"
 msgid "_Search"
 msgstr "搜索(_S)"
 
-#: data/ui/RestoreLocationDialog.ui:12
+#: data/ui/RestoreLocationDialog.blp:13
 msgid "Restore From Where?"
 msgstr "从何处恢复？"
 
-#: data/ui/RestoreTargetDialog.ui:9
+#: data/ui/RestoreTargetDialog.blp:11
 msgid "_Restore"
 msgstr "恢复(_R)"
 
-#: data/ui/RestoreTargetDialog.ui:12
+#: data/ui/RestoreTargetDialog.blp:14
 msgid "Restore to Where?"
 msgstr "恢复到何处？"
 
-#: data/ui/RestoreTargetDialog.ui:19
+#: data/ui/RestoreTargetDialog.blp:19
 msgid "Restore files to their _original locations"
 msgstr "将文件恢复到其原始位置(_O)"
 
-#: data/ui/RestoreTargetDialog.ui:40
+#: data/ui/RestoreTargetDialog.blp:37
 msgid "Restore files to a _specific folder"
 msgstr "将文件恢复到指定文件夹(_S)"
 
-#: data/ui/RestoreTargetWarningButton.ui:20
+#: data/ui/RestoreTargetWarningButton.blp:22
 msgid "Backups does not have permission to restore the following files:"
 msgstr "备份没有权限恢复下列文件："
 
-#: data/ui/RestoreToolbarView.ui:24 data/ui/RestoreToolbarView.ui:26
+#: data/ui/RestoreToolbarView.blp:23 data/ui/RestoreToolbarView.blp:25
 msgid "Up"
 msgstr "上"
 
-#: data/ui/RestoreToolbarView.ui:37 data/ui/RestoreToolbarView.ui:99
+#: data/ui/RestoreToolbarView.blp:32 data/ui/RestoreToolbarView.blp:81
 msgid "_Restore…"
 msgstr "恢复(_R)..."
 
-#: data/ui/RestoreToolbarView.ui:54 data/ui/RestoreToolbarView.ui:56
-#: data/ui/RestoreToolbarView.ui:88 data/ui/RestoreToolbarView.ui:118
-#: data/ui/RestoreToolbarView.ui:120
+#: data/ui/RestoreToolbarView.blp:49 data/ui/RestoreToolbarView.blp:51
+#: data/ui/RestoreToolbarView.blp:73 data/ui/RestoreToolbarView.blp:96
+#: data/ui/RestoreToolbarView.blp:98
 msgid "Search"
 msgstr "搜索"
 
-#: data/ui/ServerAddressHelp.ui:15
+#: data/ui/ServerAddressHelp.blp:15
 msgid "Server Addresses"
 msgstr "服务器地址"
 
-#. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
-#: data/ui/ServerAddressHelp.ui:27
+#. Translators: Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
+#: data/ui/ServerAddressHelp.blp:26
 msgid ""
 "Server addresses are made up of a protocol prefix, an address, and sometimes "
 "a path depending on the protocol. Examples:"
 msgstr "服务器地址由协议前缀和地址组成，有时根据协议还包括路径。例如："
 
-#: data/ui/ServerAddressHelp.ui:53
+#: data/ui/ServerAddressHelp.blp:50
 msgid "Available Protocols"
 msgstr "可用协议"
 
-#: data/ui/ServerAddressHelp.ui:66
+#: data/ui/ServerAddressHelp.blp:60
 msgid "AppleTalk"
 msgstr "AppleTalk"
 
-#: data/ui/ServerAddressHelp.ui:76
+#: data/ui/ServerAddressHelp.blp:70
 msgid "File Transfer Protocol"
 msgstr "文件传输协议"
 
-#: data/ui/ServerAddressHelp.ui:86
+#: data/ui/ServerAddressHelp.blp:80
 msgid "Network File System"
 msgstr "网络文件系统"
 
-#: data/ui/ServerAddressHelp.ui:96
+#: data/ui/ServerAddressHelp.blp:90
 msgid "Samba"
 msgstr "Samba"
 
-#: data/ui/ServerAddressHelp.ui:106
+#: data/ui/ServerAddressHelp.blp:100
 msgid "SSH File Transfer Protocol"
 msgstr "SSH 文件传输协议"
 
-#: data/ui/ServerAddressHelp.ui:116
+#: data/ui/ServerAddressHelp.blp:110
 msgid "WebDAV"
 msgstr "WebDAV"
 
-#: data/ui/ServerAddressHelp.ui:126
+#: data/ui/ServerAddressHelp.blp:120
 msgid "Prefix"
 msgstr "前缀"
 
-#. Translators: do not translate ftp:// and ftps://
-#: data/ui/ServerAddressHelp.ui:149
+#. Translators: Translators: do not translate ftp:// and ftps://
+#: data/ui/ServerAddressHelp.blp:141
 msgid "ftp:// or ftps://"
 msgstr "ftp:// 或 ftps://"
 
-#: data/ui/ServerAddressHelp.ui:169
+#: data/ui/ServerAddressHelp.blp:161
 msgid "smb://"
 msgstr "smb://"
 
-#. Translators: do not translate sftp:// and ssh://
-#: data/ui/ServerAddressHelp.ui:179
+#. Translators: Translators: do not translate sftp:// and ssh://
+#: data/ui/ServerAddressHelp.blp:172
 msgid "sftp:// or ssh://"
 msgstr "sftp:// 或 ssh://"
 
-#. Translators: do not translate dav:// and davs://
-#: data/ui/ServerAddressHelp.ui:189
+#. Translators: Translators: do not translate dav:// and davs://
+#: data/ui/ServerAddressHelp.blp:183
 msgid "dav:// or davs://"
 msgstr "dav:// 或 davs://"
 
-#: data/ui/SnapshotsPage.ui:59
+#: data/ui/SnapshotsPage.blp:51
 msgid "No Backups Found"
 msgstr "未找到备份"
 
-#: data/ui/SnapshotsPage.ui:60
+#: data/ui/SnapshotsPage.blp:52
 msgid "This storage location is empty"
 msgstr "此存储位置是空的"
 
-#: data/ui/TimeCombo.ui:15
-msgid "_Date"
-msgstr "日期(_D)"
-
-#: data/ui/WelcomePage.ui:36
+#: data/ui/WelcomePage.blp:40
 msgid "Create Your First _Backup…"
 msgstr "创建您的第一个备份(_B)…"
 
-#: data/ui/WelcomePage.ui:57
+#: data/ui/WelcomePage.blp:63
 msgid "_Restore From a Previous Backup…"
 msgstr "从以前的备份中恢复(_R)…"
 
-#: data/ui/help-overlay.ui:16
+#: data/ui/help-overlay.blp:17
 msgctxt "shortcut window"
 msgid "General"
 msgstr "常规"
 
-#: data/ui/help-overlay.ui:20
+#: data/ui/help-overlay.blp:21
 msgctxt "shortcut window"
 msgid "Show help"
 msgstr "显示帮助"
 
-#: data/ui/help-overlay.ui:26
+#: data/ui/help-overlay.blp:26
 msgctxt "shortcut window"
 msgid "Open menu"
 msgstr "打开菜单"
 
-#: data/ui/help-overlay.ui:32
+#: data/ui/help-overlay.blp:31
 msgctxt "shortcut window"
 msgid "Quit"
 msgstr "退出"
 
-#: data/ui/help-overlay.ui:38
+#: data/ui/help-overlay.blp:36
 msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "快捷键"
 
-#: data/ui/help-overlay.ui:45
+#: data/ui/help-overlay.blp:41
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "浏览已备份的文件"
 
-#: data/ui/help-overlay.ui:49
+#: data/ui/help-overlay.blp:45
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "搜索"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/help-overlay.blp:50
 msgctxt "shortcut window"
 msgid "Go up"
 msgstr "向上"
 
-#: data/ui/help-overlay.ui:61
+#: data/ui/help-overlay.blp:55
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "全选"
@@ -1368,6 +1355,11 @@ msgstr "请确保“备份”拥有在您桌面会话设置中后台运行的权
 msgid ""
 "Your desktop session does not support automatically starting Flatpak apps."
 msgstr "您的桌面会话不支持自动启动 Flatpak 应用。"
+
+#: libdeja/MountManager.vala:39
+msgid ""
+"The fusermount command is required, but was not found. Please install FUSE."
+msgstr "需要 fusermount 命令但未找到。请安装 FUSE。"
 
 #: libdeja/Operation.vala:61
 msgid "Backing up…"
@@ -1708,6 +1700,13 @@ msgstr "备份将在退出省电模式时开始。"
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "备份将在不按流量计费的网络连接可用时开始。"
+
+#, c-format
+#~ msgid "%x %X"
+#~ msgstr "%x %X"
+
+#~ msgid "_Date"
+#~ msgstr "日期(_D)"
 
 #~ msgid "Browse _Latest Backup Files"
 #~ msgstr "浏览最新备份的文件(_L)"
