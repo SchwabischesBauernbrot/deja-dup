@@ -141,6 +141,17 @@ public class DejaDupApp : Adw.Application
     }
   }
 
+  void show_op_dialog()
+  {
+    if (get_app_window() != null) {
+      var was_parented = get_operation().parent != null;
+      get_operation().present(get_app_window());
+      if (!was_parented) {
+        get_operation().unref(); // was ref'd in assign_op()
+      }
+    }
+  }
+
   public override void activate()
   {
     base.activate();
@@ -151,11 +162,7 @@ public class DejaDupApp : Adw.Application
 
     // Now present either the operation dialog or the window
     if (get_operation() != null) {
-      var was_parented = get_operation().parent != null;
-      get_operation().present(get_app_window());
-      if (!was_parented) {
-        get_operation().unref(); // was ref'd in assign_op()
-      }
+      show_op_dialog();
     } else
       get_app_window().present();
   }
@@ -305,6 +312,7 @@ public class DejaDupApp : Adw.Application
 
     if (automatic) {
       Notifications.automatic_backup_started();
+      show_op_dialog();
     } else {
       activate();
     }
