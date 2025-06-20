@@ -17,16 +17,16 @@ SPDX-FileCopyrightText: Michael Terry
       "only-arches": [
         "x86_64"
       ],
-      "url": "https://github.com/rclone/rclone/releases/download/v1.69.2/rclone-v1.69.2-linux-amd64.zip",
-      "sha256": "14aaed7163df57894c96f8aca94757f19065f9cb3cb8a84ff9c33234271e1d69"
+      "url": "https://github.com/rclone/rclone/releases/download/v1.70.1/rclone-v1.70.1-linux-amd64.zip",
+      "sha256": "7f62fdd6fe2006c28bd7bc3d45e7721a47c85100e1c78554bb765393a3b008da"
     },
     {
       "type": "archive",
       "only-arches": [
         "aarch64"
       ],
-      "url": "https://github.com/rclone/rclone/releases/download/v1.69.2/rclone-v1.69.2-linux-arm64.zip",
-      "sha256": "ae719c9fb1cc90ebebfc85570310307a72fd9d77f26ea089893b64fa6f856f3d"
+      "url": "https://github.com/rclone/rclone/releases/download/v1.70.1/rclone-v1.70.1-linux-arm64.zip",
+      "sha256": "9d98bbfbb6295681f756a000024c8847f62a940e25d82726dcc678ddbdd3a9e8"
     }
   ]
 }
