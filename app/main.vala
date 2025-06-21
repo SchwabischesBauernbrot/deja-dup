@@ -77,7 +77,6 @@ public class DejaDupApp : Adw.Application
         files += command_line.create_file_for_arg(filename);
     }
 
-    warning("MIKE: got args: %d, %d", (int)options.contains("backup"), (int)options.contains("auto"));
     if (options.contains("backup")) {
       backup_full(options.contains("auto"));
     }
