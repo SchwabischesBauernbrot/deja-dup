@@ -24,6 +24,7 @@ You can also see these listed in [meson.build](meson.build), but for your
 convenience:
 
 - Adwaita 1.7
+- Blueprint Compiler 0.14
 - GLib 2.80
 - GTK 4.18
 - JSON-GLib 1.2
