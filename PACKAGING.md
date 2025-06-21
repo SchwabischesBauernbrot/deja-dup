@@ -8,12 +8,17 @@ SPDX-FileCopyrightText: Michael Terry
 If you help package Déjà Dup for a distribution, let me first say:
 Thank you so much!
 
-This guide is designed to answer your most pressing concerns.
-But if you have any further questions, ask away in our [chat room][chat].
+This guide is designed to answer your most pressing concerns for how to package
+the current release.
+There is also a wiki page explaining the [history of packaging changes][changes]
+which may be helpful if you are trying to update to the latest release and
+just want to know what the *delta* is.
+And if you have any further questions, ask away in our [chat room][chat].
 
 If you are merely building Déjà Dup for yourself or hacking on it to make a
 patch, try reading [CONTRIBUTING.md](CONTRIBUTING.md) instead.
 
+[changes]: https://gitlab.gnome.org/World/deja-dup/-/wikis/Packaging-Changes
 [chat]: https://matrix.to/#/#deja-dup:gnome.org
 
 ## Required Dependencies
