@@ -6,10 +6,14 @@ SPDX-FileCopyrightText: Michael Terry
 # 49.alpha
 - Enable Restic by default in all builds
 - Redesign the UI to be a bit more modern
+- Fix stale "last backed up" timestamps when open for more than a day
 - Restic: use the file manager instead of our custom browser when
   restoring
 
 ##### Packaging
+Below is a summary. More details can be found on the wiki:
+https://gitlab.gnome.org/World/deja-dup/-/wikis/Packaging-Changes
+
 - The `enable_restic` and `restic_by_default` meson options are now ignored
   and Restic support is now required. You should add a runtime dependency on
   Restic and optionally set the related options `restic_pkgs` (if using
@@ -21,6 +25,10 @@ SPDX-FileCopyrightText: Michael Terry
 - You should add a runtime dependency on fusermount (or fusermount3) - likely
   provided by a fuse2 or fuse3 package. Use the new `fusermount_command`
   meson option if it is installed outside of PATH.
+- Require blueprint-compiler
+- Require libadwaita 1.7
+- Require meson 1.1
+- Drop the libgpg-error dependency
 
 # 48.2
 - Be a bit more lenient when trying to detect whether an existing backup

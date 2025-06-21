@@ -110,6 +110,13 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
+    <release version="49~alpha" type="development">
+      <description>
+        <p>Restic is now always enabled by default, the UI has had an overhaul,
+           and restoring with Restic now uses your native file manager</p>
+      </description>
+      <url>https://gitlab.gnome.org/World/deja-dup/-/releases/49.alpha</url>
+    </release>
     <release version="48.2" date="2025-05-18">
       <description>
         <p>Be a bit more lenient when trying to detect whether an existing backup

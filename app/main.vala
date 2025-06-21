@@ -281,6 +281,8 @@ public class DejaDupApp : Adw.Application
       <ul>
         <li>Enable Restic by default in all builds</li>
         <li>Redesign the UI to be a bit more modern</li>
+        <li>Fix stale "last backed up" timestamps when open for more than a
+            day</li>
         <li>Restic: use the file manager instead of our custom browser when
             restoring</li>
       </ul>

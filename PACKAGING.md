@@ -6,7 +6,7 @@ SPDX-FileCopyrightText: Michael Terry
 # Packaging Déjà Dup
 
 If you help package Déjà Dup for a distribution, let me first say:
-Thank you so much!
+Thank you so much! ❤️
 
 This guide is designed to answer your most pressing concerns for how to package
 the current release.
