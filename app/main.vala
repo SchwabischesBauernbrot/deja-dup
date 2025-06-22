@@ -91,7 +91,7 @@ public class DejaDupApp : Adw.Application
         return 1;
       }
 
-      if (get_operation() != null) {
+      if (is_active_op()) {
         command_line.printerr("%s\n", _("An operation is already in progress"));
         return 1;
       }
@@ -103,7 +103,7 @@ public class DejaDupApp : Adw.Application
       restore_files(file_list);
     }
     else if (options.contains("backup")) {
-      if (get_operation() != null) {
+      if (is_active_op()) {
         command_line.printerr("%s\n", _("An operation is already in progress"));
         return 1;
       }
@@ -413,7 +413,7 @@ public class DejaDupApp : Adw.Application
 
   public void backup()
   {
-    if (get_operation() != null) {
+    if (is_active_op()) {
       activate();
     } else {
       backup_full(false);
@@ -422,7 +422,7 @@ public class DejaDupApp : Adw.Application
 
   public void backup_auto()
   {
-    if (get_operation() == null) {
+    if (!is_active_op()) {
       backup_full(true);
     }
   }
@@ -463,7 +463,7 @@ public class DejaDupApp : Adw.Application
 
   public void restore_files(List<File> file_list, string? when = null, DejaDup.FileTree? tree = null)
   {
-    if (get_operation() != null) {
+    if (is_active_op()) {
       activate();
     } else {
       close_excess_modals();
@@ -480,6 +480,11 @@ public class DejaDupApp : Adw.Application
   void prompt_cancel()
   {
     DejaDup.update_prompt_time(true);
+  }
+
+  bool is_active_op()
+  {
+    return get_operation() != null && get_operation().has_active_op();
   }
 
   void close_excess_modals()
