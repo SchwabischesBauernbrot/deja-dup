@@ -49,6 +49,10 @@ public class DejaDup.OperationWatcher : DejaDup.Operation
   }
 
   public async override void start() { warning("Cannot start OperationWatcher."); }
+  public override bool stop_if_dormant() {
+    var op = (DejaDup.Operation)current_op_ref.get();
+    return op.stop_if_dormant();
+  }
   public override void stop() {
     var op = (DejaDup.Operation)current_op_ref.get();
     op.stop();

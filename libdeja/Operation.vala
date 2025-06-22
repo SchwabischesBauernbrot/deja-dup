@@ -224,6 +224,19 @@ public abstract class Operation : Object
     yield job.start();
   }
 
+  // "dormant" here means we aren't actively running a tool job.
+  // i.e. we are waiting for user input or paused or something similar.
+  public virtual bool stop_if_dormant()
+  {
+    if (chained_op != null)
+      return chained_op.stop_if_dormant();
+    else if (job == null) {
+      stop();
+      return true;
+    }
+    return false;
+  }
+
   public virtual void stop()
   {
     if (chained_op != null)

@@ -56,7 +56,7 @@ public class OperationLauncher : Object
 
   public void start_backup(bool automatic)
   {
-    if (operation != null) {
+    if (!stop_op_if_dormant()) {
       var msg = _("Failed to start backup; there's already an ongoing operation");
       DejaDupApp.get_instance().get_app_window().add_toast(msg);
       return;
@@ -78,7 +78,7 @@ public class OperationLauncher : Object
     string tag,
     List<File> files
   ) {
-    if (operation != null) {
+    if (!stop_op_if_dormant()) {
       var msg = _("Failed to restore; there's already an ongoing operation");
       DejaDupApp.get_instance().get_app_window().add_toast(msg);
       return;
@@ -97,7 +97,7 @@ public class OperationLauncher : Object
     DejaDup.Backend? backend = null
   ) throws Error
   {
-    if (operation != null)
+    if (!stop_op_if_dormant())
       throw new SpawnError.FAILED(_("There's already an ongoing operation"));
 
     var op_backend = backend;
@@ -114,7 +114,7 @@ public class OperationLauncher : Object
     DejaDup.Operation.State? state = null
   ) throws Error
   {
-    if (operation != null)
+    if (!stop_op_if_dormant())
       throw new SpawnError.FAILED(_("There's already an ongoing operation"));
 
     DejaDup.Backend backend;
@@ -136,6 +136,31 @@ public class OperationLauncher : Object
 
   uint inhibit_id;
 
+  // Returns true if we can continue with a new operation.
+  // False means that another operation is running.
+  // This closes any open alert dialogs.
+  bool stop_op_if_dormant()
+  {
+    if (operation == null)
+      return true;
+
+    if (!operation.stop_if_dormant())
+      return false; // operation is still going
+
+    // OK, we just stopped a dormant operation. Let's do some cleanup.
+
+    // Disconnect now, while job is stopped async in background
+    handle_done(wrapper, true);
+
+    // Close open alert dialogs from previous operation.
+    var app = DejaDupApp.get_instance();
+    var window = app.get_app_window();
+    while ((window.visible_dialog as Adw.AlertDialog) != null)
+      window.visible_dialog.close();
+
+    return true;
+  }
+
   // "Primary" here means a major operation that should be in banners (versus
   // status page operations which are more ephemeral)
   void connect_op(bool primary_operation)
@@ -153,12 +178,16 @@ public class OperationLauncher : Object
     wrapper.succeeded.connect(handle_succeeded);
   }
 
-  void handle_done(bool cancelled)
+  void handle_done(OperationWrapper signal_wrapper, bool cancelled)
   {
-    SignalHandler.disconnect_matched(operation, SignalMatchType.DATA,
+    SignalHandler.disconnect_matched(signal_wrapper.operation, SignalMatchType.DATA,
                                      0, 0, null, null, this);
-    SignalHandler.disconnect_matched(wrapper, SignalMatchType.DATA,
+    SignalHandler.disconnect_matched(signal_wrapper.operation, SignalMatchType.DATA,
                                      0, 0, null, null, this);
+
+    if (signal_wrapper != wrapper)
+      return;
+
     operation = null;
     wrapper = null;
 
