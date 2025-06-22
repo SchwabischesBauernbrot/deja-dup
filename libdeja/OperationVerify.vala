@@ -47,7 +47,7 @@ public class DejaDup.OperationVerify : Operation
 
   internal async override void operation_finished(bool success, bool cancelled)
   {
-    if (success && mode == ToolJob.Mode.VERIFY_CLEAN) {
+    if (success && !cancelled && mode == ToolJob.Mode.VERIFY_CLEAN) {
       update_nag_time();
     }
 
