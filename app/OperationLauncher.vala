@@ -56,7 +56,7 @@ public class OperationLauncher : Object
 
   public void start_backup(bool automatic)
   {
-    if (!stop_op_if_dormant()) {
+    if (operation != null) {
       var msg = _("Failed to start backup; there's already an ongoing operation");
       DejaDupApp.get_instance().get_app_window().add_toast(msg);
       return;
@@ -78,7 +78,7 @@ public class OperationLauncher : Object
     string tag,
     List<File> files
   ) {
-    if (!stop_op_if_dormant()) {
+    if (operation != null) {
       var msg = _("Failed to restore; there's already an ongoing operation");
       DejaDupApp.get_instance().get_app_window().add_toast(msg);
       return;
@@ -97,7 +97,7 @@ public class OperationLauncher : Object
     DejaDup.Backend? backend = null
   ) throws Error
   {
-    if (!stop_op_if_dormant())
+    if (operation != null)
       throw new SpawnError.FAILED(_("There's already an ongoing operation"));
 
     var op_backend = backend;
@@ -114,7 +114,7 @@ public class OperationLauncher : Object
     DejaDup.Operation.State? state = null
   ) throws Error
   {
-    if (!stop_op_if_dormant())
+    if (operation != null)
       throw new SpawnError.FAILED(_("There's already an ongoing operation"));
 
     DejaDup.Backend backend;
@@ -135,27 +135,6 @@ public class OperationLauncher : Object
   // #############
 
   uint inhibit_id;
-
-  // Returns true if we can continue with a new operation.
-  // False means that another operation is running.
-  // This closes any open alert dialogs.
-  bool stop_op_if_dormant()
-  {
-    if (operation == null)
-      return true;
-
-    if (!operation.stop_if_dormant())
-      return false; // operation is still going
-
-    // An operation was running but dormant. It likely has open alert dialogs
-    // that we should close.
-    var app = DejaDupApp.get_instance();
-    var window = app.get_app_window();
-    while ((window.visible_dialog as Adw.AlertDialog) != null)
-      window.visible_dialog.close();
-
-    return true;
-  }
 
   // "Primary" here means a major operation that should be in banners (versus
   // status page operations which are more ephemeral)
@@ -219,9 +198,7 @@ public class OperationLauncher : Object
     //      desktop-wide notification to bring the user here.
     var app = DejaDupApp.get_instance();
     var window = app.get_app_window();
-    warning("MIKE: checking...");
     if (app.is_focused()) {
-      warning("MIKE: focused, thinking...");
       if (window.get_visible_dialog() == null) {
         // The user is just sitting in Deja Dup - activate the button now
         if (needs_input)
@@ -231,7 +208,6 @@ public class OperationLauncher : Object
         Notifications.attention_needed(window, wrapper.summary);
       }
     } else {
-      warning("MIKE: not focused, opening...");
       // The user is in some other window
       wrapper.auto_click();
       Notifications.attention_needed(window, wrapper.summary);
