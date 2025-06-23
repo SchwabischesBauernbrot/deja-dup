@@ -254,3 +254,25 @@ class ResticBackupTest(ResticMixin, BackupTest):
     @skip("hostname question doesn't exist in restic")
     def test_hostname_question(self):
         super().test_hostname_question()
+
+
+class MainUITest(BaseTest):
+    def setUp(self):
+        super().setUp()
+
+        # Set up destination
+        self.destdir = self.rootdir + "/dest"
+        self.set_string("backend", "local")
+        self.set_string("folder", self.destdir, child="local")
+
+    def test_dialog_does_not_block_new_backups(self):
+        app = self.cmd("--backup")
+        self.walk_initial_backup(app, password="t")
+        app = self.cmd("--backup")
+        # confirm there is now be a password dialog showing
+        entry = app.child(roleName="text entry", label="Encryption password")
+        app = self.cmd("--backup", "--auto")
+        self.wait_for(lambda: entry.dead)
+        # new password dialog is waiting
+        self.walk_incremental_backup(app, password="t")
+
