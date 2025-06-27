@@ -73,7 +73,7 @@ public class ConfigAutoBackupRow : SwitchRow
 
   static string pretty_next_name(DateTime date, bool periodic)
   {
-    var now = new DateTime.now_local();
+    var now = DejaDup.now();
 
     // If we're past due, just say today.
     if (now.compare(date) > 0)
@@ -100,7 +100,7 @@ public class ConfigAutoBackupRow : SwitchRow
     var periodic = settings.get_boolean(DejaDup.PERIODIC_KEY);
     var next = DejaDup.next_possible_run_date();
     if (DejaDup.in_demo_mode())
-      next = new DateTime.now_local().add(DejaDup.get_day() * 7);
+      next = DejaDup.now().add(DejaDup.get_day() * 7);
     return pretty_next_name(next, periodic);
   }
 
@@ -142,5 +142,6 @@ public class ConfigAutoBackupRow : SwitchRow
   {
     var settings = DejaDup.get_settings();
     settings.set_boolean(DejaDup.PERIODIC_KEY, state);
+    settings.set_string(DejaDup.PERIODIC_TIMESTAMP_KEY, DejaDup.current_time_as_iso8601());
   }
 }

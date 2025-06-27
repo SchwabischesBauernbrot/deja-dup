@@ -15,7 +15,7 @@ Runs=status 1;status 2;dry;backup;status-restore 1;status-restore 2;verify;
 [Duplicity status 1]
 #echo "INFO 3"
 #echo "chain-complete"
-#echo " full $(date --utc --date='1 day ago' +%Y%m%dT%H%M%SZ) 1 enc"
+#echo " full $(date --utc --date='2023-08-23 - 1 day' +%Y%m%dT%H%M%SZ) 1 enc"
 #echo
 #echo "ERROR 31"
 #echo ". Bad session key"
@@ -24,7 +24,7 @@ OutputScript=true
 [Duplicity status 2]
 #echo "INFO 3"
 #echo "chain-complete"
-#echo " full $(date --utc --date='1 day ago' +%Y%m%dT%H%M%SZ) 1 enc"
+#echo " full $(date --utc --date='2023-08-23 - 1 day' +%Y%m%dT%H%M%SZ) 1 enc"
 OutputScript=true
 Encrypted=true
 Passphrase=true
@@ -40,7 +40,7 @@ Passphrase=true
 [Duplicity status-restore 1]
 #echo "INFO 3"
 #echo "chain-complete"
-#echo " full $(date --utc --date='1 day ago' +%Y%m%dT%H%M%SZ) 1 enc"
+#echo " full $(date --utc --date='2023-08-23 - 1 day' +%Y%m%dT%H%M%SZ) 1 enc"
 #echo
 #echo "ERROR 31"
 #echo ". Bad session key"
@@ -50,7 +50,7 @@ ArchiveDirIsTmp=true
 [Duplicity status-restore 2]
 #echo "INFO 3"
 #echo "chain-complete"
-#echo " full $(date --utc --date='1 day ago' +%Y%m%dT%H%M%SZ) 1 enc"
+#echo " full $(date --utc --date='2023-08-23 - 1 day' +%Y%m%dT%H%M%SZ) 1 enc"
 OutputScript=true
 Encrypted=true
 Passphrase=true

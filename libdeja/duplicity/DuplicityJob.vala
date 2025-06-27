@@ -683,7 +683,7 @@ internal class DuplicityJob : DejaDup.ToolJob
       // Alright, let's look at collection data
       int full_dates = 0;
       int too_old = 0;
-      DateTime today = new DateTime.now_local();
+      DateTime today = DejaDup.now();
       DateTime prev_time = null;
 
       foreach (DateInfo info in collection_info) {

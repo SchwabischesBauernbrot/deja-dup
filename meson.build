@@ -111,10 +111,12 @@ add_test_setup(
   'default',
   env: {
     'DEJA_DUP_LANGUAGE': 'en',
+    'DEJA_DUP_TESTING': '50',  # special value to indicate unit tests
     'G_ENABLE_DIAGNOSTIC': '0',
     'GSETTINGS_BACKEND': 'memory',
     'GSETTINGS_SCHEMA_DIR': meson.project_build_root() + '/data',
     'LC_ALL': 'C.UTF-8',
+    'TZ': 'HST',
   },
   is_default: true,
 )

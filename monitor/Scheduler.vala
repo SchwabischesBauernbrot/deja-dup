@@ -63,7 +63,7 @@ class Scheduler : Object
 
   TimeSpan time_until(DateTime date)
   {
-    return date.difference(new DateTime.now_local());
+    return date.difference(DejaDup.now());
   }
 
   bool time_until_next_run(out TimeSpan time)
@@ -115,8 +115,7 @@ class Scheduler : Object
 
   void prepare_tomorrow()
   {
-    var now = new DateTime.now_local();
-    var tomorrow = now.add(DejaDup.get_day());
+    var tomorrow = DejaDup.now().add(DejaDup.get_day());
     var time = time_until(tomorrow);
     prepare_run(time);
   }
@@ -149,10 +148,8 @@ class Scheduler : Object
     // First, schedule another backup in a day. See comment at top of file for why
     prepare_tomorrow();
 
-    days_late = 0;
-    TimeSpan wait_time;
-    if (time_until_next_run(out wait_time))
-      days_late = (int)(-wait_time / DejaDup.get_day());
+    var late_time = DejaDup.get_late_timespan();
+    days_late = (int)(late_time / DejaDup.get_day());
 
     past_due = true;
     backup();

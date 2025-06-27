@@ -283,6 +283,8 @@ public class DejaDupApp : Adw.Application
         <li>Redesign the UI to be a bit more modern</li>
         <li>Fix stale "last backed up" timestamps when open for more than a
             day</li>
+        <li>Tweak when automatic backups are scheduled to be less surprising
+            (base them directly off the last backup, not off predetermined windows)</li>
         <li>Restic: use the file manager instead of our custom browser when
             restoring</li>
         <li>Restic: fix cache files accidentally being included in backup</li>

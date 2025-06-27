@@ -15,9 +15,9 @@ Error=Backup location does not have enough free space. Please free up at least 1
 [Duplicity status 1]
 #echo "INFO 3"
 #echo "chain-no-sig"
-#echo " full $(date --utc --date='2 days ago' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 2 days' +%Y%m%dT%H%M%SZ) 1 noenc"
 #echo "chain-complete"
-#echo " full $(date --utc --date='1 day ago' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 1 day' +%Y%m%dT%H%M%SZ) 1 noenc"
 OutputScript=true
 
 [Duplicity dry]
@@ -30,7 +30,7 @@ RemoveButN=1
 [Duplicity status 2]
 #echo "INFO 3"
 #echo "chain-complete"
-#echo " full $(date --utc --date='1 day ago' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 1 day' +%Y%m%dT%H%M%SZ) 1 noenc"
 OutputScript=true
 
 [Restic]

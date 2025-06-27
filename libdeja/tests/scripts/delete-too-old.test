@@ -12,14 +12,14 @@ IsFull=true
 [Duplicity status]
 #echo "INFO 3"
 #echo "chain-no-sig"
-#echo " full $(date --utc --date='503 days ago' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 503 days' +%Y%m%dT%H%M%SZ) 1 noenc"
 #echo "chain-no-sig"
-#echo " full $(date --utc --date='502 days ago' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 502 days' +%Y%m%dT%H%M%SZ) 1 noenc"
 #echo "chain-no-sig"
-#echo " full $(date --utc --date='501 days ago' +%Y%m%dT%H%M%SZ) 1 noenc"
-#echo " inc $(date --utc --date='500 days ago' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 501 days' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " inc $(date --utc --date='2023-08-23 - 499 days' +%Y%m%dT%H%M%SZ) 1 noenc"
 #echo "chain-complete"
-#echo " full $(date --utc --date='499 days ago' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 498 days' +%Y%m%dT%H%M%SZ) 1 noenc"
 OutputScript=true
 
 [Duplicity remove]

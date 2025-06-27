@@ -17,7 +17,7 @@ Runs=status;dry;backup;status-restore;verify;
 [Duplicity status]
 #echo "INFO 3"
 #echo "chain-complete"
-#echo " full $(date --utc --date='91 days ago' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 91 days' +%Y%m%dT%H%M%SZ) 1 noenc"
 OutputScript=true
 Script=test -d @XDG_CACHE_HOME@/deja-dup/canary && test -e @XDG_CACHE_HOME@/deja-dup/duplicity-full.time.manifest
 

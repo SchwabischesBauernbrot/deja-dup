@@ -7,6 +7,8 @@ SPDX-FileCopyrightText: Michael Terry
 - Enable Restic by default in all builds
 - Redesign the UI to be a bit more modern
 - Fix stale "last backed up" timestamps when open for more than a day
+- Tweak when automatic backups are scheduled to be less surprising
+  (base them directly off the last backup, not off predetermined windows)
 - Restic: use the file manager instead of our custom browser when
   restoring
 - Restic: fix cache files accidentally being included in backup

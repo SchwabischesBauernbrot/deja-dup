@@ -239,7 +239,7 @@ class BackupTest(BaseTest):
             )
         )
         self.walk_incremental_backup(app, password="nope", wait=False)
-        self.walk_incremental_backup(app, password="t", wait=False)
+        self.walk_incremental_backup(app, password="t")
 
         assert self.get_string("nag-check") != months_ago
 

@@ -13,11 +13,11 @@ Runs=status 1;dry;remove 1;status 2;remove 2;status 3;backup;status-restore;veri
 [Duplicity status 1]
 #echo "INFO 3"
 #echo "chain-no-sig"
-#echo " full $(date --utc --date='3 days ago' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 3 days' +%Y%m%dT%H%M%SZ) 1 noenc"
 #echo "chain-no-sig"
-#echo " full $(date --utc --date='2 days ago' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 2 days' +%Y%m%dT%H%M%SZ) 1 noenc"
 #echo "chain-complete"
-#echo " full $(date --utc --date='1 day ago' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 1 day' +%Y%m%dT%H%M%SZ) 1 noenc"
 OutputScript=true
 
 [Duplicity dry]
@@ -30,9 +30,9 @@ RemoveButN=2
 [Duplicity status 2]
 #echo "INFO 3"
 #echo "chain-no-sig"
-#echo " full $(date --utc --date='2 days ago' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 2 days' +%Y%m%dT%H%M%SZ) 1 noenc"
 #echo "chain-complete"
-#echo " full $(date --utc --date='1 day ago' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 1 day' +%Y%m%dT%H%M%SZ) 1 noenc"
 OutputScript=true
 
 [Duplicity remove 2]
@@ -41,7 +41,7 @@ RemoveButN=1
 [Duplicity status 3]
 #echo "INFO 3"
 #echo "chain-complete"
-#echo " full $(date --utc --date='1 day ago' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 1 day' +%Y%m%dT%H%M%SZ) 1 noenc"
 OutputScript=true
 
 [Restic]

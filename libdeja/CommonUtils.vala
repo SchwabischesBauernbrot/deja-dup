@@ -25,6 +25,7 @@ public const string PROMPT_CHECK_KEY = "prompt-check";
 public const string NAG_CHECK_KEY = "nag-check";
 public const string PERIODIC_KEY = "periodic";
 public const string PERIODIC_PERIOD_KEY = "periodic-period";
+public const string PERIODIC_TIMESTAMP_KEY = "periodic-timestamp";
 public const string DELETE_AFTER_KEY = "delete-after";
 public const string FULL_BACKUP_PERIOD_KEY = "full-backup-period";
 public const string ALLOW_METERED_KEY = "allow-metered";
@@ -40,6 +41,12 @@ public errordomain BackupError {
   ALREADY_RUNNING
 }
 
+public bool in_unit_testing_mode()
+{
+  var testing_str = Environment.get_variable("DEJA_DUP_TESTING");
+  return (testing_str != null && int.parse(testing_str) == 50);
+}
+
 public bool in_testing_mode()
 {
   var testing_str = Environment.get_variable("DEJA_DUP_TESTING");
@@ -51,10 +58,16 @@ public bool in_demo_mode()
   return Config.PROFILE == "Screenshot";
 }
 
-string current_time_as_iso8601()
+public DateTime now()
 {
-  var now = new DateTime.now_utc();
-  return now.format_iso8601();
+  if (in_unit_testing_mode())
+    return new DateTime(new TimeZone.local(), 2023, 8, 23, 15, 15, 15);
+  return new DateTime.now_local();
+}
+
+public string current_time_as_iso8601()
+{
+  return now().format_iso8601();
 }
 
 public void update_last_run_timestamp(string key)
@@ -172,6 +185,9 @@ uint32 get_machine_id()
 
   // First try /etc/machine-id, then /var/lib/dbus/machine-id, then hostid
 
+  if (in_testing_mode())
+    return 1;
+
   string machine_string;
   try {
     FileUtils.get_contents("/etc/machine-id", out machine_string);
@@ -194,64 +210,63 @@ uint32 get_machine_id()
   return machine_id;
 }
 
-public DateTime most_recent_scheduled_date(TimeSpan period)
+// Takes a time and either moves it forward or backward to the middle of the
+// night. "Midnight" is just being cute, we actually move it to somewhere
+// in the 2-4 AM range (local time).
+//
+// We do this because:
+// (A) In cases like cloud services or shared servers, it will help to avoid
+//     all users hitting the server at the same time.  Hence the local time
+//     and randomization.
+//     See https://bugs.launchpad.net/deja-dup/+bug/1154920 for example.
+// (B) Randomizing around 2-4 AM is probably a decent guess as for when to
+//     back up, if the user leaves the machine on and in the absence of more
+//     advanced scheduling support.
+//     Scheduling ticket: https://gitlab.gnome.org/World/deja-dup/-/issues/111
+// (C) We randomize using machine id as a seed to make our predictions
+//     consistent between calls to this function and runs of deja-dup.
+public DateTime fuzz_to_midnight(DateTime original)
 {
-  // Compare days between epoch and current days.  Mod by period to find
-  // scheduled dates.
+  var local = original.to_local();
+  int year, month, day;
+  local.get_ymd(out year, out month, out day);
 
-  var epoch = new DateTime.from_unix_local(0);
+  var timezone = local.get_timezone();
+  var midnight = new DateTime(timezone, year, month, day, 0, 0, 0);
 
-  // Use early-morning local time for the epoch, not true midnight UNIX epoch:
-  // (A) In cases like cloud services or shared servers, it will help to avoid
-  //     all users hitting the server at the same time.  Hence the local time
-  //     and randomization.  (LP: #1154920)
-  // (B) Randomizing around 2-4 AM is probably a decent guess as for when to
-  //     back up, if the user leaves the machine on and in the absence of more
-  //     advanced scheduling support (LP: #479191)
-  // (C) We randomize using machine id as a seed to make our predictions
-  //     consistent between calls to this function and runs of deja-dup.
   var rand = new Rand.with_seed(get_machine_id());
   var early_hour = (TimeSpan)(rand.double_range(2, 4) * TimeSpan.HOUR);
-  epoch = epoch.add(early_hour - epoch.get_utc_offset());
 
-  var cur_date = new DateTime.now_local();
-
-  var between = cur_date.difference(epoch);
-  var mod = between % period;
-
-  return cur_date.add(-1 * mod);
+  return midnight.add(early_hour);
 }
 
 /* Seems silly, but helpful for testing */
 public TimeSpan get_day()
 {
-  if (in_testing_mode())
+  if (in_testing_mode() && !in_unit_testing_mode())
     return TimeSpan.SECOND * (TimeSpan)10; // a day is 10s when testing
   else
     return TimeSpan.DAY;
 }
 
+// Returns when the next backup should/would be (regardless of whether auto backups are on).
+// Could be in the past (if we're overdue) or in the future (if we're caught up).
+// It's basically just "last backup + period + adjust to middle of night".
 public DateTime next_possible_run_date()
 {
   var settings = DejaDup.get_settings();
-  var period_days = settings.get_int(DejaDup.PERIODIC_PERIOD_KEY);
-  var last_run_string = settings.get_string(DejaDup.LAST_BACKUP_KEY);
 
-  if (last_run_string == "")
-    return new DateTime.now_local();
+  var last_backup_string = settings.get_string(DejaDup.LAST_BACKUP_KEY);
+  var last_backup = new DateTime.from_iso8601(last_backup_string, new TimeZone.utc());
+  if (last_backup == null)
+    return now();
+
+  var period_days = settings.get_int(DejaDup.PERIODIC_PERIOD_KEY);
   if (period_days <= 0)
     period_days = 1;
 
-  DateTime last_run = new DateTime.from_iso8601(last_run_string, new TimeZone.utc());
-  if (last_run == null)
-    return new DateTime.now_local();
-
   var period = (TimeSpan)period_days * get_day();
-  var last_scheduled = most_recent_scheduled_date(period);
-  if (last_scheduled.compare(last_run) <= 0)
-    last_scheduled = last_scheduled.add(period);
-
-  return last_scheduled;
+  return fuzz_to_midnight(last_backup.add(period));
 }
 
 public DateTime? next_run_date()
@@ -263,6 +278,46 @@ public DateTime? next_run_date()
     return null;
 
   return next_possible_run_date();
+}
+
+// Used not for scheduling, but to decide how dire our lack of backups is.
+// Mostly (*only, at time of writing) by the monitor.
+// Will not return a negative time.
+public TimeSpan get_late_timespan()
+{
+  var next_date = next_run_date();
+  if (next_date == null)
+    return 0;
+
+  var settings = DejaDup.get_settings();
+
+  // If last backup isn't set, ignore 'next_date' because it will always be set for today,
+  // but that's not how we want to think about being late. We want to look at periodic
+  // timestamp in that case.
+  var last_backup_string = settings.get_string(DejaDup.LAST_BACKUP_KEY);
+  var last_backup = new DateTime.from_iso8601(last_backup_string, new TimeZone.utc());
+  if (last_backup == null)
+    next_date = null;
+
+  var periodic_timestamp_string = settings.get_string(DejaDup.PERIODIC_TIMESTAMP_KEY);
+  var periodic_timestamp = new DateTime.from_iso8601(periodic_timestamp_string, new TimeZone.utc());
+
+  // Choose whichever event came later - our last backup or when the user enabled auto backups.
+  DateTime last_event = null;
+  if (next_date != null && periodic_timestamp != null) {
+    last_event = periodic_timestamp.compare(next_date) > 0 ? periodic_timestamp : next_date;
+  } else if (next_date != null) {
+    last_event = next_date;
+  } else if (periodic_timestamp != null) {
+    last_event = periodic_timestamp;
+  } else {
+    // We've never backed up nor have a periodic timestamp!
+    // Shouldn't happen because we force a periodic timestamp on startup,
+    // but just for safety we'll handle it and say we're not late.
+    return 0;
+  }
+
+  return int64.max(now().difference(last_event), 0);
 }
 
 // In seconds
@@ -301,8 +356,7 @@ public bool make_prompt_check()
 
   last_run = last_run.add_seconds(get_prompt_delay());
 
-  var now = new DateTime.now_local();
-  if (last_run.compare(now) <= 0) {
+  if (last_run.compare(now()) <= 0) {
     run_deja_dup({"--prompt"});
     return true;
   }
@@ -369,8 +423,7 @@ public bool is_nag_time()
 
   last_check = last_check.add_seconds(get_nag_delay());
 
-  var now = new DateTime.now_local();
-  return (last_check.compare(now) <= 0);
+  return (last_check.compare(now()) <= 0);
 }
 
 public string process_folder_key(string folder, bool abs_allowed, out bool replaced)
@@ -407,6 +460,7 @@ public FilteredSettings get_settings(string? subdir = null)
 public void initialize()
 {
   migrate_tool_key();
+  ensure_periodic_timestamp();
 
   /* We do a little trick here.  BackendAuto -- which is the default
      backend on a fresh install of deja-dup -- will do some work to
@@ -455,6 +509,18 @@ void migrate_tool_folder_key_helper(string root, string key)
     folder += "/";
   folder += "restic";
   settings.set_string(key, folder);
+}
+
+// Before 49.alpha, we didn't track when the auto backup setting was changed (used
+// in some "how late are we?" calculations). So set it to *now* on startup, if
+// needed. (This also catches cases where the admin has set the periodic key
+// enabled by default in gsettings, so we'll start counting from the first launch).
+void ensure_periodic_timestamp()
+{
+  var settings = get_settings();
+
+  if (settings.get_string(PERIODIC_TIMESTAMP_KEY) == "")
+    settings.set_string(PERIODIC_TIMESTAMP_KEY, DejaDup.current_time_as_iso8601());
 }
 
 public void i18n_setup()
@@ -589,7 +655,7 @@ public int get_full_backup_threshold()
 
 public DateTime get_full_backup_threshold_date()
 {
-  var date = new DateTime.now_utc();
+  var date = now();
   var days = get_full_backup_threshold();
   return date.add_days(-days);
 }

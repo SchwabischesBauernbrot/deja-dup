@@ -1119,7 +1119,6 @@ int main(string[] args)
     return 1;
   }
 
-  Environment.set_variable("DEJA_DUP_TESTING", "1", true);
   Environment.set_variable("DEJA_DUP_DEBUG", "1", true);
   Environment.set_variable("DEJA_DUP_LANGUAGE", "en", true);
   Test.bug_base("https://gitlab.gnome.org/World/deja-dup/-/issues/%s");

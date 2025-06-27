@@ -55,6 +55,70 @@ void metadir_ignored()
   assert(tree.root.children.contains("random"));
 }
 
+void next_backup()
+{
+  var settings = DejaDup.get_settings();
+  settings.set_int(DejaDup.PERIODIC_PERIOD_KEY, 3);
+
+  // No backup yet (next will be now)
+  var next = DejaDup.next_possible_run_date();
+  assert(next.format_iso8601() == DejaDup.now().format_iso8601());
+
+  // With a previous backup (next will be 3 days later).
+  // The nearly-4AM bit is because that's the "midnight" fuzz we get with
+  // the unit test random seed.
+  settings.set_string(DejaDup.LAST_BACKUP_KEY, "2025-01-05T01:34:15Z");
+  next = DejaDup.next_possible_run_date();
+  assert(next.format_iso8601() == "2025-01-07T03:59:39.730619-10");
+
+  // Badly specified period (will use 1 day)
+  settings.set_int(DejaDup.PERIODIC_PERIOD_KEY, -3);
+  next = DejaDup.next_possible_run_date();
+  assert(next.format_iso8601() == "2025-01-05T03:59:39.730619-10");
+}
+
+void late_timestamp()
+{
+  var settings = DejaDup.get_settings();
+
+  // Nothing set
+  assert(DejaDup.get_late_timespan() == 0);
+
+  settings.set_boolean(DejaDup.PERIODIC_KEY, true);
+  settings.set_int(DejaDup.PERIODIC_PERIOD_KEY, 3);
+
+  // No timestamps set
+  assert(DejaDup.get_late_timespan() == 0);
+
+  // Just periodic timestamp (target is immediately, so any delay is late)
+  // Remember: "now" for unit tests is 2023-08-23T15:15:15-10
+  settings.set_string(DejaDup.PERIODIC_TIMESTAMP_KEY, "2023-08-19T01:11:15-10");
+  var expected_delta = 4 * TimeSpan.DAY + 14 * TimeSpan.HOUR + 4 * TimeSpan.MINUTE;
+  assert(DejaDup.get_late_timespan() == expected_delta);
+
+  // Both a backup date and a periodic timestamp, with way older backup.
+  // This shouldn't change things.
+  settings.set_string(DejaDup.LAST_BACKUP_KEY, "2023-08-14T00:00:00-10");
+  assert(DejaDup.get_late_timespan() == expected_delta);
+
+  // Now try a backup date older than the periodic timestamp, but the target
+  // date being after the periodic timestamp (which is the date we'll use).
+  // The target date will use a "midnight" fuzzy time of 03:59:39.730619
+  // because of the unit test random seed.
+  settings.set_string(DejaDup.LAST_BACKUP_KEY, "2023-08-18T00:00:00-10");
+  expected_delta = 2 * TimeSpan.DAY + 11 * TimeSpan.HOUR + 15 * TimeSpan.MINUTE + 35 * TimeSpan.SECOND + 269381;
+  assert(DejaDup.get_late_timespan() == expected_delta);
+
+  // Just for completeness, test what happens when only the backup date is set
+  // and not a periodic timestamp (though we ensure there is one on startup).
+  // We should just be looking at the backup date.
+  // Delta will be from the 17th at nearly 4AM.
+  settings.set_string(DejaDup.LAST_BACKUP_KEY, "2023-08-14T00:00:00-10");
+  settings.set_string(DejaDup.PERIODIC_TIMESTAMP_KEY, "");
+  expected_delta += 4 * TimeSpan.DAY;
+  assert(DejaDup.get_late_timespan() == expected_delta);
+}
+
 void parse_one_dir (string to_parse, string? result)
 {
   if (result != null)
@@ -134,7 +198,7 @@ void prompt()
   assert(DejaDup.make_prompt_check() == false);
   assert(settings.get_string(DejaDup.PROMPT_CHECK_KEY) == time_now);
 
-  var cur_time = new DateTime.now_local();
+  var cur_time = DejaDup.now();
   cur_time = cur_time.add_seconds(-1 * DejaDup.get_prompt_delay());
   cur_time = cur_time.add_hours(1);
   settings.set_string(DejaDup.PROMPT_CHECK_KEY, cur_time.format("%Y-%m-%dT%H:%M:%S%z"));
@@ -291,7 +355,9 @@ int main(string[] args)
                            true);
 
   var unit = new TestSuite("libdeja");
+  unit.add(new TestCase("late-timestamp", setup, late_timestamp, teardown));
   unit.add(new TestCase("metadir-ignored", setup, metadir_ignored, teardown));
+  unit.add(new TestCase("next-backup", setup, next_backup, teardown));
   unit.add(new TestCase("parse-dir", setup, parse_dir, teardown));
   unit.add(new TestCase("parse-version", setup, parse_version, teardown));
   unit.add(new TestCase("prompt", setup, prompt, teardown));

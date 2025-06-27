@@ -55,6 +55,11 @@ SPDX-FileCopyrightText: Michael Terry
       <summary>How often to periodically back up</summary>
       <description>The number of days between backups.</description>
     </key>
+    <key name="periodic-timestamp" type="s">
+      <default>''</default>
+      <summary>When automatic backups were enabled</summary>
+      <description>This time should be in ISO 8601 format.</description>
+    </key>
     <key name="prompt-check" type="s">
       <default>''</default>
       <summary>The last time Déjà Dup checked whether it should prompt about backing up</summary>
