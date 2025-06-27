@@ -3,6 +3,13 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
+# 48.3
+- Open dialog prompts (like an old password prompt) no longer block scheduled
+  backups.
+- If the Déjà Dup window is already open and a scheduled backup starts, make
+  sure to make the progress dialog visible (previously the backup might still
+  happen, but silently without a dialog)
+
 # 48.2
 - Be a bit more lenient when trying to detect whether an existing backup
   is a Duplicity one or a Restic one or something we don't understand

@@ -110,6 +110,13 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
+    <release version="48.3" date="2025-06-27">
+      <description>
+        <p>Fix a case where new scheduled backups wouldn't start if a previous
+           password prompt was never closed</p>
+      </description>
+      <url>https://gitlab.gnome.org/World/deja-dup/-/releases/48.3</url>
+    </release>
     <release version="48.2" date="2025-05-18">
       <description>
         <p>Be a bit more lenient when trying to detect whether an existing backup

@@ -376,6 +376,14 @@ public class DejaDupApp : Adw.Application
     var restic = "";
 #endif
     dialog.release_notes = """
+      <p>48.3</p>
+      <ul>
+        <li>Open dialog prompts (like an old password prompt) no longer block scheduled
+            backups.</li>
+        <li>If the Déjà Dup window is already open and a scheduled backup starts, make
+            sure to make the progress dialog visible (previously the backup might still
+            happen, but silently without a dialog)</li>
+      </ul>
       <p>48.2</p>
       <ul>
         <li>Be a bit more lenient when trying to detect whether an existing backup
