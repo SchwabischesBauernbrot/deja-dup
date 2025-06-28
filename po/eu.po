@@ -1,20 +1,19 @@
 # Basque translation for deja-dup
 # Copyright (c) 2014 Rosetta Contributors and Canonical Ltd 2014
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Asier Sarasua Garmendia https://launchpad.net/~asarasuagarmendia
 # Ibai Oihanguren Sala https://launchpad.net/~ibai-oihanguren
 # Jon Intxaurbe https://launchpad.net/~joinzar
 # Julen Ruiz Aizpuru https://launchpad.net/~julen
 # Michael Terry https://launchpad.net/~mterry
 # gorkaazk https://launchpad.net/~gorkaazkarate
-# Asier Sarasua Garmendia <asiersarasua@ni.eus>, 2020, 2021, 2022, 2023, 2024.
+# Asier Saratsua Garmendia <asiersarasua@ni.eus>, 2020, 2021, 2022, 2023, 2024, 2025.
 #
 msgid ""
 msgstr "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2024-08-14 22:26+0000\n"
-"PO-Revision-Date: 2024-09-14 06:00+0100\n"
-"Last-Translator: Asier Sarasua Garmendia <asiersarasua@ni.eus>\n"
+"POT-Creation-Date: 2025-06-22 13:38+0000\n"
+"PO-Revision-Date: 2025-06-28 06:00+0100\n"
+"Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
@@ -22,346 +21,58 @@ msgstr "Project-Id-Version: deja-dup\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
-msgid "Co_ntinue"
-msgstr "_Jarraitu"
-
-#: app/Assistant.vala:293
-msgctxt "verb"
-msgid "_Test"
-msgstr "_Proba"
-
-#: app/Assistant.vala:329
-msgid "_Pause"
-msgstr "Pau_satu"
-
-#: app/Assistant.vala:332
-msgid "_Back"
-msgstr "At_zera"
-
-#: app/Assistant.vala:334
-msgid "_Close"
-msgstr "It_xi"
-
-#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
-#: data/ui/PassphraseDialog.ui:29
-msgid "_Cancel"
-msgstr "_Utzi"
-
-#: app/Assistant.vala:350
-msgid "_Forward"
-msgstr "A_urrera"
-
-#: app/AssistantBackup.vala:21
-msgctxt "back up is verb"
-msgid "Back Up"
-msgstr "Babeskopia"
-
-#: app/AssistantBackup.vala:28
-msgctxt "back up is verb"
-msgid "_Back Up"
-msgstr "Babes_kopia"
-
-#: app/AssistantBackup.vala:67
-msgid ""
-"The following folders cannot be backed up because Backups does not have "
-"access to them:"
-msgstr "Ezin da hurrengo karpetan babeskopiarik egin Babeskopiak aplikazioak ezin dituelako atzitu:"
-
-#: app/AssistantBackup.vala:83
-msgid "Creating the first backup.  This may take a while."
-msgstr "Lehen babeskopia sortzen. Honek denbora behar du."
-
-#: app/AssistantBackup.vala:84
-msgid ""
-"Creating a fresh backup to protect against backup corruption.  This will "
-"take longer than normal."
-msgstr "Babeskopia berria sortzen, haiek hondatzearen aurka babesteko. Honek normala dena baino denbora gehiago beharko du."
-
-#. Translators:  This is the phrase 'Backing up' in the larger phrase
-#. "Backing up '%s'".  %s is a filename.
-#: app/AssistantBackup.vala:99
-msgid "Backing up:"
-msgstr "Babeskopia egiten:"
-
-#: app/AssistantBackup.vala:108
-msgid "Backup Failed"
-msgstr "Babeskopiak huts egin du"
-
-#: app/AssistantBackup.vala:111
-msgid "Backup Finished"
-msgstr "Babeskopia amaitu da"
-
-#. Also leave ourselves up if we just finished a restore test.
-#: app/AssistantBackup.vala:115
-msgid "Your files were successfully backed up and tested."
-msgstr "Zure fitxategiak arrakastaz kopiatu dira eta babeskopia ondo dagoela probatu da."
-
-#: app/AssistantBackup.vala:122
-msgid "Backing Up…"
-msgstr "Babeskopia egiten..."
-
-#. In the unlikely event the user turned on automatic backups but never
-#. made a backup, we should tell them if we start up and need to be
-#. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
-msgid "Backups needs your input to continue"
-msgstr "Babeskopiak aplikazioak zure ekintza bat behar du jarraitzeko"
-
-#: app/AssistantBackup.vala:149
-msgid "Backup in progress"
-msgstr "Babeskopia lanean"
-
-#: app/AssistantLocation.vala:15
-msgid "Restore From Where?"
-msgstr "Nondik leheneratu?"
-
-#: app/AssistantLocation.vala:23
-msgid "_Search"
-msgstr "_Bilatu"
-
-#: app/AssistantOperation.vala:166
-msgid "Scanning:"
-msgstr "Eskaneatzen:"
-
-#: app/AssistantOperation.vala:167
-msgid "Scanning…"
-msgstr "Eskaneatzen..."
-
-#: app/AssistantOperation.vala:271
-msgid "_Details"
-msgstr "_Xehetasunak"
-
-#: app/AssistantOperation.vala:318 app/Browser.vala:276
-msgid "In order to continue, the following packages need to be installed:"
-msgstr "Aurrera egiteko, honako pakete hauek instalatu beharko dituzu:"
-
-#: app/AssistantOperation.vala:350
-msgid "Wrong encryption password. Try again."
-msgstr "Zifratze-gako okerra. Saiatu berriro."
-
-#. always default to encrypted
-#: app/AssistantOperation.vala:361
-msgid ""
-"You will need your password to restore your files. You might want to write "
-"it down."
-msgstr "Zure pasahitza beharko duzu fitxategiak leheneratzeko. Agian hobe da nonbait idazten baduzu."
-
-#: app/AssistantOperation.vala:362
-msgid "_Password-protect your backup"
-msgstr "Babestu zure kopia _pasahitzez"
-
-#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
-#: data/ui/PassphraseDialog.ui:18
-msgid "E_ncryption password"
-msgstr "Zifratze-pasahit_za"
-
-#: app/AssistantOperation.vala:378
-msgid "Confir_m password"
-msgstr "Baie_ztatu pasahitza"
-
-#: app/AssistantOperation.vala:400
-msgid ""
-"In order to check that you will be able to retrieve your files in the case "
-"of an emergency, please enter your encryption password again to perform a "
-"brief restore test."
-msgstr "Larrialdi kasu batean fitxategiak berreskuratzeko gai izango garela egiaztatu ahal izateko, sartu zifratze-pasahitza berriro, berreskuratzeko proba txiki bat egin dezagun."
-
-#: app/AssistantOperation.vala:419
-msgid "Test every two _months"
-msgstr "Probatu _bi hilabetetik behin"
-
-#: app/AssistantOperation.vala:446
-msgid "_Grant Access"
-msgstr "Baimendu _sarbidea"
-
-#: app/AssistantOperation.vala:511
-msgid "Install Packages"
-msgstr "Instalatu paketeak"
-
-#: app/AssistantOperation.vala:526
-msgid "Summary"
-msgstr "Laburpena"
-
-#: app/AssistantOperation.vala:548
-msgid "Restore Test"
-msgstr "Leheneratu proba"
-
-#: app/AssistantOperation.vala:556
-msgid "Grant Access"
-msgstr "Baimendu sarbidea"
-
-#: app/AssistantOperation.vala:786
-msgid "Require Password?"
-msgstr "Pasahitza beharrezko egin?"
-
-#: app/AssistantOperation.vala:788
-msgid "Encryption Password Needed"
-msgstr "Zifratze-pasahitza behar da"
-
-#: app/AssistantOperation.vala:835
-msgid "Backups needs your encryption password to continue"
-msgstr "Babeskopiak aplikazioak zure zifratze-pasahitza behar du jarraitzeko"
-
-#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
-msgctxt "verb"
-msgid "_Install"
-msgstr "_Instalatu"
-
-#: app/AssistantOperation.vala:914 app/Browser.vala:278
-msgid "Backups needs to install packages to continue"
-msgstr "Babeskopiak aplikazioak zenbait pakete instalatu behar ditu jarraitzeko"
-
-#: app/AssistantRestore.vala:59 data/ui/MainWindow.ui:38
-msgid "Restore"
-msgstr "Leheneratu"
-
-#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:43
-msgid "_Restore"
-msgstr "_Berrezarri"
-
-#: app/AssistantRestore.vala:152
-msgid "Restore files to _original locations"
-msgstr "Leheneratu fitxategiak _jatorrizko kokapenetara"
-
-#: app/AssistantRestore.vala:166
-msgid "Restore to _specific folder"
-msgstr "Leheneratu karpeta ze_hatz batera"
-
-#: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
-#: data/ui/ConfigLocationGroup.ui:50 data/ui/ConfigLocationGroup.ui:97
-#: data/ui/ConfigLocationGroup.ui:106 data/ui/ConfigLocationGroup.ui:115
-msgid "_Folder"
-msgstr "_Karpeta"
-
-#: app/AssistantRestore.vala:201
-msgid "Backups does not have permission to restore the following files:"
-msgstr "Babeskopiak aplikazioak ez du baimenik honeko fitxategiak leheneratzeko:"
-
-#: app/AssistantRestore.vala:264
-msgid "Backup location"
-msgstr "Babeskopiaren kokapena"
-
-#. Translators: label for the date from which we are restoring
-#: app/AssistantRestore.vala:279
-msgid "Restore date"
-msgstr "Leheneratze-data"
-
-#. Translators: label for the folder into which we putting restored files
-#: app/AssistantRestore.vala:288
-msgid "Restore folder"
-msgstr "Leheneratze-karpeta"
-
-#: app/AssistantRestore.vala:312
-msgid "Checking for Backups…"
-msgstr "Babeskopiak bilatzen..."
-
-#: app/AssistantRestore.vala:320
-msgid "Restore From When?"
-msgstr "Noiztik leheneratu?"
-
-#: app/AssistantRestore.vala:331
-msgid "Restore to Where?"
-msgstr "Nora leheneratu?"
-
-#. Translators:  This is the word 'Restoring' in the phrase
-#. "Restoring '%s'".  %s is a filename.
-#: app/AssistantRestore.vala:364
-msgid "Restoring:"
-msgstr "Leheneratzen:"
-
-#: app/AssistantRestore.vala:376
-msgid "No backups to restore"
-msgstr "Ez dago leheneratzeko babeskopiarik"
-
-#: app/AssistantRestore.vala:454
-msgid "Original location"
-msgstr "Jatorrizko kokapena"
-
-#: app/AssistantRestore.vala:468
-msgid "File to restore"
-msgid_plural "Files to restore"
-msgstr[0] "Leheneratuko den fitxategia"
-msgstr[1] "Leheneratuko diren fitxategiak"
-
-#: app/AssistantRestore.vala:493
-msgid "Restore Failed"
-msgstr "Leheneratzeak huts egin du"
-
-#: app/AssistantRestore.vala:495
-msgid "Restore Finished"
-msgstr "Leheneratzea amaitu da"
-
-#. if it *is* visible, a header will be set already
-#: app/AssistantRestore.vala:498
-msgid "Your files were successfully restored."
-msgstr "Zure fitxategiak ongi leheneratu dira"
-
-#: app/AssistantRestore.vala:501
-msgid "Your file was successfully restored."
-msgid_plural "Your files were successfully restored."
-msgstr[0] "Zure fitxategia ongi leheneratu da."
-msgstr[1] "Zure fitxategiak ongi leheneratu dira."
-
-#: app/AssistantRestore.vala:508 libdeja/Operation.vala:49
-msgid "Restoring…"
-msgstr "Leheneratzen..."
-
-#: app/AssistantRestore.vala:578
-msgid "Restore in progress"
-msgstr "Leheneratzea lanean"
-
 #: app/Background.vala:79
 msgid "Cannot back up automatically"
 msgstr "Babeskopia ezin da automatikoki egin"
 
-#: app/Browser.vala:217
-msgid "Authentication needed"
-msgstr "Autentifikazioa behar da"
+#: app/BrowserPage.vala:130
+msgctxt "noun"
+msgid "Search"
+msgstr "Bilatu"
 
-#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1017
-msgid "No backup files found"
-msgstr "Ez da aurkitu babeskopiaren fitxategirik"
+#: app/BrowserPage.vala:134 data/ui/Browser.blp:25 data/ui/Browser.blp:69
+msgid "Files"
+msgstr "Fitxategiak"
 
-#: app/ConfigAutoBackupRow.vala:21
+#: app/ConfigAutoBackupRow.vala:22
 msgid "Back Up _Automatically"
 msgstr "Egin babeskopia _automatikoki"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:37
-msgid "Next backup is today."
-msgstr "Hurrengo babeskopia gaur da."
-
-#. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:39
-msgid "Next backup would be today."
-msgstr "Hurrengo babeskopia gaur izango litzateke."
-
-#. Translators: this is used when automatic updates are enabled
 #: app/ConfigAutoBackupRow.vala:46
-msgid "Next backup is tomorrow."
-msgstr "Hurrengo babeskopia bihar da."
+msgid "Next backup is today"
+msgstr "Hurrengo babeskopia gaur da"
 
 #. Translators: this is used when automatic updates are disabled
 #: app/ConfigAutoBackupRow.vala:48
-msgid "Next backup would be tomorrow."
-msgstr "Hurrengo babeskopia bihar izango litzateke."
+msgid "Next backup would be today"
+msgstr "Hurrengo babeskopia gaur izango litzateke"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:56
-#, c-format
-msgid "Next backup is %d day from now."
-msgid_plural "Next backup is %d days from now."
-msgstr[0] "Hurrengo babeskopia egun %d barru da."
-msgstr[1] "Hurrengo babeskopia %d egun barru da."
+#: app/ConfigAutoBackupRow.vala:55
+msgid "Next backup is tomorrow"
+msgstr "Hurrengo babeskopia bihar da"
 
 #. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:61
+#: app/ConfigAutoBackupRow.vala:57
+msgid "Next backup would be tomorrow"
+msgstr "Hurrengo babeskopia bihar izango litzateke"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:65
 #, c-format
-msgid "Next backup would be %d day from now."
-msgid_plural "Next backup would be %d days from now."
-msgstr[0] "Hurrengo babeskopia %d egun barru izango litzateke."
-msgstr[1] "Hurrengo babeskopia %d egun barru da."
+msgid "Next backup is %d day from now"
+msgid_plural "Next backup is %d days from now"
+msgstr[0] "Hurrengo babeskopia egun %d barru da"
+msgstr[1] "Hurrengo babeskopia %d egun barru da"
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:70
+#, c-format
+msgid "Next backup would be %d day from now"
+msgid_plural "Next backup would be %d days from now"
+msgstr[0] "Hurrengo babeskopia egun %d barru izango litzateke"
+msgstr[1] "Hurrengo babeskopia %d egun barru izango litzateke"
 
 #: app/ConfigDeleteRow.vala:12
 msgid "At least three months"
@@ -386,15 +97,20 @@ msgid_plural "At least %d days"
 msgstr[0] "Gutxienez egun %d"
 msgstr[1] "Gutxienez %d egun"
 
-#: app/ConfigFolderPage.vala:23
+#: app/ConfigFolderPage.vala:21
 msgid "Reset All Folders?"
 msgstr "Berrezarri karpeta guztiak?"
 
-#: app/ConfigFolderPage.vala:24
+#: app/ConfigFolderPage.vala:22
 msgid "All changes to backed up and ignored folders will be lost."
 msgstr "Babeskopia egin zaien edo ez ikusiarena egin zaien karpetetako aldaketak galduko dira."
 
-#: app/ConfigFolderPage.vala:27
+#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:381
+#: data/ui/ActionDialog.blp:22 data/ui/PassphraseDialog.blp:53
+msgid "_Cancel"
+msgstr "_Utzi"
+
+#: app/ConfigFolderPage.vala:25
 msgid "Rese_t"
 msgstr "_Berrezarri"
 
@@ -410,36 +126,40 @@ msgid ""
 msgstr "Ezin da karpeta honen babeskopia egin Babeskopiak aplikazioak ezin duela atzitu."
 
 #. *** Basic entries ***
-#: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
+#: app/ConfigLocationRow.vala:53 libdeja/BackendGoogle.vala:74
 msgid "Google Drive"
 msgstr "Google Drive"
 
-#: app/ConfigLocationRow.vala:54 libdeja/BackendMicrosoft.vala:70
+#: app/ConfigLocationRow.vala:55 libdeja/BackendMicrosoft.vala:70
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:56
-msgid "Local Folder"
-msgstr "Lokaleko karpeta"
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:66
+msgid "Rclone"
+msgstr "Rclone"
 
-#: app/ConfigLocationRow.vala:58
+#: app/ConfigLocationRow.vala:59
+msgid "Local Folder"
+msgstr "Karpeta lokala"
+
+#: app/ConfigLocationRow.vala:61
 msgid "Network Server"
-msgstr "Sare zerbitzaria"
+msgstr "Sareko zerbitzaria"
 
 #. *** Old deprecated cloud entries, kept just for a kinder migration ***
-#: app/ConfigLocationRow.vala:63
+#: app/ConfigLocationRow.vala:66
 msgid "Google Cloud Storage"
 msgstr "Google Cloud Storage"
 
-#: app/ConfigLocationRow.vala:65
+#: app/ConfigLocationRow.vala:68
 msgid "OpenStack Swift"
 msgstr "OpenStack Swift"
 
-#: app/ConfigLocationRow.vala:67
+#: app/ConfigLocationRow.vala:70
 msgid "Rackspace Cloud Files"
 msgstr "Rackspace Cloud Files"
 
-#: app/ConfigLocationRow.vala:69
+#: app/ConfigLocationRow.vala:72
 msgid "Amazon S3"
 msgstr "Amazon S3"
 
@@ -459,18 +179,18 @@ msgstr[0] "egun %detik behin"
 msgstr[1] "%d egunetik behin"
 
 #: app/ConfigResticRow.vala:12
-msgid "Use _Restic instead of Duplicity"
-msgstr "Erabili _Restic Duplicity erabili ordez"
+msgid "Use _Restic for new backups"
+msgstr "Erabili _Restic babeskopia berrietarako"
 
-#: app/FileStore.vala:196
+#: app/FileStore.vala:193
 msgid "File"
 msgstr "Fitxategia"
 
-#: app/FileStore.vala:198
+#: app/FileStore.vala:195
 msgid "Link"
 msgstr "Esteka"
 
-#: app/FileStore.vala:200
+#: app/FileStore.vala:197
 msgid "Folder"
 msgstr "Karpeta"
 
@@ -478,97 +198,195 @@ msgstr "Karpeta"
 msgid "Choose Folder"
 msgstr "Hautatu karpeta"
 
-#: app/MountOperationAssistant.vala:68
-msgid "Location not available"
-msgstr "Kokapena ez dago eskuragarri"
-
-#: app/Notifications.vala:13
+#: app/Notifications.vala:24
 msgid "Starting scheduled backup"
 msgstr "Programatutako babeskopia abiarazten"
 
-#: app/Notifications.vala:18
+#: app/Notifications.vala:29
 msgid "Scheduled backup delayed"
 msgstr "Programatutako babeskopia atzeratu egin da"
 
-#: app/Notifications.vala:25
-msgid "Backup completed"
-msgstr "Babeskopia osatu da"
-
-#: app/Notifications.vala:30
-msgid "Backup finished"
-msgstr "Babeskopia amaitu da"
-
-#: app/Notifications.vala:31
-msgid "But not all files were successfully backed up."
-msgstr "Baina ezin izan da fitxategi guztien babeskopia egin."
-
-#: app/Notifications.vala:35 data/ui/SnapBanner.ui:12
-msgid "This snap release is deprecated and might not receive updates."
-msgstr "Bat-bateko argitalpen hau zaharkituta dago eta agian ez ditu eguneratzeak jasoko."
-
-#: app/Notifications.vala:41
-msgid "Backup failed"
-msgstr "Babeskopiak huts egin du"
-
-#: app/Notifications.vala:53
-msgid "Restore failed"
-msgstr "Leheneratzeak huts egin du"
-
-#: app/Notifications.vala:79
+#: app/Notifications.vala:60
 msgid "Keep your files safe by backing up regularly"
 msgstr "Mantendu zure fitxategiak salbu aldian-aldian babeskopia eginez"
 
-#: app/Notifications.vala:80
+#: app/Notifications.vala:61
 msgid ""
 "Important documents, data, and settings can be protected by storing them in "
 "a backup. In the case of a disaster, you would be able to recover them from "
 "that backup."
 msgstr "Dokumentu, datu eta ezarpen garrantzitsuak babeskopia bidez babes daitezke. Hondamendia gertatuz gero, babeskopiatik abiatuta berreskuratu ahal dituzu."
 
-#: app/Notifications.vala:85
+#: app/Notifications.vala:66
 msgid "Don’t Show Again"
 msgstr "Ez erakutsi berriro"
 
-#: app/Notifications.vala:86
+#: app/Notifications.vala:67
 msgid "Open Backups"
 msgstr "Ireki Babeskopiak"
 
-#: app/PreferencesDialog.vala:28
+#: app/OperationLauncher.vala:60
+msgid "Failed to start backup; there's already an ongoing operation"
+msgstr "Babeskopia hasteak huts egin du; abian dagoen eragiketa bat dago"
+
+#: app/OperationLauncher.vala:82
+msgid "Failed to restore; there's already an ongoing operation"
+msgstr "Leheneratzeak huts egin du; abian dagoen eragiketa bat dago"
+
+#: app/OperationLauncher.vala:101 app/OperationLauncher.vala:118
+msgid "There's already an ongoing operation"
+msgstr "Abian dagoen eragiketa bat dago"
+
+#: app/OperationLauncher.vala:212
+msgid "Failed to Open URL"
+msgstr "Huts egin du URLa irekitzeak"
+
+#: app/OperationLauncher.vala:261 app/OperationWrapper.vala:189
+msgid "Backup completed"
+msgstr "Babeskopia osatu da"
+
+#: app/OperationLauncher.vala:263
+msgid "But not all files were successfully backed up"
+msgstr "Baina ezin izan da fitxategi guztien babeskopia egin"
+
+#: app/OperationLauncher.vala:266 app/OperationWrapper.vala:191
+msgid "Restore completed"
+msgstr "Leheneratzea osatu da"
+
+#: app/OperationLauncher.vala:268
+msgid "But not all files were successfully restored"
+msgstr "Baina ezin izan dira fitxategi guztiak ongi leheneratu"
+
+#: app/OperationLauncher.vala:284
+msgid "Backup in progress"
+msgstr "Babeskopia lanean"
+
+#: app/OperationLauncher.vala:295
+msgid "Restore in progress"
+msgstr "Leheneratzea lanean"
+
+#. Note: keep this language in sync with notification sent from OperationLauncher
+#: app/OperationWrapper.vala:172
+msgid "Backup completed, but not all files were successfully backed up"
+msgstr "Babeskopia osatu da, baina ezin izan da fitxategi guztien babeskopia egin"
+
+#: app/OperationWrapper.vala:174
+msgid "Restore completed, but not all files were successfully restored"
+msgstr "Leheneratzea osatu da, baina ezin izan dira fitxategi guztiak leheneratu"
+
+#: app/OperationWrapper.vala:176 app/OperationWrapper.vala:247
+#: app/OperationWrapper.vala:294 app/OperationWrapper.vala:377
+msgid "_Details"
+msgstr "_Xehetasunak"
+
+#: app/OperationWrapper.vala:179 app/OperationWrapper.vala:252
+msgid "_Close"
+msgstr "It_xi"
+
+#: app/OperationWrapper.vala:214
+msgid "_Pause"
+msgstr "Pau_satu"
+
+#: app/OperationWrapper.vala:216
+msgid "_Stop"
+msgstr "_Gelditu"
+
+#: app/OperationWrapper.vala:238
+msgid "Failed to back up"
+msgstr "Babeskopiak huts egin du"
+
+#: app/OperationWrapper.vala:243
+msgid "Failed to list files"
+msgstr "Fitxategiak zerrendatzeak huts egin du"
+
+#: app/OperationWrapper.vala:245
+msgid "Failed to restore"
+msgstr "Leheneratzeak huts egin du"
+
+#: app/OperationWrapper.vala:265
+msgid "E_ncryption password"
+msgstr "Zifratze-pasahit_za"
+
+#: app/OperationWrapper.vala:284 app/OperationWrapper.vala:339
+msgid "_Enter Password…"
+msgstr "Sartu _pasahitza…"
+
+#: app/OperationWrapper.vala:288
+msgid "Wrong encryption password, try again"
+msgstr "Zifratze-pasahitz okerra, saiatu berriro"
+
+#: app/OperationWrapper.vala:289
+msgid "Wrong Encryption Password"
+msgstr "Zifratze-pasahitz okerra"
+
+#: app/OperationWrapper.vala:290
+msgid "Try again."
+msgstr "Saiatu berriro."
+
+#: app/OperationWrapper.vala:293
+msgid "Encryption setup needed"
+msgstr "Zifratzea konfiguratu behar da"
+
+#: app/OperationWrapper.vala:295
+msgid "Require Password?"
+msgstr "Pasahitza beharrezko egin?"
+
+#: app/OperationWrapper.vala:296
 msgid ""
-"Restic is a another backup tool that can be used under the hood instead of "
-"Duplicity."
-msgstr "Restic babeskopiak egiteko beste tresna bat da, Duplicity ordez erabili daitekeena motor gisa."
+"You will need your password to restore your files. You might want to write "
+"it down."
+msgstr "Zure pasahitza beharko duzu fitxategiak leheneratzeko. Agian hobe da nonbait idazten baduzu."
 
-#: app/PreferencesDialog.vala:29
+#: app/OperationWrapper.vala:299
+msgid "Encryption password needed"
+msgstr "Zifratze-pasahitza behar da"
+
+#: app/OperationWrapper.vala:300
+msgid "Encryption Password Needed"
+msgstr "Zifratze-pasahitza behar da"
+
+#: app/OperationWrapper.vala:305
 msgid ""
-"It is hoped that Restic will enable new features more easily in the future."
-msgstr "Espero da Restic-ek eginbide berriak errazago gaituko dituela etorkizunean."
+"In order to check that you will be able to retrieve your files in the case "
+"of an emergency, please enter your encryption password again to perform a "
+"brief restore test."
+msgstr "Larrialdi kasu batean fitxategiak berreskuratzeko gai izango garela egiaztatu ahal izateko, sartu zifratze-pasahitza berriro, berreskuratzeko proba txiki bat egin dezagun."
 
-#: app/PreferencesDialog.vala:31
-msgid "This is an experimental feature and may be removed at any time."
-msgstr "Hori eginbide esperimentala da eta edozein momentutan kendu daiteke."
+#: app/OperationWrapper.vala:319
+msgid "Enter Password"
+msgstr "Sartu pasahitza"
 
-#: app/PreferencesDialog.vala:32
-msgid "Use caution, but any testing you can manage is appreciated."
-msgstr "Erabili kontuz, baina eskertuko genizuke probatuko bazenu."
+#: app/OperationWrapper.vala:355
+msgid "Authentication needed"
+msgstr "Autentifikazioa behar da"
 
-#. Translators: the %s formatting is a link start and end.
-#: app/PreferencesDialog.vala:35
-#, c-format
-msgid "Please %sreport%s successes or failures when enabled."
-msgstr "%sJakinarazi%s arrakastak eta hutsegiteak gaituta dagoenean."
+#: app/OperationWrapper.vala:356
+msgid "_Connect…"
+msgstr "_Konektatu…"
+
+#: app/OperationWrapper.vala:382
+msgid "Co_ntinue"
+msgstr "_Jarraitu"
+
+#: app/OverviewPage.vala:106
+msgid "Automatic backups disabled"
+msgstr "Babeskopia automatikoak desgaitu dira"
+
+#: app/OverviewPage.vala:128
+msgid "None"
+msgstr "Bat ere ez"
 
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:39
+#: app/RecentBackupRow.vala:49
 msgid "Today"
 msgstr "Gaur"
 
-#: app/RecentBackupRow.vala:41
+#: app/RecentBackupRow.vala:51
 msgid "Yesterday"
 msgstr "Atzo"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:50
+#: app/RecentBackupRow.vala:60
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
@@ -576,19 +394,10 @@ msgstr[0] "duela egun %d"
 msgstr[1] "duela %d egun"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:62
+#: app/RecentBackupRow.vala:78
 msgctxt "backups"
 msgid "None"
 msgstr "Bat ere ez"
-
-#: app/RestoreHeaderBar.vala:19 app/RestoreHeaderBar.vala:20
-msgid "Back"
-msgstr "Atzera"
-
-#: app/RestoreHeaderBar.vala:26 app/RestoreHeaderBar.vala:27
-#: data/ui/RestoreToolbarView.ui:22
-msgid "Search"
-msgstr "Bilatu"
 
 #: app/SavePasswordRow.vala:14
 msgid "_Remember password"
@@ -602,46 +411,27 @@ msgstr "Ezin da pasahitza gogoratu"
 msgid "Your desktop session does not support saving passwords."
 msgstr "Zure mahaigaineko saioak ez du onartzen pasahitzak gordetzea."
 
-#. Translators: %x is the current date, %X is the current time.
-#. This will be in a list with other strings that just have %x (the
-#. current date).  So make sure if you change this, it still makes
-#. sense in that context.
-#: app/TimeCombo.vala:94
-#, c-format
-msgid "%x %X"
-msgstr "%x %X"
+#: app/SnapshotsPage.vala:125
+msgid "Try closing any open file manager windows and trying again."
+msgstr "Saiatu irekita dauden fitxategi-kudeatzaileak ixten eta saiatu berriro."
 
-#: app/WidgetUtils.vala:15
+#: app/SnapshotsPage.vala:129
+msgid "Failed to Open Backup"
+msgstr "Huts egin du babeskopia irekitzeak"
+
+#: app/WidgetUtils.vala:14
 msgid "_OK"
 msgstr "_Ados"
 
-#: app/WidgetUtils.vala:22
-msgid ""
-"(Note that you will have to grant access every time because your desktop "
-"session does not support saving credentials.)"
-msgstr "(Kontuan izan sarbidea eskuratu beharko duzula aldi bakoitzean, zure mahaigaineko saioak ez baitu onartzen kredentzialak gordetzea.)"
-
-#: app/main.vala:22 monitor/monitor.vala:19
+#: app/main.vala:15 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "Erakutsi bertsioa"
 
-#: app/main.vala:23
-msgid "Restore given files"
-msgstr "Leheneratu esandako fitxategiak"
-
-#: app/main.vala:24
+#: app/main.vala:16
 msgid "Immediately start a backup"
 msgstr "Abiarazi babeskopia berehala"
 
-#: app/main.vala:90
-msgid "Please list files to restore"
-msgstr "Zerrendatu leheneratuko diren fitxategiak"
-
-#: app/main.vala:96 app/main.vala:109
-msgid "An operation is already in progress"
-msgstr "eragiketa bat martxan dabil une honetan"
-
-#: app/main.vala:402
+#: app/main.vala:290
 msgid "translator-credits"
 msgstr "Asier Sarasua Garmendia <asiersarasua@ni.eus>"
 
@@ -650,11 +440,12 @@ msgstr "Asier Sarasua Garmendia <asiersarasua@ni.eus>"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:507 data/app.metainfo.xml.in:11
+#: app/main.vala:350 data/app.metainfo.xml.in:11 data/ui/MainWindow.blp:11
+#: data/ui/OverviewPage.blp:11 data/ui/WelcomePage.blp:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup babeskopiak"
 
-#: data/app.desktop.in:6 data/ui/MainWindow.ui:9
+#: data/app.desktop.in:6 data/ui/SnapshotsPage.blp:11
 msgid "Backups"
 msgstr "Babeskopiak"
 
@@ -664,11 +455,11 @@ msgstr "Babestu zure datuak, ez daitezela galdu"
 
 #. These keywords are used when searching for applications in dashes, etc.
 #. Keep the English keywords and add your own keywords in your language, separated by semicolons.
-#: data/app.desktop.in:29
+#: data/app.desktop.in:27
 msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 msgstr "déjà;deja;dup;artxiboa;artxibatzea;babeskopia;babeskopiak;babes-kopia;"
 
-#: data/app.desktop.in:37
+#: data/app.desktop.in:35
 msgid "Back Up"
 msgstr "Babeskopia"
 
@@ -803,110 +594,130 @@ msgid ""
 msgstr "Gezurrezkoa bada, Déjà Dup honek ez du onartuko babeskopia programatuak egitea mugatutako sare konexioen gainean (esate baterako, 4G motatakoak)."
 
 #: data/app.gschema.xml.in:85
+msgid "Whether to ignore Power Saver mode"
+msgstr "Energia aurrezteko moduari ez ikusiarena egingo zaion"
+
+#: data/app.gschema.xml.in:86
+msgid ""
+"If false, Déjà Dup will refuse to run scheduled backups during Power Saver "
+"mode."
+msgstr "Faltsua bada, Déjà Dup-ek ez du onartuko babeskopia programatuak egitea energia aurrezteko moduan."
+
+#: data/app.gschema.xml.in:90
 msgid "Command to run before the backup tool"
 msgstr "Babeskopia-tresnaren aurretik exekutatuko den komandoa"
 
-#: data/app.gschema.xml.in:86
+#: data/app.gschema.xml.in:91
 msgid ""
 "Useful if you need to manually mount a folder, for example. If this command "
 "fails, the backup won't start."
 msgstr "Erabilgarria karpeta bat eskuz muntatu behar bada, adibidez. Komando honek huts egiten badu, babeskopia ez da abiaraziko."
 
-#: data/app.gschema.xml.in:90
+#: data/app.gschema.xml.in:95
 msgid "Command to run after the backup tool"
 msgstr "Babeskopia-tresnaren ondoren exekutatuko den komandoa"
 
-#: data/app.gschema.xml.in:91
+#: data/app.gschema.xml.in:96
 msgid ""
 "Useful if you need to clean up after your setup command. Failures are "
 "ignored."
 msgstr "Erabilgarria konfigurazio-komandoaren ondoren zerbait garbitu behar bada. Huts egiteei ez ikusiarena egingo zaie."
 
-#: data/app.gschema.xml.in:95
+#: data/app.gschema.xml.in:100
 msgid "Command to run around the backup tool"
 msgstr "Babeskopia-tresnaren inguruan exekutatuko den komandoa"
 
-#: data/app.gschema.xml.in:96
+#: data/app.gschema.xml.in:101
 msgid ""
 "Useful if you need to limit resources or otherwise wrap the execution of the "
 "tool command. An example value might be 'trickle -u 500' which would result "
 "in deja-dup running 'trickle -u 500 duplicity …'."
 msgstr "Erabilgarria baliabideak mugatu nahi badira, edo tresna-komandoaren exekuzioa zerbaitekin inguratu nahi bada. Adibidez, 'trickle -u 500' aukerarekin, 'trickle -u 500 duplicity …' exekutatuko da."
 
-#: data/app.gschema.xml.in:124
+#: data/app.gschema.xml.in:141
 msgid "Type of location to store backup"
 msgstr "Babeskopia gordetzeko kokapen-mota"
 
-#: data/app.gschema.xml.in:125
+#: data/app.gschema.xml.in:142
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
 msgstr "Babeskopiaren kokapen-mota. Balio hau 'auto' bada, balio lehenetsia hautatuko da, atzigarri dagoenaren arabera."
 
-#: data/app.gschema.xml.in:137 data/app.gschema.xml.in:160
-#: data/app.gschema.xml.in:173 data/app.gschema.xml.in:181
-#: data/app.gschema.xml.in:188
+#: data/app.gschema.xml.in:155 data/app.gschema.xml.in:178
+#: data/app.gschema.xml.in:191 data/app.gschema.xml.in:199
+#: data/app.gschema.xml.in:206 data/app.gschema.xml.in:218
 msgid "The folder where backups are stored"
 msgstr "Babeskopiak gordeko diren karpeta"
 
-#: data/app.gschema.xml.in:138
+#: data/app.gschema.xml.in:156
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
 msgstr "Babeskopiak gorde diren karpeten hierarkia. Bideak zure 'home' direktorioari erabat loturik edo erlatiboki loturik egon daitezke."
 
-#: data/app.gschema.xml.in:145
+#: data/app.gschema.xml.in:163
 msgid "UUID"
 msgstr "UUIDa"
 
-#: data/app.gschema.xml.in:146
+#: data/app.gschema.xml.in:164
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
 msgstr "Unitatearen fitxategi-sistemaren identifikatzaile bakarra, unitatea konektatuta dagoenean hura ezagutzeko erabiltzen dena."
 
-#: data/app.gschema.xml.in:150 data/ui/Browser.ui:313
+#: data/app.gschema.xml.in:168 data/ui/Browser.blp:77
 msgid "Name"
 msgstr "Izena"
 
-#: data/app.gschema.xml.in:151
+#: data/app.gschema.xml.in:169
 msgid "The name of the external drive."
 msgstr "Kanpoko unitatearen izena."
 
-#: data/app.gschema.xml.in:155
+#: data/app.gschema.xml.in:173
 msgid "Icon"
 msgstr "Ikonoa"
 
-#: data/app.gschema.xml.in:156
+#: data/app.gschema.xml.in:174
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "Kanpoko unitatearen ikonoa, seriatutako Glcon bat bezala."
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:179
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
 msgstr "Babeskopiak gordetzen dituen karpeten hierarkia. Bideak unitateari dagozkio."
 
-#: data/app.gschema.xml.in:168
+#: data/app.gschema.xml.in:186
 msgid "The server address"
 msgstr "Zerbitzariaren helbidea"
 
-#: data/app.gschema.xml.in:169
+#: data/app.gschema.xml.in:187
 msgid "The URI of the remote server location."
 msgstr "Urrutiko zerbitzariaren helbidearen URLa."
 
-#: data/app.gschema.xml.in:174
+#: data/app.gschema.xml.in:192 data/app.gschema.xml.in:219
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
 msgstr "Babeskopiak gordetzen diren karpeten hierarkia. Bide-izenak absolutuak edo ostalariari erlatiboak izan daitezke."
 
+#: data/app.gschema.xml.in:213
+msgid "The Rclone remote"
+msgstr "Rclone urrunekoa"
+
+#: data/app.gschema.xml.in:214
+msgid ""
+"The name of a pre-configured Rclone remote. See Rclone documentation for how "
+"to configure one."
+msgstr "Aurretiaz konfiguratutako Rclone urrunekoaren izena. Ikusi Rclone dokumentazioa horietako bat nola konfiguratu jakiteko."
+
 #: data/app.metainfo.xml.in:14
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses duplicity as the "
-"backend."
-msgstr "Déjà Dup babeskopiak sortzeko tresna erabilerraza da. Babeskopiak behar bezala (zifratuta, kanpoko kokalekuan, eta maiztasunez) egitearen konplexutasuna barnean ezkutatzen du, backend gisa duplicity erabiliz."
+"Right Way (encrypted, off-site, and regular) and uses Restic behind the "
+"scenes."
+msgstr "Déjà Dup babeskopiak sortzeko tresna erabilerraza da. Babeskopiak behar bezala (zifratuta, kanpoko kokalekuan, eta maiztasunez) egitearen konplexutasuna barnean ezkutatzen du, backend gisa Restic erabiliz."
 
 #: data/app.metainfo.xml.in:16
 msgid ""
@@ -941,8 +752,10 @@ msgid "Back up your files automatically — set it and forget it"
 msgstr "Egin zure fitxategien babeskopia automatikoki - konfiguratu eta ahaztu"
 
 #: data/app.metainfo.xml.in:100
-msgid "Restoring is a breeze — browse your files and select which to restore"
-msgstr "Leheneratzea erraz-erraza da - arakatu zure fitxategiak eta hautatu zein leheneratuko den"
+msgid ""
+"Restoring is a breeze — choose a backup and then copy files out using your "
+"file manager"
+msgstr "Leheneratzea erraz-erraza da - aukeratu babeskopia bat eta kopiatu fitxategiak fitxategi-kudeatzailea erabiliz"
 
 #: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
@@ -964,312 +777,351 @@ msgstr "Babeskopien monitorea"
 msgid "Schedules backups at regular intervals"
 msgstr "Babeskopiak tarte finkoetan programatzen du"
 
-#: data/ui/Browser.ui:27 data/ui/Browser.ui:306
-msgid "Files"
-msgstr "Fitxategiak"
-
-#. Translators: this means scanning the storage location data files, not the source folders
-#: data/ui/Browser.ui:72
-msgid "Scanning backup files…"
-msgstr "Babeskopia-fitxategiak eskaneatzen…"
-
-#: data/ui/Browser.ui:89
+#: data/ui/Browser.blp:40
 msgid "Folder is Empty"
 msgstr "Karpeta hutsik dago"
 
-#: data/ui/Browser.ui:100
+#: data/ui/Browser.blp:49
 msgid "No Results Found"
 msgstr "Ez da emaitzarik aurkitu"
 
-#: data/ui/Browser.ui:101
+#: data/ui/Browser.blp:50
 msgid "Try a different search"
 msgstr "Saiatu bestelako bilaketa bat"
 
-#: data/ui/Browser.ui:128
-msgid "_Retry"
-msgstr "S_aiatu berriro"
-
-#: data/ui/Browser.ui:165
-msgid "_Connect"
-msgstr "_Konektatu"
-
-#: data/ui/Browser.ui:190
-msgid "Encryption password needed"
-msgstr "Zifratze-pasahitza behar da"
-
-#: data/ui/Browser.ui:204
-msgid "_Enter Password"
-msgstr "Sartu _pasahitza"
-
-#: data/ui/Browser.ui:277
-msgid "Installing packages…"
-msgstr "Paketeak instalatzen…"
-
-#: data/ui/Browser.ui:392
+#: data/ui/Browser.blp:128
 msgid "Location"
 msgstr "Kokalekua"
 
-#: data/ui/ConfigFolderPage.ui:10
-msgid "Folders"
-msgstr "Karpetak"
-
-#: data/ui/ConfigFolderPage.ui:13
-msgid "Add Backed _Up Folder…"
-msgstr "Gehitu b_abeskopia egingo zaion karpeta…"
-
-#: data/ui/ConfigFolderPage.ui:16
-msgid "Folders to Back Up"
-msgstr "Babeskopian sartuko diren karpetak"
-
-#: data/ui/ConfigFolderPage.ui:21
+#: data/ui/ConfigExcludeFolderGroup.blp:10
 msgid "Add I_gnored Folder…"
 msgstr "Gehitu e_z ikusiarena egingo zaion karpeta…"
 
-#: data/ui/ConfigFolderPage.ui:23
+#: data/ui/ConfigExcludeFolderGroup.blp:12
 msgid "Folders to Ignore"
 msgstr "Ez ikusiarena egingo zaien karpetak"
 
-#: data/ui/ConfigFolderPage.ui:28
+#: data/ui/ConfigExcludeFolderGroup.blp:16
 msgid "These folders are always ignored:"
 msgstr "Hurrengo karpetei beti egingo zaie ez ikusiarena:"
 
-#: data/ui/ConfigFolderPage.ui:72
+#: data/ui/ConfigFolderPage.blp:11
+msgid "Folders"
+msgstr "Karpetak"
+
+#: data/ui/ConfigFolderPage.blp:24
 msgid "Re_set All Folders…"
 msgstr "_Berrezarri karpeta guztiak…"
 
-#: data/ui/ConfigFolderRow.ui:37
+#: data/ui/ConfigFolderRow.blp:35
 msgid "Remove"
 msgstr "Kendu"
 
-#: data/ui/ConfigLocationGroup.ui:9
-msgid "Storage"
-msgstr "Biltegiratzea"
+#: data/ui/ConfigIncludeFolderGroup.blp:10
+msgid "Add Backed _Up Folder…"
+msgstr "Gehitu b_abeskopia egingo zaion karpeta…"
 
-#: data/ui/ConfigLocationGroup.ui:31 data/ui/ConfigLocationGroup.ui:62
+#: data/ui/ConfigIncludeFolderGroup.blp:13
+msgid "Folders to Back Up"
+msgstr "Babeskopian sartuko diren karpetak"
+
+#: data/ui/ConfigLocationGroup.blp:17 data/ui/ConfigLocationGroup.blp:42
+#: data/ui/ConfigLocationGroup.blp:81 data/ui/ConfigLocationGroup.blp:88
+#: data/ui/ConfigLocationGroup.blp:96 data/ui/ConfigLocationGroup.blp:146
+#: data/ui/RestoreTargetDialog.blp:57
+msgid "_Folder"
+msgstr "_Karpeta"
+
+#: data/ui/ConfigLocationGroup.blp:27 data/ui/ConfigLocationGroup.blp:52
 msgid "_Reset Account Access"
 msgstr "Berrezarri _kontuaren atzitzea"
 
-#: data/ui/ConfigLocationGroup.ui:82
+#: data/ui/ConfigLocationGroup.blp:67
 msgid "Ser_ver Address"
 msgstr "_Zerbitzari-helbidea"
 
-#: data/ui/ConfigLocationRow.ui:48
+#: data/ui/ConfigLocationGroup.blp:126
+msgid "_Remote"
+msgstr "_Urrunekoa"
+
+#: data/ui/ConfigLocationGroup.blp:138
+msgid ""
+"Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
+"\">its documentation</a> for how to configure a remote."
+msgstr "Rclone hodeian fitxategiak biltegiratzeko tresna aurreratua da. Ikus bere <a href=\"https://rclone.org/\">its dokumentazioa</a> urruneko bat nola konfiguratu jakiteko."
+
+#: data/ui/ConfigLocationGroup.blp:156
+msgid "_Reset Config Encryption Password"
+msgstr "_Berrezarri konfigurazioko zifratze-pasahitza"
+
+#: data/ui/ConfigLocationRow.blp:32
 msgid "_Location"
 msgstr "_Kokalekua"
 
-#: data/ui/HelpButton.ui:28
+#: data/ui/FirstBackupDialog.blp:10
+msgctxt "back up is verb"
+msgid "_Back Up"
+msgstr "Babes_kopia"
+
+#: data/ui/FirstBackupDialog.blp:13
+msgid "New Backup"
+msgstr "Babeskopia berria"
+
+#: data/ui/FirstBackupDialog.blp:20 data/ui/MainWindow.blp:68
+msgid "Storage"
+msgstr "Biltegiratzea"
+
+#: data/ui/HelpButton.blp:26
 msgid "Help"
 msgstr "Laguntza"
 
-#: data/ui/MainWindow.ui:27
-msgid "Overview"
-msgstr "Aurkezpen orokorra"
-
-#: data/ui/OverviewPage.ui:37
-msgid "Storage Location"
-msgstr "Biltegiratzearen kokalekua"
-
-#: data/ui/OverviewPage.ui:64
-msgid "_Back Up Now"
-msgstr "Egin babeskopia _orain"
-
-#: data/ui/PassphraseDialog.ui:30
-msgid "Con_tinue"
-msgstr "_Jarraitu"
-
-#: data/ui/PreferencesDialog.ui:13
-msgid "General"
-msgstr "Orokorra"
-
-#: data/ui/PreferencesDialog.ui:19
+#: data/ui/MainWindow.blp:33
 msgid "Schedule"
 msgstr "Antolaketa"
 
-#: data/ui/PreferencesDialog.ui:25
+#: data/ui/MainWindow.blp:39
 msgid "Automatic Backup _Frequency"
 msgstr "Babeskopia automatikoaren _maiztasuna"
 
-#: data/ui/PreferencesDialog.ui:31
+#: data/ui/MainWindow.blp:44
 msgid "_Keep Backups"
 msgstr "_Mantendu babeskopiak"
 
-#: data/ui/PreferencesDialog.ui:38
+#: data/ui/MainWindow.blp:52
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
 msgstr "Babeskopia zaharrenak lehenago ezabatuko dira kokalekuak toki gutxi badu, edo hiru hilabete arte mantenduko dira haiei lotutako babeskopiak ezabatzea eragozteko."
 
-#: data/ui/PreferencesDialog.ui:61
-msgid "Labs"
-msgstr "Labs"
+#: data/ui/OverviewPage.blp:20
+msgid "_Schedule"
+msgstr "_Programazioa"
 
-#: data/ui/PreferencesDialog.ui:65
-msgid "Restic"
-msgstr "Restic"
+#: data/ui/OverviewPage.blp:39
+msgid "_Folders"
+msgstr "_Karpetak"
 
-#: data/ui/PrimaryMenuButton.ui:15
+#: data/ui/OverviewPage.blp:55
+msgid "Storage _Location"
+msgstr "_Biltegiratzeko kokalekua"
+
+#: data/ui/OverviewPage.blp:84
+msgid "Bro_wse Backups"
+msgstr "A_rakatu babeskopiak"
+
+#: data/ui/OverviewPage.blp:93
+msgid "_Back Up Now"
+msgstr "Egin babeskopia _orain"
+
+#: data/ui/PassphraseDialog.blp:19
+msgid "_Password-protect your backup"
+msgstr "Babestu zure kopia _pasahitzez"
+
+#: data/ui/PassphraseDialog.blp:34
+msgid "Confir_m password"
+msgstr "Baie_ztatu pasahitza"
+
+#: data/ui/PassphraseDialog.blp:47
+msgid "Test every two _months"
+msgstr "Probatu _bi hilabetetik behin"
+
+#: data/ui/PassphraseDialog.blp:54
+msgid "Con_tinue"
+msgstr "_Jarraitu"
+
+#: data/ui/PrimaryMenuButton.blp:16
 msgid "Main Menu"
 msgstr "Menu nagusia"
 
-#: data/ui/PrimaryMenuButton.ui:22
+#: data/ui/PrimaryMenuButton.blp:23
 msgid "_Select All"
 msgstr "_Hautatu denak"
 
-#: data/ui/PrimaryMenuButton.ui:29
-msgid "_Preferences"
-msgstr "_Hobespenak"
-
-#: data/ui/PrimaryMenuButton.ui:33
+#: data/ui/PrimaryMenuButton.blp:31
 msgid "_Keyboard Shortcuts"
 msgstr "Las_ter-teklak"
 
-#: data/ui/PrimaryMenuButton.ui:37
+#: data/ui/PrimaryMenuButton.blp:36
 msgid "_Help"
 msgstr "_Laguntza"
 
-#: data/ui/PrimaryMenuButton.ui:41
-msgid "_About Backups"
-msgstr "_Babeskopiei buruz"
+#: data/ui/PrimaryMenuButton.blp:41
+msgid "_About Déjà Dup Backups"
+msgstr "Déjà Dup babeskopiak aplikazioari _buruz"
 
-#: data/ui/RecentBackupRow.ui:10
+#: data/ui/RecentBackupRow.blp:12
 msgid "Most Recent Backup"
 msgstr "Babeskopia berriena"
 
-#: data/ui/ServerAddressHelp.ui:15
+#: data/ui/RestoreLocationDialog.blp:10
+msgctxt "verb"
+msgid "_Search"
+msgstr "_Bilatu"
+
+#: data/ui/RestoreLocationDialog.blp:13
+msgid "Restore From Where?"
+msgstr "Nondik leheneratu?"
+
+#: data/ui/RestoreTargetDialog.blp:11
+msgid "_Restore"
+msgstr "_Berrezarri"
+
+#: data/ui/RestoreTargetDialog.blp:14
+msgid "Restore to Where?"
+msgstr "Nora leheneratu?"
+
+#: data/ui/RestoreTargetDialog.blp:19
+msgid "Restore files to their _original locations"
+msgstr "Leheneratu fitxategiak _jatorrizko kokapenetara"
+
+#: data/ui/RestoreTargetDialog.blp:37
+msgid "Restore files to a _specific folder"
+msgstr "Leheneratu fitxategiak karpeta _zehatz batera"
+
+#: data/ui/RestoreTargetWarningButton.blp:22
+msgid "Backups does not have permission to restore the following files:"
+msgstr "Babeskopiak aplikazioak ez du baimenik honeko fitxategiak leheneratzeko:"
+
+#: data/ui/RestoreToolbarView.blp:23 data/ui/RestoreToolbarView.blp:25
+msgid "Up"
+msgstr "Gora"
+
+#: data/ui/RestoreToolbarView.blp:32 data/ui/RestoreToolbarView.blp:81
+msgid "_Restore…"
+msgstr "_Leheneratu..."
+
+#: data/ui/RestoreToolbarView.blp:49 data/ui/RestoreToolbarView.blp:51
+#: data/ui/RestoreToolbarView.blp:73 data/ui/RestoreToolbarView.blp:96
+#: data/ui/RestoreToolbarView.blp:98
+msgid "Search"
+msgstr "Bilatu"
+
+#: data/ui/ServerAddressHelp.blp:15
 msgid "Server Addresses"
 msgstr "Zerbitzarien helbideak"
 
-#. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
-#: data/ui/ServerAddressHelp.ui:27
+#. Translators: Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
+#: data/ui/ServerAddressHelp.blp:26
 msgid ""
 "Server addresses are made up of a protocol prefix, an address, and sometimes "
 "a path depending on the protocol. Examples:"
 msgstr "Zerbitzari-helbideek protokolo-aurrizki bat, helbide bat eta, zenbaitetan, protokoloaren araberako bide-izen bat dituzte. Adibideak:"
 
-#: data/ui/ServerAddressHelp.ui:53
+#: data/ui/ServerAddressHelp.blp:50
 msgid "Available Protocols"
 msgstr "Protokolo erabilgarriak"
 
-#: data/ui/ServerAddressHelp.ui:66
+#: data/ui/ServerAddressHelp.blp:60
 msgid "AppleTalk"
 msgstr "AppleTalk"
 
-#: data/ui/ServerAddressHelp.ui:76
+#: data/ui/ServerAddressHelp.blp:70
 msgid "File Transfer Protocol"
 msgstr "Fitxategi-transferentziako protokoloa (FTP)"
 
-#: data/ui/ServerAddressHelp.ui:86
+#: data/ui/ServerAddressHelp.blp:80
 msgid "Network File System"
 msgstr "Sareko fitxategi-sistema (NFS)"
 
-#: data/ui/ServerAddressHelp.ui:96
+#: data/ui/ServerAddressHelp.blp:90
 msgid "Samba"
 msgstr "Samba"
 
-#: data/ui/ServerAddressHelp.ui:106
+#: data/ui/ServerAddressHelp.blp:100
 msgid "SSH File Transfer Protocol"
 msgstr "SSH fitxategi-transferentziako protokoloa (FTPS)"
 
-#: data/ui/ServerAddressHelp.ui:116
+#: data/ui/ServerAddressHelp.blp:110
 msgid "WebDAV"
 msgstr "WebDAV"
 
-#: data/ui/ServerAddressHelp.ui:126
+#: data/ui/ServerAddressHelp.blp:120
 msgid "Prefix"
 msgstr "Aurrizkia"
 
-#. Translators: do not translate ftp:// and ftps://
-#: data/ui/ServerAddressHelp.ui:149
+#. Translators: Translators: do not translate ftp:// and ftps://
+#: data/ui/ServerAddressHelp.blp:141
 msgid "ftp:// or ftps://"
 msgstr "ftp:// edo ftps://"
 
-#: data/ui/ServerAddressHelp.ui:169
+#: data/ui/ServerAddressHelp.blp:161
 msgid "smb://"
 msgstr "smb://"
 
-#. Translators: do not translate sftp:// and ssh://
-#: data/ui/ServerAddressHelp.ui:179
+#. Translators: Translators: do not translate sftp:// and ssh://
+#: data/ui/ServerAddressHelp.blp:172
 msgid "sftp:// or ssh://"
 msgstr "sftp:// edo ssh://"
 
-#. Translators: do not translate dav:// and davs://
-#: data/ui/ServerAddressHelp.ui:189
+#. Translators: Translators: do not translate dav:// and davs://
+#: data/ui/ServerAddressHelp.blp:183
 msgid "dav:// or davs://"
 msgstr "dav:// edo davs://"
 
-#: data/ui/SnapBanner.ui:11
-msgid "_Learn More"
-msgstr "_Ikasi gehiago"
+#: data/ui/SnapshotsPage.blp:51
+msgid "No Backups Found"
+msgstr "Ez da babeskopiarik aurkitu"
 
-#: data/ui/TimeCombo.ui:15
-msgid "_Date"
-msgstr "_Data"
+#: data/ui/SnapshotsPage.blp:52
+msgid "This storage location is empty"
+msgstr "Biltegiratze-kokalekua hutsik dago"
 
-#: data/ui/WelcomePage.ui:17
-msgid "Welcome to Backups"
-msgstr "Ongi etorri Babeskopiak aplikaziora"
+#: data/ui/WelcomePage.blp:40
+msgid "Create Your First _Backup…"
+msgstr "Sortu zure lehen _babeskopia…"
 
-#: data/ui/WelcomePage.ui:40
-msgid "Create Your First _Backup"
-msgstr "Sortu zure lehen _babeskopia"
+#: data/ui/WelcomePage.blp:63
+msgid "_Restore From a Previous Backup…"
+msgstr "_Leheneratu aurreko babeskopia batetik…"
 
-#: data/ui/WelcomePage.ui:61
-msgid "_Restore From a Previous Backup"
-msgstr "_Leheneratu aurreko babeskopia batetik"
-
-#: data/ui/help-overlay.ui:16
+#: data/ui/help-overlay.blp:17
 msgctxt "shortcut window"
 msgid "General"
 msgstr "Orokorra"
 
-#: data/ui/help-overlay.ui:20
+#: data/ui/help-overlay.blp:21
 msgctxt "shortcut window"
 msgid "Show help"
 msgstr "Erakutsi laguntza"
 
-#: data/ui/help-overlay.ui:26
+#: data/ui/help-overlay.blp:26
 msgctxt "shortcut window"
 msgid "Open menu"
 msgstr "Ireki menua"
 
-#: data/ui/help-overlay.ui:32
+#: data/ui/help-overlay.blp:31
 msgctxt "shortcut window"
 msgid "Quit"
 msgstr "Irten"
 
-#: data/ui/help-overlay.ui:38
-msgctxt "shortcut window"
-msgid "Preferences"
-msgstr "Hobespenak"
-
-#: data/ui/help-overlay.ui:44
+#: data/ui/help-overlay.blp:36
 msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "Laster-teklak"
 
-#: data/ui/help-overlay.ui:51
+#: data/ui/help-overlay.blp:41
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "Babeskopiako fitxategiak arakatzen"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/help-overlay.blp:45
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "Bilatu"
 
-#: data/ui/help-overlay.ui:61
+#: data/ui/help-overlay.blp:50
 msgctxt "shortcut window"
-msgid "Go back"
-msgstr "Joan atzera"
+msgid "Go up"
+msgstr "Joan gora"
 
-#: data/ui/help-overlay.ui:67
+#: data/ui/help-overlay.blp:55
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "Hautatu dena"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:487
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:495
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s, %2$s"
@@ -1279,17 +1131,17 @@ msgstr "%1$s, %2$s"
 msgid "Backup will begin when %s is connected."
 msgstr "Babeskopia hasiko da %s hori konektaturik dagoenean."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
+#: libdeja/BackendDrive.vala:251 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
 msgstr "Ez dago eskuragarri biltegiratze helbiderik"
 
-#: libdeja/BackendDrive.vala:250
+#: libdeja/BackendDrive.vala:251
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
 msgstr "‘%s’ konektatu dadin itxaroten..."
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:160
+#: libdeja/BackendRclone.vala:43 monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr "Babeskopia hasiko da sareko konexio bat eskuragarri dagoenean."
 
@@ -1312,7 +1164,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s Microsoft OneDrive zerbitzuan"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:111
+#: libdeja/BackendMicrosoft.vala:100
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "Microsoft OneDrive karpeta bat adierazi behar da."
 
@@ -1334,8 +1186,40 @@ msgstr "%s kredentzialak Déjà Dup aplikaziorako"
 #. Translators: %s is a brand name like Google or Microsoft
 #: libdeja/BackendOAuth.vala:260
 #, c-format
-msgid "You first need to allow Backups to access your %s account."
-msgstr "Lehenengo, Babeskopiak aplikazioari baimena eman diozu zure %s kontua atzitzeko."
+msgid "Access to your %s account is required"
+msgstr "Zure %s kontura sartzeko baimena behar da"
+
+#. Translators: %s is a brand name like Google or Microsoft
+#: libdeja/BackendOAuth.vala:262
+#, c-format
+msgid "Grant Access to %s"
+msgstr "Eman baimena %s kontura sartzeko"
+
+#. Translators: %s is a folder.
+#: libdeja/BackendRclone.vala:69
+#, c-format
+msgid "%s with Rclone"
+msgstr "%s Rclone aplikazioarekin"
+
+#: libdeja/BackendRclone.vala:84
+msgid "An Rclone remote needs to be set."
+msgstr "Rclone urruneko bat konfiguratu behar da."
+
+#: libdeja/BackendRclone.vala:149
+msgid "Rclone config encryption password"
+msgstr "Rclone konfiguratzeko zifratze-pasahitza"
+
+#: libdeja/BackendRclone.vala:181
+msgid "Your Rclone config file is encrypted. Please provide its password."
+msgstr "Zure Rclone konfigurazio-fitxategia zifratuta dago. Eman bere pasahitza."
+
+#: libdeja/BackendRclone.vala:182
+msgid "Rclone Config Encryption _Password"
+msgstr "Rclone konfiguratzeko _zifratze-pasahitza"
+
+#: libdeja/BackendRclone.vala:183
+msgid "Wrong Rclone config encryption password. Try again."
+msgstr "Rclone konfiguratzeko zifratze-pasahitz okerra. Saiatu berriro."
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
@@ -1391,22 +1275,22 @@ msgid "Samba network locations must include both a hostname and a share name."
 msgstr "Samba sarearen kokalekuek ostatu-izena eta partekatzeko izena, biak eduki behar dute."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:540
+#: libdeja/CommonUtils.vala:551
 #, c-format
 msgid "Home (%s)"
 msgstr "Karpeta nagusia (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:545
+#: libdeja/CommonUtils.vala:556
 msgid "Home"
 msgstr "Karpeta nagusia"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:550
+#: libdeja/CommonUtils.vala:561
 msgid "Trash"
 msgstr "Zakarrontzia"
 
-#: libdeja/CommonUtils.vala:612
+#: libdeja/CommonUtils.vala:625
 msgid "Backup encryption password"
 msgstr "Babeskopiaren zifratze-pasahitza"
 
@@ -1422,38 +1306,87 @@ msgid ""
 "Your desktop session does not support automatically starting Flatpak apps."
 msgstr "Zure mahaigainaren saioak ez du onartzen Flatpak aplikazioak automatikoki abiaraztea."
 
-#: libdeja/Operation.vala:47
+#: libdeja/MountManager.vala:39
+msgid ""
+"The fusermount command is required, but was not found. Please install FUSE."
+msgstr "fusermount komandoa behar da, baina ez da aurkitu. Instalatu FUSE."
+
+#: libdeja/Operation.vala:61
 msgid "Backing up…"
 msgstr "Babeskopia egiten..."
 
-#: libdeja/Operation.vala:51
+#: libdeja/Operation.vala:63
+msgid "Restoring…"
+msgstr "Leheneratzen..."
+
+#: libdeja/Operation.vala:65
 msgid "Checking for backups…"
 msgstr "Babeskopiak egiaztatzen..."
 
-#: libdeja/Operation.vala:53
+#: libdeja/Operation.vala:67
 msgid "Listing files…"
 msgstr "Fitxategiak zerrendatzen..."
 
-#: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:314
-#: libdeja/duplicity/DuplicityJob.vala:325
-#: libdeja/duplicity/DuplicityJob.vala:361
+#: libdeja/Operation.vala:70 libdeja/OperationBackup.vala:46
+msgid "Verifying backup…"
+msgstr "Babeskopia egiaztatzen..."
+
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:308
+#: libdeja/duplicity/DuplicityJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:355
 msgid "Preparing…"
 msgstr "Prestatzen…"
 
-#: libdeja/Operation.vala:96
+#: libdeja/Operation.vala:141
 msgid "Custom tool setup failed."
 msgstr "Tresna-konfigurazio pertsonalizatuak huts egin du."
 
-#: libdeja/OperationBackup.vala:27
+#: libdeja/Operation.vala:269
+msgid "Once granted, Backups will automatically continue"
+msgstr "Baimena eskuratu ondoren, babeskopiak automatikoki jarraituko du"
+
+#: libdeja/Operation.vala:272
+msgid ""
+"Note that you will have to grant access every time because your desktop "
+"session does not support saving credentials"
+msgstr "Kontuan izan sarbidea eskuratu beharko duzula aldi bakoitzean, zure mahaigaineko saioak ez baitu onartzen kredentzialak gordetzea."
+
+#: libdeja/Operation.vala:277
+msgid "_Grant Access…"
+msgstr "Baimendu _sarbidea…"
+
+#: libdeja/Operation.vala:613
+msgid "In order to continue, the following packages need to be installed:"
+msgstr "Aurrera egiteko, honako pakete hauek instalatu beharko dituzu:"
+
+#: libdeja/Operation.vala:617
+msgid "Required packages need to be installed."
+msgstr "Beharrezko paketeak instalatu behar dira."
+
+#: libdeja/Operation.vala:618
+msgid "Required Packages"
+msgstr "Beharrezko paketeak"
+
+#: libdeja/Operation.vala:618
+msgctxt "verb"
+msgid "_Install"
+msgstr "_Instalatu"
+
+#: libdeja/Operation.vala:640
+msgid "Installing packages…"
+msgstr "Paketeak instalatzen…"
+
+#: libdeja/OperationBackup.vala:29
 msgid ""
 "Could not back up the following files.  Please make sure you are able to "
 "open them."
 msgstr "Ezin izan dira hurrengo fitxategien babeskopia egin. Segurtatu haiek ireki ahal dituzula."
 
-#: libdeja/OperationBackup.vala:44 libdeja/OperationVerify.vala:39
-msgid "Verifying backup…"
-msgstr "Babeskopia egiaztatzen..."
+#: libdeja/OperationBackup.vala:70
+msgid ""
+"The following folders cannot be backed up because Backups does not have "
+"access to them:"
+msgstr "Ezin da hurrengo karpetan babeskopiarik egin Babeskopiak aplikazioak ezin dituelako atzitu:"
 
 #: libdeja/OperationRestore.vala:35
 msgid "Restoring files…"
@@ -1465,8 +1398,23 @@ msgid ""
 "write to them."
 msgstr "Ezin izan dira berrezarri ondorengo fitxategiak. Egiaztatu fitxategi hauetan idatz dezakezula."
 
-#: libdeja/duplicity/DuplicityJob.vala:75
-#: libdeja/duplicity/DuplicityJob.vala:137
+#. Translators: '%s' is a backup tool name like Restic or Borg
+#: libdeja/ToolSupport.vala:17
+#, c-format
+msgid ""
+"%s backups are not supported in this release. Try using another storage "
+"location."
+msgstr "%s babeskopiak ez dira onartzen bertsio honetan. Saiatu beste biltegiratze-kokaleku batekin."
+
+#. Error case (unrecognized files)
+#: libdeja/ToolSupport.vala:125
+#, c-format
+msgid ""
+"Unrecognized file in storage location: '%s'. Choose an empty folder instead."
+msgstr "Biltegiratze-kokalekuan ezezaguna den fitxategia: '%s'. Aukeratu hutsik dagoen karpeta bat."
+
+#: libdeja/duplicity/DuplicityJob.vala:78
+#: libdeja/duplicity/DuplicityJob.vala:143
 msgid "Paused (no network)"
 msgstr "Pausatua (sarerik ez)"
 
@@ -1474,35 +1422,35 @@ msgstr "Pausatua (sarerik ez)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:339
+#: libdeja/duplicity/DuplicityJob.vala:480 libdeja/restic/ResticJob.vala:312
 msgid "Backup location is too small."
 msgstr "Babeskopiarako kokalekua txikiegia da."
 
-#: libdeja/duplicity/DuplicityJob.vala:491 libdeja/restic/ResticJob.vala:340
+#: libdeja/duplicity/DuplicityJob.vala:481 libdeja/restic/ResticJob.vala:313
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Saiatu gutxienez %s libre duen kokaleku bat erabiltzen."
 
-#: libdeja/duplicity/DuplicityJob.vala:492
+#: libdeja/duplicity/DuplicityJob.vala:482
 msgid "(Space for two full backups is required.)"
 msgstr "(Bi babeskopia osorako lekua behar da.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:513
+#: libdeja/duplicity/DuplicityJob.vala:503
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr "Babeskopiaren kokalekuak ez du nahiko toki librerik. Saiatu gutxienez %s liberatzen."
 
-#: libdeja/duplicity/DuplicityJob.vala:515
+#: libdeja/duplicity/DuplicityJob.vala:505
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
 "at least %s free."
 msgstr "Babeskopiaren kokalekuak ez du aski tokirik. Saiatu beste kokaleku bat erabilita, gutxienez %s libre duena."
 
-#: libdeja/duplicity/DuplicityJob.vala:535
-#: libdeja/duplicity/DuplicityJob.vala:549
+#: libdeja/duplicity/DuplicityJob.vala:525
+#: libdeja/duplicity/DuplicityJob.vala:539
 msgid "Cleaning up…"
 msgstr "Garbitzen..."
 
@@ -1513,25 +1461,41 @@ msgstr "Garbitzen..."
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:641
-#: libdeja/duplicity/DuplicityJob.vala:1036 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:631
+#: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:102
+#: libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "Huts egin du errore ezezagunarengatik."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:851
+#: libdeja/duplicity/DuplicityJob.vala:840
 msgid "Bad encryption password."
 msgstr "Zifratze-pasahitz okerra."
+
+#. GPG does not expose the true reason in a machine-readable way for duplicity
+#. to pass on.  So we try to find out why it failed by looking for the
+#. "bad session key" error message that is given if the password was incorrect.
+#. Any other error should be presented to the user so they can maybe fix it
+#. (bad configuration files or something).
+#. We also check the English string in case there's a language misconfig
+#. and gpg isn't giving us the translated strings.
+#: libdeja/duplicity/DuplicityJob.vala:853
+msgid "No secret key"
+msgstr "Ez dago gako sekreturik"
+
+#: libdeja/duplicity/DuplicityJob.vala:855
+msgid "Bad session key"
+msgstr "Saioaren gako okerra"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:900
+#: libdeja/duplicity/DuplicityJob.vala:891
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Ezin izan da ‘%s’ leheneratu: Fitxategia ez da aurkitu babeskopian"
 
-#: libdeja/duplicity/DuplicityJob.vala:911
+#: libdeja/duplicity/DuplicityJob.vala:902
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1539,57 +1503,65 @@ msgid ""
 "location."
 msgstr "Existitzen den babeskopia %s deitutako ordenagailu batena da, bain uneko ordenagailuaren izena %s da. Hau espero ez bazenuen, beste kokapen batean egin beharko zenuke babeskopia."
 
-#: libdeja/duplicity/DuplicityJob.vala:914
-msgid "Computer name changed"
-msgstr "Ordenagailuaren izena aldatu da"
+#: libdeja/duplicity/DuplicityJob.vala:905
+msgid "Unexpected computer name encountered"
+msgstr "Espero ez zen ordenagailu-izena aurkitu da"
 
-#: libdeja/duplicity/DuplicityJob.vala:949
+#: libdeja/duplicity/DuplicityJob.vala:906
+msgid "Computer Name Changed"
+msgstr "Ordenagailu-izena aldatu da"
+
+#: libdeja/duplicity/DuplicityJob.vala:944
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Baimena ukatu da ‘%s’ sortzen saiatzean."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:953
-#: libdeja/duplicity/DuplicityJob.vala:957
+#: libdeja/duplicity/DuplicityJob.vala:948
+#: libdeja/duplicity/DuplicityJob.vala:952
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Baimena ukatu da ‘%s’ irakurtzen saiatzean."
 
-#: libdeja/duplicity/DuplicityJob.vala:961
+#: libdeja/duplicity/DuplicityJob.vala:956
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Baimena ukatu da ‘%s’ ezabatzen saiatzean."
 
-#: libdeja/duplicity/DuplicityJob.vala:968
+#: libdeja/duplicity/DuplicityJob.vala:963
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "Babeskopiaren ‘%s’ kokapena ez da existitzen."
 
-#: libdeja/duplicity/DuplicityJob.vala:974
-#: libdeja/duplicity/DuplicityJob.vala:1007
+#: libdeja/duplicity/DuplicityJob.vala:969
+#: libdeja/duplicity/DuplicityJob.vala:1002
 msgid "No space left."
 msgstr "Ez dago espaziorik."
 
-#: libdeja/duplicity/DuplicityJob.vala:996
+#: libdeja/duplicity/DuplicityJob.vala:991
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Errorea ‘%s’ fitxategia irakurtzean."
 
-#: libdeja/duplicity/DuplicityJob.vala:998
+#: libdeja/duplicity/DuplicityJob.vala:993
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Errorea ‘%s’ fitxategia idaztean."
 
-#: libdeja/duplicity/DuplicityJob.vala:1009
+#: libdeja/duplicity/DuplicityJob.vala:1004
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Ez dago lekurik ‘%s’-(e)n."
 
-#: libdeja/duplicity/DuplicityJob.vala:1067
+#: libdeja/duplicity/DuplicityJob.vala:1012
+msgid "No backup files found"
+msgstr "Ez da aurkitu babeskopiaren fitxategirik"
+
+#: libdeja/duplicity/DuplicityJob.vala:1062
 msgid "Uploading…"
 msgstr "Kargatzen..."
 
-#: libdeja/duplicity/DuplicityJob.vala:1528
+#: libdeja/duplicity/DuplicityJob.vala:1523
 msgid "could not restore test file"
 msgstr "ezin da proba-fitxategia leheneratu"
 
@@ -1609,32 +1581,40 @@ msgstr "Babeskopiak aplikazioak duplicity aplikazioaren %d.%d.%.2d bertsioa beha
 msgid "Could not understand duplicity version."
 msgstr "Ezin da duplicity bertsioa ulertu."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:106
+#: libdeja/duplicity/DuplicityPlugin.vala:100
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
 msgstr "Biltegiratze-kokaleku hau ez da jadanik onartzen. Duplicity zuzenean erabili dezakezu fitxategiak leheneratu eta gordetzeko."
 
-#: libdeja/libtool/ToolJoblet.vala:125
+#: libdeja/libtool/ToolJoblet.vala:112
 #, c-format
 msgid "An error occurred while validating your backup: ‘%s’."
 msgstr "Errorea gertatu da zure babeskopia balioztatzean: ‘%s’."
 
-#: libdeja/libtool/ToolJoblet.vala:127
+#: libdeja/libtool/ToolJoblet.vala:114
 msgid "The backup might be corrupted."
 msgstr "Babeskopia hondatuta egon daiteke."
 
-#: libdeja/libtool/ToolJoblet.vala:129
+#: libdeja/libtool/ToolJoblet.vala:116
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "Begiratu zein izan daitekeen arazoa edo abiarazi beste babeskopia bat."
 
-#: libdeja/restic/ResticJob.vala:177
+#: libdeja/restic/ResticJob.vala:180
 #, c-format
 msgid "Could not find storage location ‘%s’."
 msgstr "Ezin da ‘%s’ babeskopia-kokalekua aurkitu."
 
+#: libdeja/restic/ResticJob.vala:519
+msgid "The storage location is out of space but busy."
+msgstr "Biltegiratze-kokaleku lekurik gabe baina lanpetuta dago."
+
+#: libdeja/restic/ResticJob.vala:520
+msgid "Try closing any open file manager windows and try again."
+msgstr "Saiatu irekita dauden fitxategi-kudeatzaileak ixten eta saiatu berriro."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:593
+#: libdeja/restic/ResticJob.vala:599
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "kanpokoa"
@@ -1655,21 +1635,234 @@ msgstr "Babeskopiak aplikazioak restic aplikazioaren %d.%d.%d bertsioa behar du 
 msgid "Could not understand restic version."
 msgstr "Ezin da restic bertsioa ulertu."
 
-#: libdeja/restic/ResticPlugin.vala:121
+#: libdeja/restic/ResticPlugin.vala:115
 msgid "This storage location is not yet supported."
 msgstr "Biltegiratze-kokaleku hau ez da oraindik onartzen."
 
-#: monitor/ReadyWatcher.vala:151
+#: monitor/ReadyWatcher.vala:155
 msgid "Backup will begin when power saver mode is no longer active."
 msgstr "Babeskopia hasiko da energia aurrezteko modua aktibo ez dagoenean."
 
-#: monitor/ReadyWatcher.vala:165
+#: monitor/ReadyWatcher.vala:169
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "Babeskopiaren prozesua hasiko da hain mugatua ez den Internet konexio bat eskuragarri dagoenean."
 
-#~ msgid "Set Encryption Password"
-#~ msgstr "Ezarri zifratze-pasahitza"
+#~ msgctxt "verb"
+#~ msgid "_Test"
+#~ msgstr "_Proba"
+
+#~ msgid "_Back"
+#~ msgstr "At_zera"
+
+#~ msgid "_Forward"
+#~ msgstr "A_urrera"
+
+#~ msgctxt "back up is verb"
+#~ msgid "Back Up"
+#~ msgstr "Babeskopia"
+
+#~ msgid "Creating the first backup.  This may take a while."
+#~ msgstr "Lehen babeskopia sortzen. Honek denbora behar du."
+
+#~ msgid ""
+#~ "Creating a fresh backup to protect against backup corruption.  This will "
+#~ "take longer than normal."
+#~ msgstr ""
+#~ "Babeskopia berria sortzen, haiek hondatzearen aurka babesteko. Honek "
+#~ "normala dena baino denbora gehiago beharko du."
+
+#~ msgid "Backing up:"
+#~ msgstr "Babeskopia egiten:"
+
+#~ msgid "Backup Failed"
+#~ msgstr "Babeskopiak huts egin du"
+
+#~ msgid "Backup Finished"
+#~ msgstr "Babeskopia amaitu da"
+
+#~ msgid "Your files were successfully backed up and tested."
+#~ msgstr ""
+#~ "Zure fitxategiak arrakastaz kopiatu dira eta babeskopia ondo dagoela "
+#~ "probatu da."
+
+#~ msgid "Backing Up…"
+#~ msgstr "Babeskopia egiten..."
+
+#~ msgid "Backups needs your input to continue"
+#~ msgstr "Babeskopiak aplikazioak zure ekintza bat behar du jarraitzeko"
+
+#~ msgid "Scanning:"
+#~ msgstr "Eskaneatzen:"
+
+#~ msgid "Scanning…"
+#~ msgstr "Eskaneatzen..."
+
+#~ msgid "Install Packages"
+#~ msgstr "Instalatu paketeak"
+
+#~ msgid "Summary"
+#~ msgstr "Laburpena"
+
+#~ msgid "Restore Test"
+#~ msgstr "Leheneratu proba"
+
+#~ msgid "Backups needs your encryption password to continue"
+#~ msgstr ""
+#~ "Babeskopiak aplikazioak zure zifratze-pasahitza behar du jarraitzeko"
+
+#~ msgid "Backups needs to install packages to continue"
+#~ msgstr ""
+#~ "Babeskopiak aplikazioak zenbait pakete instalatu behar ditu jarraitzeko"
+
+#~ msgid "Restore"
+#~ msgstr "Leheneratu"
+
+#~ msgid "Backup location"
+#~ msgstr "Babeskopiaren kokapena"
+
+#~ msgid "Restore date"
+#~ msgstr "Leheneratze-data"
+
+#~ msgid "Checking for Backups…"
+#~ msgstr "Babeskopiak bilatzen..."
+
+#~ msgid "Restore From When?"
+#~ msgstr "Noiztik leheneratu?"
+
+#~ msgid "Restoring:"
+#~ msgstr "Leheneratzen:"
+
+#~ msgid "No backups to restore"
+#~ msgstr "Ez dago leheneratzeko babeskopiarik"
+
+#~ msgid "Original location"
+#~ msgstr "Jatorrizko kokapena"
+
+#~ msgid "Restore Failed"
+#~ msgstr "Leheneratzeak huts egin du"
+
+#~ msgid "Restore Finished"
+#~ msgstr "Leheneratzea amaitu da"
+
+#~ msgid "Your file was successfully restored."
+#~ msgid_plural "Your files were successfully restored."
+#~ msgstr[0] "Zure fitxategia ongi leheneratu da."
+#~ msgstr[1] "Zure fitxategiak ongi leheneratu dira."
+
+#~ msgid "Use _Restic instead of Duplicity"
+#~ msgstr "Erabili _Restic Duplicity erabili ordez"
+
+#~ msgid "Location not available"
+#~ msgstr "Kokapena ez dago eskuragarri"
+
+#~ msgid "Backup finished"
+#~ msgstr "Babeskopia amaitu da"
+
+#~ msgid "This snap release is deprecated and might not receive updates."
+#~ msgstr ""
+#~ "Bat-bateko argitalpen hau zaharkituta dago eta agian ez ditu eguneratzeak "
+#~ "jasoko."
+
+#~ msgid "Backup failed"
+#~ msgstr "Babeskopiak huts egin du"
+
+#~ msgid "Restore failed"
+#~ msgstr "Leheneratzeak huts egin du"
+
+#~ msgid ""
+#~ "Restic is a another backup tool that can be used under the hood instead "
+#~ "of Duplicity."
+#~ msgstr ""
+#~ "Restic babeskopiak egiteko beste tresna bat da, Duplicity ordez erabili "
+#~ "daitekeena motor gisa."
+
+#~ msgid ""
+#~ "It is hoped that Restic will enable new features more easily in the "
+#~ "future."
+#~ msgstr ""
+#~ "Espero da Restic-ek eginbide berriak errazago gaituko dituela "
+#~ "etorkizunean."
+
+#~ msgid "This is an experimental feature and may be removed at any time."
+#~ msgstr ""
+#~ "Hori eginbide esperimentala da eta edozein momentutan kendu daiteke."
+
+#~ msgid "Use caution, but any testing you can manage is appreciated."
+#~ msgstr "Erabili kontuz, baina eskertuko genizuke probatuko bazenu."
+
+#, c-format
+#~ msgid "Please %sreport%s successes or failures when enabled."
+#~ msgstr "%sJakinarazi%s arrakastak eta hutsegiteak gaituta dagoenean."
+
+#~ msgid "Back"
+#~ msgstr "Atzera"
+
+#, c-format
+#~ msgid "%x %X"
+#~ msgstr "%x %X"
+
+#~ msgid "Restore given files"
+#~ msgstr "Leheneratu esandako fitxategiak"
+
+#~ msgid "Please list files to restore"
+#~ msgstr "Zerrendatu leheneratuko diren fitxategiak"
+
+#~ msgid "An operation is already in progress"
+#~ msgstr "eragiketa bat martxan dabil une honetan"
+
+#~ msgid ""
+#~ "Restoring is a breeze — browse your files and select which to restore"
+#~ msgstr ""
+#~ "Leheneratzea erraz-erraza da - arakatu zure fitxategiak eta hautatu zein "
+#~ "leheneratuko den"
+
+#~ msgid "Scanning backup files…"
+#~ msgstr "Babeskopia-fitxategiak eskaneatzen…"
+
+#~ msgid "_Retry"
+#~ msgstr "S_aiatu berriro"
+
+#~ msgid "Overview"
+#~ msgstr "Aurkezpen orokorra"
+
+#~ msgid "General"
+#~ msgstr "Orokorra"
+
+#~ msgid "Labs"
+#~ msgstr "Labs"
+
+#~ msgid "Restic"
+#~ msgstr "Restic"
+
+#~ msgid "_Preferences"
+#~ msgstr "_Hobespenak"
+
+#~ msgid "_About Backups"
+#~ msgstr "_Babeskopiei buruz"
+
+#~ msgid "_Learn More"
+#~ msgstr "_Ikasi gehiago"
+
+#~ msgid "_Date"
+#~ msgstr "_Data"
+
+#~ msgid "Welcome to Backups"
+#~ msgstr "Ongi etorri Babeskopiak aplikaziora"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Preferences"
+#~ msgstr "Hobespenak"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Go back"
+#~ msgstr "Joan atzera"
+
+#, c-format
+#~ msgid "You first need to allow Backups to access your %s account."
+#~ msgstr ""
+#~ "Lehenengo, Babeskopiak aplikazioari baimena eman diozu zure %s kontua "
+#~ "atzitzeko."
 
 #~ msgid "déjà;deja;dup;"
 #~ msgstr "déjà;deja;dup;"
@@ -1776,9 +1969,6 @@ msgstr "Babeskopiaren prozesua hasiko da hain mugatua ez den Internet konexio ba
 
 #~ msgid "Select"
 #~ msgstr "Hautatu"
-
-#~ msgid "Automatic backup"
-#~ msgstr "Babeskopia automatikoa"
 
 #~ msgid "_Show password"
 #~ msgstr "_Erakutsi pasahitza"
@@ -1985,9 +2175,6 @@ msgstr "Babeskopiaren prozesua hasiko da hain mugatua ez den Internet konexio ba
 #~ msgid "Only one directory can be shown at once"
 #~ msgstr "Direktorio bakarra erakuts daiteke aldi berean"
 
-#~ msgid "_Restore…"
-#~ msgstr "_Leheneratu..."
-
 #~ msgid "_Back Up Now…"
 #~ msgstr "_Babeskopia orain..."
 
@@ -2024,17 +2211,11 @@ msgstr "Babeskopiaren prozesua hasiko da hain mugatua ez den Internet konexio ba
 #~ msgstr[0] "Babeskopia bat hasten da automatikoki egun %detik behin."
 #~ msgstr[1] "Babeskopia bat hasten da automatikoki %d egunetik behin."
 
-#~ msgid "_Remove"
-#~ msgstr "_Kendu"
-
 #~ msgid "_Container"
 #~ msgstr "Edu_kiontzia"
 
 #~ msgid "S3 Access Key I_D"
 #~ msgstr "S3 atzitze-gakoaren I_Da"
-
-#~ msgid "Ubuntu One has shut down.  Please choose another storage location."
-#~ msgstr "Ubuntu One itxita dago. Aukeratu biltegiratzeko beste kokaleku bat."
 
 #~ msgid "Week"
 #~ msgstr "Astero"
@@ -2101,9 +2282,6 @@ msgstr "Babeskopiaren prozesua hasiko da hain mugatua ez den Internet konexio ba
 
 #~ msgid "Invalid ID."
 #~ msgstr "ID baliogabea."
-
-#~ msgid "Invalid secret key."
-#~ msgstr "Gako sekretu baliogabea."
 
 #~ msgid ""
 #~ "Your Amazon Web Services account is not signed up for the S3 service."
