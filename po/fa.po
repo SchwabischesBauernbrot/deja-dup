@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-06-01 17:10+0000\n"
-"PO-Revision-Date: 2025-06-04 12:19+0330\n"
+"POT-Creation-Date: 2025-06-22 13:38+0000\n"
+"PO-Revision-Date: 2025-06-30 11:05+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <fa@li.org>\n"
 "Language: fa\n"
@@ -28,7 +28,7 @@ msgctxt "noun"
 msgid "Search"
 msgstr "جست‌وجو"
 
-#: app/BrowserPage.vala:134 data/ui/Browser.ui:25 data/ui/Browser.ui:76
+#: app/BrowserPage.vala:134 data/ui/Browser.blp:25 data/ui/Browser.blp:69
 msgid "Files"
 msgstr "پرونده‌ها"
 
@@ -103,8 +103,8 @@ msgstr "بازنشانی همهٔ شاخه‌ها؟"
 msgid "All changes to backed up and ignored folders will be lost."
 msgstr "همهٔ تغییرات در شاخه‌های پشتیبان گرفته و چشم‌پوشیده از دست خواهند رفت."
 
-#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:379 data/ui/ActionDialog.ui:20
-#: data/ui/PassphraseDialog.ui:61
+#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:381 data/ui/ActionDialog.blp:22
+#: data/ui/PassphraseDialog.blp:53
 msgid "_Cancel"
 msgstr "_لغو"
 
@@ -235,115 +235,115 @@ msgstr "شکست در بازگردانی. عملیاتی از پیش در حال
 msgid "There's already an ongoing operation"
 msgstr "عملیاتی از پیش در حال انجام است"
 
-#: app/OperationLauncher.vala:183
+#: app/OperationLauncher.vala:212
 msgid "Failed to Open URL"
 msgstr "شکست در گشودن نشانی"
 
-#: app/OperationLauncher.vala:232 app/OperationWrapper.vala:187
+#: app/OperationLauncher.vala:261 app/OperationWrapper.vala:189
 msgid "Backup completed"
 msgstr "پشتیبان‌گیری کامل شد"
 
-#: app/OperationLauncher.vala:234
+#: app/OperationLauncher.vala:263
 msgid "But not all files were successfully backed up"
 msgstr "ولی تمامی پرونده‌ها با موفّقیت پشتیبان گرفته نشدند"
 
-#: app/OperationLauncher.vala:237 app/OperationWrapper.vala:189
+#: app/OperationLauncher.vala:266 app/OperationWrapper.vala:191
 msgid "Restore completed"
 msgstr "بازگردانی کامل شد"
 
-#: app/OperationLauncher.vala:239
+#: app/OperationLauncher.vala:268
 msgid "But not all files were successfully restored"
 msgstr "ولی تمامی پرونده‌ها با موفّقیت بازگردانده نشدند"
 
-#: app/OperationLauncher.vala:255
+#: app/OperationLauncher.vala:284
 msgid "Backup in progress"
 msgstr "پشتیبان‌گیری در جریان"
 
-#: app/OperationLauncher.vala:266
+#: app/OperationLauncher.vala:295
 msgid "Restore in progress"
 msgstr "بازگردانی در جریان"
 
 #. Note: keep this language in sync with notification sent from OperationLauncher
-#: app/OperationWrapper.vala:170
+#: app/OperationWrapper.vala:172
 msgid "Backup completed, but not all files were successfully backed up"
 msgstr "پشتیبان کامل شد؛ ولی تمامی پرونده‌ها با موفّقیت پشتیبان گرفته نشدند"
 
-#: app/OperationWrapper.vala:172
+#: app/OperationWrapper.vala:174
 msgid "Restore completed, but not all files were successfully restored"
 msgstr "بازگردانی کامل شد؛ ولی تمامی پرونده‌ها با موفّقیت بازگردانده نشدند"
 
-#: app/OperationWrapper.vala:174 app/OperationWrapper.vala:245 app/OperationWrapper.vala:292
-#: app/OperationWrapper.vala:375
+#: app/OperationWrapper.vala:176 app/OperationWrapper.vala:247 app/OperationWrapper.vala:294
+#: app/OperationWrapper.vala:377
 msgid "_Details"
 msgstr "_جزییات"
 
-#: app/OperationWrapper.vala:177 app/OperationWrapper.vala:250
+#: app/OperationWrapper.vala:179 app/OperationWrapper.vala:252
 msgid "_Close"
 msgstr "_بستن"
 
-#: app/OperationWrapper.vala:212
+#: app/OperationWrapper.vala:214
 msgid "_Pause"
 msgstr "_مکث"
 
-#: app/OperationWrapper.vala:214
+#: app/OperationWrapper.vala:216
 msgid "_Stop"
 msgstr "_توقّف"
 
-#: app/OperationWrapper.vala:236
+#: app/OperationWrapper.vala:238
 msgid "Failed to back up"
 msgstr "شکست در پشتیبان‌گیری"
 
-#: app/OperationWrapper.vala:241
+#: app/OperationWrapper.vala:243
 msgid "Failed to list files"
 msgstr "شکست در سیاهه کردن پرونده‌ها"
 
-#: app/OperationWrapper.vala:243
+#: app/OperationWrapper.vala:245
 msgid "Failed to restore"
 msgstr "شکست در بازگردانی"
 
-#: app/OperationWrapper.vala:263
+#: app/OperationWrapper.vala:265
 msgid "E_ncryption password"
 msgstr "گذرواژهٔ _رمزگذاری"
 
-#: app/OperationWrapper.vala:282 app/OperationWrapper.vala:337
+#: app/OperationWrapper.vala:284 app/OperationWrapper.vala:339
 msgid "_Enter Password…"
 msgstr "_ورود گذرواژه…"
 
-#: app/OperationWrapper.vala:286
+#: app/OperationWrapper.vala:288
 msgid "Wrong encryption password, try again"
 msgstr "گذرواژهٔ رمزنگاری اشتباه. تلاش دوباره"
 
-#: app/OperationWrapper.vala:287
+#: app/OperationWrapper.vala:289
 msgid "Wrong Encryption Password"
 msgstr "گذرواژهٔ رمزنگاری اشتباه"
 
-#: app/OperationWrapper.vala:288
+#: app/OperationWrapper.vala:290
 msgid "Try again."
 msgstr "تلاش دوباره."
 
-#: app/OperationWrapper.vala:291
+#: app/OperationWrapper.vala:293
 msgid "Encryption setup needed"
 msgstr "نیازمند برپایی رمزنگاری"
 
-#: app/OperationWrapper.vala:293
+#: app/OperationWrapper.vala:295
 msgid "Require Password?"
 msgstr "نیازمند گذرواژه باشد؟"
 
-#: app/OperationWrapper.vala:294
+#: app/OperationWrapper.vala:296
 msgid "You will need your password to restore your files. You might want to write it down."
 msgstr ""
 "شما به گذرواژه‌تان برای بازگردانی پرونده‌هایتان نیاز خواهید داشت. شاید بخواهید جایی "
 "بنویسیدش."
 
-#: app/OperationWrapper.vala:297
+#: app/OperationWrapper.vala:299
 msgid "Encryption password needed"
 msgstr "گذرواژهٔ رمزگذاری لازم است"
 
-#: app/OperationWrapper.vala:298
+#: app/OperationWrapper.vala:300
 msgid "Encryption Password Needed"
 msgstr "گذرواژهٔ رمزگذاری نیاز است"
 
-#: app/OperationWrapper.vala:303
+#: app/OperationWrapper.vala:305
 msgid ""
 "In order to check that you will be able to retrieve your files in the case of an "
 "emergency, please enter your encryption password again to perform a brief restore test."
@@ -351,19 +351,19 @@ msgstr ""
 "برای بررسی این که در شرایط اضطراری قادر به بازیابی پرونده‌هایتان خواهید بود، لطفاً گذرواژهٔ "
 "رمزگذاری‌تان را دوباره وارد کنید تا یک آزمون بازیابی مختصر انجام شود."
 
-#: app/OperationWrapper.vala:317
+#: app/OperationWrapper.vala:319
 msgid "Enter Password"
 msgstr "ورود گذرواژه"
 
-#: app/OperationWrapper.vala:353
+#: app/OperationWrapper.vala:355
 msgid "Authentication needed"
 msgstr "نیاز به تأیید هویت"
 
-#: app/OperationWrapper.vala:354
+#: app/OperationWrapper.vala:356
 msgid "_Connect…"
 msgstr "_وصل شدن…"
 
-#: app/OperationWrapper.vala:380
+#: app/OperationWrapper.vala:382
 msgid "Co_ntinue"
 msgstr "_ادامه"
 
@@ -410,22 +410,13 @@ msgstr "نمی‌توان گذرواژه را به یاد سپرد"
 msgid "Your desktop session does not support saving passwords."
 msgstr "نشست میزکارتان از ذخیرهٔ گذرواژه‌ها پشتیبانی نمی‌کند."
 
-#: app/SnapshotsPage.vala:127
+#: app/SnapshotsPage.vala:125
 msgid "Try closing any open file manager windows and trying again."
 msgstr "پنجره‌های مدیر پروندهٔ باز را بسته و دوباره تلاش کنید."
 
-#: app/SnapshotsPage.vala:128
+#: app/SnapshotsPage.vala:129
 msgid "Failed to Open Backup"
 msgstr "شکست در گشودن پشتیبان‌ها"
-
-#. Translators: %x is the current date, %X is the current time.
-#. This will be in a list with other strings that just have %x (the
-#. current date).  So make sure if you change this, it still makes
-#. sense in that context.
-#: app/TimeCombo.vala:94
-#, c-format
-msgid "%x %X"
-msgstr "%x %X"
 
 #: app/WidgetUtils.vala:14
 msgid "_OK"
@@ -439,7 +430,7 @@ msgstr "نمایش نگارش"
 msgid "Immediately start a backup"
 msgstr "شروع فوری یک پشتیبان‌گیری"
 
-#: app/main.vala:288
+#: app/main.vala:290
 msgid "translator-credits"
 msgstr ""
 "دانیال بهزادی <dani.behzi@ubuntu.com>\n"
@@ -450,12 +441,12 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:348 data/app.metainfo.xml.in:11 data/ui/MainWindow.ui:9
-#: data/ui/OverviewPage.ui:9 data/ui/WelcomePage.ui:9
+#: app/main.vala:350 data/app.metainfo.xml.in:11 data/ui/MainWindow.blp:11
+#: data/ui/OverviewPage.blp:11 data/ui/WelcomePage.blp:11
 msgid "Déjà Dup Backups"
 msgstr "پشتیبان‌های دژا داپ"
 
-#: data/app.desktop.in:6 data/ui/SnapshotsPage.ui:9
+#: data/app.desktop.in:6 data/ui/SnapshotsPage.blp:11
 msgid "Backups"
 msgstr "پشتیبان‌ها"
 
@@ -691,7 +682,7 @@ msgid ""
 msgstr ""
 "شناساگر سامانه پروندهٔ یکتای گرداننده. استفاده شده برای شناخت گرداننده هنگام وصل شدنش."
 
-#: data/app.gschema.xml.in:168 data/ui/Browser.ui:83
+#: data/app.gschema.xml.in:168 data/ui/Browser.blp:77
 msgid "Name"
 msgstr "نام"
 
@@ -803,74 +794,74 @@ msgstr "پایشگر پشتیبان‌گیری"
 msgid "Schedules backups at regular intervals"
 msgstr "پشتیبان‌گیری را در فواصلی منظم زمان‌بندی می‌کند"
 
-#: data/ui/Browser.ui:41
+#: data/ui/Browser.blp:40
 msgid "Folder is Empty"
 msgstr "شاخه‌ خالی است"
 
-#: data/ui/Browser.ui:52
+#: data/ui/Browser.blp:49
 msgid "No Results Found"
 msgstr "نتیجه‌ای پیدا نشد"
 
-#: data/ui/Browser.ui:53
+#: data/ui/Browser.blp:50
 msgid "Try a different search"
 msgstr "جست‌وجویی دیگر را بیازمایید"
 
-#: data/ui/Browser.ui:162
+#: data/ui/Browser.blp:128
 msgid "Location"
 msgstr "مکان"
 
-#: data/ui/ConfigExcludeFolderGroup.ui:9
+#: data/ui/ConfigExcludeFolderGroup.blp:10
 msgid "Add I_gnored Folder…"
 msgstr "افزودن شاخهٔ چشم _پوشیده…"
 
-#: data/ui/ConfigExcludeFolderGroup.ui:11
+#: data/ui/ConfigExcludeFolderGroup.blp:12
 msgid "Folders to Ignore"
 msgstr "شاخه‌ها برای چشم‌پوشی"
 
-#: data/ui/ConfigExcludeFolderGroup.ui:16
+#: data/ui/ConfigExcludeFolderGroup.blp:16
 msgid "These folders are always ignored:"
 msgstr "این شاخه‌ها همیشه چشم‌پوشی می‌شوند:"
 
-#: data/ui/ConfigFolderPage.ui:9
+#: data/ui/ConfigFolderPage.blp:11
 msgid "Folders"
 msgstr "شاخه‌‌ها"
 
-#: data/ui/ConfigFolderPage.ui:25
+#: data/ui/ConfigFolderPage.blp:24
 msgid "Re_set All Folders…"
 msgstr "باز_نشانی همهٔ شاخه‌ها…"
 
-#: data/ui/ConfigFolderRow.ui:37
+#: data/ui/ConfigFolderRow.blp:35
 msgid "Remove"
 msgstr "برداشتن"
 
-#: data/ui/ConfigIncludeFolderGroup.ui:9
+#: data/ui/ConfigIncludeFolderGroup.blp:10
 msgid "Add Backed _Up Folder…"
 msgstr "افزودن شاخهٔ پشتیبان _گرفته…"
 
-#: data/ui/ConfigIncludeFolderGroup.ui:12
+#: data/ui/ConfigIncludeFolderGroup.blp:13
 msgid "Folders to Back Up"
 msgstr "شاخه‌ها برای پشتیبان‌گیری"
 
-#: data/ui/ConfigLocationGroup.ui:18 data/ui/ConfigLocationGroup.ui:50
-#: data/ui/ConfigLocationGroup.ui:97 data/ui/ConfigLocationGroup.ui:106
-#: data/ui/ConfigLocationGroup.ui:116 data/ui/ConfigLocationGroup.ui:169
-#: data/ui/RestoreTargetDialog.ui:64
+#: data/ui/ConfigLocationGroup.blp:17 data/ui/ConfigLocationGroup.blp:42
+#: data/ui/ConfigLocationGroup.blp:81 data/ui/ConfigLocationGroup.blp:88
+#: data/ui/ConfigLocationGroup.blp:96 data/ui/ConfigLocationGroup.blp:146
+#: data/ui/RestoreTargetDialog.blp:57
 msgid "_Folder"
 msgstr "_شاخه"
 
-#: data/ui/ConfigLocationGroup.ui:30 data/ui/ConfigLocationGroup.ui:62
+#: data/ui/ConfigLocationGroup.blp:27 data/ui/ConfigLocationGroup.blp:52
 msgid "_Reset Account Access"
 msgstr "_بازنشانی دسترسی حساب"
 
-#: data/ui/ConfigLocationGroup.ui:82
+#: data/ui/ConfigLocationGroup.blp:67
 msgid "Ser_ver Address"
 msgstr "نشانی _کارساز"
 
-#: data/ui/ConfigLocationGroup.ui:148
+#: data/ui/ConfigLocationGroup.blp:126
 msgid "_Remote"
 msgstr "_دوردست"
 
-#: data/ui/ConfigLocationGroup.ui:159
+#: data/ui/ConfigLocationGroup.blp:138
 msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/\">its "
 "documentation</a> for how to configure a remote."
@@ -878,44 +869,44 @@ msgstr ""
 "آرکلون ابزار ذخیره‌سازی ابری است. خواندن <a href=\"https://rclone.org/\">مستنداتش</a> برای "
 "چگونگی پیکربندی دوردست."
 
-#: data/ui/ConfigLocationGroup.ui:181
+#: data/ui/ConfigLocationGroup.blp:156
 msgid "_Reset Config Encryption Password"
 msgstr "_بازنشانی گذرواژهٔ رمزگذاری پیکربندی"
 
-#: data/ui/ConfigLocationRow.ui:48
+#: data/ui/ConfigLocationRow.blp:32
 msgid "_Location"
 msgstr "_مکان"
 
-#: data/ui/FirstBackupDialog.ui:9
+#: data/ui/FirstBackupDialog.blp:10
 msgctxt "back up is verb"
 msgid "_Back Up"
 msgstr "_پشتیبان‌گیری"
 
-#: data/ui/FirstBackupDialog.ui:12
+#: data/ui/FirstBackupDialog.blp:13
 msgid "New Backup"
 msgstr "پشتیبان جدید"
 
-#: data/ui/FirstBackupDialog.ui:20 data/ui/MainWindow.ui:79
+#: data/ui/FirstBackupDialog.blp:20 data/ui/MainWindow.blp:68
 msgid "Storage"
 msgstr "ذخیره‌گاه"
 
-#: data/ui/HelpButton.ui:28
+#: data/ui/HelpButton.blp:26
 msgid "Help"
 msgstr "راهنما"
 
-#: data/ui/MainWindow.ui:36
+#: data/ui/MainWindow.blp:33
 msgid "Schedule"
 msgstr "زمان‌بندی"
 
-#: data/ui/MainWindow.ui:44
+#: data/ui/MainWindow.blp:39
 msgid "Automatic Backup _Frequency"
 msgstr "_بسامد پشتیبان‌گیری خودکار"
 
-#: data/ui/MainWindow.ui:50
+#: data/ui/MainWindow.blp:44
 msgid "_Keep Backups"
 msgstr "_نگه‌داری پشتیبان‌ها"
 
-#: data/ui/MainWindow.ui:57
+#: data/ui/MainWindow.blp:52
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on space or kept "
 "up to three months longer to avoid deleting related backups."
@@ -923,115 +914,115 @@ msgstr ""
 "قدیمی‌ترین پشتیبان‌ها همچنان در صورت کم شدن فضای مکان زودتر حذف شده یا برای پیشگیری از حذف "
 "پشتیبان‌های مرتبط تا سه ماه بیش‌تر نگه‌داری می‌شوند."
 
-#: data/ui/OverviewPage.ui:20
+#: data/ui/OverviewPage.blp:20
 msgid "_Schedule"
 msgstr "_زمان‌بندی"
 
-#: data/ui/OverviewPage.ui:40
+#: data/ui/OverviewPage.blp:39
 msgid "_Folders"
 msgstr "_شاخه‌‌ها"
 
-#: data/ui/OverviewPage.ui:56
+#: data/ui/OverviewPage.blp:55
 msgid "Storage _Location"
 msgstr "_مکان ذخیره"
 
-#: data/ui/OverviewPage.ui:86
+#: data/ui/OverviewPage.blp:84
 msgid "Bro_wse Backups"
 msgstr "_مرور پشتیبان‌ها"
 
-#: data/ui/OverviewPage.ui:97
+#: data/ui/OverviewPage.blp:93
 msgid "_Back Up Now"
 msgstr "_اکنون پشتیبان گرفته شود"
 
-#: data/ui/PassphraseDialog.ui:22
+#: data/ui/PassphraseDialog.blp:19
 msgid "_Password-protect your backup"
 msgstr "محافظت _گذرواژه‌ای از پشتیبان‌تان"
 
-#: data/ui/PassphraseDialog.ui:39
+#: data/ui/PassphraseDialog.blp:34
 msgid "Confir_m password"
 msgstr "_تأیید گذرواژه"
 
-#: data/ui/PassphraseDialog.ui:54
+#: data/ui/PassphraseDialog.blp:47
 msgid "Test every two _months"
 msgstr "هر دو _ماه یک‌بار آزموده شود"
 
-#: data/ui/PassphraseDialog.ui:62
+#: data/ui/PassphraseDialog.blp:54
 msgid "Con_tinue"
 msgstr "_ادامه"
 
-#: data/ui/PrimaryMenuButton.ui:15
+#: data/ui/PrimaryMenuButton.blp:16
 msgid "Main Menu"
 msgstr "فهرست اصلی"
 
-#: data/ui/PrimaryMenuButton.ui:22
+#: data/ui/PrimaryMenuButton.blp:23
 msgid "_Select All"
 msgstr "_گزینش همه"
 
-#: data/ui/PrimaryMenuButton.ui:29
+#: data/ui/PrimaryMenuButton.blp:31
 msgid "_Keyboard Shortcuts"
 msgstr "میان‌برهای _صفحه‌کلید"
 
-#: data/ui/PrimaryMenuButton.ui:33
+#: data/ui/PrimaryMenuButton.blp:36
 msgid "_Help"
 msgstr "_راهنما"
 
-#: data/ui/PrimaryMenuButton.ui:37
+#: data/ui/PrimaryMenuButton.blp:41
 msgid "_About Déjà Dup Backups"
 msgstr "_دربارهٔ پشتیبان‌های دژا داپ"
 
-#: data/ui/RecentBackupRow.ui:10
+#: data/ui/RecentBackupRow.blp:12
 msgid "Most Recent Backup"
 msgstr "جدیدترین پشتیبان"
 
-#: data/ui/RestoreLocationDialog.ui:9
+#: data/ui/RestoreLocationDialog.blp:10
 msgctxt "verb"
 msgid "_Search"
 msgstr "_جست‌وجو"
 
-#: data/ui/RestoreLocationDialog.ui:12
+#: data/ui/RestoreLocationDialog.blp:13
 msgid "Restore From Where?"
 msgstr "بازگردانی از کجا؟"
 
-#: data/ui/RestoreTargetDialog.ui:9
+#: data/ui/RestoreTargetDialog.blp:11
 msgid "_Restore"
 msgstr "_بازگردانی"
 
-#: data/ui/RestoreTargetDialog.ui:12
+#: data/ui/RestoreTargetDialog.blp:14
 msgid "Restore to Where?"
 msgstr "بازگردانی به کجا؟"
 
-#: data/ui/RestoreTargetDialog.ui:19
+#: data/ui/RestoreTargetDialog.blp:19
 msgid "Restore files to their _original locations"
 msgstr "بازگردانی پرونده‌ها به مکان‌های _اصلی"
 
-#: data/ui/RestoreTargetDialog.ui:40
+#: data/ui/RestoreTargetDialog.blp:37
 msgid "Restore files to a _specific folder"
 msgstr "بازگردانی پرونده‌ها به شاخه‌ای _مشخّص"
 
-#: data/ui/RestoreTargetWarningButton.ui:20
+#: data/ui/RestoreTargetWarningButton.blp:22
 msgid "Backups does not have permission to restore the following files:"
 msgstr "پشتیبان‌ها اجازهٔ بازگردانی پرونده‌های زیر را ندارد:"
 
-#: data/ui/RestoreToolbarView.ui:24 data/ui/RestoreToolbarView.ui:26
+#: data/ui/RestoreToolbarView.blp:23 data/ui/RestoreToolbarView.blp:25
 msgid "Up"
 msgstr "بالا"
 
-#: data/ui/RestoreToolbarView.ui:37 data/ui/RestoreToolbarView.ui:99
+#: data/ui/RestoreToolbarView.blp:32 data/ui/RestoreToolbarView.blp:81
 msgid "_Restore…"
 msgstr "_بازگردانی…"
 
-#: data/ui/RestoreToolbarView.ui:54 data/ui/RestoreToolbarView.ui:56
-#: data/ui/RestoreToolbarView.ui:88 data/ui/RestoreToolbarView.ui:118
-#: data/ui/RestoreToolbarView.ui:120
+#: data/ui/RestoreToolbarView.blp:49 data/ui/RestoreToolbarView.blp:51
+#: data/ui/RestoreToolbarView.blp:73 data/ui/RestoreToolbarView.blp:96
+#: data/ui/RestoreToolbarView.blp:98
 msgid "Search"
 msgstr "جست‌وجو"
 
-#: data/ui/ServerAddressHelp.ui:15
+#: data/ui/ServerAddressHelp.blp:15
 msgid "Server Addresses"
 msgstr "نشانی‌های کارساز"
 
-#. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
-#: data/ui/ServerAddressHelp.ui:27
+#. Translators: Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
+#: data/ui/ServerAddressHelp.blp:26
 msgid ""
 "Server addresses are made up of a protocol prefix, an address, and sometimes a path "
 "depending on the protocol. Examples:"
@@ -1039,118 +1030,114 @@ msgstr ""
 "نشانی‌های کارساز از پیشوند شیوه‌نامه، نشانی و گاهی بسته به شیوه‌نامه، مسیر ساخته می‌شوند. "
 "نمونه:"
 
-#: data/ui/ServerAddressHelp.ui:53
+#: data/ui/ServerAddressHelp.blp:50
 msgid "Available Protocols"
 msgstr "شیوه‌نامه‌های موجود"
 
-#: data/ui/ServerAddressHelp.ui:66
+#: data/ui/ServerAddressHelp.blp:60
 msgid "AppleTalk"
 msgstr "اپل‌تاک"
 
-#: data/ui/ServerAddressHelp.ui:76
+#: data/ui/ServerAddressHelp.blp:70
 msgid "File Transfer Protocol"
 msgstr "شیوه‌نامهٔ انتقال پرونده"
 
-#: data/ui/ServerAddressHelp.ui:86
+#: data/ui/ServerAddressHelp.blp:80
 msgid "Network File System"
 msgstr "سامانهٔ پروندهٔ شبکه"
 
-#: data/ui/ServerAddressHelp.ui:96
+#: data/ui/ServerAddressHelp.blp:90
 msgid "Samba"
 msgstr "سامبا"
 
-#: data/ui/ServerAddressHelp.ui:106
+#: data/ui/ServerAddressHelp.blp:100
 msgid "SSH File Transfer Protocol"
 msgstr "شیوه‌نامهٔ انتقال پروندهٔ SSH"
 
-#: data/ui/ServerAddressHelp.ui:116
+#: data/ui/ServerAddressHelp.blp:110
 msgid "WebDAV"
 msgstr "وب‌دَو"
 
-#: data/ui/ServerAddressHelp.ui:126
+#: data/ui/ServerAddressHelp.blp:120
 msgid "Prefix"
 msgstr "پیشوند"
 
-#. Translators: do not translate ftp:// and ftps://
-#: data/ui/ServerAddressHelp.ui:149
+#. Translators: Translators: do not translate ftp:// and ftps://
+#: data/ui/ServerAddressHelp.blp:141
 msgid "ftp:// or ftps://"
 msgstr "ftp:// یا ftps://"
 
-#: data/ui/ServerAddressHelp.ui:169
+#: data/ui/ServerAddressHelp.blp:161
 msgid "smb://"
 msgstr "smb://"
 
-#. Translators: do not translate sftp:// and ssh://
-#: data/ui/ServerAddressHelp.ui:179
+#. Translators: Translators: do not translate sftp:// and ssh://
+#: data/ui/ServerAddressHelp.blp:172
 msgid "sftp:// or ssh://"
 msgstr "sftp:// یا ssh://"
 
-#. Translators: do not translate dav:// and davs://
-#: data/ui/ServerAddressHelp.ui:189
+#. Translators: Translators: do not translate dav:// and davs://
+#: data/ui/ServerAddressHelp.blp:183
 msgid "dav:// or davs://"
 msgstr "dav:// یا davs://"
 
-#: data/ui/SnapshotsPage.ui:59
+#: data/ui/SnapshotsPage.blp:51
 msgid "No Backups Found"
 msgstr "هیچ پشتیبانی پیدا نشد"
 
-#: data/ui/SnapshotsPage.ui:60
+#: data/ui/SnapshotsPage.blp:52
 msgid "This storage location is empty"
 msgstr "این مکان ذخیره خالی است"
 
-#: data/ui/TimeCombo.ui:15
-msgid "_Date"
-msgstr "_تاریخ"
-
-#: data/ui/WelcomePage.ui:36
+#: data/ui/WelcomePage.blp:40
 msgid "Create Your First _Backup…"
 msgstr "ایجاد نخستین _پشتیبانتان…"
 
-#: data/ui/WelcomePage.ui:57
+#: data/ui/WelcomePage.blp:63
 msgid "_Restore From a Previous Backup…"
 msgstr "_بازگردانی از پشتیبانی قدیمی…"
 
-#: data/ui/help-overlay.ui:16
+#: data/ui/help-overlay.blp:17
 msgctxt "shortcut window"
 msgid "General"
 msgstr "عمومی"
 
-#: data/ui/help-overlay.ui:20
+#: data/ui/help-overlay.blp:21
 msgctxt "shortcut window"
 msgid "Show help"
 msgstr "نمایش راهنما"
 
-#: data/ui/help-overlay.ui:26
+#: data/ui/help-overlay.blp:26
 msgctxt "shortcut window"
 msgid "Open menu"
 msgstr "گشودن فهرست"
 
-#: data/ui/help-overlay.ui:32
+#: data/ui/help-overlay.blp:31
 msgctxt "shortcut window"
 msgid "Quit"
 msgstr "خروج"
 
-#: data/ui/help-overlay.ui:38
+#: data/ui/help-overlay.blp:36
 msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "میان‌برهای صفحه‌کلید"
 
-#: data/ui/help-overlay.ui:45
+#: data/ui/help-overlay.blp:41
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "مرور کردن پرونده‌های پشتیبان‌گرفته"
 
-#: data/ui/help-overlay.ui:49
+#: data/ui/help-overlay.blp:45
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "جست‌وجو"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/help-overlay.blp:50
 msgctxt "shortcut window"
 msgid "Go up"
 msgstr "بالا رفتن"
 
-#: data/ui/help-overlay.ui:61
+#: data/ui/help-overlay.blp:55
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "گزینش همه"
@@ -1342,6 +1329,10 @@ msgstr ""
 msgid "Your desktop session does not support automatically starting Flatpak apps."
 msgstr "نشست میزکارتان از آغاز خودکار کاره‌های فلت‌پک پشتیبانی نمی‌کند."
 
+#: libdeja/MountManager.vala:39
+msgid "The fusermount command is required, but was not found. Please install FUSE."
+msgstr "نیازمند دستور fusermount که پیدا نشد. لطفاً FUSE را نصب کنید."
+
 #: libdeja/Operation.vala:61
 msgid "Backing up…"
 msgstr "پشتیبان‌گیری…"
@@ -1371,11 +1362,11 @@ msgstr "آماده‌سازی…"
 msgid "Custom tool setup failed."
 msgstr "برپایی ابزار سفارشی شکست خورد."
 
-#: libdeja/Operation.vala:256
+#: libdeja/Operation.vala:269
 msgid "Once granted, Backups will automatically continue"
 msgstr "پس از اعطا، پشتیبان‌ها به صورت خودکار ادامه خواهند یافت"
 
-#: libdeja/Operation.vala:259
+#: libdeja/Operation.vala:272
 msgid ""
 "Note that you will have to grant access every time because your desktop session does not "
 "support saving credentials"
@@ -1383,28 +1374,28 @@ msgstr ""
 "توجّه داشته باشید که به دلیل پشتیبانی نکردن نشست میزکارتان از ذخیرهٔ گواهی‌ها باید هر بار "
 "دسترسی بدهید"
 
-#: libdeja/Operation.vala:264
+#: libdeja/Operation.vala:277
 msgid "_Grant Access…"
 msgstr "_اعطای دسترسی…"
 
-#: libdeja/Operation.vala:600
+#: libdeja/Operation.vala:613
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "برای ادامه، بسته‌های زیر باید نصب شوند:"
 
-#: libdeja/Operation.vala:604
+#: libdeja/Operation.vala:617
 msgid "Required packages need to be installed."
 msgstr "باید بسته‌های لازم نصب باشند."
 
-#: libdeja/Operation.vala:605
+#: libdeja/Operation.vala:618
 msgid "Required Packages"
 msgstr "بسته‌های لازم"
 
-#: libdeja/Operation.vala:605
+#: libdeja/Operation.vala:618
 msgctxt "verb"
 msgid "_Install"
 msgstr "_نصب"
 
-#: libdeja/Operation.vala:627
+#: libdeja/Operation.vala:640
 msgid "Installing packages…"
 msgstr "نصب کردن بسته‌ها…"
 
@@ -1669,6 +1660,13 @@ msgstr "پشتیبان‌گیری هنگامی که دیگر حالت ذخیره
 #: monitor/ReadyWatcher.vala:169
 msgid "Backup will begin when an unmetered network connection becomes available."
 msgstr "پشتیبان گیری هنگامی که اتّصال شبکه‌ای اندازه‌گیری نشده‌ای موجود باشد آغاز خواهد شد."
+
+#, c-format
+#~ msgid "%x %X"
+#~ msgstr "%x %X"
+
+#~ msgid "_Date"
+#~ msgstr "_تاریخ"
 
 #~ msgid "Browse _Latest Backup Files"
 #~ msgstr "مرور _جدیدترین پرونده‌های پشتیبان‌گرفته"
