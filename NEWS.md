@@ -26,7 +26,7 @@ https://gitlab.gnome.org/World/deja-dup/-/wikis/Packaging-Changes
   provided by a fuse2 or fuse3 package. Use the new `fusermount_command`
   meson option if it is installed outside of PATH.
 - Require blueprint-compiler
-- Require libadwaita 1.7
+- Require libadwaita 1.8
 - Require meson 1.1
 - Drop the libgpg-error dependency
 

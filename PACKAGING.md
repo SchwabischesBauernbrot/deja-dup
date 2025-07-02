@@ -28,7 +28,7 @@ patch, try reading [CONTRIBUTING.md](CONTRIBUTING.md) instead.
 You can also see these listed in [meson.build](meson.build), but for your
 convenience:
 
-- Adwaita 1.7
+- Adwaita 1.8
 - Blueprint Compiler 0.14
 - GLib 2.80
 - GTK 4.18
