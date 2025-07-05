@@ -81,7 +81,7 @@ data/ui/ServerAddressHelp.blp
 data/ui/SnapshotsPage.blp
 data/ui/SwitchRow.blp
 data/ui/WelcomePage.blp
-data/ui/shortcuts-dialog.blp
+data/ui/help-overlay.blp
 libdeja/Backend.vala
 libdeja/BackendAuto.vala
 libdeja/BackendDrive.vala
