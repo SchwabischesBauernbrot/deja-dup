@@ -285,6 +285,7 @@ public class DejaDupApp : Adw.Application
             day</li>
         <li>Restic: use the file manager instead of our custom browser when
             restoring</li>
+        <li>Restic: fix cache files accidentally being included in backup</li>
       </ul>
     """;
     dialog.translator_credits = _("translator-credits");

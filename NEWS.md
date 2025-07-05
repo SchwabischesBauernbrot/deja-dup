@@ -9,6 +9,7 @@ SPDX-FileCopyrightText: Michael Terry
 - Fix stale "last backed up" timestamps when open for more than a day
 - Restic: use the file manager instead of our custom browser when
   restoring
+- Restic: fix cache files accidentally being included in backup
 
 ##### Packaging
 Below is a summary. More details can be found on the wiki:
