@@ -83,10 +83,13 @@ configure_file(
   output: 'deja-dup-find-fusermount',
 )
 
-install_data(
-  'fusermount',
+configure_file(
+  configuration: {'PKG_LIBEXEC_DIR': pkglibexecdir},
+  input: 'fusermount',
+  install: true,
   install_dir: pkglibexecdir,
   install_mode: 'rwxr-xr-x',
+  output: 'fusermount',
 )
 
 # And because restic might one day call fusermount3 instead of fusermount,

@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: Michael Terry
 
-FUSERMOUNT=$(deja-dup-find-fusermount)
+FUSERMOUNT=$(@PKG_LIBEXEC_DIR@/deja-dup-find-fusermount)
 if [ "$?" != "0" ]; then
   echo "fusermount not found"
   exit 1
