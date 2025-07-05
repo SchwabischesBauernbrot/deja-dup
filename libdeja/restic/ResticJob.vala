@@ -446,15 +446,15 @@ internal class ResticBackupJoblet : ResticJoblet
       argv.append(file.get_path()); // doesn't need escaping
     }
 
-    // Start with regexes
-    foreach (var regexp in exclude_regexps) {
-      argv.append("--exclude=" + escape_pattern(regexp));
-    }
-
     // Now sort all the excludes and add them in
     all_exclude_paths.sort(cmp_prefix);
     foreach (var exclude_path in all_exclude_paths) {
       argv.append("--exclude=" + exclude_path);
+    }
+
+    // End with regexes, to avoid being overridden by the un-exclusions using !
+    foreach (var regexp in exclude_regexps) {
+      argv.append("--exclude=" + escape_pattern(regexp));
     }
   }
 }
