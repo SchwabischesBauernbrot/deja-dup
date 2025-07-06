@@ -28,15 +28,19 @@ public class RecentBackupRow : Adw.ActionRow
 
   bool is_same_day(DateTime one, DateTime two)
   {
+    var one_local = one.to_local();
+    var two_local = two.to_local();
+
     int ny, nm, nd, dy, dm, dd;
-    one.get_ymd(out ny, out nm, out nd);
-    two.get_ymd(out dy, out dm, out dd);
+    one_local.get_ymd(out ny, out nm, out nd);
+    two_local.get_ymd(out dy, out dm, out dd);
+
     return (ny == dy && nm == dm && nd == dd);
   }
 
   string pretty_last_name(DateTime date)
   {
-    var now = new DateTime.now_utc();
+    var now = DejaDup.now();
 
     // A last date in the future doesn't make any sense.
     // Pretending it happened today doesn't make any more sense, but at
