@@ -192,7 +192,7 @@ blueprints = custom_target(
     'ui/SnapshotsPage.blp',
     'ui/SwitchRow.blp',
     'ui/WelcomePage.blp',
-    'ui/help-overlay.blp',
+    'ui/shortcuts-dialog.blp',
   ),
   output: '.',
   command: [

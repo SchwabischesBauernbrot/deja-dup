@@ -4,7 +4,13 @@ SPDX-FileCopyrightText: Michael Terry
 -->
 
 # 49.beta
+- Use new libadwaita shortcut dialog
 
+##### Packaging
+Below is a summary. More details can be found on the wiki:
+https://gitlab.gnome.org/World/deja-dup/-/wikis/Packaging-Changes
+
+- Require libadwaita 1.8
 
 # 49.alpha
 - Enable Restic by default in all builds

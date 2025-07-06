@@ -39,8 +39,8 @@ SPDX-FileCopyrightText: Michael Terry
   </gresource>
 
   <gresource prefix="/org/gnome/DejaDup@profile@">
-    <!-- ui files that gtk knows about -->
-    <file preprocess="xml-stripblanks" alias="gtk/help-overlay.ui">help-overlay.ui</file>
+    <!-- ui files that adwaita knows about -->
+    <file preprocess="xml-stripblanks" alias="shortcuts-dialog.ui">shortcuts-dialog.ui</file>
 
     <!-- icons -->
     <file preprocess="xml-stripblanks" alias="icons/scalable/actions/external-link-symbolic.svg">icons/external-link-symbolic.svg</file>
