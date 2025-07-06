@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-06-15 23:11+0000\n"
-"PO-Revision-Date: 2025-06-17 09:35+0800\n"
+"POT-Creation-Date: 2025-07-06 00:59+0000\n"
+"PO-Revision-Date: 2025-07-06 15:22+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -235,31 +235,31 @@ msgstr "恢复失败；已经有一个正在执行的操作"
 msgid "There's already an ongoing operation"
 msgstr "已经有一个正在执行的操作"
 
-#: app/OperationLauncher.vala:183
+#: app/OperationLauncher.vala:212
 msgid "Failed to Open URL"
 msgstr "打开 URL 失败"
 
-#: app/OperationLauncher.vala:232 app/OperationWrapper.vala:189
+#: app/OperationLauncher.vala:261 app/OperationWrapper.vala:189
 msgid "Backup completed"
 msgstr "备份完成"
 
-#: app/OperationLauncher.vala:234
+#: app/OperationLauncher.vala:263
 msgid "But not all files were successfully backed up"
 msgstr "但不是所有文件都被成功备份"
 
-#: app/OperationLauncher.vala:237 app/OperationWrapper.vala:191
+#: app/OperationLauncher.vala:266 app/OperationWrapper.vala:191
 msgid "Restore completed"
 msgstr "恢复完成"
 
-#: app/OperationLauncher.vala:239
+#: app/OperationLauncher.vala:268
 msgid "But not all files were successfully restored"
 msgstr "但不是所有文件都被成功恢复"
 
-#: app/OperationLauncher.vala:255
+#: app/OperationLauncher.vala:284
 msgid "Backup in progress"
 msgstr "备份正在进行"
 
-#: app/OperationLauncher.vala:266
+#: app/OperationLauncher.vala:295
 msgid "Restore in progress"
 msgstr "恢复正在进行"
 
@@ -377,23 +377,23 @@ msgid "None"
 msgstr "无"
 
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:49
+#: app/RecentBackupRow.vala:53
 msgid "Today"
 msgstr "今天"
 
-#: app/RecentBackupRow.vala:51
+#: app/RecentBackupRow.vala:55
 msgid "Yesterday"
 msgstr "昨天"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:60
+#: app/RecentBackupRow.vala:64
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
 msgstr[0] "%d 天前"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:78
+#: app/RecentBackupRow.vala:82
 msgctxt "backups"
 msgid "None"
 msgstr "无"
@@ -430,7 +430,7 @@ msgstr "显示版本"
 msgid "Immediately start a backup"
 msgstr "立即开始备份"
 
-#: app/main.vala:288
+#: app/main.vala:293
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -461,7 +461,7 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:348 data/app.metainfo.xml.in:11 data/ui/MainWindow.blp:11
+#: app/main.vala:353 data/app.metainfo.xml.in:11 data/ui/MainWindow.blp:11
 #: data/ui/OverviewPage.blp:11 data/ui/WelcomePage.blp:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup 备份"
@@ -569,11 +569,19 @@ msgid "The number of days between backups."
 msgstr "备份之间间隔的天数。"
 
 #: data/app.gschema.xml.in:60
+msgid "When automatic backups were enabled"
+msgstr "自动备份启用时"
+
+#: data/app.gschema.xml.in:61
+msgid "This time should be in ISO 8601 format."
+msgstr "该时间应为 ISO 8601 格式。"
+
+#: data/app.gschema.xml.in:65
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about backing up"
 msgstr "Déjà Dup 上一次检查是否应该提示备份的时间"
 
-#: data/app.gschema.xml.in:61
+#: data/app.gschema.xml.in:66
 msgid ""
 "When a user logs in, the Déjà Dup monitor checks whether it should prompt "
 "about backing up. This is used to increase discoverability for users that "
@@ -583,12 +591,12 @@ msgstr ""
 "当用户登录后，Déjà Dup 监视器会检查是否应该提示备份。这是用于对备份不了解的用"
 "户增加其可发现性。该时间应为 ISO 8601 格式，或设为“disabled”来关闭检查。"
 
-#: data/app.gschema.xml.in:65
+#: data/app.gschema.xml.in:70
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
 msgstr "Déjà Dup 上一次检查是否应该提示确认您的密码的时间"
 
-#: data/app.gschema.xml.in:66
+#: data/app.gschema.xml.in:71
 msgid ""
 "In order to prevent you from forgetting your passwords, Déjà Dup will "
 "occasionally notify you to confirm the password. This time should be either "
@@ -597,11 +605,11 @@ msgstr ""
 "为了防止您忘记密码，Déjà Dup 会不时通知您确认密码。该时间应为 ISO 8601 格式，"
 "或设为“disabled”来关闭检查。"
 
-#: data/app.gschema.xml.in:70
+#: data/app.gschema.xml.in:75
 msgid "How long to keep backup files"
 msgstr "备份文件要保存多长时间"
 
-#: data/app.gschema.xml.in:71
+#: data/app.gschema.xml.in:76
 msgid ""
 "The number of days to keep backup files on the backup location. A value of 0 "
 "means forever. This is a minimum number of days; the files may be kept "
@@ -610,62 +618,62 @@ msgstr ""
 "在备份位置上保存备份文件的天数。值为 0 表示永久。这是最短的保存天数；文件可能"
 "会保存更长时间。"
 
-#: data/app.gschema.xml.in:75
+#: data/app.gschema.xml.in:80
 msgid "How long to wait between full backups"
 msgstr "完整备份之间的间隔时间"
 
-#: data/app.gschema.xml.in:76
+#: data/app.gschema.xml.in:81
 msgid ""
 "Déjà Dup needs to occasionally make fresh full backups. This is the number "
 "of days to wait between full backups."
 msgstr "Déjà Dup 有时需要进行全新完整备份。这是完整备份之间的间隔天数。"
 
-#: data/app.gschema.xml.in:80
+#: data/app.gschema.xml.in:85
 msgid "Whether to use metered networks"
 msgstr "是否使用按流量计费的网络"
 
-#: data/app.gschema.xml.in:81
+#: data/app.gschema.xml.in:86
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups over metered network "
 "connections (like 4G)."
 msgstr ""
 "如果为假，则 Déjà Dup 会避免在按流量计费的网络连接（例如 4G）上运行计划备份。"
 
-#: data/app.gschema.xml.in:85
+#: data/app.gschema.xml.in:90
 msgid "Whether to ignore Power Saver mode"
 msgstr "是否忽略省电模式"
 
-#: data/app.gschema.xml.in:86
+#: data/app.gschema.xml.in:91
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups during Power Saver "
 "mode."
 msgstr "如果为假，则 Déjà Dup 会避免在省电模式时运行计划备份。"
 
-#: data/app.gschema.xml.in:90
+#: data/app.gschema.xml.in:95
 msgid "Command to run before the backup tool"
 msgstr "使用备份工具前要运行的命令"
 
-#: data/app.gschema.xml.in:91
+#: data/app.gschema.xml.in:96
 msgid ""
 "Useful if you need to manually mount a folder, for example. If this command "
 "fails, the backup won't start."
 msgstr "可以用于比如您需要手动挂载文件夹的情况。如果该命令失败，不会开始备份。"
 
-#: data/app.gschema.xml.in:95
+#: data/app.gschema.xml.in:100
 msgid "Command to run after the backup tool"
 msgstr "使用备份工具后要运行的命令"
 
-#: data/app.gschema.xml.in:96
+#: data/app.gschema.xml.in:101
 msgid ""
 "Useful if you need to clean up after your setup command. Failures are "
 "ignored."
 msgstr "可以用于比如您需要在备份命令后进行清理。失败将被忽略。"
 
-#: data/app.gschema.xml.in:100
+#: data/app.gschema.xml.in:105
 msgid "Command to run around the backup tool"
 msgstr "使用备份工具时要运行的命令"
 
-#: data/app.gschema.xml.in:101
+#: data/app.gschema.xml.in:106
 msgid ""
 "Useful if you need to limit resources or otherwise wrap the execution of the "
 "tool command. An example value might be 'trickle -u 500' which would result "
@@ -674,79 +682,79 @@ msgstr ""
 "可以用于比如您需要限制资源或包裹工具命令的执行。例如使用设定值“trickle -u "
 "500”会导致 deja-dup 运行“trickle -u 500 duplicity …”。"
 
-#: data/app.gschema.xml.in:141
+#: data/app.gschema.xml.in:146
 msgid "Type of location to store backup"
 msgstr "存储备份的位置的类型"
 
-#: data/app.gschema.xml.in:142
+#: data/app.gschema.xml.in:147
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
 msgstr "备份位置的类型。如果为“auto”，将会基于可用的位置来选择默认值。"
 
-#: data/app.gschema.xml.in:155 data/app.gschema.xml.in:178
-#: data/app.gschema.xml.in:191 data/app.gschema.xml.in:199
-#: data/app.gschema.xml.in:206 data/app.gschema.xml.in:218
+#: data/app.gschema.xml.in:160 data/app.gschema.xml.in:183
+#: data/app.gschema.xml.in:196 data/app.gschema.xml.in:204
+#: data/app.gschema.xml.in:211 data/app.gschema.xml.in:223
 msgid "The folder where backups are stored"
 msgstr "存储备份的文件夹"
 
-#: data/app.gschema.xml.in:156
+#: data/app.gschema.xml.in:161
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
 msgstr "存储备份的文件夹层次结构。路径可以为绝对路径或相对于您的主目录的路径。"
 
-#: data/app.gschema.xml.in:163
+#: data/app.gschema.xml.in:168
 msgid "UUID"
 msgstr "UUID"
 
-#: data/app.gschema.xml.in:164
+#: data/app.gschema.xml.in:169
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
 msgstr "该驱动器的唯一文件系统标识符，用于在插入该驱动器时进行识别。"
 
-#: data/app.gschema.xml.in:168 data/ui/Browser.blp:77
+#: data/app.gschema.xml.in:173 data/ui/Browser.blp:77
 msgid "Name"
 msgstr "名称"
 
-#: data/app.gschema.xml.in:169
+#: data/app.gschema.xml.in:174
 msgid "The name of the external drive."
 msgstr "外部驱动器的名称。"
 
-#: data/app.gschema.xml.in:173
+#: data/app.gschema.xml.in:178
 msgid "Icon"
 msgstr "图标"
 
-#: data/app.gschema.xml.in:174
+#: data/app.gschema.xml.in:179
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "外部驱动器的图标，是一个序列化的 GIcon。"
 
-#: data/app.gschema.xml.in:179
+#: data/app.gschema.xml.in:184
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
 msgstr "存储备份的文件夹层次结构。路径是相对于该驱动器的。"
 
-#: data/app.gschema.xml.in:186
+#: data/app.gschema.xml.in:191
 msgid "The server address"
 msgstr "服务器地址"
 
-#: data/app.gschema.xml.in:187
+#: data/app.gschema.xml.in:192
 msgid "The URI of the remote server location."
 msgstr "远程服务器位置的 URI。"
 
-#: data/app.gschema.xml.in:192 data/app.gschema.xml.in:219
+#: data/app.gschema.xml.in:197 data/app.gschema.xml.in:224
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
 msgstr "存储备份的文件夹层次结构。路径可以为绝对路径或相对于该主机的路径。"
 
-#: data/app.gschema.xml.in:213
+#: data/app.gschema.xml.in:218
 msgid "The Rclone remote"
 msgstr "Rclone 远程备份"
 
-#: data/app.gschema.xml.in:214
+#: data/app.gschema.xml.in:219
 msgid ""
 "The name of a pre-configured Rclone remote. See Rclone documentation for how "
 "to configure one."
@@ -1122,54 +1130,54 @@ msgstr "创建您的第一个备份(_B)…"
 msgid "_Restore From a Previous Backup…"
 msgstr "从以前的备份中恢复(_R)…"
 
-#: data/ui/help-overlay.blp:17
+#: data/ui/shortcuts-dialog.blp:12
 msgctxt "shortcut window"
 msgid "General"
 msgstr "常规"
 
-#: data/ui/help-overlay.blp:21
+#: data/ui/shortcuts-dialog.blp:16
 msgctxt "shortcut window"
 msgid "Show help"
 msgstr "显示帮助"
 
-#: data/ui/help-overlay.blp:26
+#: data/ui/shortcuts-dialog.blp:21
 msgctxt "shortcut window"
 msgid "Open menu"
 msgstr "打开菜单"
 
-#: data/ui/help-overlay.blp:31
+#: data/ui/shortcuts-dialog.blp:26
 msgctxt "shortcut window"
 msgid "Quit"
 msgstr "退出"
 
-#: data/ui/help-overlay.blp:36
+#: data/ui/shortcuts-dialog.blp:31
 msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "快捷键"
 
-#: data/ui/help-overlay.blp:41
+#: data/ui/shortcuts-dialog.blp:36
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "浏览已备份的文件"
 
-#: data/ui/help-overlay.blp:45
+#: data/ui/shortcuts-dialog.blp:40
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "搜索"
 
-#: data/ui/help-overlay.blp:50
+#: data/ui/shortcuts-dialog.blp:45
 msgctxt "shortcut window"
 msgid "Go up"
 msgstr "向上"
 
-#: data/ui/help-overlay.blp:55
+#: data/ui/shortcuts-dialog.blp:50
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "全选"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:495
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:561
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%2$s 上的 %1$s"
@@ -1325,22 +1333,22 @@ msgid "Samba network locations must include both a hostname and a share name."
 msgstr "Samba 网络位置必须包含主机名和共享名称。"
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:551
+#: libdeja/CommonUtils.vala:617
 #, c-format
 msgid "Home (%s)"
 msgstr "主文件夹（%s）"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:556
+#: libdeja/CommonUtils.vala:622
 msgid "Home"
 msgstr "主文件夹"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:561
+#: libdeja/CommonUtils.vala:627
 msgid "Trash"
 msgstr "回收站"
 
-#: libdeja/CommonUtils.vala:625
+#: libdeja/CommonUtils.vala:691
 msgid "Backup encryption password"
 msgstr "备份加密密码"
 
@@ -1391,38 +1399,38 @@ msgstr "正在准备…"
 msgid "Custom tool setup failed."
 msgstr "自定义工具创建失败。"
 
-#: libdeja/Operation.vala:256
+#: libdeja/Operation.vala:269
 msgid "Once granted, Backups will automatically continue"
 msgstr "一旦授权，备份将自动继续"
 
-#: libdeja/Operation.vala:259
+#: libdeja/Operation.vala:272
 msgid ""
 "Note that you will have to grant access every time because your desktop "
 "session does not support saving credentials"
 msgstr "请注意由于您的桌面会话不支持保存凭证您将需要每次授权访问"
 
-#: libdeja/Operation.vala:264
+#: libdeja/Operation.vala:277
 msgid "_Grant Access…"
 msgstr "授权访问(_G)…"
 
-#: libdeja/Operation.vala:600
+#: libdeja/Operation.vala:613
 msgid "In order to continue, the following packages need to be installed:"
 msgstr "要继续，需要安装下列软件包："
 
-#: libdeja/Operation.vala:604
+#: libdeja/Operation.vala:617
 msgid "Required packages need to be installed."
 msgstr "需要安装必需的软件包。"
 
-#: libdeja/Operation.vala:605
+#: libdeja/Operation.vala:618
 msgid "Required Packages"
 msgstr "需要的软件包"
 
-#: libdeja/Operation.vala:605
+#: libdeja/Operation.vala:618
 msgctxt "verb"
 msgid "_Install"
 msgstr "安装(_I)"
 
-#: libdeja/Operation.vala:627
+#: libdeja/Operation.vala:640
 msgid "Installing packages…"
 msgstr "正在安装软件包…"
 
