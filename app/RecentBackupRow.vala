@@ -18,9 +18,13 @@ public class RecentBackupRow : Adw.ActionRow
 
   bool is_same_day(DateTime one, DateTime two)
   {
+    var one_local = one.to_local();
+    var two_local = two.to_local();
+
     int ny, nm, nd, dy, dm, dd;
-    one.get_ymd(out ny, out nm, out nd);
-    two.get_ymd(out dy, out dm, out dd);
+    one_local.get_ymd(out ny, out nm, out nd);
+    two_local.get_ymd(out dy, out dm, out dd);
+
     return (ny == dy && nm == dm && nd == dd);
   }
 
