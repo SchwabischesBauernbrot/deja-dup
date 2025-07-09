@@ -92,19 +92,19 @@ SPDX-FileCopyrightText: Michael Terry
        screenshots first, then edit the link in a second commit once you know the hash. -->
   <screenshots>
     <screenshot type="default" environment="gnome">
-      <image type="source" width="772" height="582">https://gitlab.gnome.org/World/deja-dup/raw/3e82b94ac5de0a6bebd3fc3760a5879f0c112503/data/screenshots/1-main.png</image>
+      <image type="source" width="600" height="510">https://gitlab.gnome.org/World/deja-dup/raw/5eb7c162eee7768e9c970e02c1d57a9483c05983/data/screenshots/1-main.png</image>
       <caption>Back up your files automatically — set it and forget it</caption>
     </screenshot>
     <screenshot environment="gnome">
-      <image type="source" width="772" height="582">https://gitlab.gnome.org/World/deja-dup/raw/3e82b94ac5de0a6bebd3fc3760a5879f0c112503/data/screenshots/2-restore.png</image>
+      <image type="source" width="600" height="510">https://gitlab.gnome.org/World/deja-dup/raw/5eb7c162eee7768e9c970e02c1d57a9483c05983/data/screenshots/2-restore.png</image>
       <caption>Restoring is a breeze — choose a backup and then copy files out using your file manager</caption>
     </screenshot>
     <screenshot environment="gnome">
-      <image type="source" width="772" height="582">https://gitlab.gnome.org/World/deja-dup/raw/3e82b94ac5de0a6bebd3fc3760a5879f0c112503/data/screenshots/3-preferences.png</image>
+      <image type="source" width="600" height="510">https://gitlab.gnome.org/World/deja-dup/raw/5eb7c162eee7768e9c970e02c1d57a9483c05983/data/screenshots/3-storage.png</image>
       <caption>Back up to the cloud, a network server, or a local drive</caption>
     </screenshot>
     <screenshot environment="gnome">
-      <image type="source" width="772" height="582">https://gitlab.gnome.org/World/deja-dup/raw/3e82b94ac5de0a6bebd3fc3760a5879f0c112503/data/screenshots/4-folders.png</image>
+      <image type="source" width="600" height="510">https://gitlab.gnome.org/World/deja-dup/raw/5eb7c162eee7768e9c970e02c1d57a9483c05983/data/screenshots/4-folders.png</image>
       <caption>Take control of your backup by choosing exactly which folders to include</caption>
     </screenshot>
   </screenshots>
