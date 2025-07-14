@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-14 14:01+0000\n"
-"PO-Revision-Date: 2025-03-14 19:05+0200\n"
+"POT-Creation-Date: 2025-07-06 00:59+0000\n"
+"PO-Revision-Date: 2025-07-14 09:44+0300\n"
 "Last-Translator: Jiri Grönroos <jiri.gronroos+l10n@iki.fi>\n"
 "Language-Team: Finnish <fi@li.org>\n"
 "Language: fi\n"
@@ -17,358 +17,60 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Poedit 3.4.4\n"
-
-#: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
-msgid "Co_ntinue"
-msgstr "_Jatka"
-
-#: app/Assistant.vala:293
-msgctxt "verb"
-msgid "_Test"
-msgstr "_Testaa"
-
-#: app/Assistant.vala:329
-msgid "_Pause"
-msgstr "_Keskeytä"
-
-#: app/Assistant.vala:332
-msgid "_Back"
-msgstr "_Edellinen"
-
-#: app/Assistant.vala:334
-msgid "_Close"
-msgstr "_Sulje"
-
-#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
-#: data/ui/PassphraseDialog.ui:33
-msgid "_Cancel"
-msgstr "_Peru"
-
-#: app/Assistant.vala:350
-msgid "_Forward"
-msgstr "_Seuraava"
-
-#: app/AssistantBackup.vala:21
-msgctxt "back up is verb"
-msgid "Back Up"
-msgstr "Varmuuskopioi"
-
-#: app/AssistantBackup.vala:28
-msgctxt "back up is verb"
-msgid "_Back Up"
-msgstr "Va_rmuuskopioi"
-
-#: app/AssistantBackup.vala:67
-msgid ""
-"The following folders cannot be backed up because Backups does not have "
-"access to them:"
-msgstr ""
-"Seuraavia kansioita ei voida varmuuskopioida, koska "
-"varmuuskopiointisovelluksella ei ole pääsyä niihin:"
-
-#: app/AssistantBackup.vala:83
-msgid "Creating the first backup.  This may take a while."
-msgstr "Tehdään ensimmäinen varmuuskopio. Tämä saattaa kestää hetken."
-
-#: app/AssistantBackup.vala:84
-msgid ""
-"Creating a fresh backup to protect against backup corruption.  This will "
-"take longer than normal."
-msgstr ""
-"Luodaan puhdas varmuuskopio sen suojaamiseksi tiedoston korruptiolta. Tämä "
-"voi kestää tavallista pidempään."
-
-#. Translators:  This is the phrase 'Backing up' in the larger phrase
-#. "Backing up '%s'".  %s is a filename.
-#: app/AssistantBackup.vala:99
-msgid "Backing up:"
-msgstr "Varmuuskopioidaan:"
-
-#: app/AssistantBackup.vala:108
-msgid "Backup Failed"
-msgstr "Varmuuskopiointi epäonnistui"
-
-#: app/AssistantBackup.vala:111
-msgid "Backup Finished"
-msgstr "Varmuuskopio on valmis"
-
-#. Also leave ourselves up if we just finished a restore test.
-#: app/AssistantBackup.vala:115
-msgid "Your files were successfully backed up and tested."
-msgstr "Tiedostosi varmuuskopioitiin ja testattiin onnistuneesti."
-
-#: app/AssistantBackup.vala:122
-msgid "Backing Up…"
-msgstr "Varmuuskopioidaan…"
-
-#. In the unlikely event the user turned on automatic backups but never
-#. made a backup, we should tell them if we start up and need to be
-#. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:945
-msgid "Backups needs your input to continue"
-msgstr "Varmuuskopiot vaatii syötettäsi jatkaakseen"
-
-#: app/AssistantBackup.vala:149
-msgid "Backup in progress"
-msgstr "Varmuuskopiointi on meneillään"
-
-#: app/AssistantLocation.vala:15
-msgid "Restore From Where?"
-msgstr "Mistä palautetaan?"
-
-#: app/AssistantLocation.vala:23
-msgid "_Search"
-msgstr "_Etsi"
-
-#: app/AssistantOperation.vala:173
-msgid "Scanning:"
-msgstr "Kartoitetaan:"
-
-#: app/AssistantOperation.vala:174
-msgid "Scanning…"
-msgstr "Kartoitetaan…"
-
-#: app/AssistantOperation.vala:278
-msgid "_Details"
-msgstr "_Yksityiskohdat"
-
-#: app/AssistantOperation.vala:325 app/Browser.vala:320
-msgid "In order to continue, the following packages need to be installed:"
-msgstr "Seuraavat paketit tulee asentaa, jotta toimintaa voidaan jatkaa:"
-
-#: app/AssistantOperation.vala:357
-msgid "Wrong encryption password. Try again."
-msgstr "Virheellinen salauksen salasana. Yritä uudelleen."
-
-#. always default to encrypted
-#: app/AssistantOperation.vala:368
-msgid ""
-"You will need your password to restore your files. You might want to write "
-"it down."
-msgstr ""
-"Tarvitset salasanan palautusta varten. Varmista siis, että salasana on "
-"varmassa tallessa tai pysyy muistissasi."
-
-#: app/AssistantOperation.vala:369
-msgid "_Password-protect your backup"
-msgstr "_Suojaa varmuuskopio salasanalla"
-
-#: app/AssistantOperation.vala:376 app/AssistantOperation.vala:419
-#: app/Browser.vala:193
-msgid "E_ncryption password"
-msgstr "_Salauksen salasana"
-
-#: app/AssistantOperation.vala:385
-msgid "Confir_m password"
-msgstr "Va_hvista salasana"
-
-#: app/AssistantOperation.vala:407
-msgid ""
-"In order to check that you will be able to retrieve your files in the case "
-"of an emergency, please enter your encryption password again to perform a "
-"brief restore test."
-msgstr ""
-"Anna salaamiseen käyttämäsi salasana uudelleen, jotta varmuuskopioiden "
-"palauttamista on mahdollista testata."
-
-#: app/AssistantOperation.vala:426
-msgid "Test every two _months"
-msgstr "Testaa _kahden kuukauden välein"
-
-#: app/AssistantOperation.vala:453
-msgid "_Grant Access"
-msgstr "_Salli pääsy"
-
-#: app/AssistantOperation.vala:555
-msgid "Install Packages"
-msgstr "Asenna paketit"
-
-#: app/AssistantOperation.vala:570
-msgid "Summary"
-msgstr "Yhteenveto"
-
-#: app/AssistantOperation.vala:592
-msgid "Restore Test"
-msgstr "Palautustesti"
-
-#: app/AssistantOperation.vala:600
-msgid "Grant Access"
-msgstr "Salli pääsy"
-
-#: app/AssistantOperation.vala:607 app/AssistantOperation.vala:859
-msgid "Encryption Password Needed"
-msgstr "Salauksen salasana vaaditaan"
-
-#: app/AssistantOperation.vala:857
-msgid "Require Password?"
-msgstr "Vaaditaanko salasana?"
-
-#: app/AssistantOperation.vala:896
-msgid "Backups needs your encryption password to continue"
-msgstr "Varmuuskopion salauksen salasana vaaditaan"
-
-#: app/AssistantOperation.vala:987 data/ui/Browser.ui:277
-msgctxt "verb"
-msgid "_Install"
-msgstr "_Asenna"
-
-#: app/AssistantOperation.vala:992 app/Browser.vala:322
-msgid "Backups needs to install packages to continue"
-msgstr "Varmuuskopiot vaatii paketteja asennettavaksi jatkaakseen"
-
-#: app/AssistantRestore.vala:59 data/ui/MainWindow.ui:38
-msgid "Restore"
-msgstr "Palauta"
-
-#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:43
-msgid "_Restore"
-msgstr "_Palauta"
-
-#: app/AssistantRestore.vala:152
-msgid "Restore files to _original locations"
-msgstr "Palauta tiedostot  _niiden alkuperäisiin sijainteihin"
-
-#: app/AssistantRestore.vala:166
-msgid "Restore to _specific folder"
-msgstr "Palauta _tiettyyn kansioon"
-
-#: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
-#: data/ui/ConfigLocationGroup.ui:50 data/ui/ConfigLocationGroup.ui:97
-#: data/ui/ConfigLocationGroup.ui:106 data/ui/ConfigLocationGroup.ui:115
-#: data/ui/ConfigLocationGroup.ui:168
-msgid "_Folder"
-msgstr "_Kansio"
-
-#: app/AssistantRestore.vala:201
-msgid "Backups does not have permission to restore the following files:"
-msgstr ""
-"Varmuuskopiosovelluksella ei ole oikeutta palauttaa seuraavia tiedostoja:"
-
-#: app/AssistantRestore.vala:264
-msgid "Backup location"
-msgstr "Varmuuskopion sijainti"
-
-#. Translators: label for the date from which we are restoring
-#: app/AssistantRestore.vala:279
-msgid "Restore date"
-msgstr "Palauta päivämäärä"
-
-#. Translators: label for the folder into which we putting restored files
-#: app/AssistantRestore.vala:288
-msgid "Restore folder"
-msgstr "Palautuskansio"
-
-#: app/AssistantRestore.vala:312
-msgid "Checking for Backups…"
-msgstr "Tarkistetaan varmuuskopioita…"
-
-#: app/AssistantRestore.vala:320
-msgid "Restore From When?"
-msgstr "Palautetaan ajankohdasta?"
-
-#: app/AssistantRestore.vala:331
-msgid "Restore to Where?"
-msgstr "Minne palautetaan?"
-
-#. Translators:  This is the word 'Restoring' in the phrase
-#. "Restoring '%s'".  %s is a filename.
-#: app/AssistantRestore.vala:364
-msgid "Restoring:"
-msgstr "Palautetaan tiedostoa:"
-
-#: app/AssistantRestore.vala:376
-msgid "No backups to restore"
-msgstr "Ei palautettavia varmuuskopioita"
-
-#: app/AssistantRestore.vala:454
-msgid "Original location"
-msgstr "Alkuperäinen sijainti"
-
-#: app/AssistantRestore.vala:468
-msgid "File to restore"
-msgid_plural "Files to restore"
-msgstr[0] "Palautettava tiedosto"
-msgstr[1] "Palautettavat tiedostot"
-
-#: app/AssistantRestore.vala:493
-msgid "Restore Failed"
-msgstr "Palauttaminen epäonnistui"
-
-#: app/AssistantRestore.vala:495
-msgid "Restore Finished"
-msgstr "Palauttaminen suoritettu"
-
-#. if it *is* visible, a header will be set already
-#: app/AssistantRestore.vala:498
-msgid "Your files were successfully restored."
-msgstr "Tiedostojesi palauttaminen onnistui."
-
-#: app/AssistantRestore.vala:501
-msgid "Your file was successfully restored."
-msgid_plural "Your files were successfully restored."
-msgstr[0] "Tiedosto palautettiin onnistuneesti."
-msgstr[1] "Tiedostot palautettiin onnistuneesti."
-
-#: app/AssistantRestore.vala:508 libdeja/Operation.vala:49
-msgid "Restoring…"
-msgstr "Palautetaan…"
-
-#: app/AssistantRestore.vala:578
-msgid "Restore in progress"
-msgstr "Palauttaminen on meneillään"
+"X-Generator: Poedit 3.6\n"
 
 #: app/Background.vala:79
 msgid "Cannot back up automatically"
 msgstr "Automaattinen varmuuskopiointi ei onnistu"
 
-#: app/Browser.vala:250
-msgid "Authentication needed"
-msgstr "Tunnistautuminen vaaditaan"
+#: app/BrowserPage.vala:130
+msgctxt "noun"
+msgid "Search"
+msgstr "Haku"
 
-#: app/Browser.vala:430 libdeja/duplicity/DuplicityJob.vala:1012
-msgid "No backup files found"
-msgstr "Varmuuskopiotiedostoja ei löytynyt"
+#: app/BrowserPage.vala:134 data/ui/Browser.blp:25 data/ui/Browser.blp:69
+msgid "Files"
+msgstr "Tiedostot"
 
-#: app/ConfigAutoBackupRow.vala:21
+#: app/ConfigAutoBackupRow.vala:22
 msgid "Back Up _Automatically"
 msgstr "Varmuuskopioi _automaattisesti"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:37
-msgid "Next backup is today."
-msgstr "Seuraava varmuuskopiointi suoritetaan tänään."
-
-#. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:39
-msgid "Next backup would be today."
-msgstr "Seuraava varmuuskopiointi suoritettaisiin tänään."
-
-#. Translators: this is used when automatic updates are enabled
 #: app/ConfigAutoBackupRow.vala:46
-msgid "Next backup is tomorrow."
-msgstr "Seuraava varmuuskopiointi suoritetaan huomenna."
+msgid "Next backup is today"
+msgstr "Seuraava varmuuskopiointi suoritetaan tänään"
 
 #. Translators: this is used when automatic updates are disabled
 #: app/ConfigAutoBackupRow.vala:48
-msgid "Next backup would be tomorrow."
-msgstr "Seuraava varmuuskopiointi suoritettaisiin huomenna."
+msgid "Next backup would be today"
+msgstr "Seuraava varmuuskopiointi suoritettaisiin tänään"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:56
-#, c-format
-msgid "Next backup is %d day from now."
-msgid_plural "Next backup is %d days from now."
-msgstr[0] "Seuraava varmuuskopiointi suoritetaan %d päivän päästä."
-msgstr[1] "Seuraava varmuuskopiointi suoritetaan %d päivän päästä."
+#: app/ConfigAutoBackupRow.vala:55
+msgid "Next backup is tomorrow"
+msgstr "Seuraava varmuuskopiointi suoritetaan huomenna"
 
 #. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:61
+#: app/ConfigAutoBackupRow.vala:57
+msgid "Next backup would be tomorrow"
+msgstr "Seuraava varmuuskopiointi suoritettaisiin huomenna"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:65
 #, c-format
-msgid "Next backup would be %d day from now."
-msgid_plural "Next backup would be %d days from now."
-msgstr[0] "Seuraava varmuuskopiointi suoritettaisiin %d päivän päästä."
-msgstr[1] "Seuraava varmuuskopiointi suoritettaisiin %d päivän päästä."
+msgid "Next backup is %d day from now"
+msgid_plural "Next backup is %d days from now"
+msgstr[0] "Seuraava varmuuskopiointi suoritetaan %d päivän päästä"
+msgstr[1] "Seuraava varmuuskopiointi suoritetaan %d päivän päästä"
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:70
+#, c-format
+msgid "Next backup would be %d day from now"
+msgid_plural "Next backup would be %d days from now"
+msgstr[0] "Seuraava varmuuskopiointi suoritettaisiin %d päivän päästä"
+msgstr[1] "Seuraava varmuuskopiointi suoritettaisiin %d päivän päästä"
 
 #: app/ConfigDeleteRow.vala:12
 msgid "At least three months"
@@ -393,16 +95,21 @@ msgid_plural "At least %d days"
 msgstr[0] "Vähintään %d päivä"
 msgstr[1] "Vähintään %d päivää"
 
-#: app/ConfigFolderPage.vala:23
+#: app/ConfigFolderPage.vala:21
 msgid "Reset All Folders?"
 msgstr "Nollataanko kaikki kansiot?"
 
-#: app/ConfigFolderPage.vala:24
+#: app/ConfigFolderPage.vala:22
 msgid "All changes to backed up and ignored folders will be lost."
 msgstr ""
 "Kaikki muutokset varmuuskopioituihin ja ohitettuihin kansioihin menetetään."
 
-#: app/ConfigFolderPage.vala:27
+#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:381
+#: data/ui/ActionDialog.blp:22 data/ui/PassphraseDialog.blp:53
+msgid "_Cancel"
+msgstr "_Peru"
+
+#: app/ConfigFolderPage.vala:25
 msgid "Rese_t"
 msgstr "_Nollaa"
 
@@ -476,25 +183,21 @@ msgstr[1] "%d päivän välein"
 msgid "Use _Restic for new backups"
 msgstr "Käytä _Resticiä uusille varmuuskopioille"
 
-#: app/FileStore.vala:196
+#: app/FileStore.vala:193
 msgid "File"
 msgstr "Tiedosto"
 
-#: app/FileStore.vala:198
+#: app/FileStore.vala:195
 msgid "Link"
 msgstr "Linkki"
 
-#: app/FileStore.vala:200
+#: app/FileStore.vala:197
 msgid "Folder"
 msgstr "Kansio"
 
 #: app/FolderChooserButton.vala:21
 msgid "Choose Folder"
 msgstr "Valitse kansio"
-
-#: app/MountOperationAssistant.vala:68
-msgid "Location not available"
-msgstr "Sijainti ei saatavilla"
 
 #: app/Notifications.vala:24
 msgid "Starting scheduled backup"
@@ -504,36 +207,11 @@ msgstr "Käynnistetään ajastettu varmuuskopiointi"
 msgid "Scheduled backup delayed"
 msgstr "Ajastettu varmuuskopio viivästynyt"
 
-#: app/Notifications.vala:36
-msgid "Backup completed"
-msgstr "Varmuuskopionti valmistui"
-
-#: app/Notifications.vala:41
-msgid "Backup finished"
-msgstr "Varmuuskopiointi valmis"
-
-#: app/Notifications.vala:42
-msgid "But not all files were successfully backed up."
-msgstr "Mutta kaikkia tiedostoja ei varmuuskopioitu onnistuneesti."
-
-#: app/Notifications.vala:46 data/ui/SnapBanner.ui:12
-msgid "This snap release is deprecated and might not receive updates."
-msgstr ""
-"Tämä snap-julkaisu on vanhennettu, eikä se välttämättä saa enää päivityksiä."
-
-#: app/Notifications.vala:58
-msgid "Backup failed"
-msgstr "Varmuuskopiointi epäonnistui"
-
-#: app/Notifications.vala:70
-msgid "Restore failed"
-msgstr "Palauttaminen epäonnistui"
-
-#: app/Notifications.vala:96
+#: app/Notifications.vala:60
 msgid "Keep your files safe by backing up regularly"
 msgstr "Pidä tiedostosi turvassa varmuuskopioimalla ne säännöllisesti"
 
-#: app/Notifications.vala:97
+#: app/Notifications.vala:61
 msgid ""
 "Important documents, data, and settings can be protected by storing them in "
 "a backup. In the case of a disaster, you would be able to recover them from "
@@ -542,55 +220,184 @@ msgstr ""
 "Tärkeät dokumentit, tiedot ja asetukset voidaan suojata tekemällä niistä "
 "varmuuskopiot. Pahimman tapahtuessa voit palauttaa ne varmuuskopiosta."
 
-#: app/Notifications.vala:102
+#: app/Notifications.vala:66
 msgid "Don’t Show Again"
 msgstr "Älä näytä uudelleen"
 
-#: app/Notifications.vala:103
+#: app/Notifications.vala:67
 msgid "Open Backups"
 msgstr "Avaa varmuuskopiosovellus"
 
-#: app/PreferencesDialog.vala:28
+#: app/OperationLauncher.vala:60
+msgid "Failed to start backup; there's already an ongoing operation"
+msgstr ""
+"Varmuuskopioinnin käynnistäminen epäonnistui; toimenpide on jo meneillään"
+
+#: app/OperationLauncher.vala:82
+msgid "Failed to restore; there's already an ongoing operation"
+msgstr "Palautus epäonnistui; toimenpide on jo meneillään"
+
+#: app/OperationLauncher.vala:101 app/OperationLauncher.vala:118
+msgid "There's already an ongoing operation"
+msgstr "Toimenpide on jo meneillään"
+
+#: app/OperationLauncher.vala:212
+msgid "Failed to Open URL"
+msgstr "Verkko-osoiteen avaaminen epäonnistui"
+
+#: app/OperationLauncher.vala:261 app/OperationWrapper.vala:189
+msgid "Backup completed"
+msgstr "Varmuuskopionti valmistui"
+
+#: app/OperationLauncher.vala:263
+msgid "But not all files were successfully backed up"
+msgstr "Mutta kaikkia tiedostoja ei varmuuskopioitu onnistuneesti"
+
+#: app/OperationLauncher.vala:266 app/OperationWrapper.vala:191
+msgid "Restore completed"
+msgstr "Palautus valmistui"
+
+#: app/OperationLauncher.vala:268
+msgid "But not all files were successfully restored"
+msgstr "Mutta kaikkia tiedostoja ei palautettu onnistuneesti"
+
+#: app/OperationLauncher.vala:284
+msgid "Backup in progress"
+msgstr "Varmuuskopiointi on meneillään"
+
+#: app/OperationLauncher.vala:295
+msgid "Restore in progress"
+msgstr "Palauttaminen on meneillään"
+
+#. Note: keep this language in sync with notification sent from OperationLauncher
+#: app/OperationWrapper.vala:172
+msgid "Backup completed, but not all files were successfully backed up"
+msgstr ""
+"Varmuuskopiointi valmistui, mutta kaikkia tiedostoja ei varmuuskopioitu "
+"onnistuneesti"
+
+#: app/OperationWrapper.vala:174
+msgid "Restore completed, but not all files were successfully restored"
+msgstr ""
+"Palautus valmistui, mutta kaikkia tiedostoja ei palautettu onnistuneesti"
+
+#: app/OperationWrapper.vala:176 app/OperationWrapper.vala:247
+#: app/OperationWrapper.vala:294 app/OperationWrapper.vala:377
+msgid "_Details"
+msgstr "_Yksityiskohdat"
+
+#: app/OperationWrapper.vala:179 app/OperationWrapper.vala:252
+msgid "_Close"
+msgstr "_Sulje"
+
+#: app/OperationWrapper.vala:214
+msgid "_Pause"
+msgstr "_Keskeytä"
+
+#: app/OperationWrapper.vala:216
+msgid "_Stop"
+msgstr "_Pysäytä"
+
+#: app/OperationWrapper.vala:238
+msgid "Failed to back up"
+msgstr "Varmuuskopiointi epäonnistui"
+
+#: app/OperationWrapper.vala:243
+msgid "Failed to list files"
+msgstr "Tiedostojen listaaminen epäonnistui"
+
+#: app/OperationWrapper.vala:245
+msgid "Failed to restore"
+msgstr "Palauttaminen epäonnistui"
+
+#: app/OperationWrapper.vala:265
+msgid "E_ncryption password"
+msgstr "_Salauksen salasana"
+
+#: app/OperationWrapper.vala:284 app/OperationWrapper.vala:339
+msgid "_Enter Password…"
+msgstr "_Kirjoita salasana…"
+
+#: app/OperationWrapper.vala:288
+msgid "Wrong encryption password, try again"
+msgstr "Virheellinen salauksen salasana. Yritä uudelleen"
+
+#: app/OperationWrapper.vala:289
+msgid "Wrong Encryption Password"
+msgstr "Virheellinen salauksen salasana"
+
+#: app/OperationWrapper.vala:290
+msgid "Try again."
+msgstr "Yritä uudelleen."
+
+#: app/OperationWrapper.vala:293
+msgid "Encryption setup needed"
+msgstr "Salauksen määritys vaaditaan"
+
+#: app/OperationWrapper.vala:295
+msgid "Require Password?"
+msgstr "Vaaditaanko salasana?"
+
+#: app/OperationWrapper.vala:296
 msgid ""
-"Restic is a another backup tool that can be used under the hood instead of "
-"Duplicity."
+"You will need your password to restore your files. You might want to write "
+"it down."
 msgstr ""
-"Restic on toinen varmuuskopiotyökalu, jota voidaan käyttää \"pellin alla\" "
-"Duplicityn sijaan."
+"Tarvitset salasanan palautusta varten. Varmista siis, että salasana on "
+"varmassa tallessa tai pysyy muistissasi."
 
-#: app/PreferencesDialog.vala:29
+#: app/OperationWrapper.vala:299
+msgid "Encryption password needed"
+msgstr "Tarvitaan kryptauksen salasana"
+
+#: app/OperationWrapper.vala:300
+msgid "Encryption Password Needed"
+msgstr "Salauksen salasana vaaditaan"
+
+#: app/OperationWrapper.vala:305
 msgid ""
-"It is hoped that Restic will enable new features more easily in the future."
+"In order to check that you will be able to retrieve your files in the case "
+"of an emergency, please enter your encryption password again to perform a "
+"brief restore test."
 msgstr ""
-"Resticin toivotaan mahdollistavan uusien ominaisuuksien ottamisen käyttöön "
-"nykyistä helpommin."
+"Anna salaamiseen käyttämäsi salasana uudelleen, jotta varmuuskopioiden "
+"palauttamista on mahdollista testata."
 
-#: app/PreferencesDialog.vala:31
-msgid "This is an experimental feature and may be removed at any time."
-msgstr ""
-"Tämä on kokeellinen ominaisuus ja se saatetaan poistaa milloin tahansa."
+#: app/OperationWrapper.vala:319
+msgid "Enter Password"
+msgstr "Kirjoita salasana"
 
-#: app/PreferencesDialog.vala:32
-msgid "Use caution, but any testing you can manage is appreciated."
-msgstr "Käytä varoen, kaikki testaus on tervetullutta."
+#: app/OperationWrapper.vala:355
+msgid "Authentication needed"
+msgstr "Tunnistautuminen vaaditaan"
 
-#. Translators: the %s formatting is a link start and end.
-#: app/PreferencesDialog.vala:35
-#, c-format
-msgid "Please %sreport%s successes or failures when enabled."
-msgstr "%sIlmoita%s onnistumisista ja epäonnistumisista kun käytössä."
+#: app/OperationWrapper.vala:356
+msgid "_Connect…"
+msgstr "_Yhdistä…"
+
+#: app/OperationWrapper.vala:382
+msgid "Co_ntinue"
+msgstr "_Jatka"
+
+#: app/OverviewPage.vala:106
+msgid "Automatic backups disabled"
+msgstr "Automaattiset varmuuskopiot pois käytöstä"
+
+#: app/OverviewPage.vala:128
+msgid "None"
+msgstr "Ei mitään"
 
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:39
+#: app/RecentBackupRow.vala:53
 msgid "Today"
 msgstr "Tänään"
 
-#: app/RecentBackupRow.vala:41
+#: app/RecentBackupRow.vala:55
 msgid "Yesterday"
 msgstr "Eilen"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:50
+#: app/RecentBackupRow.vala:64
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
@@ -598,19 +405,10 @@ msgstr[0] "%d päivä sitten"
 msgstr[1] "%d päivää sitten"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:62
+#: app/RecentBackupRow.vala:82
 msgctxt "backups"
 msgid "None"
 msgstr "Ei mitään"
-
-#: app/RestoreHeaderBar.vala:19 app/RestoreHeaderBar.vala:20
-msgid "Back"
-msgstr "Takaisin"
-
-#: app/RestoreHeaderBar.vala:26 app/RestoreHeaderBar.vala:27
-#: data/ui/RestoreToolbarView.ui:22
-msgid "Search"
-msgstr "Etsi"
 
 #: app/SavePasswordRow.vala:14
 msgid "_Remember password"
@@ -624,46 +422,27 @@ msgstr "Salasanan muistaminen ei onnistu"
 msgid "Your desktop session does not support saving passwords."
 msgstr "Työpöytäistuntosi ei tue salasanojen tallentamista."
 
-#. Translators: %x is the current date, %X is the current time.
-#. This will be in a list with other strings that just have %x (the
-#. current date).  So make sure if you change this, it still makes
-#. sense in that context.
-#: app/TimeCombo.vala:94
-#, c-format
-msgid "%x %X"
-msgstr "%x %X"
+#: app/SnapshotsPage.vala:125
+msgid "Try closing any open file manager windows and trying again."
+msgstr "Sulje avoinna olevat tiedostonhallinnan ikkunat ja yritä uudelleen."
 
-#: app/WidgetUtils.vala:15
+#: app/SnapshotsPage.vala:129
+msgid "Failed to Open Backup"
+msgstr "Varmuuskopion avaaminen epäonnistui"
+
+#: app/WidgetUtils.vala:14
 msgid "_OK"
 msgstr "_OK"
 
-#: app/WidgetUtils.vala:22
-msgid ""
-"(Note that you will have to grant access every time because your desktop "
-"session does not support saving credentials.)"
-msgstr ""
-
-#: app/main.vala:22 monitor/monitor.vala:19
+#: app/main.vala:15 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "Näytä versiotiedot"
 
-#: app/main.vala:23
-msgid "Restore given files"
-msgstr "Palauta valitut tiedostot"
-
-#: app/main.vala:24
+#: app/main.vala:16
 msgid "Immediately start a backup"
 msgstr "Aloita varmuuskopiointi välittömästi"
 
-#: app/main.vala:90
-msgid "Please list files to restore"
-msgstr "Luettele palautettavat tiedostot"
-
-#: app/main.vala:95 app/main.vala:107
-msgid "An operation is already in progress"
-msgstr "Toimenpide on jo meneillään"
-
-#: app/main.vala:377
+#: app/main.vala:293
 msgid "translator-credits"
 msgstr ""
 "Jiri Grönroos\n"
@@ -689,11 +468,12 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:482 data/app.metainfo.xml.in:11
+#: app/main.vala:353 data/app.metainfo.xml.in:11 data/ui/MainWindow.blp:11
+#: data/ui/OverviewPage.blp:11 data/ui/WelcomePage.blp:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup -varmuuskopiot"
 
-#: data/app.desktop.in:6 data/ui/MainWindow.ui:9
+#: data/app.desktop.in:6 data/ui/SnapshotsPage.blp:11
 msgid "Backups"
 msgstr "Varmuuskopiot"
 
@@ -703,13 +483,13 @@ msgstr "Suojaa itsesi tietojen menetykseltä"
 
 #. These keywords are used when searching for applications in dashes, etc.
 #. Keep the English keywords and add your own keywords in your language, separated by semicolons.
-#: data/app.desktop.in:29
+#: data/app.desktop.in:27
 msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 msgstr ""
-"déjà;deja;dup;archive;archiving;backup;backups;back up;varmuuskopio;"
-"varmistus;"
+"déjà;deja;dup;archive;archiving;backup;backups;back "
+"up;varmuuskopio;varmistus;"
 
-#: data/app.desktop.in:37
+#: data/app.desktop.in:35
 msgid "Back Up"
 msgstr "Varmuuskopiointi"
 
@@ -806,13 +586,21 @@ msgid "The number of days between backups."
 msgstr "Varmuuskopioiden välillä kulunut aika."
 
 #: data/app.gschema.xml.in:60
+msgid "When automatic backups were enabled"
+msgstr "Milloin automaattiset varmuuskopiot otettiin käyttöön"
+
+#: data/app.gschema.xml.in:61
+msgid "This time should be in ISO 8601 format."
+msgstr "Ajan tulee olla standardin ISO 8601 määräämässä muodossa."
+
+#: data/app.gschema.xml.in:65
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about backing up"
 msgstr ""
 "Viimeisin kerta, kun Déjà Dup tarkisti, pitäisikö varmuuskopioinnista "
 "muistuttaa"
 
-#: data/app.gschema.xml.in:61
+#: data/app.gschema.xml.in:66
 msgid ""
 "When a user logs in, the Déjà Dup monitor checks whether it should prompt "
 "about backing up. This is used to increase discoverability for users that "
@@ -825,13 +613,13 @@ msgstr ""
 "tulisi olla joko ‘disabled’, jolloin tarkistus on poistettu käytöstä tai ISO "
 "8601 -muodossa."
 
-#: data/app.gschema.xml.in:65
+#: data/app.gschema.xml.in:70
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
 msgstr ""
 "Viimeisin kerta, kun Déjà Dup tarkisti, pitäisikö sen kysyä salasanaasi"
 
-#: data/app.gschema.xml.in:66
+#: data/app.gschema.xml.in:71
 msgid ""
 "In order to prevent you from forgetting your passwords, Déjà Dup will "
 "occasionally notify you to confirm the password. This time should be either "
@@ -841,11 +629,11 @@ msgstr ""
 "et unohtaisi sitä. Tämä kenttä tulee joko asettaa disabled-tilaan, tai sen "
 "kuuluu sisältää varmistusten välinen aika ISO 8601 -muodossa."
 
-#: data/app.gschema.xml.in:70
+#: data/app.gschema.xml.in:75
 msgid "How long to keep backup files"
 msgstr "Kuinka kauan varmuuskopioita säilytetään"
 
-#: data/app.gschema.xml.in:71
+#: data/app.gschema.xml.in:76
 msgid ""
 "The number of days to keep backup files on the backup location. A value of 0 "
 "means forever. This is a minimum number of days; the files may be kept "
@@ -855,11 +643,11 @@ msgstr ""
 "Arvo 0 tarkoittaa pysyvästi. Tämä on minimiarvo, tiedostoja saatetaan "
 "säilyttää kauemminkin."
 
-#: data/app.gschema.xml.in:75
+#: data/app.gschema.xml.in:80
 msgid "How long to wait between full backups"
 msgstr "Täysien varmuuskopioiden välinen aika"
 
-#: data/app.gschema.xml.in:76
+#: data/app.gschema.xml.in:81
 msgid ""
 "Déjà Dup needs to occasionally make fresh full backups. This is the number "
 "of days to wait between full backups."
@@ -867,11 +655,11 @@ msgstr ""
 "Déjà Dupin on toisinaan tehtävä tuore täysi varmuuskopio. Tämä luku ilmaisee "
 "täysien varmuuskopioiden välisen ajan päivinä."
 
-#: data/app.gschema.xml.in:80
+#: data/app.gschema.xml.in:85
 msgid "Whether to use metered networks"
 msgstr "Käytetäänkö mitattuja verkkoja"
 
-#: data/app.gschema.xml.in:81
+#: data/app.gschema.xml.in:86
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups over metered network "
 "connections (like 4G)."
@@ -879,60 +667,56 @@ msgstr ""
 "Jos väärä (false), Déjà Dup kieltäytyy suorittamasta ajoitettuja "
 "varmuuskopioita mitattujen verkkoyhteyksien kautta (kuten 4G)."
 
-#: data/app.gschema.xml.in:85
+#: data/app.gschema.xml.in:90
 msgid "Whether to ignore Power Saver mode"
-msgstr ""
+msgstr "Jätetäänkö virransäästötila huomiotta"
 
-#: data/app.gschema.xml.in:86
-#, fuzzy
-#| msgid ""
-#| "If false, Déjà Dup will refuse to run scheduled backups over metered "
-#| "network connections (like 4G)."
+#: data/app.gschema.xml.in:91
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups during Power Saver "
 "mode."
 msgstr ""
-"Jos väärä (false), Déjà Dup kieltäytyy suorittamasta ajoitettuja "
-"varmuuskopioita mitattujen verkkoyhteyksien kautta (kuten 4G)."
+"Jos epätosi (false), Déjà Dup kieltäytyy suorittamasta ajoitettuja "
+"varmuuskopioita virransäästötilan aikana."
 
-#: data/app.gschema.xml.in:90
+#: data/app.gschema.xml.in:95
 msgid "Command to run before the backup tool"
 msgstr "Ennen varmuuskopiointityökalua suoritettava komento"
 
-#: data/app.gschema.xml.in:91
+#: data/app.gschema.xml.in:96
 msgid ""
 "Useful if you need to manually mount a folder, for example. If this command "
 "fails, the backup won't start."
 msgstr ""
 
-#: data/app.gschema.xml.in:95
+#: data/app.gschema.xml.in:100
 msgid "Command to run after the backup tool"
 msgstr "Varmuuskopiointityökalun jälkeen suoritettava komento"
 
-#: data/app.gschema.xml.in:96
+#: data/app.gschema.xml.in:101
 msgid ""
 "Useful if you need to clean up after your setup command. Failures are "
 "ignored."
 msgstr ""
 
-#: data/app.gschema.xml.in:100
+#: data/app.gschema.xml.in:105
 #, fuzzy
 #| msgid "Could not start backup tool"
 msgid "Command to run around the backup tool"
 msgstr "Varmuuskopiointityökalun käynnistys ei onnistunut"
 
-#: data/app.gschema.xml.in:101
+#: data/app.gschema.xml.in:106
 msgid ""
 "Useful if you need to limit resources or otherwise wrap the execution of the "
 "tool command. An example value might be 'trickle -u 500' which would result "
 "in deja-dup running 'trickle -u 500 duplicity …'."
 msgstr ""
 
-#: data/app.gschema.xml.in:141
+#: data/app.gschema.xml.in:146
 msgid "Type of location to store backup"
 msgstr "Varmuuskopioiden sijainnin tyyppi"
 
-#: data/app.gschema.xml.in:142
+#: data/app.gschema.xml.in:147
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
@@ -940,13 +724,13 @@ msgstr ""
 "Varmuuskopiointisijainnin tyyppi. Jos \"auto\", oletus valitaan "
 "käytettävissä olevien valintojen perusteella."
 
-#: data/app.gschema.xml.in:155 data/app.gschema.xml.in:178
-#: data/app.gschema.xml.in:191 data/app.gschema.xml.in:199
-#: data/app.gschema.xml.in:206 data/app.gschema.xml.in:218
+#: data/app.gschema.xml.in:160 data/app.gschema.xml.in:183
+#: data/app.gschema.xml.in:196 data/app.gschema.xml.in:204
+#: data/app.gschema.xml.in:211 data/app.gschema.xml.in:223
 msgid "The folder where backups are stored"
 msgstr "Kansio, jossa varmuuskopiot säilytetään"
 
-#: data/app.gschema.xml.in:156
+#: data/app.gschema.xml.in:161
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
@@ -954,11 +738,11 @@ msgstr ""
 "Kansiohierarkia, johon varmuuskopiot tallennetaan. Polut voivat olla "
 "absoluuttisia tai suhteessa kotihakemistoosi."
 
-#: data/app.gschema.xml.in:163
+#: data/app.gschema.xml.in:168
 msgid "UUID"
 msgstr "UUID"
 
-#: data/app.gschema.xml.in:164
+#: data/app.gschema.xml.in:169
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
@@ -966,23 +750,23 @@ msgstr ""
 "Aseman ainutlaatuinen tiedostojärjestelmän tunniste, jota käytetään aseman "
 "tunnistamiseen, kun se on kytketty."
 
-#: data/app.gschema.xml.in:168 data/ui/Browser.ui:350
+#: data/app.gschema.xml.in:173 data/ui/Browser.blp:77
 msgid "Name"
 msgstr "Nimi"
 
-#: data/app.gschema.xml.in:169
+#: data/app.gschema.xml.in:174
 msgid "The name of the external drive."
 msgstr "Erillisen aseman nimi."
 
-#: data/app.gschema.xml.in:173
+#: data/app.gschema.xml.in:178
 msgid "Icon"
 msgstr "Kuvake"
 
-#: data/app.gschema.xml.in:174
+#: data/app.gschema.xml.in:179
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "Ulkoisen aseman kuvake GIcon-sarjoitettuna."
 
-#: data/app.gschema.xml.in:179
+#: data/app.gschema.xml.in:184
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
@@ -990,15 +774,15 @@ msgstr ""
 "Kansiohierarkia, johon varmuuskopiot tallennetaan. Polut ovat suhteessa "
 "asemaan."
 
-#: data/app.gschema.xml.in:186
+#: data/app.gschema.xml.in:191
 msgid "The server address"
 msgstr "Palvelimen osoite"
 
-#: data/app.gschema.xml.in:187
+#: data/app.gschema.xml.in:192
 msgid "The URI of the remote server location."
 msgstr "Etäpalvelimen sijainnin URL."
 
-#: data/app.gschema.xml.in:192 data/app.gschema.xml.in:219
+#: data/app.gschema.xml.in:197 data/app.gschema.xml.in:224
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
@@ -1006,11 +790,11 @@ msgstr ""
 "Kansiohierarkia, johon varmuuskopiot tallennetaan. Polut voivat olla "
 "absoluuttisia tai suhteessa isäntään."
 
-#: data/app.gschema.xml.in:213
+#: data/app.gschema.xml.in:218
 msgid "The Rclone remote"
 msgstr "Rclone-etäsijainti"
 
-#: data/app.gschema.xml.in:214
+#: data/app.gschema.xml.in:219
 msgid ""
 "The name of a pre-configured Rclone remote. See Rclone documentation for how "
 "to configure one."
@@ -1021,13 +805,12 @@ msgstr ""
 #: data/app.metainfo.xml.in:14
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses Restic &amp; Duplicity "
-"behind the scenes."
+"Right Way (encrypted, off-site, and regular) and uses Restic behind the "
+"scenes."
 msgstr ""
 "Déjà Dup on yksinkertainen työkalu varmuuskopiointiin. Se piilottaa "
 "oikeaoppisen varmuuskopioinnin (salattuna, etäsijainteihin ja säännöllisin "
-"väliajoin) monimutkaisuuden. Déjà Dupin toiminta pohjautuu Resticiin ja "
-"Duplicityyn."
+"väliajoin) monimutkaisuuden. Déjà Dupin toiminta pohjautuu Resticiin."
 
 #: data/app.metainfo.xml.in:16
 msgid ""
@@ -1071,10 +854,12 @@ msgstr ""
 "Varmuuskopioi tiedostot automaattisesti — määritä asetukset ja unohda asia"
 
 #: data/app.metainfo.xml.in:100
-msgid "Restoring is a breeze — browse your files and select which to restore"
+msgid ""
+"Restoring is a breeze — choose a backup and then copy files out using your "
+"file manager"
 msgstr ""
-"Palauttaminen tapahtuu hetkessä — selaa tiedostojasi ja valitse mitä "
-"palautetaan"
+"Palauttaminen on näppärää — valitse varmuuskopio ja kopioi haluamasi "
+"tiedostot tiedonhallinnan avulla"
 
 #: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
@@ -1097,100 +882,74 @@ msgstr "Varmuuskopiointivalvonta"
 msgid "Schedules backups at regular intervals"
 msgstr "Ajoittaa varmuuskopioinnin säännöllisin väliajoin"
 
-#: data/ui/Browser.ui:27 data/ui/Browser.ui:343
-msgid "Files"
-msgstr "Tiedostot"
-
-#. Translators: this means scanning the storage location data files, not the source folders
-#: data/ui/Browser.ui:72
-msgid "Scanning backup files…"
-msgstr "Kartoitetaan varmuuskopiotiedostoja…"
-
-#: data/ui/Browser.ui:89
+#: data/ui/Browser.blp:40
 msgid "Folder is Empty"
 msgstr "Kansio on tyhjä"
 
-#: data/ui/Browser.ui:100
+#: data/ui/Browser.blp:49
 msgid "No Results Found"
 msgstr "Tuloksia ei löytynyt"
 
-#: data/ui/Browser.ui:101
+#: data/ui/Browser.blp:50
 msgid "Try a different search"
 msgstr "Yritä eri hakuehdoilla"
 
-#: data/ui/Browser.ui:128
-msgid "_Retry"
-msgstr "_Yritä uudelleen"
-
-#: data/ui/Browser.ui:165
-msgid "_Connect"
-msgstr "_Yhdistä"
-
-#: data/ui/Browser.ui:190
-msgid "Encryption password needed"
-msgstr "Tarvitaan kryptauksen salasana"
-
-#: data/ui/Browser.ui:204 data/ui/Browser.ui:241
-msgid "_Enter Password"
-msgstr "_Kirjoita salasana"
-
-#: data/ui/Browser.ui:314
-msgid "Installing packages…"
-msgstr "Asennetaan paketteja…"
-
-#: data/ui/Browser.ui:429
+#: data/ui/Browser.blp:128
 msgid "Location"
 msgstr "Sijainti"
 
-#: data/ui/ConfigFolderPage.ui:10
-msgid "Folders"
-msgstr "Kansiot"
-
-#: data/ui/ConfigFolderPage.ui:13
-msgid "Add Backed _Up Folder…"
-msgstr "Lisää _varmuuskopioitu kansio…"
-
-#: data/ui/ConfigFolderPage.ui:16
-msgid "Folders to Back Up"
-msgstr "Varmuuskopioitavat tiedostot"
-
-#: data/ui/ConfigFolderPage.ui:21
+#: data/ui/ConfigExcludeFolderGroup.blp:10
 msgid "Add I_gnored Folder…"
 msgstr "Lisää _ohitettu kansio…"
 
-#: data/ui/ConfigFolderPage.ui:23
+#: data/ui/ConfigExcludeFolderGroup.blp:12
 msgid "Folders to Ignore"
 msgstr "Ohitettavat kansiot"
 
-#: data/ui/ConfigFolderPage.ui:28
+#: data/ui/ConfigExcludeFolderGroup.blp:16
 msgid "These folders are always ignored:"
 msgstr "Nämä kansiot ohitetaan aina:"
 
-#: data/ui/ConfigFolderPage.ui:73
+#: data/ui/ConfigFolderPage.blp:11
+msgid "Folders"
+msgstr "Kansiot"
+
+#: data/ui/ConfigFolderPage.blp:24
 msgid "Re_set All Folders…"
 msgstr "_Nollaa kaikki kansiot…"
 
-#: data/ui/ConfigFolderRow.ui:37
+#: data/ui/ConfigFolderRow.blp:35
 msgid "Remove"
 msgstr "Poista"
 
-#: data/ui/ConfigLocationGroup.ui:9
-msgid "Storage"
-msgstr "Tallennus"
+#: data/ui/ConfigIncludeFolderGroup.blp:10
+msgid "Add Backed _Up Folder…"
+msgstr "Lisää _varmuuskopioitu kansio…"
 
-#: data/ui/ConfigLocationGroup.ui:31 data/ui/ConfigLocationGroup.ui:62
+#: data/ui/ConfigIncludeFolderGroup.blp:13
+msgid "Folders to Back Up"
+msgstr "Varmuuskopioitavat tiedostot"
+
+#: data/ui/ConfigLocationGroup.blp:17 data/ui/ConfigLocationGroup.blp:42
+#: data/ui/ConfigLocationGroup.blp:81 data/ui/ConfigLocationGroup.blp:88
+#: data/ui/ConfigLocationGroup.blp:96 data/ui/ConfigLocationGroup.blp:146
+#: data/ui/RestoreTargetDialog.blp:57
+msgid "_Folder"
+msgstr "_Kansio"
+
+#: data/ui/ConfigLocationGroup.blp:27 data/ui/ConfigLocationGroup.blp:52
 msgid "_Reset Account Access"
 msgstr "_Nollaa tilin pääsy"
 
-#: data/ui/ConfigLocationGroup.ui:82
+#: data/ui/ConfigLocationGroup.blp:67
 msgid "Ser_ver Address"
 msgstr "Palvelimen _osoite"
 
-#: data/ui/ConfigLocationGroup.ui:147
+#: data/ui/ConfigLocationGroup.blp:126
 msgid "_Remote"
 msgstr "_Etä"
 
-#: data/ui/ConfigLocationGroup.ui:158
+#: data/ui/ConfigLocationGroup.blp:138
 msgid ""
 "Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
 "\">its documentation</a> for how to configure a remote."
@@ -1199,51 +958,44 @@ msgstr ""
 "rclone.org/\">dokumentaatio</a> saadaksesi lisätietoja etävaraston "
 "määritykseen."
 
-#: data/ui/ConfigLocationGroup.ui:180
+#: data/ui/ConfigLocationGroup.blp:156
 msgid "_Reset Config Encryption Password"
 msgstr "_Nollaa Rclone-määrityksen salauksen salasana"
 
-#: data/ui/ConfigLocationRow.ui:48
+#: data/ui/ConfigLocationRow.blp:32
 msgid "_Location"
 msgstr "_Sijainti"
 
-#: data/ui/HelpButton.ui:28
+#: data/ui/FirstBackupDialog.blp:10
+msgctxt "back up is verb"
+msgid "_Back Up"
+msgstr "Va_rmuuskopioi"
+
+#: data/ui/FirstBackupDialog.blp:13
+msgid "New Backup"
+msgstr "Uusi varmuuskopio"
+
+#: data/ui/FirstBackupDialog.blp:20 data/ui/MainWindow.blp:68
+msgid "Storage"
+msgstr "Tallennus"
+
+#: data/ui/HelpButton.blp:26
 msgid "Help"
 msgstr "Ohje"
 
-#: data/ui/MainWindow.ui:27
-msgid "Overview"
-msgstr "Yhteenveto"
-
-#: data/ui/OverviewPage.ui:37
-msgid "Storage Location"
-msgstr "Tallennustilan sijainti"
-
-#: data/ui/OverviewPage.ui:64
-msgid "_Back Up Now"
-msgstr "_Varmuuskopioi nyt"
-
-#: data/ui/PassphraseDialog.ui:34
-msgid "Con_tinue"
-msgstr "_Jatka"
-
-#: data/ui/PreferencesDialog.ui:12
-msgid "General"
-msgstr "Yleiset"
-
-#: data/ui/PreferencesDialog.ui:18
+#: data/ui/MainWindow.blp:33
 msgid "Schedule"
 msgstr "Aikataulu"
 
-#: data/ui/PreferencesDialog.ui:24
+#: data/ui/MainWindow.blp:39
 msgid "Automatic Backup _Frequency"
 msgstr "Automaattisen varmuuskopioinnin _tiheys"
 
-#: data/ui/PreferencesDialog.ui:30
+#: data/ui/MainWindow.blp:44
 msgid "_Keep Backups"
 msgstr "_Säilytä varmuuskopiot"
 
-#: data/ui/PreferencesDialog.ui:37
+#: data/ui/MainWindow.blp:52
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
@@ -1252,48 +1004,116 @@ msgstr ""
 "vähissä, tai säilytetään kolme kuukautta kauemmin, jotta vältytään toisiinsa "
 "liittyvien varmuuskopioiden poistamiselta."
 
-#: data/ui/PreferencesDialog.ui:60
-msgid "Labs"
-msgstr ""
+#: data/ui/OverviewPage.blp:20
+msgid "_Schedule"
+msgstr "_Aikataulu"
 
-#: data/ui/PreferencesDialog.ui:64
-msgid "Restic"
-msgstr "Restic"
+#: data/ui/OverviewPage.blp:39
+msgid "_Folders"
+msgstr "_Kansiot"
 
-#: data/ui/PrimaryMenuButton.ui:15
+#: data/ui/OverviewPage.blp:55
+msgid "Storage _Location"
+msgstr "Tallennustilan _sijainti"
+
+#: data/ui/OverviewPage.blp:84
+msgid "Bro_wse Backups"
+msgstr "_Selaa varmuuskopioita"
+
+#: data/ui/OverviewPage.blp:93
+msgid "_Back Up Now"
+msgstr "_Varmuuskopioi nyt"
+
+#: data/ui/PassphraseDialog.blp:19
+msgid "_Password-protect your backup"
+msgstr "_Suojaa varmuuskopio salasanalla"
+
+#: data/ui/PassphraseDialog.blp:34
+msgid "Confir_m password"
+msgstr "Va_hvista salasana"
+
+#: data/ui/PassphraseDialog.blp:47
+msgid "Test every two _months"
+msgstr "Testaa _kahden kuukauden välein"
+
+#: data/ui/PassphraseDialog.blp:54
+msgid "Con_tinue"
+msgstr "_Jatka"
+
+#: data/ui/PrimaryMenuButton.blp:16
 msgid "Main Menu"
 msgstr "Päävalikko"
 
-#: data/ui/PrimaryMenuButton.ui:22
+#: data/ui/PrimaryMenuButton.blp:23
 msgid "_Select All"
 msgstr "Valitse _kaikki"
 
-#: data/ui/PrimaryMenuButton.ui:29
-msgid "_Preferences"
-msgstr "_Asetukset"
-
-#: data/ui/PrimaryMenuButton.ui:33
+#: data/ui/PrimaryMenuButton.blp:31
 msgid "_Keyboard Shortcuts"
 msgstr "_Pikanäppäimet"
 
-#: data/ui/PrimaryMenuButton.ui:37
+#: data/ui/PrimaryMenuButton.blp:36
 msgid "_Help"
 msgstr "_Ohje"
 
-#: data/ui/PrimaryMenuButton.ui:41
-msgid "_About Backups"
-msgstr "_Tietoja - Varmuuskopiot"
+#: data/ui/PrimaryMenuButton.blp:41
+msgid "_About Déjà Dup Backups"
+msgstr "Tietoja - Déjà Dup -varmuuskopiot"
 
-#: data/ui/RecentBackupRow.ui:10
+#: data/ui/RecentBackupRow.blp:12
 msgid "Most Recent Backup"
 msgstr "Viimeisimmät varmuuskopiot"
 
-#: data/ui/ServerAddressHelp.ui:15
+#: data/ui/RestoreLocationDialog.blp:10
+msgctxt "verb"
+msgid "_Search"
+msgstr "_Etsi"
+
+#: data/ui/RestoreLocationDialog.blp:13
+msgid "Restore From Where?"
+msgstr "Mistä palautetaan?"
+
+#: data/ui/RestoreTargetDialog.blp:11
+msgid "_Restore"
+msgstr "_Palauta"
+
+#: data/ui/RestoreTargetDialog.blp:14
+msgid "Restore to Where?"
+msgstr "Minne palautetaan?"
+
+#: data/ui/RestoreTargetDialog.blp:19
+msgid "Restore files to their _original locations"
+msgstr "Palauta tiedostot _niiden alkuperäisiin sijainteihin"
+
+#: data/ui/RestoreTargetDialog.blp:37
+msgid "Restore files to a _specific folder"
+msgstr "Palauta tiedostot _tiettyyn kansioon"
+
+#: data/ui/RestoreTargetWarningButton.blp:22
+msgid "Backups does not have permission to restore the following files:"
+msgstr ""
+"Varmuuskopiosovelluksella ei ole oikeutta palauttaa seuraavia tiedostoja:"
+
+#: data/ui/RestoreToolbarView.blp:23 data/ui/RestoreToolbarView.blp:25
+msgid "Up"
+msgstr "Ylös"
+
+#: data/ui/RestoreToolbarView.blp:32 data/ui/RestoreToolbarView.blp:81
+msgid "_Restore…"
+msgstr "_Palauta…"
+
+#: data/ui/RestoreToolbarView.blp:49 data/ui/RestoreToolbarView.blp:51
+#: data/ui/RestoreToolbarView.blp:73 data/ui/RestoreToolbarView.blp:96
+#: data/ui/RestoreToolbarView.blp:98
+msgid "Search"
+msgstr "Etsi"
+
+#: data/ui/ServerAddressHelp.blp:15
 msgid "Server Addresses"
 msgstr "Palvelinosoitteet"
 
-#. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
-#: data/ui/ServerAddressHelp.ui:27
+#. Translators: Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
+#: data/ui/ServerAddressHelp.blp:26
 msgid ""
 "Server addresses are made up of a protocol prefix, an address, and sometimes "
 "a path depending on the protocol. Examples:"
@@ -1301,130 +1121,121 @@ msgstr ""
 "Palvelinosoitteet koostuvat protokollan etuliitteestä, osoitteesta ja "
 "toisinaan myös polusta riippuen protokollasta. Esimerkkejä:"
 
-#: data/ui/ServerAddressHelp.ui:53
+#: data/ui/ServerAddressHelp.blp:50
 msgid "Available Protocols"
 msgstr "Käytettävissä olevat protokollat"
 
-#: data/ui/ServerAddressHelp.ui:66
+#: data/ui/ServerAddressHelp.blp:60
 msgid "AppleTalk"
 msgstr "AppleTalk"
 
-#: data/ui/ServerAddressHelp.ui:76
+#: data/ui/ServerAddressHelp.blp:70
 msgid "File Transfer Protocol"
 msgstr "File Transfer Protocol (FTP)"
 
-#: data/ui/ServerAddressHelp.ui:86
+#: data/ui/ServerAddressHelp.blp:80
 msgid "Network File System"
 msgstr "Network File System (NFS)"
 
-#: data/ui/ServerAddressHelp.ui:96
+#: data/ui/ServerAddressHelp.blp:90
 msgid "Samba"
 msgstr "Samba"
 
-#: data/ui/ServerAddressHelp.ui:106
+#: data/ui/ServerAddressHelp.blp:100
 msgid "SSH File Transfer Protocol"
 msgstr "SSH File Transfer Protocol"
 
-#: data/ui/ServerAddressHelp.ui:116
+#: data/ui/ServerAddressHelp.blp:110
 msgid "WebDAV"
 msgstr "WebDAV"
 
-#: data/ui/ServerAddressHelp.ui:126
+#: data/ui/ServerAddressHelp.blp:120
 msgid "Prefix"
 msgstr "Etuliite"
 
-#. Translators: do not translate ftp:// and ftps://
-#: data/ui/ServerAddressHelp.ui:149
+#. Translators: Translators: do not translate ftp:// and ftps://
+#: data/ui/ServerAddressHelp.blp:141
 msgid "ftp:// or ftps://"
 msgstr "ftp:// tai ftps://"
 
-#: data/ui/ServerAddressHelp.ui:169
+#: data/ui/ServerAddressHelp.blp:161
 msgid "smb://"
 msgstr "smb://"
 
-#. Translators: do not translate sftp:// and ssh://
-#: data/ui/ServerAddressHelp.ui:179
+#. Translators: Translators: do not translate sftp:// and ssh://
+#: data/ui/ServerAddressHelp.blp:172
 msgid "sftp:// or ssh://"
 msgstr "sftp:// tai ssh://"
 
-#. Translators: do not translate dav:// and davs://
-#: data/ui/ServerAddressHelp.ui:189
+#. Translators: Translators: do not translate dav:// and davs://
+#: data/ui/ServerAddressHelp.blp:183
 msgid "dav:// or davs://"
 msgstr "dav:// tai davs://"
 
-#: data/ui/SnapBanner.ui:11
-msgid "_Learn More"
-msgstr "_Lue lisää"
+#: data/ui/SnapshotsPage.blp:51
+msgid "No Backups Found"
+msgstr "Varmuuskopioita ei löytynyt"
 
-#: data/ui/TimeCombo.ui:15
-msgid "_Date"
-msgstr "_Päivämäärä"
+#: data/ui/SnapshotsPage.blp:52
+msgid "This storage location is empty"
+msgstr "Tämä tallennustilan sijainti on tyhjä"
 
-#: data/ui/WelcomePage.ui:17
-msgid "Welcome to Backups"
-msgstr "Tervetuloa varmuuskopioiden pariin"
+#: data/ui/WelcomePage.blp:40
+msgid "Create Your First _Backup…"
+msgstr "Luo _ensimmäinen varmuuskopio…"
 
-#: data/ui/WelcomePage.ui:40
-msgid "Create Your First _Backup"
-msgstr "Luo _ensimmäinen varmuuskopio"
+#: data/ui/WelcomePage.blp:63
+msgid "_Restore From a Previous Backup…"
+msgstr "_Palauta aiemmasta varmuuskopiosta…"
 
-#: data/ui/WelcomePage.ui:61
-msgid "_Restore From a Previous Backup"
-msgstr "_Palauta aiemmasta varmuuskopiosta"
-
-#: data/ui/help-overlay.ui:16
+#: data/ui/shortcuts-dialog.blp:12
 msgctxt "shortcut window"
 msgid "General"
 msgstr "Yleiset"
 
-#: data/ui/help-overlay.ui:20
+#: data/ui/shortcuts-dialog.blp:16
 msgctxt "shortcut window"
 msgid "Show help"
 msgstr "Näytä ohje"
 
-#: data/ui/help-overlay.ui:26
+#: data/ui/shortcuts-dialog.blp:21
 msgctxt "shortcut window"
 msgid "Open menu"
 msgstr "Avaa valikko"
 
-#: data/ui/help-overlay.ui:32
+#: data/ui/shortcuts-dialog.blp:26
 msgctxt "shortcut window"
 msgid "Quit"
 msgstr "Lopeta"
 
-#: data/ui/help-overlay.ui:38
-msgctxt "shortcut window"
-msgid "Preferences"
-msgstr "Asetukset"
-
-#: data/ui/help-overlay.ui:44
+#: data/ui/shortcuts-dialog.blp:31
 msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "Pikanäppäimet"
 
-#: data/ui/help-overlay.ui:51
+#: data/ui/shortcuts-dialog.blp:36
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "Varmuuskopioiden selaaminen"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/shortcuts-dialog.blp:40
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "Hae"
 
-#: data/ui/help-overlay.ui:61
+#: data/ui/shortcuts-dialog.blp:45
 msgctxt "shortcut window"
-msgid "Go back"
-msgstr "Siirry takaisin"
+msgid "Go up"
+msgstr "Siirry ylös"
 
-#: data/ui/help-overlay.ui:67
+#: data/ui/shortcuts-dialog.blp:50
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "Valitse kaikki"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:495
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:561
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%s palvelimella %s"
@@ -1434,11 +1245,11 @@ msgstr "%s palvelimella %s"
 msgid "Backup will begin when %s is connected."
 msgstr "Varmuuskopiointi aloitetaan, kun %s yhdistetään."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
+#: libdeja/BackendDrive.vala:251 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
 msgstr "Tallennustilan sijainti ei ole käytettävissä"
 
-#: libdeja/BackendDrive.vala:250
+#: libdeja/BackendDrive.vala:251
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Odotetaan yhteyttä kohteeseen '%s'…"
@@ -1469,7 +1280,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s Microsoft OneDrivessa"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:95
+#: libdeja/BackendMicrosoft.vala:100
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "Sinun täytyy määrittää Microsoft OneDrive -kansio."
 
@@ -1491,9 +1302,14 @@ msgstr "%s-kirjautumistiedot Déjà Dup -varmuuskopiointia varten"
 #. Translators: %s is a brand name like Google or Microsoft
 #: libdeja/BackendOAuth.vala:260
 #, c-format
-msgid "You first need to allow Backups to access your %s account."
-msgstr ""
-"Sinun tulee sallia ensin varmuuskopiointisovelluksen käyttää %s-tiliäsi."
+msgid "Access to your %s account is required"
+msgstr "Pääsy %s-tilillesi vaaditaan"
+
+#. Translators: %s is a brand name like Google or Microsoft
+#: libdeja/BackendOAuth.vala:262
+#, c-format
+msgid "Grant Access to %s"
+msgstr "Salli pääsy palveluun %s"
 
 #. Translators: %s is a folder.
 #: libdeja/BackendRclone.vala:69
@@ -1501,23 +1317,23 @@ msgstr ""
 msgid "%s with Rclone"
 msgstr "%s Rclonen kera"
 
-#: libdeja/BackendRclone.vala:77
+#: libdeja/BackendRclone.vala:84
 msgid "An Rclone remote needs to be set."
 msgstr "Rclone-etäsijainti tulee asettaa."
 
-#: libdeja/BackendRclone.vala:145
+#: libdeja/BackendRclone.vala:149
 msgid "Rclone config encryption password"
 msgstr "Rclone-määrityksen salauksen salasana"
 
-#: libdeja/BackendRclone.vala:176
+#: libdeja/BackendRclone.vala:181
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr "Rclone-asetustiedosto on salattu. Anna salasana."
 
-#: libdeja/BackendRclone.vala:177
+#: libdeja/BackendRclone.vala:182
 msgid "Rclone Config Encryption _Password"
 msgstr "Rclone-määrityksen salauksen _salasana"
 
-#: libdeja/BackendRclone.vala:178
+#: libdeja/BackendRclone.vala:183
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "Virheellinen Rclone-määrityksen salauksen salasana. Yritä uudelleen."
 
@@ -1580,22 +1396,22 @@ msgstr ""
 "Samba-verkkosijaintien tulee sisältää sekä isäntänimen että jaon nimen."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:551
+#: libdeja/CommonUtils.vala:617
 #, c-format
 msgid "Home (%s)"
 msgstr "Käyttäjän %s kotihakemisto"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:556
+#: libdeja/CommonUtils.vala:622
 msgid "Home"
 msgstr "Kotihakemisto"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:561
+#: libdeja/CommonUtils.vala:627
 msgid "Trash"
 msgstr "Roskakori"
 
-#: libdeja/CommonUtils.vala:623
+#: libdeja/CommonUtils.vala:691
 msgid "Backup encryption password"
 msgstr "Varmuuskopion salauksen salasana"
 
@@ -1614,30 +1430,79 @@ msgid ""
 msgstr ""
 "Työpöytäistuntosi ei tue Flatpak-sovellusten automaattista käynnistämistä."
 
-#: libdeja/Operation.vala:47
+#: libdeja/MountManager.vala:39
+msgid ""
+"The fusermount command is required, but was not found. Please install FUSE."
+msgstr "Vaaditaan fusermount-komento, mutta sitä ei löytynyt. Asenna FUSE."
+
+#: libdeja/Operation.vala:61
 msgid "Backing up…"
 msgstr "Varmuuskopioidaan…"
 
-#: libdeja/Operation.vala:51
+#: libdeja/Operation.vala:63
+msgid "Restoring…"
+msgstr "Palautetaan…"
+
+#: libdeja/Operation.vala:65
 msgid "Checking for backups…"
 msgstr "Tarkistetaan varmuuskopioita…"
 
-#: libdeja/Operation.vala:53
+#: libdeja/Operation.vala:67
 msgid "Listing files…"
 msgstr "Listataan tiedostoja…"
 
-#: libdeja/Operation.vala:55 libdeja/Operation.vala:86
-#: libdeja/duplicity/DuplicityJob.vala:313
-#: libdeja/duplicity/DuplicityJob.vala:324
-#: libdeja/duplicity/DuplicityJob.vala:360
+#: libdeja/Operation.vala:70 libdeja/OperationBackup.vala:46
+msgid "Verifying backup…"
+msgstr "Varmistetaan varmuuskopiota…"
+
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:308
+#: libdeja/duplicity/DuplicityJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:355
 msgid "Preparing…"
 msgstr "Valmistellaan…"
 
-#: libdeja/Operation.vala:106
+#: libdeja/Operation.vala:141
 msgid "Custom tool setup failed."
 msgstr "Mukautetun työkalun määritys epäonnistui."
 
-#: libdeja/OperationBackup.vala:27
+#: libdeja/Operation.vala:269
+msgid "Once granted, Backups will automatically continue"
+msgstr "Kun pääsy on sallittu, varmuuskopiosovellus jatkaa automaattisesti"
+
+#: libdeja/Operation.vala:272
+msgid ""
+"Note that you will have to grant access every time because your desktop "
+"session does not support saving credentials"
+msgstr ""
+"Huomioi, että sinun tulee sallia pääsy joka kerta erikseen, koska "
+"työpöytäistuntosi ei tue kirjautumistietojen tallentamista"
+
+#: libdeja/Operation.vala:277
+msgid "_Grant Access…"
+msgstr "_Salli pääsy…"
+
+#: libdeja/Operation.vala:613
+msgid "In order to continue, the following packages need to be installed:"
+msgstr "Seuraavat paketit tulee asentaa, jotta toimintaa voidaan jatkaa:"
+
+#: libdeja/Operation.vala:617
+msgid "Required packages need to be installed."
+msgstr "Vaaditut paketit tulee asentaa."
+
+#: libdeja/Operation.vala:618
+msgid "Required Packages"
+msgstr "Vaaditut paketit"
+
+#: libdeja/Operation.vala:618
+msgctxt "verb"
+msgid "_Install"
+msgstr "_Asenna"
+
+#: libdeja/Operation.vala:640
+msgid "Installing packages…"
+msgstr "Asennetaan paketteja…"
+
+#: libdeja/OperationBackup.vala:29
 msgid ""
 "Could not back up the following files.  Please make sure you are able to "
 "open them."
@@ -1645,9 +1510,13 @@ msgstr ""
 "Seuraavien tiedostojen varmuuskopiointi ei onnistunut. Varmista, että pystyt "
 "avaamaan ne."
 
-#: libdeja/OperationBackup.vala:44 libdeja/OperationVerify.vala:39
-msgid "Verifying backup…"
-msgstr "Varmistetaan varmuuskopiota…"
+#: libdeja/OperationBackup.vala:70
+msgid ""
+"The following folders cannot be backed up because Backups does not have "
+"access to them:"
+msgstr ""
+"Seuraavia kansioita ei voida varmuuskopioida, koska "
+"varmuuskopiointisovelluksella ei ole pääsyä niihin:"
 
 #: libdeja/OperationRestore.vala:35
 msgid "Restoring files…"
@@ -1664,7 +1533,6 @@ msgstr ""
 #. Translators: '%s' is a backup tool name like Restic or Borg
 #: libdeja/ToolSupport.vala:17
 #, c-format
-#| msgid "Ubuntu One has shut down.  Please choose another storage location."
 msgid ""
 "%s backups are not supported in this release. Try using another storage "
 "location."
@@ -1673,12 +1541,15 @@ msgstr ""
 "tallennustilan sijaintia."
 
 #. Error case (unrecognized files)
-#: libdeja/ToolSupport.vala:127
-msgid "Unrecognized files in storage location. Choose an empty folder instead."
-msgstr "Tunnistamattomia tiedostoja tallennustilassa. Valitse tyhjä hakemisto."
+#: libdeja/ToolSupport.vala:125
+#, c-format
+msgid ""
+"Unrecognized file in storage location: '%s'. Choose an empty folder instead."
+msgstr ""
+"Tunnistamattomia tiedostoja tallennustilassa: '%s'. Valitse tyhjä hakemisto."
 
-#: libdeja/duplicity/DuplicityJob.vala:75
-#: libdeja/duplicity/DuplicityJob.vala:136
+#: libdeja/duplicity/DuplicityJob.vala:78
+#: libdeja/duplicity/DuplicityJob.vala:143
 msgid "Paused (no network)"
 msgstr "Pysäytetty (ei verkkoyhteyttä)"
 
@@ -1686,21 +1557,21 @@ msgstr "Pysäytetty (ei verkkoyhteyttä)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:329
+#: libdeja/duplicity/DuplicityJob.vala:480 libdeja/restic/ResticJob.vala:312
 msgid "Backup location is too small."
 msgstr "Varmuuskopion sijainti on liian pieni."
 
-#: libdeja/duplicity/DuplicityJob.vala:486 libdeja/restic/ResticJob.vala:330
+#: libdeja/duplicity/DuplicityJob.vala:481 libdeja/restic/ResticJob.vala:313
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Käytä sijaintia, jossa on tilaa vähintään %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:487
+#: libdeja/duplicity/DuplicityJob.vala:482
 msgid "(Space for two full backups is required.)"
 msgstr "(Tilaa kahdelle täydelle varmuuskopiolle vaaditaan.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:508
+#: libdeja/duplicity/DuplicityJob.vala:503
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
@@ -1708,7 +1579,7 @@ msgstr ""
 "Varmuuskopion sijainnissa ei ole riittävästi vapaata tilaa. Vapauta "
 "vähintään %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:510
+#: libdeja/duplicity/DuplicityJob.vala:505
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1717,8 +1588,8 @@ msgstr ""
 "Varmuuskopion sijainnissa ei ole riittävästi vapaata tilaa. Käytä sijaintia, "
 "jossa on tilaa vähintään %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:530
-#: libdeja/duplicity/DuplicityJob.vala:544
+#: libdeja/duplicity/DuplicityJob.vala:525
+#: libdeja/duplicity/DuplicityJob.vala:539
 msgid "Cleaning up…"
 msgstr "Siivotaan jälkiä…"
 
@@ -1729,31 +1600,41 @@ msgstr "Siivotaan jälkiä…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#. Sometimes Restic doesn't emit an exit_error message like it should.
-#. So we insert an error message here. And sometimes we caught a stray
-#. "Fatal:" message being printed to the console (--json didn't kick in).
-#. A stray fatal can happen, for example, when calling "snapshots" on a
-#. non-existent folder.
-#: libdeja/duplicity/DuplicityJob.vala:636
-#: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:114
-#: libdeja/restic/ResticInstance.vala:145
+#: libdeja/duplicity/DuplicityJob.vala:631
+#: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:102
+#: libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "Epäonnistui tuntemattomasta syystä."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:846
+#: libdeja/duplicity/DuplicityJob.vala:840
 msgid "Bad encryption password."
 msgstr "Virheellinen salauksen salasana."
+
+#. GPG does not expose the true reason in a machine-readable way for duplicity
+#. to pass on.  So we try to find out why it failed by looking for the
+#. "bad session key" error message that is given if the password was incorrect.
+#. Any other error should be presented to the user so they can maybe fix it
+#. (bad configuration files or something).
+#. We also check the English string in case there's a language misconfig
+#. and gpg isn't giving us the translated strings.
+#: libdeja/duplicity/DuplicityJob.vala:853
+msgid "No secret key"
+msgstr "Ei salaista avainta"
+
+#: libdeja/duplicity/DuplicityJob.vala:855
+msgid "Bad session key"
+msgstr "Virheellinen istuntoavain"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:895
+#: libdeja/duplicity/DuplicityJob.vala:891
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Tiedostoa '%s' ei voitu palauttaa: tiedostosta ei löydy varmuuskopiota"
 
-#: libdeja/duplicity/DuplicityJob.vala:906
+#: libdeja/duplicity/DuplicityJob.vala:902
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1764,9 +1645,13 @@ msgstr ""
 "tietokoneen nimi on %s. Jos tämä on odottamaton tilanne, varmuuskopioi eri "
 "sijaintiin."
 
-#: libdeja/duplicity/DuplicityJob.vala:909
-msgid "Computer name changed"
-msgstr "Tietokoneen nimi on vaihtunut"
+#: libdeja/duplicity/DuplicityJob.vala:905
+msgid "Unexpected computer name encountered"
+msgstr "Havaittiin odottamaton tietokoneen nimi"
+
+#: libdeja/duplicity/DuplicityJob.vala:906
+msgid "Computer Name Changed"
+msgstr "Tietokoneen nimi on muuttunut"
 
 #: libdeja/duplicity/DuplicityJob.vala:944
 #, c-format
@@ -1810,6 +1695,10 @@ msgstr "Virhe kirjoitettaessa tiedostoa '%s'."
 msgid "No space left in ‘%s’."
 msgstr "Kohteessa ‘%s’ ei ole vapaata tilaa."
 
+#: libdeja/duplicity/DuplicityJob.vala:1012
+msgid "No backup files found"
+msgstr "Varmuuskopiotiedostoja ei löytynyt"
+
 #: libdeja/duplicity/DuplicityJob.vala:1062
 msgid "Uploading…"
 msgstr "Lähetetään…"
@@ -1836,7 +1725,7 @@ msgstr ""
 msgid "Could not understand duplicity version."
 msgstr "Duplicityn versiota ei kyetty käsittämään."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:107
+#: libdeja/duplicity/DuplicityPlugin.vala:100
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
@@ -1844,26 +1733,34 @@ msgstr ""
 "Tämä tallennustilan sijainti ei ole enää tuettu. Voit silti käyttää edelleen "
 "duplicitya varmuuskopioidaksesi tai palauttaaksesi tiedostoja."
 
-#: libdeja/libtool/ToolJoblet.vala:124
+#: libdeja/libtool/ToolJoblet.vala:112
 #, c-format
 msgid "An error occurred while validating your backup: ‘%s’."
 msgstr "Varmuuskopiota varmistaessa ilmeni virhe: ‘%s’."
 
-#: libdeja/libtool/ToolJoblet.vala:126
+#: libdeja/libtool/ToolJoblet.vala:114
 msgid "The backup might be corrupted."
 msgstr "Varmuuskopio saattaa olla rikkoutunut."
 
-#: libdeja/libtool/ToolJoblet.vala:128
+#: libdeja/libtool/ToolJoblet.vala:116
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "Tutki ongelma tai aloita uusi, erillinen varmuuskopio."
 
-#: libdeja/restic/ResticJob.vala:177
+#: libdeja/restic/ResticJob.vala:180
 #, c-format
 msgid "Could not find storage location ‘%s’."
 msgstr "Tallennussijaintia ‘%s’ ei löytynyt."
 
+#: libdeja/restic/ResticJob.vala:519
+msgid "The storage location is out of space but busy."
+msgstr "Tämä tallennustilan sijainnin tila on loppu, mutta silti käytössä"
+
+#: libdeja/restic/ResticJob.vala:520
+msgid "Try closing any open file manager windows and try again."
+msgstr "Sulje avoinna olevat tiedostonhallinnan ikkunat ja yritä uudelleen."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:583
+#: libdeja/restic/ResticJob.vala:599
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "erillinen"
@@ -1886,7 +1783,7 @@ msgstr ""
 msgid "Could not understand restic version."
 msgstr "Resticin versiota ei kyetty käsittämään."
 
-#: libdeja/restic/ResticPlugin.vala:122
+#: libdeja/restic/ResticPlugin.vala:115
 msgid "This storage location is not yet supported."
 msgstr "Tämä tallennustilasijainti ei ole vielä tuettu."
 
@@ -1900,6 +1797,211 @@ msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr ""
 "Varmuuskopiointi aloitetaan, kun siirtorajaton verkkoyhteys on käytettävissä."
+
+#~ msgctxt "verb"
+#~ msgid "_Test"
+#~ msgstr "_Testaa"
+
+#~ msgid "_Back"
+#~ msgstr "_Edellinen"
+
+#~ msgid "_Forward"
+#~ msgstr "_Seuraava"
+
+#~ msgctxt "back up is verb"
+#~ msgid "Back Up"
+#~ msgstr "Varmuuskopioi"
+
+#~ msgid "Creating the first backup.  This may take a while."
+#~ msgstr "Tehdään ensimmäinen varmuuskopio. Tämä saattaa kestää hetken."
+
+#~ msgid ""
+#~ "Creating a fresh backup to protect against backup corruption.  This will "
+#~ "take longer than normal."
+#~ msgstr ""
+#~ "Luodaan puhdas varmuuskopio sen suojaamiseksi tiedoston korruptiolta. "
+#~ "Tämä voi kestää tavallista pidempään."
+
+#~ msgid "Backing up:"
+#~ msgstr "Varmuuskopioidaan:"
+
+#~ msgid "Backup Failed"
+#~ msgstr "Varmuuskopiointi epäonnistui"
+
+#~ msgid "Backup Finished"
+#~ msgstr "Varmuuskopio on valmis"
+
+#~ msgid "Your files were successfully backed up and tested."
+#~ msgstr "Tiedostosi varmuuskopioitiin ja testattiin onnistuneesti."
+
+#~ msgid "Backing Up…"
+#~ msgstr "Varmuuskopioidaan…"
+
+#~ msgid "Backups needs your input to continue"
+#~ msgstr "Varmuuskopiot vaatii syötettäsi jatkaakseen"
+
+#~ msgid "Scanning:"
+#~ msgstr "Kartoitetaan:"
+
+#~ msgid "Scanning…"
+#~ msgstr "Kartoitetaan…"
+
+#~ msgid "Install Packages"
+#~ msgstr "Asenna paketit"
+
+#~ msgid "Summary"
+#~ msgstr "Yhteenveto"
+
+#~ msgid "Restore Test"
+#~ msgstr "Palautustesti"
+
+#~ msgid "Backups needs your encryption password to continue"
+#~ msgstr "Varmuuskopion salauksen salasana vaaditaan"
+
+#~ msgid "Backups needs to install packages to continue"
+#~ msgstr "Varmuuskopiot vaatii paketteja asennettavaksi jatkaakseen"
+
+#~ msgid "Restore"
+#~ msgstr "Palauta"
+
+#~ msgid "Backup location"
+#~ msgstr "Varmuuskopion sijainti"
+
+#~ msgid "Restore date"
+#~ msgstr "Palauta päivämäärä"
+
+#~ msgid "Checking for Backups…"
+#~ msgstr "Tarkistetaan varmuuskopioita…"
+
+#~ msgid "Restore From When?"
+#~ msgstr "Palautetaan ajankohdasta?"
+
+#~ msgid "Restoring:"
+#~ msgstr "Palautetaan tiedostoa:"
+
+#~ msgid "No backups to restore"
+#~ msgstr "Ei palautettavia varmuuskopioita"
+
+#~ msgid "Original location"
+#~ msgstr "Alkuperäinen sijainti"
+
+#~ msgid "Restore Failed"
+#~ msgstr "Palauttaminen epäonnistui"
+
+#~ msgid "Restore Finished"
+#~ msgstr "Palauttaminen suoritettu"
+
+#~ msgid "Your file was successfully restored."
+#~ msgid_plural "Your files were successfully restored."
+#~ msgstr[0] "Tiedosto palautettiin onnistuneesti."
+#~ msgstr[1] "Tiedostot palautettiin onnistuneesti."
+
+#~ msgid "Location not available"
+#~ msgstr "Sijainti ei saatavilla"
+
+#~ msgid "Backup finished"
+#~ msgstr "Varmuuskopiointi valmis"
+
+#~ msgid "This snap release is deprecated and might not receive updates."
+#~ msgstr ""
+#~ "Tämä snap-julkaisu on vanhennettu, eikä se välttämättä saa enää "
+#~ "päivityksiä."
+
+#~ msgid "Backup failed"
+#~ msgstr "Varmuuskopiointi epäonnistui"
+
+#~ msgid "Restore failed"
+#~ msgstr "Palauttaminen epäonnistui"
+
+#~ msgid ""
+#~ "Restic is a another backup tool that can be used under the hood instead "
+#~ "of Duplicity."
+#~ msgstr ""
+#~ "Restic on toinen varmuuskopiotyökalu, jota voidaan käyttää \"pellin "
+#~ "alla\" Duplicityn sijaan."
+
+#~ msgid ""
+#~ "It is hoped that Restic will enable new features more easily in the "
+#~ "future."
+#~ msgstr ""
+#~ "Resticin toivotaan mahdollistavan uusien ominaisuuksien ottamisen "
+#~ "käyttöön nykyistä helpommin."
+
+#~ msgid "This is an experimental feature and may be removed at any time."
+#~ msgstr ""
+#~ "Tämä on kokeellinen ominaisuus ja se saatetaan poistaa milloin tahansa."
+
+#~ msgid "Use caution, but any testing you can manage is appreciated."
+#~ msgstr "Käytä varoen, kaikki testaus on tervetullutta."
+
+#, c-format
+#~ msgid "Please %sreport%s successes or failures when enabled."
+#~ msgstr "%sIlmoita%s onnistumisista ja epäonnistumisista kun käytössä."
+
+#~ msgid "Back"
+#~ msgstr "Takaisin"
+
+#, c-format
+#~ msgid "%x %X"
+#~ msgstr "%x %X"
+
+#~ msgid "Restore given files"
+#~ msgstr "Palauta valitut tiedostot"
+
+#~ msgid "Please list files to restore"
+#~ msgstr "Luettele palautettavat tiedostot"
+
+#~ msgid "An operation is already in progress"
+#~ msgstr "Toimenpide on jo meneillään"
+
+#~ msgid ""
+#~ "Restoring is a breeze — browse your files and select which to restore"
+#~ msgstr ""
+#~ "Palauttaminen tapahtuu hetkessä — selaa tiedostojasi ja valitse mitä "
+#~ "palautetaan"
+
+#~ msgid "Scanning backup files…"
+#~ msgstr "Kartoitetaan varmuuskopiotiedostoja…"
+
+#~ msgid "_Retry"
+#~ msgstr "_Yritä uudelleen"
+
+#~ msgid "Overview"
+#~ msgstr "Yhteenveto"
+
+#~ msgid "General"
+#~ msgstr "Yleiset"
+
+#~ msgid "Restic"
+#~ msgstr "Restic"
+
+#~ msgid "_Preferences"
+#~ msgstr "_Asetukset"
+
+#~ msgid "_About Backups"
+#~ msgstr "_Tietoja - Varmuuskopiot"
+
+#~ msgid "_Learn More"
+#~ msgstr "_Lue lisää"
+
+#~ msgid "_Date"
+#~ msgstr "_Päivämäärä"
+
+#~ msgid "Welcome to Backups"
+#~ msgstr "Tervetuloa varmuuskopioiden pariin"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Preferences"
+#~ msgstr "Asetukset"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Go back"
+#~ msgstr "Siirry takaisin"
+
+#, c-format
+#~ msgid "You first need to allow Backups to access your %s account."
+#~ msgstr ""
+#~ "Sinun tulee sallia ensin varmuuskopiointisovelluksen käyttää %s-tiliäsi."
 
 #~ msgid "Use _Restic instead of Duplicity"
 #~ msgstr "Käytä _Resticiä Duplicityn sijaan"
@@ -2029,9 +2131,6 @@ msgstr ""
 
 #~ msgid "All identifying information has been obscured."
 #~ msgstr "Kaikki henkilökohtaiset tiedot on piilotettu."
-
-#~ msgid "Automatic backup"
-#~ msgstr "Automaattinen varmuuskopio"
 
 #~ msgid "_Show password"
 #~ msgstr "_Näytä salasana"
@@ -2253,9 +2352,6 @@ msgstr ""
 #~ msgid "Directory does not exist"
 #~ msgstr "Kansiota ei ole olemassa"
 
-#~ msgid "_Restore…"
-#~ msgstr "_Palauta..."
-
 #~ msgid "_Back Up Now…"
 #~ msgstr "_Varmuuskopioi nyt…"
 
@@ -2403,9 +2499,6 @@ msgstr ""
 
 #~ msgid "Invalid ID."
 #~ msgstr "Virheellinen tunniste."
-
-#~ msgid "Invalid secret key."
-#~ msgstr "Virheellinen salainen avain."
 
 #~ msgid ""
 #~ "Your Amazon Web Services account is not signed up for the S3 service."
