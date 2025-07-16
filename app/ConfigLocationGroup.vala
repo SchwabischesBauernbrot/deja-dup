@@ -28,6 +28,8 @@ public class ConfigLocationGroup : DynamicPreferencesGroup
       sub_settings = microsoft_settings;
     else if (name == "local")
       sub_settings = local_settings;
+    else if (name == "rclone")
+      sub_settings = rclone_settings;
     else if (name == "remote")
       sub_settings = remote_settings;
 

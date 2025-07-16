@@ -31,7 +31,7 @@ class BaseTest(unittest.TestCase):
         super().setUp()
         self.restic = False
         self.dbus = None
-        self.reset_gsettings(self.get_settings())
+        self.reset_gsettings()
         self.set_string("tool-when-new", "duplicity")
 
         # Kill nautilus, because some of our tests open windows
@@ -133,12 +133,14 @@ class BaseTest(unittest.TestCase):
     def get_app(self):
         return Gtk4Node(tree.root.application(os.environ["DD_APPID"]))
 
-    def reset_gsettings(self, settings):
+    def reset_gsettings(self, child=None):
+        settings = self.get_settings(child)
         schema = settings.get_property("settings-schema")
         for key in schema.list_keys():
-            settings.reset(key)
+            default = settings.get_default_value(key)
+            self.set_value(None, key, default, child=child)
         for child in schema.list_children():
-            self.reset_gsettings(settings.get_child(child))
+            self.reset_gsettings(child)
 
     def child(self, **kwargs):
         # If label= is provided, dogtail doesn't check any other traits
@@ -193,7 +195,25 @@ class BaseTest(unittest.TestCase):
             self.wait_for_banner(app, "Pause")
 
     def enter_browser_password(self, app, password):
-        app.child(roleName="text entry", label="Encryption password").text = password
+        self.wait_for(
+            lambda: app.findChild(
+                GenericPredicate(roleName="text", label="Encryption password"),
+                retry=False,
+                requireResult=False,
+            ),
+            timeout=300,
+        )
+        app.child(roleName="text", label="Encryption password").text = password
+
+        # Confirm password if we are doing an initial backup
+        confirm = app.findChild(
+            GenericPredicate(roleName="text", label="Confirm password"),
+            retry=False,
+            requireResult=False,
+        )
+        if confirm:
+            confirm.text = password
+
         app.button("Continue").click()
 
     def get_file_chooser(self, name):
@@ -277,10 +297,12 @@ class BaseTest(unittest.TestCase):
             if child:
                 group += "/" + child
             if func == "set_int":
-                func = "new_int32"
-            else:
+                func = "set_int32"
+            if func:
                 func = func.replace("set_", "new_")
-            varvalue = getattr(GLib.Variant, func)(value)
+                varvalue = getattr(GLib.Variant, func)(value)
+            else:
+                varvalue = value
             keyfile.set_value(group, key, varvalue.print_(False))
             keyfile.save_to_file(os.environ["DD_KEYFILE"])
         else:
