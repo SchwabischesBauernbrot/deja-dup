@@ -275,4 +275,3 @@ class MainUITest(BaseTest):
         self.wait_for(lambda: entry.dead)
         # new password dialog is waiting
         self.walk_incremental_backup(app, password="t")
-

@@ -222,5 +222,7 @@ class ResticRcloneRestoreTest(ResticMixin, RcloneRestoreTest):
         window.button("Back Up").click()
 
         app.button("Details").click()
-        app.child(roleName="label", name="Rclone remote 'bogus' needs to be configured in Rclone first.")
-
+        app.child(
+            roleName="label",
+            name="Rclone remote 'bogus' needs to be configured in Rclone first.",
+        )

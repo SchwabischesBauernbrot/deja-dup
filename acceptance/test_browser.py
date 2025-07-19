@@ -285,7 +285,9 @@ class BrowserTest(BaseTest):
         assert len(view.children) == 4
 
     def test_scan_error(self):
-        self.set_string("folder", GLib.get_home_dir() + "/.deja-dup-test/missing", child="local")
+        self.set_string(
+            "folder", GLib.get_home_dir() + "/.deja-dup-test/missing", child="local"
+        )
         self.scan(error="No Backups Found")
 
     def test_bad_restore_permissions(self):
@@ -322,7 +324,8 @@ class BrowserTest(BaseTest):
         self.select_location(self.restoredir)
         help_button = self.window.findChild(
             lambda x: x.roleName == "toggle button" and x.name == "Help",
-            retry=False, requireResult=False
+            retry=False,
+            requireResult=False,
         )
         assert help_button is None
         assert button.sensitive
@@ -339,4 +342,3 @@ class BrowserTest(BaseTest):
         self.select("1.txt", "subdir")
         self.walk_restore()
         self.check_files(("1.txt", "1"), ("subdir/2.txt", "2"))
-
