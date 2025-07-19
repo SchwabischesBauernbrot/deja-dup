@@ -213,3 +213,14 @@ class ResticRcloneRestoreTest(ResticMixin, RcloneRestoreTest):
         super().fill_out_restore_dialog(dlg)
         dlg.child(label="Folder").text = self.rootdir + "/dest-restic"
 
+    def test_bogus_remote(self):
+        self.set_string("remote", "bogus", child="rclone")
+
+        app = self.cmd()
+        app.childNamed("Create Your First Backup…").click()
+        window = self.get_dialog(app)
+        window.button("Back Up").click()
+
+        app.button("Details").click()
+        app.child(roleName="label", name="Rclone remote 'bogus' needs to be configured in Rclone first.")
+

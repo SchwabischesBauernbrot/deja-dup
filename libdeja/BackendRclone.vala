@@ -96,6 +96,9 @@ public class BackendRclone : Backend
     // But trying to remove a password without providing one does have a clear
     // difference. (we do use encryption check below for validating password)
     var rclone = yield Rclone.run({"config", "encryption", "remove"});
+    if (rclone == null)
+      return false;
+
     try {
       yield rclone.wait_async();
     } catch (Error err) {
@@ -112,6 +115,9 @@ public class BackendRclone : Backend
       return false;
 
     var rclone = yield Rclone.run({"config", "encryption", "check"}, this, false);
+    if (rclone == null)
+      return false;
+
     try {
       yield rclone.wait_async();
     } catch (Error err) {
@@ -120,6 +126,46 @@ public class BackendRclone : Backend
     }
 
     return rclone.get_if_exited() && rclone.get_exit_status() == 0;
+  }
+
+  async bool is_remote_valid()
+  {
+    var remote = get_remote();
+    if (remote == "")
+      return false;
+    if (remote[0] == ':')
+      return true; // dynamic remote, not in the config
+
+    // OK this is a remote from the config - check the list
+    remote = remote + ":";
+
+    var rclone = yield Rclone.run({"listremotes"}, this, false);
+    if (rclone == null)
+      return false;
+
+    // Grab stdout
+    var stdout_raw = rclone.get_stdout_pipe();
+    var stdout = new DataInputStream(stdout_raw);
+
+    // And search for the expected remote
+    var found_it = false;
+    while (true) {
+      try {
+        var line = yield stdout.read_line_utf8_async(Priority.LOW);
+        if (line == null)
+          break;
+        if (line == remote) {
+          found_it = true;
+          break;
+        }
+      } catch (Error err) {
+        warning("Could not parse Rclone output: %s", err.message);
+        break;
+      }
+    }
+
+    rclone.force_exit();
+    return found_it;
   }
 
   Secret.Schema get_secret_schema()
@@ -185,6 +231,10 @@ public class BackendRclone : Backend
         yield;
         repeat = true;
       }
+    }
+
+    if (!yield is_remote_valid()) {
+      throw new IOError.FAILED("%s", _("Rclone remote '%s' needs to be configured in Rclone first.").printf(get_remote()));
     }
   }
 
