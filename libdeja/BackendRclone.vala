@@ -234,7 +234,8 @@ public class BackendRclone : Backend
     }
 
     if (!yield is_remote_valid()) {
-      throw new IOError.FAILED("%s", _("Rclone remote '%s' needs to be configured in Rclone first.").printf(get_remote()));
+      var msg = _("Rclone remote '%s' needs to be configured in Rclone first.").printf(get_remote());
+      throw new IOError.FAILED("%s", msg);
     }
   }
 
