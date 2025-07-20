@@ -20,7 +20,7 @@ class BackupInterface : Object
 {
   public static async void notify_not_ready(string message)
   {
-    DejaDup.run_deja_dup({"--delay", message});
+    DejaDup.run_command({"deja-dup", "--delay", message});
   }
 
   public static async void start_auto()
@@ -36,7 +36,7 @@ class BackupInterface : Object
       DejaDup.update_last_run_timestamp(DejaDup.LAST_BACKUP_KEY);
     }
     else {
-      DejaDup.run_deja_dup({"--backup", "--auto"});
+      DejaDup.run_command({"deja-dup", "--backup", "--auto"});
     }
   }
 

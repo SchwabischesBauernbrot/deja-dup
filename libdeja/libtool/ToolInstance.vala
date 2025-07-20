@@ -132,6 +132,8 @@ internal abstract class ToolInstance : Object
     foreach(string a in argv)
       real_argv[i++] = a;
 
+    real_argv = DejaDup.nice_prefix(real_argv);
+
     Process.spawn_async_with_pipes(null, real_argv, real_envp,
                                    SpawnFlags.SEARCH_PATH |
                                    SpawnFlags.DO_NOT_REAP_CHILD,

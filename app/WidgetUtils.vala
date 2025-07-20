@@ -30,7 +30,7 @@ bool start_monitor_if_needed(FilteredSettings settings)
 {
   if (settings.get_boolean(PERIODIC_KEY)) {
     // Will quickly and harmlessly bail if it can't claim the bus name
-    run_deja_dup({}, DejaDup.get_monitor_exec());
+    run_command({DejaDup.get_monitor_exec()});
   }
   // Don't need to worry about else condition: the monitor will shut itself off
   // when periodic is disabled.

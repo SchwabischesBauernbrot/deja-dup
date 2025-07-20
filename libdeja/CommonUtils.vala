@@ -118,40 +118,45 @@ public bool meets_version(int major, int minor, int micro,
          (major == req_major && minor == req_minor && micro >= req_micro);
 }
 
-public string nice_prefix(string command)
+public string[] nice_prefix(string[] command)
 {
-  var cmd = command;
   int major, minor, micro;
   var utsname = Posix.utsname();
   parse_version(utsname.release, out major, out minor, out micro);
+
+  string[] cmd = {};
 
   // Check for ionice to be a good disk citizen
   if (Environment.find_program_in_path("ionice") != null) {
     // In Linux 2.6.25 and up, even normal users can request idle class
     if (utsname.sysname == "Linux" && meets_version(major, minor, micro, 2, 6, 25))
-      cmd = "ionice -c3 " + cmd; // idle class
+      cmd = {"ionice", "-t", "-c3"}; // idle class
     else
-      cmd = "ionice -c2 -n7 " + cmd; // lowest priority in best-effort class
+      cmd = {"ionice", "-t", "-c2", "-n7"}; // lowest priority in best-effort class
   }
 
   // chrt's idle class is more-idle than nice, so prefer it
   if (utsname.sysname == "Linux" &&
       meets_version(major, minor, micro, 2, 6, 23) &&
-      Environment.find_program_in_path("chrt") != null)
-    cmd = "chrt --idle 0 " + cmd;
-  else if (Environment.find_program_in_path("nice") != null)
-    cmd = "nice -n19 " + cmd;
+      Environment.find_program_in_path("chrt") != null) {
+    cmd += "chrt";
+    cmd += "--idle";
+    cmd += "0";
+  }
+  else if (Environment.find_program_in_path("nice") != null) {
+    cmd += "nice";
+    cmd += "-n19";
+  }
+
+  foreach (var fragment in command)
+    cmd += fragment;
 
   return cmd;
 }
 
-public void run_deja_dup(string[] args = {}, string exec = "deja-dup")
+public void run_command(string[] args = {})
 {
-  var command = nice_prefix(exec);
-  string[] argv = command.split(" ");
-  foreach (string arg in args) {
-    argv += arg;
-  }
+  var argv = nice_prefix(args);
 
   try {
     Process.spawn_async(null, argv, null,
@@ -357,7 +362,7 @@ public bool make_prompt_check()
   last_run = last_run.add_seconds(get_prompt_delay());
 
   if (last_run.compare(now()) <= 0) {
-    run_deja_dup({"--prompt"});
+    run_command({"deja-dup", "--prompt"});
     return true;
   }
   else
