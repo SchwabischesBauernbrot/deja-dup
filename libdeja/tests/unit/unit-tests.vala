@@ -181,9 +181,11 @@ async void tool_detect() throws Error
 #endif
 
   // can adjust the tool for empty folders
+#if ENABLE_RESTIC
   DejaDup.get_settings().set_string("tool-when-new", "restic");
   plugin = yield DejaDup.get_tool_for_backend(backend);
   assert(plugin.name == "restic");
+#endif
 
   DejaDup.get_settings().set_string("tool-when-new", "duplicity");
   plugin = yield DejaDup.get_tool_for_backend(backend);
@@ -200,6 +202,7 @@ async void tool_detect() throws Error
   assert(plugin.name == "duplicity");
 
   // can detect restic files
+#if ENABLE_RESTIC
   DejaDup.get_settings("Local").set_string("folder", root + "/rest");
   yield backend.prepare();
   FileUtils.set_contents(root + "/rest/config", "");
@@ -224,6 +227,7 @@ async void tool_detect() throws Error
   DirUtils.create(root + "/both/snapshots", 0700);
   plugin = yield DejaDup.get_tool_for_backend(backend);
   assert(plugin.name == "restic");
+#endif
 
   // errors out with unknown files
   DejaDup.get_settings("Local").set_string("folder", root + "/bogus");
