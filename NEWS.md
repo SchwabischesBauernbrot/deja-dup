@@ -3,6 +3,13 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
+# 48.4
+- Fix Rclone fresh-system backups from working without needing to edit
+  remote & folder in preferences dialog (i.e. stop having deja-dup ignore
+  Rclone settings in the "restore from previous backup" dialog)
+- Fix "last backup time" label from showing "Yesterday" instead of "Today"
+- Restic: fix cache files accidentally being included in backup
+
 # 48.3
 - Open dialog prompts (like an old password prompt) no longer block scheduled
   backups.

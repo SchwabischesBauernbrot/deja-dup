@@ -376,6 +376,14 @@ public class DejaDupApp : Adw.Application
     var restic = "";
 #endif
     dialog.release_notes = """
+      <p>48.4</p>
+      <ul>
+        <li>Fix Rclone fresh-system backups from working without needing to edit
+            remote & folder in preferences dialog (i.e. stop having deja-dup ignore
+            Rclone settings in the "restore from previous backup" dialog)</li>
+        <li>Fix "last backup time" label from showing "Yesterday" instead of "Today"</li>
+        <li>Restic: fix cache files accidentally being included in backup</li>
+      </ul>
       <p>48.3</p>
       <ul>
         <li>Open dialog prompts (like an old password prompt) no longer block scheduled
