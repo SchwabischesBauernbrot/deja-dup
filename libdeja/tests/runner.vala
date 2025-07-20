@@ -90,8 +90,7 @@ void backup_teardown()
     }
   }
 
-  if (Posix.system("rm -r --interactive=never %s".printf(Environment.get_variable("DEJA_DUP_TEST_HOME"))) != 0)
-    warning("Could not clean TEST_HOME %s", Environment.get_variable("DEJA_DUP_TEST_HOME"));
+  Posix.system("rm -r --interactive=never %s".printf(Environment.get_variable("DEJA_DUP_TEST_HOME")));
 
   Environment.unset_variable("DEJA_DUP_TEST_MOCKSCRIPT");
   Environment.unset_variable("XDG_CACHE_HOME");
@@ -899,8 +898,8 @@ string restic_args(BackupRunner br, string mode, string[] extra_excludes,
       exclude_args.concat(restic_exc_list(sym_target_excludes));
       exclude_args.sort(restic_path_cmp);
 
-      args.concat(restic_exc_list(regex_excludes, false, false, false));
       args.concat(exclude_args.copy_deep(strdup));
+      args.concat(restic_exc_list(regex_excludes, false, false, false));
 
       break;
 

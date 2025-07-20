@@ -31,34 +31,18 @@ class RestoreTest(BaseTest):
         window = self.get_dialog(app)
         window.button("Back Up").click()
 
-        self.wait_for(
-            lambda: app.findChild(
-                GenericPredicate(roleName="text", label="Encryption password"),
-                retry=False,
-                requireResult=False,
-            ),
-            timeout=300,
-        )
-        window = self.get_alert(app)
-        window.child(roleName="text", label="Encryption password").text = "test-restore"
-
-        # Confirm password if we are doing an initial backup
-        confirm = window.findChild(
-            GenericPredicate(roleName="text", label="Confirm password"),
-            retry=False,
-            requireResult=False,
-        )
-        if confirm:
-            confirm.text = "test-restore"
-
-        window.button("Continue").click()
+        self.enter_browser_password(app, "test-restore")
 
         self.wait_for_banner(app, "Pause")
+
+    def fill_out_restore_dialog(self, dlg):
+        pass  # for subclasses to fill out
 
     def walk_restore(self, app):
         shutil.rmtree(self.srcdir)
 
         window = self.get_dialog(app)
+        self.fill_out_restore_dialog(window)
         window.button("Search").click()
 
         # Switched to restore pane. Enter password if using restic, which
@@ -98,6 +82,9 @@ class RestoreTest(BaseTest):
 
         self.set_string("last-run", "")  # go back to welcome screen
 
+        # Clear out backend settings
+        self.reset_gsettings(self.get_string("backend"))
+
         app.childNamed("Restore From a Previous Backup…").click()
         self.walk_restore(app)
 
@@ -110,11 +97,19 @@ class LocalRestoreTest(RestoreTest):
         self.set_string("backend", "local")
         self.set_string("folder", self.rootdir + "/dest", child="local")
 
+    def fill_out_restore_dialog(self, dlg):
+        assert self.get_string("backend") == "local"
+        dlg.child(label="Folder").text = self.rootdir + "/dest"
+
 
 class ResticLocalRestoreTest(ResticMixin, LocalRestoreTest):
     def setUp(self):
         super().setUp()
         self.set_string("folder", self.rootdir + "/dest-restic", child="local")
+
+    def fill_out_restore_dialog(self, dlg):
+        super().fill_out_restore_dialog(dlg)
+        dlg.child(label="Folder").text = self.rootdir + "/dest-restic"
 
 
 class GoogleRestoreTest(RestoreTest):
@@ -127,11 +122,19 @@ class GoogleRestoreTest(RestoreTest):
         self.set_string("backend", "google")
         self.set_string("folder", self.folder, child="google")
 
+    def fill_out_restore_dialog(self, dlg):
+        assert self.get_string("backend") == "google"
+        dlg.child(label="Folder").text = self.folder
+
 
 class ResticGoogleRestoreTest(ResticMixin, GoogleRestoreTest):
     def setUp(self):
         super().setUp()
         self.set_string("folder", self.folder + "-restic", child="google")
+
+    def fill_out_restore_dialog(self, dlg):
+        super().fill_out_restore_dialog(dlg)
+        dlg.child(label="Folder").text = self.folder + "-restic"
 
 
 class MicrosoftRestoreTest(RestoreTest):
@@ -144,11 +147,19 @@ class MicrosoftRestoreTest(RestoreTest):
         self.set_string("backend", "microsoft")
         self.set_string("folder", self.folder, child="microsoft")
 
+    def fill_out_restore_dialog(self, dlg):
+        assert self.get_string("backend") == "microsoft"
+        dlg.child(label="Folder").text = self.folder
+
 
 class ResticMicrosoftRestoreTest(ResticMixin, MicrosoftRestoreTest):
     def setUp(self):
         super().setUp()
         self.set_string("folder", self.folder + "-restic", child="microsoft")
+
+    def fill_out_restore_dialog(self, dlg):
+        super().fill_out_restore_dialog(dlg)
+        dlg.child(label="Folder").text = self.folder + "-restic"
 
 
 class RemoteRestoreTest(RestoreTest):
@@ -161,11 +172,21 @@ class RemoteRestoreTest(RestoreTest):
         self.set_string("uri", uri, child="remote")
         self.set_string("folder", self.folder, child="remote")
 
+    def fill_out_restore_dialog(self, dlg):
+        assert self.get_string("backend") == "remote"
+        uri = self.get_config("remote", "uri")
+        dlg.child(label="Server Address").text = uri
+        dlg.child(label="Folder").text = self.folder
+
 
 class ResticRemoteRestoreTest(ResticMixin, RemoteRestoreTest):
     def setUp(self):
         super().setUp()
         self.set_string("folder", self.folder + "-restic", child="remote")
+
+    def fill_out_restore_dialog(self, dlg):
+        super().fill_out_restore_dialog(dlg)
+        dlg.child(label="Folder").text = self.folder + "-restic"
 
 
 class RcloneRestoreTest(RestoreTest):
@@ -177,8 +198,31 @@ class RcloneRestoreTest(RestoreTest):
         self.set_string("remote", ":local", child="rclone")
         self.set_string("folder", self.rootdir + "/dest", child="rclone")
 
+    def fill_out_restore_dialog(self, dlg):
+        assert self.get_string("backend") == "rclone"
+        dlg.child(label="Remote").text = ":local"
+        dlg.child(label="Folder").text = self.rootdir + "/dest"
+
 
 class ResticRcloneRestoreTest(ResticMixin, RcloneRestoreTest):
     def setUp(self):
         super().setUp()
         self.set_string("folder", self.rootdir + "/dest-restic", child="rclone")
+
+    def fill_out_restore_dialog(self, dlg):
+        super().fill_out_restore_dialog(dlg)
+        dlg.child(label="Folder").text = self.rootdir + "/dest-restic"
+
+    def test_bogus_remote(self):
+        self.set_string("remote", "bogus", child="rclone")
+
+        app = self.cmd()
+        app.childNamed("Create Your First Backup…").click()
+        window = self.get_dialog(app)
+        window.button("Back Up").click()
+
+        app.button("Details").click()
+        app.child(
+            roleName="label",
+            name="Rclone remote 'bogus' needs to be configured in Rclone first.",
+        )
