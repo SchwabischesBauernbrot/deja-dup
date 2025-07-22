@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-07-06 00:59+0000\n"
-"PO-Revision-Date: 2025-07-09 17:29+0330\n"
+"POT-Creation-Date: 2025-07-22 12:56+0000\n"
+"PO-Revision-Date: 2025-07-22 20:29+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <fa@li.org>\n"
 "Language: fa\n"
@@ -446,22 +446,22 @@ msgstr ""
 msgid "Déjà Dup Backups"
 msgstr "پشتیبان‌های دژا داپ"
 
-#: data/app.desktop.in:6 data/ui/SnapshotsPage.blp:11
+#: data/app.desktop.in:5 data/ui/SnapshotsPage.blp:11
 msgid "Backups"
 msgstr "پشتیبان‌ها"
 
-#: data/app.desktop.in:7 data/app.metainfo.xml.in:12
+#: data/app.desktop.in:6 data/app.metainfo.xml.in:12
 msgid "Protect yourself from data loss"
 msgstr "خود را از خطر از دست دادن پرونده‌هایتان ایمن کنید"
 
 #. These keywords are used when searching for applications in dashes, etc.
 #. Keep the English keywords and add your own keywords in your language, separated by semicolons.
-#: data/app.desktop.in:27
+#: data/app.desktop.in:26
 msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 msgstr ""
 "déjà;deja;dup;archive;archiving;backup;backups;back up;دژا;داپ;بایگانی;پشتیبان;بکاپ;بک‌آپ;"
 
-#: data/app.desktop.in:35
+#: data/app.desktop.in:34
 msgid "Back Up"
 msgstr "پشتیبان‌گیری"
 
@@ -794,11 +794,11 @@ msgstr "واپایش پشتیبانتان با گزینش دقیق شاخه‌ه
 #. Translators: Monitor in this sense means something akin to 'watcher', not
 #. a computer screen.  This program acts like a daemon that kicks off
 #. backups at scheduled times.
-#: data/monitor.desktop.in:6 monitor/monitor.vala:132
+#: data/monitor.desktop.in:5 monitor/monitor.vala:132
 msgid "Backup Monitor"
 msgstr "پایشگر پشتیبان‌گیری"
 
-#: data/monitor.desktop.in:7
+#: data/monitor.desktop.in:6
 msgid "Schedules backups at regular intervals"
 msgstr "پشتیبان‌گیری را در فواصلی منظم زمان‌بندی می‌کند"
 
@@ -1152,7 +1152,7 @@ msgstr "گزینش همه"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:561
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:566
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s روی %2$s"
@@ -1237,21 +1237,26 @@ msgstr "%s با آرکلون"
 msgid "An Rclone remote needs to be set."
 msgstr "باید دوردستی برای آرکلون تنظیم شود."
 
-#: libdeja/BackendRclone.vala:149
+#: libdeja/BackendRclone.vala:195
 msgid "Rclone config encryption password"
 msgstr "گذرواژهٔ رمزگذاری پیکربندی آرکلون"
 
-#: libdeja/BackendRclone.vala:181
+#: libdeja/BackendRclone.vala:227
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr "پروندهٔ پیکربندی آرکلونتان رمز شده است. لطفاً گذرواژه‌اش را بدهید."
 
-#: libdeja/BackendRclone.vala:182
+#: libdeja/BackendRclone.vala:228
 msgid "Rclone Config Encryption _Password"
 msgstr "_گذرواژهٔ رمزگذاری پیکربندی آرکلون"
 
-#: libdeja/BackendRclone.vala:183
+#: libdeja/BackendRclone.vala:229
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "گذرواژهٔ رمزنگاری پیکربنید آرکلون اشتباه. تلاش دوباره."
+
+#: libdeja/BackendRclone.vala:237
+#, c-format
+msgid "Rclone remote '%s' needs to be configured in Rclone first."
+msgstr "نخست باید باید دوردست «%s» در آرکلون تنظیم شود."
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
@@ -1305,22 +1310,22 @@ msgid "Samba network locations must include both a hostname and a share name."
 msgstr "مکن‌های شبکه‌ای سامبا باید نام میزبان و نام هم‌رسانی داشته باشند."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:617
+#: libdeja/CommonUtils.vala:622
 #, c-format
 msgid "Home (%s)"
 msgstr "خانه (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:622
+#: libdeja/CommonUtils.vala:627
 msgid "Home"
 msgstr "خانه"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:627
+#: libdeja/CommonUtils.vala:632
 msgid "Trash"
 msgstr "زباله‌دان"
 
-#: libdeja/CommonUtils.vala:691
+#: libdeja/CommonUtils.vala:696
 msgid "Backup encryption password"
 msgstr "گذرواژهٔ رمزگذاری پشتیبان"
 
