@@ -17,15 +17,6 @@ class DejaDup.InstallEnvFlatpak : DejaDup.InstallEnv
 {
   public override string? get_name() { return "flatpak"; }
 
-  public override string[] get_system_tempdirs()
-  {
-    // If we use /tmp or /var/tmp from inside of a container like flatpak's, gvfs
-    // (which is outside the container) won't see our /var/tmp/xxx path and error
-    // out.  So we do without system tempdirs (relying only on the user's home
-    // cache dir).
-    return {};
-  }
-
   public override string get_trash_dir() {
     // The normal default would have us claim that the trash is in ~/.var/...,
     // so hardcode the normal $HOME location.
