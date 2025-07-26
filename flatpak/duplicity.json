@@ -13,8 +13,8 @@ SPDX-FileCopyrightText: Michael Terry
   "sources": [
     {
       "type": "file",
-      "url": "https://files.pythonhosted.org/packages/22/ce/5f9cb25fc6cb358aa055e003609a241141946599d23ab4e2d550941391a1/duplicity-3.0.5.tar.gz",
-      "sha256": "34fab6cd4e1052b0b96d7750368dbbb149a504ff34401ac8bee5c594f42f4d3b"
+      "url": "https://files.pythonhosted.org/packages/02/20/c81f899d34c51760605919b4bae0512fd6e0e481ef4e2a77753762ec81e4/duplicity-3.0.5.1.tar.gz",
+      "sha256": "06775fa3004e42ef30d2b0adcb8e7c808eafd8998f81e43be4c72648dae72b3e"
     }
   ]
 }
