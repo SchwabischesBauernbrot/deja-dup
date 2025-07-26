@@ -114,7 +114,6 @@ libdeja/OperationVerify.vala
 libdeja/OperationWatcher.vala
 libdeja/Rclone.vala
 libdeja/RecursiveDelete.vala
-libdeja/RecursiveMove.vala
 libdeja/RecursiveOp.vala
 libdeja/ToolJob.vala
 libdeja/ToolPlugin.vala

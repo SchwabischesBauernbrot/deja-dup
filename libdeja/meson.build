@@ -37,7 +37,6 @@ libdeja = shared_library(
   'OperationWatcher.vala',
   'Rclone.vala',
   'RecursiveDelete.vala',
-  'RecursiveMove.vala',
   'RecursiveOp.vala',
   'ToolJob.vala',
   'ToolPlugin.vala',
