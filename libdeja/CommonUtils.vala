@@ -829,10 +829,10 @@ public async void clean_tempdirs(bool all=true)
       var enumerator = yield gfile.enumerate_children_async(
                          FileAttribute.STANDARD_NAME,
                          FileQueryInfoFlags.NOFOLLOW_SYMLINKS,
-                         Priority.DEFAULT, null);
+                         Priority.LOW, null);
       while (true) {
         var infos = yield enumerator.next_files_async(NUM_ENUMERATED,
-                                                      Priority.DEFAULT, null);
+                                                      Priority.LOW, null);
         foreach (FileInfo info in infos) {
           if (info.get_name().has_prefix("duplicity-") ||
               info.get_name().has_prefix("restic-") ||

@@ -49,7 +49,7 @@ public class DejaDup.DuplicityLogger : Object
     List<string> stanza_lines = new List<string>();
     while (true) {
       try {
-        var line = yield reader.read_line_async(Priority.DEFAULT, cancellable, null);
+        var line = yield reader.read_line_async(Priority.LOW, cancellable, null);
         if (line == null) // EOF
           break;
 

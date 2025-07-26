@@ -118,7 +118,7 @@ public class BackendRemote : BackendFile
       try {
         yield root.query_info_async(FileAttribute.STANDARD_NAME,
                                     FileQueryInfoFlags.NONE,
-                                    Priority.DEFAULT, null);
+                                    Priority.LOW, null);
         return true;
       }
       catch (Error e) {
