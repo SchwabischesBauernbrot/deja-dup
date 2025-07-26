@@ -542,27 +542,16 @@ public void i18n_setup()
   Intl.bind_textdomain_codeset(Config.GETTEXT_PACKAGE, "UTF-8");
 }
 
-public async string get_file_desc(File file)
+public string get_file_desc(File file)
 {
   if (file.is_native())
     return get_display_name(file);
-
-  // First try to get the DESCRIPTION.  Else get the DISPLAY_NAME
-  try {
-    var info = yield file.query_info_async(FileAttribute.STANDARD_DISPLAY_NAME + "," +
-                                           FileAttribute.STANDARD_DESCRIPTION,
-                                           FileQueryInfoFlags.NONE);
-    if (info.has_attribute(FileAttribute.STANDARD_DESCRIPTION))
-      return info.get_attribute_string(FileAttribute.STANDARD_DESCRIPTION);
-    else if (info.has_attribute(FileAttribute.STANDARD_DISPLAY_NAME))
-      return info.get_attribute_string(FileAttribute.STANDARD_DISPLAY_NAME);
-  }
-  catch (Error e) {}
 
   var desc = Path.get_basename(file.get_parse_name());
   try {
     var host = Uri.parse(file.get_uri(), UriFlags.NON_DNS).get_host();
     if (host != null && host != "")
+      // translators: this is "folder-name on server-host"
       desc = _("%1$s on %2$s").printf(desc, host);
   }
   catch (UriError e) {}

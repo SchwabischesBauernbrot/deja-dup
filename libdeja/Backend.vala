@@ -42,7 +42,7 @@ public abstract class DejaDup.Backend : Object
     return icon == null ? new ThemedIcon("folder") : icon;
   }
 
-  public abstract async string get_location_pretty(); // short description for user
+  public abstract string get_location_pretty(); // short description for user
 
   // Returns a short hash of this backend location, to distinguish it from
   // other backend locations (useful for caches or mount dirs).

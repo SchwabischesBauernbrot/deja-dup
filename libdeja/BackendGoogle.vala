@@ -67,7 +67,7 @@ public class BackendGoogle : BackendOAuth
     return get_folder_key(settings, GOOGLE_FOLDER_KEY);
   }
 
-  public override async string get_location_pretty()
+  public override string get_location_pretty()
   {
     var folder = get_folder();
     if (folder == "")

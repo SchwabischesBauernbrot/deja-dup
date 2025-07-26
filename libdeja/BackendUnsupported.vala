@@ -19,7 +19,7 @@ public class BackendUnsupported : Backend
     return true;
   }
 
-  public override async string get_location_pretty()
+  public override string get_location_pretty()
   {
     return key; // it's not much, but it's something
   }

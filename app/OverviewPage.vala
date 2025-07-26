@@ -29,8 +29,8 @@ public class OverviewPage : BasicNavigationPage
   uint timeout_id;
   construct {
     var backend_watcher = DejaDup.BackendWatcher.get_instance();
-    backend_watcher.changed.connect(() => {update_storage_row.begin();});
-    update_storage_row.begin();
+    backend_watcher.changed.connect(update_storage_row);
+    update_storage_row();
 
     settings = DejaDup.get_settings();
     settings.changed[DejaDup.INCLUDE_LIST_KEY].connect(update_folders_row);
@@ -50,10 +50,10 @@ public class OverviewPage : BasicNavigationPage
     Source.remove(timeout_id);
   }
 
-  async void update_storage_row()
+  void update_storage_row()
   {
     var backend = DejaDup.Backend.get_default();
-    storage_row.subtitle = yield backend.get_location_pretty();
+    storage_row.subtitle = backend.get_location_pretty();
 
     string reason;
     if (backend.is_acceptable(out reason)) {

@@ -35,7 +35,6 @@ internal class DuplicityJob : DejaDup.ToolJob
   bool cleaned_up_once = false;
   bool detected_encryption = false;
   bool existing_encrypted = false;
-  string location_pretty = "";
   uint restore_files_total = 0;
 
   File metadir = null;
@@ -117,10 +116,6 @@ internal class DuplicityJob : DejaDup.ToolJob
       done(false, false);
       return;
     }
-
-    // Cache this while we are in an async function, so we can use it
-    // later in sync functions.
-    location_pretty = yield backend.get_location_pretty();
 
     if (mode == DejaDup.ToolJob.Mode.INVALID) // already stopped
       return;
@@ -995,7 +990,7 @@ internal class DuplicityJob : DejaDup.ToolJob
       else if (text.contains("[Errno 28]")) { // No space left on device
         string where = null;
         if (mode == DejaDup.ToolJob.Mode.BACKUP)
-          where = this.location_pretty;
+          where = backend.get_location_pretty();
         else
           where = local.get_path();
         if (where == null)

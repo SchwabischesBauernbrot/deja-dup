@@ -58,7 +58,7 @@ public class BackendRclone : Backend
     return get_folder_key(settings, RCLONE_FOLDER_KEY, true);
   }
 
-  public override async string get_location_pretty()
+  public override string get_location_pretty()
   {
     var remote = get_remote();
     var folder = get_folder();

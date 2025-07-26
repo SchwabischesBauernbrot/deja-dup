@@ -19,7 +19,6 @@ internal class ResticJoblet : DejaDup.ToolJoblet
   protected bool ignore_errors = false;
   string rclone_remote = null;
   string tmpdir = null;
-  string location_pretty = null;
 
   // Joblet interface
   protected override ToolInstance make_instance() {
@@ -37,7 +36,6 @@ internal class ResticJoblet : DejaDup.ToolJoblet
     yield base.prepare();
     // Cache this while we are in an async function, so we can use it
     // later in sync functions.
-    location_pretty = yield backend.get_location_pretty();
     tmpdir = yield DejaDup.get_tempdir(); // save and use in prepare_args
   }
 
@@ -176,8 +174,10 @@ internal class ResticJoblet : DejaDup.ToolJoblet
       repo = "rclone:" + rclone_remote;
     }
 
-    if (repo == null)
+    if (repo == null) {
+      var location_pretty = backend.get_location_pretty();
       throw new IOError.NOT_FOUND(_("Could not find storage location ‘%s’.").printf(location_pretty));
+    }
 
     return "--repo=" + repo;
   }
