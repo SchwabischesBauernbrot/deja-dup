@@ -110,6 +110,13 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
+    <release version="48.4" date="2025-07-27">
+      <description>
+        <p>Fix Rclone restores on a fresh system and fix cache files accidentally
+           getting backed up when using Restic.</p>
+      </description>
+      <url>https://gitlab.gnome.org/World/deja-dup/-/releases/48.4</url>
+    </release>
     <release version="49~alpha" date="2025-07-05" type="development">
       <description>
         <p>Restic is now always enabled by default, the UI has had an overhaul,
