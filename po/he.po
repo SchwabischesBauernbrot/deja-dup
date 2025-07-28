@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-07-06 00:59+0000\n"
-"PO-Revision-Date: 2025-07-08 11:27+0300\n"
+"POT-Creation-Date: 2025-07-26 22:08+0000\n"
+"PO-Revision-Date: 2025-07-28 10:06+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <yoseforb@gmail.com>\n"
 "Language: he\n"
@@ -467,21 +467,21 @@ msgstr ""
 msgid "Déjà Dup Backups"
 msgstr "‏Déjà Dup גיבויים"
 
-#: data/app.desktop.in:6 data/ui/SnapshotsPage.blp:11
+#: data/app.desktop.in:5 data/ui/SnapshotsPage.blp:11
 msgid "Backups"
 msgstr "גיבויים"
 
-#: data/app.desktop.in:7 data/app.metainfo.xml.in:12
+#: data/app.desktop.in:6 data/app.metainfo.xml.in:12
 msgid "Protect yourself from data loss"
 msgstr "הגנה מאיבוד המידע שלך"
 
 #. These keywords are used when searching for applications in dashes, etc.
 #. Keep the English keywords and add your own keywords in your language, separated by semicolons.
-#: data/app.desktop.in:27
+#: data/app.desktop.in:26
 msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 msgstr "déjà;deja;dup;גיבויים;ארכיון;גיבוי;לגבות;"
 
-#: data/app.desktop.in:35
+#: data/app.desktop.in:34
 msgid "Back Up"
 msgstr "גיבוי"
 
@@ -833,11 +833,11 @@ msgstr "שליטה על הגיבוי שלך באמצעות בחירה מדוקד
 #. Translators: Monitor in this sense means something akin to 'watcher', not
 #. a computer screen.  This program acts like a daemon that kicks off
 #. backups at scheduled times.
-#: data/monitor.desktop.in:6 monitor/monitor.vala:132
+#: data/monitor.desktop.in:5 monitor/monitor.vala:132
 msgid "Backup Monitor"
 msgstr "צג הגיבוי"
 
-#: data/monitor.desktop.in:7
+#: data/monitor.desktop.in:6
 msgid "Schedules backups at regular intervals"
 msgstr "הפעלת גיבויים בהפרשים קבועים"
 
@@ -1190,7 +1190,8 @@ msgstr "בחירת הכול"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:561
+#. translators: this is "folder-name on server-host"
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:555
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "‏%1$s בכונן %2$s"
@@ -1274,21 +1275,26 @@ msgstr "%s עם Rclone"
 msgid "An Rclone remote needs to be set."
 msgstr "יש להגדיר צד Rclone מרוחק."
 
-#: libdeja/BackendRclone.vala:149
+#: libdeja/BackendRclone.vala:195
 msgid "Rclone config encryption password"
 msgstr "ססמת הצפנת ההגדרות של Rclone"
 
-#: libdeja/BackendRclone.vala:181
+#: libdeja/BackendRclone.vala:227
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr "קובץ ההגדרות של ה־Rclone שלך מוצפן. נא לספק את הססמה שלו."
 
-#: libdeja/BackendRclone.vala:182
+#: libdeja/BackendRclone.vala:228
 msgid "Rclone Config Encryption _Password"
 msgstr "_ססמת הצפנת הגדרות Rclone"
 
-#: libdeja/BackendRclone.vala:183
+#: libdeja/BackendRclone.vala:229
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "ססמת ההצפנה של הגדרות Rclone שגויה. נא לנסות שוב."
+
+#: libdeja/BackendRclone.vala:237
+#, c-format
+msgid "Rclone remote '%s' needs to be configured in Rclone first."
+msgstr "יש להגדיר את ה־Rclone המרוחק ‚%s’ ב־Rclone תחילה."
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
@@ -1345,26 +1351,26 @@ msgstr ""
 "מיקומי הרשת מסוג סמבה (SMB - Samba) חייבים לכלול הן את שם המארח והן את שם השיתוף."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:617
+#: libdeja/CommonUtils.vala:611
 #, c-format
 msgid "Home (%s)"
 msgstr "תיקיית הבית (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:622
+#: libdeja/CommonUtils.vala:616
 msgid "Home"
 msgstr "תיקיית הבית"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:627
+#: libdeja/CommonUtils.vala:621
 msgid "Trash"
 msgstr "אשפה"
 
-#: libdeja/CommonUtils.vala:691
+#: libdeja/CommonUtils.vala:685
 msgid "Backup encryption password"
 msgstr "ססמת ההצפנה של הגיבוי"
 
-#: libdeja/InstallEnvFlatpak.vala:111
+#: libdeja/InstallEnvFlatpak.vala:102
 msgid ""
 "Make sure Backups has permission to run in the background in your desktop session’s "
 "settings and try again."
@@ -1373,7 +1379,7 @@ msgstr ""
 "ולאחר מכן לנסות שוב."
 
 #. no portal support :(
-#: libdeja/InstallEnvFlatpak.vala:176
+#: libdeja/InstallEnvFlatpak.vala:167
 msgid "Your desktop session does not support automatically starting Flatpak apps."
 msgstr "להפעלה של שולחן העבודה שלך אין תמיכה בהפעלה אוטומטית של יישומי Flatpak."
 
@@ -1401,8 +1407,8 @@ msgstr "הקבצים נמנים…"
 msgid "Verifying backup…"
 msgstr "הגיבוי מאומת…"
 
-#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:308
-#: libdeja/duplicity/DuplicityJob.vala:319 libdeja/duplicity/DuplicityJob.vala:355
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:303
+#: libdeja/duplicity/DuplicityJob.vala:314 libdeja/duplicity/DuplicityJob.vala:350
 msgid "Preparing…"
 msgstr "בהכנות…"
 
@@ -1481,7 +1487,7 @@ msgstr "אין תמיכה בגיבויי %s במהדורה הזאת. נא לנס
 msgid "Unrecognized file in storage location: '%s'. Choose an empty folder instead."
 msgstr "קבצים לא מזוהים במקום האחסון ‚%s’. נא לבחור תיקייה ריקה במקום."
 
-#: libdeja/duplicity/DuplicityJob.vala:78 libdeja/duplicity/DuplicityJob.vala:143
+#: libdeja/duplicity/DuplicityJob.vala:77 libdeja/duplicity/DuplicityJob.vala:138
 msgid "Paused (no network)"
 msgstr "בהשהיה (אין רשת)"
 
@@ -1489,33 +1495,33 @@ msgstr "בהשהיה (אין רשת)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:480 libdeja/restic/ResticJob.vala:312
+#: libdeja/duplicity/DuplicityJob.vala:475 libdeja/restic/ResticJob.vala:312
 msgid "Backup location is too small."
 msgstr "מיקום הגיבוי קטן מדי."
 
-#: libdeja/duplicity/DuplicityJob.vala:481 libdeja/restic/ResticJob.vala:313
+#: libdeja/duplicity/DuplicityJob.vala:476 libdeja/restic/ResticJob.vala:313
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "כדאי לנסות להשתמש במקום עם לפחות %s פנוי."
 
-#: libdeja/duplicity/DuplicityJob.vala:482
+#: libdeja/duplicity/DuplicityJob.vala:477
 msgid "(Space for two full backups is required.)"
 msgstr "(נדרש מקום פנוי לשני גיבויים מלאים.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:503
+#: libdeja/duplicity/DuplicityJob.vala:498
 #, c-format
 msgid "Backup location does not have enough free space. Please free up at least %s."
 msgstr "במיקום הגיבוי אין מספיק מקום פנוי. יש לפנות לפחות %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:505
+#: libdeja/duplicity/DuplicityJob.vala:500
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with at least "
 "%s free."
 msgstr "במיקום הגיבוי אין מספיק מקום פנוי. כדאי לנסות להשתמש במקום עם %s לפחות."
 
-#: libdeja/duplicity/DuplicityJob.vala:525 libdeja/duplicity/DuplicityJob.vala:539
+#: libdeja/duplicity/DuplicityJob.vala:520 libdeja/duplicity/DuplicityJob.vala:534
 msgid "Cleaning up…"
 msgstr "מתבצע ניקיון…"
 
@@ -1526,13 +1532,13 @@ msgstr "מתבצע ניקיון…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:631 libdeja/duplicity/DuplicityJob.vala:1031
+#: libdeja/duplicity/DuplicityJob.vala:626 libdeja/duplicity/DuplicityJob.vala:1026
 #: libdeja/libtool/ToolJoblet.vala:102 libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "הפעולה נכשלה עם שגיאה בלתי ידועה."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:840
+#: libdeja/duplicity/DuplicityJob.vala:835
 msgid "Bad encryption password."
 msgstr "ססמת ההצפנה שגויה."
 
@@ -1543,23 +1549,23 @@ msgstr "ססמת ההצפנה שגויה."
 #. (bad configuration files or something).
 #. We also check the English string in case there's a language misconfig
 #. and gpg isn't giving us the translated strings.
-#: libdeja/duplicity/DuplicityJob.vala:853
+#: libdeja/duplicity/DuplicityJob.vala:848
 msgid "No secret key"
 msgstr "אין מפתח סודי"
 
-#: libdeja/duplicity/DuplicityJob.vala:855
+#: libdeja/duplicity/DuplicityJob.vala:850
 msgid "Bad session key"
 msgstr "מפתח הפעלה שגוי"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:891
+#: libdeja/duplicity/DuplicityJob.vala:886
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "לא ניתן לשחזר את ‘%s’: הקובץ לא נמצא בגיבוי"
 
-#: libdeja/duplicity/DuplicityJob.vala:902
+#: libdeja/duplicity/DuplicityJob.vala:897
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s name is "
@@ -1568,63 +1574,63 @@ msgstr ""
 "הגיבוי הקיים הוא של מחשב בשם %s, אך שם המחשב הנוכחי הוא %s. אם זה לא המצב הרצוי, עדיף "
 "לגבות למיקום שונה."
 
-#: libdeja/duplicity/DuplicityJob.vala:905
+#: libdeja/duplicity/DuplicityJob.vala:900
 msgid "Unexpected computer name encountered"
 msgstr "נמצא שם מחשב מפתיע"
 
-#: libdeja/duplicity/DuplicityJob.vala:906
+#: libdeja/duplicity/DuplicityJob.vala:901
 msgid "Computer Name Changed"
 msgstr "שם המחשב השתנה"
 
-#: libdeja/duplicity/DuplicityJob.vala:944
+#: libdeja/duplicity/DuplicityJob.vala:939
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "הגישה נדחתה בעת הניסיון ליצירת ‘%s’."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:948 libdeja/duplicity/DuplicityJob.vala:952
+#: libdeja/duplicity/DuplicityJob.vala:943 libdeja/duplicity/DuplicityJob.vala:947
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "הגישה נדחתה בעת הניסיון לקרוא את ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:956
+#: libdeja/duplicity/DuplicityJob.vala:951
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "הגישה נדחתה בעת הניסיון למחוק את ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:963
+#: libdeja/duplicity/DuplicityJob.vala:958
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "מיקום הגיבוי ‘%s’ אינו קיים."
 
-#: libdeja/duplicity/DuplicityJob.vala:969 libdeja/duplicity/DuplicityJob.vala:1002
+#: libdeja/duplicity/DuplicityJob.vala:964 libdeja/duplicity/DuplicityJob.vala:997
 msgid "No space left."
 msgstr "לא נותר עוד נפח פנוי."
 
-#: libdeja/duplicity/DuplicityJob.vala:991
+#: libdeja/duplicity/DuplicityJob.vala:986
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "שגיאה בקריאת הקובץ ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:993
+#: libdeja/duplicity/DuplicityJob.vala:988
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "שגיאה בכתיבת הקובץ ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1004
+#: libdeja/duplicity/DuplicityJob.vala:999
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "לא נותר נפח פנוי תחת ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1012
+#: libdeja/duplicity/DuplicityJob.vala:1007
 msgid "No backup files found"
 msgstr "לא נמצאו קובצי גיבוי"
 
-#: libdeja/duplicity/DuplicityJob.vala:1062
+#: libdeja/duplicity/DuplicityJob.vala:1057
 msgid "Uploading…"
 msgstr "מתבצעת העלאה…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1523
+#: libdeja/duplicity/DuplicityJob.vala:1518
 msgid "could not restore test file"
 msgstr "לא ניתן לשחזר את קובץ הבדיקה"
 
@@ -1666,7 +1672,7 @@ msgstr "כנראה שהגיבוי פגום."
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "נא לחקור את הבעיה או להתחיל גיבוי חדש בנפרד."
 
-#: libdeja/restic/ResticJob.vala:180
+#: libdeja/restic/ResticJob.vala:179
 #, c-format
 msgid "Could not find storage location ‘%s’."
 msgstr "לא ניתן למצוא את מקום האחסון ‚%s’."
