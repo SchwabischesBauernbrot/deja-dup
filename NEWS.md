@@ -14,13 +14,6 @@ https://gitlab.gnome.org/World/deja-dup/-/wikis/Packaging-Changes
 
 - Require libadwaita 1.8
 
-# 48.4
-- Fix Rclone fresh-system backups from working without needing to edit
-  remote & folder in preferences dialog (i.e. stop having deja-dup ignore
-  Rclone settings in the "restore from previous backup" dialog)
-- Fix "last backup time" label from showing "Yesterday" instead of "Today"
-- Restic: fix cache files accidentally being included in backup
-
 # 49.alpha
 - Enable Restic by default in all builds
 - Redesign the UI to be a bit more modern
@@ -50,6 +43,13 @@ https://gitlab.gnome.org/World/deja-dup/-/wikis/Packaging-Changes
 - Require libadwaita 1.7
 - Require meson 1.1
 - Drop the libgpg-error dependency
+
+# 48.4
+- Fix Rclone fresh-system backups from working without needing to edit
+  remote & folder in preferences dialog (i.e. stop having deja-dup ignore
+  Rclone settings in the "restore from previous backup" dialog)
+- Fix "last backup time" label from showing "Yesterday" instead of "Today"
+- Restic: fix cache files accidentally being included in backup
 
 # 48.3
 - Open dialog prompts (like an old password prompt) no longer block scheduled
