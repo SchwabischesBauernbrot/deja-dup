@@ -440,7 +440,7 @@ string run_script(string in)
     Process.check_wait_status(status);
   }
   catch (Error e) {
-    warning(e.message);
+    warning("Running script failed: %s", e.message);
     assert_not_reached();
   }
   return output;

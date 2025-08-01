@@ -19,6 +19,7 @@ tests = [
   'bad-hostname',
   'bad-volume',
   'clean-cache-if-full',
+  'clean-cache-symlink',
   'clean-cache',
   'clean-incomplete',
   'clean-tempdir',

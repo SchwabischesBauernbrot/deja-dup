@@ -1,0 +1,36 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-FileCopyrightText: Michael Terry
+
+# If we clean the cache, we want to leave an existing symlink in place.
+# Since the cache can get quite bit, we've had users create a symlink to
+# drives with more space - this is a band aid solution, but might as well
+# allow it.
+
+[Operation]
+Type=backup
+Success=false
+Error=Failed with an unknown error.
+# set -e
+# mkdir -p @TEST_HOME@/cache/secondary-cache/subdir
+# touch @TEST_HOME@/cache/secondary-cache/file1.txt
+# touch @TEST_HOME@/cache/secondary-cache/subdir/file2.txt
+# rmdir @TEST_HOME@/cache/deja-dup
+# ln -s secondary-cache @TEST_HOME@/cache/deja-dup
+Script=^
+# set -e
+# ls -lR @TEST_HOME@/cache/
+# test "$(ls @TEST_HOME@/cache/secondary-cache/)" = "duplicity.log"
+# test "$(readlink @TEST_HOME@/cache/deja-dup)" = "secondary-cache"
+FinalScript=^
+
+[Duplicity]
+Runs=status 1;status 2;
+
+[Duplicity status 1]
+Return=1
+
+[Duplicity status 2]
+Return=1
+
+# No Restic test
+# this is duplicity-specific behavior, to workaround duplicity cache bugs

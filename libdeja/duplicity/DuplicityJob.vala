@@ -752,7 +752,8 @@ internal class DuplicityJob : DejaDup.ToolJob
       return;
 
     var cachedir = Path.build_filename(dir, Config.PACKAGE);
-    var del = new DejaDup.RecursiveDelete(File.new_for_path(cachedir), null, only);
+    // leave the top dir in place, in case users want to symlink the dir
+    var del = new DejaDup.RecursiveDelete(File.new_for_path(cachedir), null, only, true);
     del.start();
   }
 

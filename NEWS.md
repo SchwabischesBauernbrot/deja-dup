@@ -7,6 +7,7 @@ SPDX-FileCopyrightText: Michael Terry
 - Use new libadwaita shortcut dialog
 - Use nice & ionice on subprocesses in more cases
 - Rclone: confirm remotes are actually valid before trying to use them
+- Duplicity: support ~/.cache/deja-dup being a symlink
 
 ##### Packaging
 Below is a summary. More details can be found on the wiki:

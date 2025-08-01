@@ -23,6 +23,11 @@ public abstract class RecursiveOp : Object
   protected virtual void finish_dir() {} // src is dir we are done with
   protected abstract RecursiveOp? clone_for_info(FileInfo info);
 
+  protected virtual FileType query_file_type(File file)
+  {
+    return file.query_file_type(FileQueryInfoFlags.NOFOLLOW_SYMLINKS, null);
+  }
+
   int refs;
 
   bool idle_action()
@@ -42,9 +47,9 @@ public abstract class RecursiveOp : Object
   public async void start_async()
   {
     if (src != null)
-      src_type = src.query_file_type(FileQueryInfoFlags.NOFOLLOW_SYMLINKS, null);
+      src_type = query_file_type(src);
     if (dst != null)
-      dst_type = dst.query_file_type(FileQueryInfoFlags.NOFOLLOW_SYMLINKS, null);
+      dst_type = query_file_type(dst);
 
     switch (src_type) {
     case FileType.DIRECTORY:
