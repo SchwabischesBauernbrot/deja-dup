@@ -277,6 +277,13 @@ public class DejaDupApp : Adw.Application
     dialog.issue_url = "https://gitlab.gnome.org/World/deja-dup/-/issues/new";
     dialog.license_type = Gtk.License.GPL_3_0;
     dialog.release_notes = """
+      <p>49.beta</p>
+      <ul>
+        <li>Use new libadwaita shortcut dialog</li>
+        <li>Use nice &amp; ionice on subprocesses in more cases</li>
+        <li>Rclone: confirm remotes are actually valid before trying to use them</li>
+        <li>Duplicity: support ~/.cache/deja-dup being a symlink</li>
+      </ul>
       <p>49.alpha</p>
       <ul>
         <li>Enable Restic by default in all builds</li>

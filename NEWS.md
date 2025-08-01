@@ -10,9 +10,6 @@ SPDX-FileCopyrightText: Michael Terry
 - Duplicity: support ~/.cache/deja-dup being a symlink
 
 ##### Packaging
-Below is a summary. More details can be found on the wiki:
-https://gitlab.gnome.org/World/deja-dup/-/wikis/Packaging-Changes
-
 - Require libadwaita 1.8
 
 # 49.alpha

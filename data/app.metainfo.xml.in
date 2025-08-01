@@ -110,6 +110,13 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
+    <release version="49~beta" date="2025-08-02" type="development">
+      <description>
+        <p>Use new shortcuts dialog, use nice &amp; ionice more, and warn
+           earlier if an Rclone remote is invalid</p>
+      </description>
+      <url>https://gitlab.gnome.org/World/deja-dup/-/releases/49.beta</url>
+    </release>
     <release version="49~alpha" date="2025-07-05" type="development">
       <description>
         <p>Restic is now always enabled by default, the UI has had an overhaul,
