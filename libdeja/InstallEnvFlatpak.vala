@@ -67,12 +67,25 @@ class DejaDup.InstallEnvFlatpak : DejaDup.InstallEnv
     string[] hidden = { "/lib", "/lib32", "/lib64", "/bin", "/sbin", "/usr",
                         "/boot", "/root", "/tmp", "/etc", "/app", "/run",
                         "/proc", "/sys", "/dev", "/var" };
-    string[] allowed = { "/run/host", "/run/media", Environment.get_home_dir() };
+    string[] allowed = {
+      // Due to --filesystem=host, we get to see the whole host through this
+      // hole in the sandbox.
+      "/run/host",
+      // This is where disk mounts usually get put.
+      "/run/media",
+      // In Fedora atomic installs, these directories are used instead of
+      // their / versions (i.e. /mnt -> /var/mnt) and that setup is mirrored
+      // inside the flatpak, where the host files are exposed. So let's allow
+      // them. Though note that other distros don't seem to use/expose these.
+      "/var/home", "/var/mnt", "/var/opt", "/var/srv",
+      // Just in case, always allow wherever the user dir is
+      Environment.get_home_dir()
+    };
 
     foreach (var f in allowed) {
       var ffile = File.new_for_path(f);
       if (file.equal(ffile) || file.has_prefix(ffile))
-        return true;
+        return ffile.query_exists();
     }
 
     foreach (var f in hidden) {
