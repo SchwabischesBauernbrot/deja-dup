@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-07-06 00:59+0000\n"
-"PO-Revision-Date: 2025-07-07 08:32+0200\n"
+"POT-Creation-Date: 2025-07-22 23:36+0000\n"
+"PO-Revision-Date: 2025-07-24 04:05+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <ka@li.org>\n"
 "Language: ka\n"
@@ -444,21 +444,21 @@ msgstr "მთარგმნელის შესახებ"
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup მარქაფები"
 
-#: data/app.desktop.in:6 data/ui/SnapshotsPage.blp:11
+#: data/app.desktop.in:5 data/ui/SnapshotsPage.blp:11
 msgid "Backups"
 msgstr "მარქაფები"
 
-#: data/app.desktop.in:7 data/app.metainfo.xml.in:12
+#: data/app.desktop.in:6 data/app.metainfo.xml.in:12
 msgid "Protect yourself from data loss"
 msgstr "დაიცავით თავი მონაცემების დაკარგვისგან"
 
 #. These keywords are used when searching for applications in dashes, etc.
 #. Keep the English keywords and add your own keywords in your language, separated by semicolons.
-#: data/app.desktop.in:27
+#: data/app.desktop.in:26
 msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 msgstr "déjà;deja;dup;archive;archiving;backup;backups;back up;მარქაფი;არქივი;"
 
-#: data/app.desktop.in:35
+#: data/app.desktop.in:34
 msgid "Back Up"
 msgstr "მარქაფი"
 
@@ -847,11 +847,11 @@ msgstr ""
 #. Translators: Monitor in this sense means something akin to 'watcher', not
 #. a computer screen.  This program acts like a daemon that kicks off
 #. backups at scheduled times.
-#: data/monitor.desktop.in:6 monitor/monitor.vala:132
+#: data/monitor.desktop.in:5 monitor/monitor.vala:132
 msgid "Backup Monitor"
 msgstr "მარქაფის მონიტორი"
 
-#: data/monitor.desktop.in:7
+#: data/monitor.desktop.in:6
 msgid "Schedules backups at regular intervals"
 msgstr "დაგეგმილი მარქაფები რეგულარული შუალედით"
 
@@ -1205,7 +1205,7 @@ msgstr "ყველაფრის მონიშვნა"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:561
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:566
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s - %2$s"
@@ -1291,22 +1291,27 @@ msgstr "%s Rclone-ით"
 msgid "An Rclone remote needs to be set."
 msgstr "Rclone remote-ის დაყენება აუცილებელია."
 
-#: libdeja/BackendRclone.vala:149
+#: libdeja/BackendRclone.vala:195
 msgid "Rclone config encryption password"
 msgstr "Rclone-ის კონფიგურაციის დაშიფვრის პაროლი"
 
-#: libdeja/BackendRclone.vala:181
+#: libdeja/BackendRclone.vala:227
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr ""
 "თქვენი Rclone-ის კონფიგურაციის ფაილი დაშიფრულია. შეიყვანეთ მისი პაროლი."
 
-#: libdeja/BackendRclone.vala:182
+#: libdeja/BackendRclone.vala:228
 msgid "Rclone Config Encryption _Password"
 msgstr "Rclone-ის კონფიგურაციის დაშიფვრის _პაროლი"
 
-#: libdeja/BackendRclone.vala:183
+#: libdeja/BackendRclone.vala:229
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "არასწორი Rclone-ის კონფიგურაციის დაშიფვრის პაროლი. თავიდან სცადეთ."
+
+#: libdeja/BackendRclone.vala:237
+#, c-format
+msgid "Rclone remote '%s' needs to be configured in Rclone first."
+msgstr "ჯერ საჭიროა Rclone remote '%s'-ის მორგება Rclone-ში."
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
@@ -1370,22 +1375,22 @@ msgstr ""
 "უნდა შეიცავდეს."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:617
+#: libdeja/CommonUtils.vala:622
 #, c-format
 msgid "Home (%s)"
 msgstr "საწყისი საქაღალდე (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:622
+#: libdeja/CommonUtils.vala:627
 msgid "Home"
 msgstr "სახლი"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:627
+#: libdeja/CommonUtils.vala:632
 msgid "Trash"
 msgstr "ნაგავი"
 
-#: libdeja/CommonUtils.vala:691
+#: libdeja/CommonUtils.vala:696
 msgid "Backup encryption password"
 msgstr "მარქაფის დაშიფვრის პაროლი"
 
