@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-07-06 10:41+0000\n"
-"PO-Revision-Date: 2025-07-11 11:28+0200\n"
+"POT-Creation-Date: 2025-08-03 13:09+0000\n"
+"PO-Revision-Date: 2025-08-12 22:30+0200\n"
 "Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -101,12 +101,10 @@ msgstr "Återställ alla mappar?"
 
 #: app/ConfigFolderPage.vala:22
 msgid "All changes to backed up and ignored folders will be lost."
-msgstr ""
-"Alla ändringar till säkerhetskopierade och ignorerade mappar kommer gå "
-"förlorade."
+msgstr "Alla ändringar till säkerhetskopierade och ignorerade mappar kommer gå förlorade."
 
-#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:381
-#: data/ui/ActionDialog.blp:22 data/ui/PassphraseDialog.blp:53
+#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:381 data/ui/ActionDialog.blp:22
+#: data/ui/PassphraseDialog.blp:53
 msgid "_Cancel"
 msgstr "_Avbryt"
 
@@ -121,11 +119,9 @@ msgid "This folder cannot be backed up because it is a network folder."
 msgstr "Denna mapp kan inte säkerhetskopieras för att den är en nätverksmapp."
 
 #: app/ConfigFolderRow.vala:42
-msgid ""
-"This folder cannot be backed up because Backups does not have access to it."
+msgid "This folder cannot be backed up because Backups does not have access to it."
 msgstr ""
-"Denna mapp kan inte säkerhetskopieras för att Säkerhetskopior inte har "
-"åtkomst till den."
+"Denna mapp kan inte säkerhetskopieras för att Säkerhetskopior inte har åtkomst till den."
 
 #. *** Basic entries ***
 #: app/ConfigLocationRow.vala:53 libdeja/BackendGoogle.vala:74
@@ -214,13 +210,11 @@ msgstr "Håll dina filer säkra genom att säkerhetskopiera dem"
 
 #: app/Notifications.vala:61
 msgid ""
-"Important documents, data, and settings can be protected by storing them in "
-"a backup. In the case of a disaster, you would be able to recover them from "
-"that backup."
+"Important documents, data, and settings can be protected by storing them in a backup. In the "
+"case of a disaster, you would be able to recover them from that backup."
 msgstr ""
-"Viktiga dokument, data och inställningar kan skyddas genom att lagra dem i "
-"en säkerhetskopia. Om en olycka händer så kan du återskapa filerna från din "
-"säkerhetskopia."
+"Viktiga dokument, data och inställningar kan skyddas genom att lagra dem i en "
+"säkerhetskopia. Om en olycka händer så kan du återskapa filerna från din säkerhetskopia."
 
 #: app/Notifications.vala:66
 msgid "Don’t Show Again"
@@ -232,9 +226,7 @@ msgstr "Öppna Säkerhetskopior"
 
 #: app/OperationLauncher.vala:60
 msgid "Failed to start backup; there's already an ongoing operation"
-msgstr ""
-"Misslyckades med att starta säkerhetskopiering, det finns redan en pågående "
-"operation"
+msgstr "Misslyckades med att starta säkerhetskopiering, det finns redan en pågående operation"
 
 #: app/OperationLauncher.vala:82
 msgid "Failed to restore; there's already an ongoing operation"
@@ -275,15 +267,14 @@ msgstr "Återställning pågår"
 #. Note: keep this language in sync with notification sent from OperationLauncher
 #: app/OperationWrapper.vala:172
 msgid "Backup completed, but not all files were successfully backed up"
-msgstr ""
-"Säkerhetskopiering slutförd, men alla filer kunde inte säkerhetskopieras"
+msgstr "Säkerhetskopiering slutförd, men alla filer kunde inte säkerhetskopieras"
 
 #: app/OperationWrapper.vala:174
 msgid "Restore completed, but not all files were successfully restored"
 msgstr "Återställning slutförd, men alla filer kunde inte återställas"
 
-#: app/OperationWrapper.vala:176 app/OperationWrapper.vala:247
-#: app/OperationWrapper.vala:294 app/OperationWrapper.vala:377
+#: app/OperationWrapper.vala:176 app/OperationWrapper.vala:247 app/OperationWrapper.vala:294
+#: app/OperationWrapper.vala:377
 msgid "_Details"
 msgstr "_Detaljer"
 
@@ -340,12 +331,10 @@ msgid "Require Password?"
 msgstr "Kräv lösenord?"
 
 #: app/OperationWrapper.vala:296
-msgid ""
-"You will need your password to restore your files. You might want to write "
-"it down."
+msgid "You will need your password to restore your files. You might want to write it down."
 msgstr ""
-"Du behöver ditt lösenord för att återställa dina filer. Du bör skriva ner "
-"lösenordet och spara det."
+"Du behöver ditt lösenord för att återställa dina filer. Du bör skriva ner lösenordet och "
+"spara det."
 
 #: app/OperationWrapper.vala:299
 msgid "Encryption password needed"
@@ -357,13 +346,11 @@ msgstr "Krypteringslösenord krävs"
 
 #: app/OperationWrapper.vala:305
 msgid ""
-"In order to check that you will be able to retrieve your files in the case "
-"of an emergency, please enter your encryption password again to perform a "
-"brief restore test."
+"In order to check that you will be able to retrieve your files in the case of an emergency, "
+"please enter your encryption password again to perform a brief restore test."
 msgstr ""
-"För att säkerställa att du kommer kunna komma åt dina filer i ett nödläge, "
-"skriv ditt krypteringslösenord igen för att utföra ett snabbt "
-"återställningstest."
+"För att säkerställa att du kommer kunna komma åt dina filer i ett nödläge, skriv ditt "
+"krypteringslösenord igen för att utföra ett snabbt återställningstest."
 
 #: app/OperationWrapper.vala:319
 msgid "Enter Password"
@@ -444,7 +431,7 @@ msgstr "Visa version"
 msgid "Immediately start a backup"
 msgstr "Påbörja omedelbart en säkerhetskopiering"
 
-#: app/main.vala:293
+#: app/main.vala:300
 msgid "translator-credits"
 msgstr ""
 "Launchpad Contributions:\n"
@@ -468,26 +455,26 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:353 data/app.metainfo.xml.in:11 data/ui/MainWindow.blp:11
+#: app/main.vala:360 data/app.metainfo.xml.in:11 data/ui/MainWindow.blp:11
 #: data/ui/OverviewPage.blp:11 data/ui/WelcomePage.blp:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Säkerhetskopior"
 
-#: data/app.desktop.in:6 data/ui/SnapshotsPage.blp:11
+#: data/app.desktop.in:5 data/ui/SnapshotsPage.blp:11
 msgid "Backups"
 msgstr "Säkerhetskopior"
 
-#: data/app.desktop.in:7 data/app.metainfo.xml.in:12
+#: data/app.desktop.in:6 data/app.metainfo.xml.in:12
 msgid "Protect yourself from data loss"
 msgstr "Skydda dig själv från dataförlust"
 
 #. These keywords are used when searching for applications in dashes, etc.
 #. Keep the English keywords and add your own keywords in your language, separated by semicolons.
-#: data/app.desktop.in:27
+#: data/app.desktop.in:26
 msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 msgstr "déjà;deja;dup;arkiv;arkivering;backup;säkerhetskopia;säkerhetskopiera;säkerhetskopior;"
 
-#: data/app.desktop.in:35
+#: data/app.desktop.in:34
 msgid "Back Up"
 msgstr "Säkerhetskopiera"
 
@@ -497,20 +484,17 @@ msgstr "Mappar att spara"
 
 #: data/app.gschema.xml.in:26
 msgid ""
-"This list of directories will be backed up. Reserved values $HOME, $DESKTOP, "
-"$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, "
-"and $VIDEOS are recognized as the user’s special directories and can be at "
-"the start of a longer path ($HOME/subdir). Reserved value $USER is replaced "
-"by the user’s username and can be anywhere in the path. Relative entries are "
-"relative to the user’s home directory."
+"This list of directories will be backed up. Reserved values $HOME, $DESKTOP, $DOCUMENTS, "
+"$DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, and $VIDEOS are recognized "
+"as the user’s special directories and can be at the start of a longer path ($HOME/subdir). "
+"Reserved value $USER is replaced by the user’s username and can be anywhere in the path. "
+"Relative entries are relative to the user’s home directory."
 msgstr ""
-"Den här listan med kataloger kommer kopieras. De reserverade värdena $HOME, "
-"$DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, "
-"$TEMPLATES, $TRASH och $VIDEOS känns igen som användarens specialkataloger "
-"och kan finnas i början av en längre sökväg ($HOME/underkatalog). Det "
-"reserverade värdet $USER ersätts med användarens användarnamn och kan finnas "
-"var som helst i sökvägen. Relativa poster är relativa till användarens "
-"hemkatalog."
+"Den här listan med kataloger kommer kopieras. De reserverade värdena $HOME, $DESKTOP, "
+"$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH och $VIDEOS "
+"känns igen som användarens specialkataloger och kan finnas i början av en längre sökväg "
+"($HOME/underkatalog). Det reserverade värdet $USER ersätts med användarens användarnamn och "
+"kan finnas var som helst i sökvägen. Relativa poster är relativa till användarens hemkatalog."
 
 #: data/app.gschema.xml.in:30
 msgid "Folders to ignore"
@@ -518,32 +502,27 @@ msgstr "Mappar att ignorera"
 
 #: data/app.gschema.xml.in:31
 msgid ""
-"This list of directories will not be backed up. Reserved values $HOME, "
-"$DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, "
-"$TEMPLATES, $TRASH, and $VIDEOS are recognized as the user’s special "
-"directories and can be at the start of a longer path ($HOME/subdir). "
-"Reserved value $USER is replaced by the user’s username and can be anywhere "
-"in the path. Relative entries are relative to the user’s home directory."
+"This list of directories will not be backed up. Reserved values $HOME, $DESKTOP, $DOCUMENTS, "
+"$DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, and $VIDEOS are recognized "
+"as the user’s special directories and can be at the start of a longer path ($HOME/subdir). "
+"Reserved value $USER is replaced by the user’s username and can be anywhere in the path. "
+"Relative entries are relative to the user’s home directory."
 msgstr ""
-"Den här listan med kataloger kommer inte kopieras. De reserverade värdena "
-"$HOME, $DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, "
-"$TEMPLATES, $TRASH och $VIDEOS känns igen som användarens specialkataloger "
-"och kan finnas i början av en längre sökväg ($HOME/underkatalog). Det "
-"reserverade värdet $USER ersätts med användarens användarnamn och kan finnas "
-"var som helst i sökvägen. Relativa poster är relativa till användarens "
-"hemkatalog."
+"Den här listan med kataloger kommer inte kopieras. De reserverade värdena $HOME, $DESKTOP, "
+"$DOCUMENTS, $DOWNLOAD, $MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH och $VIDEOS "
+"känns igen som användarens specialkataloger och kan finnas i början av en längre sökväg "
+"($HOME/underkatalog). Det reserverade värdet $USER ersätts med användarens användarnamn och "
+"kan finnas var som helst i sökvägen. Relativa poster är relativa till användarens hemkatalog."
 
 #: data/app.gschema.xml.in:35
 msgid "The last time Déjà Dup was run"
 msgstr "Senaste gången som Déjà Dup kördes"
 
 #: data/app.gschema.xml.in:36
-msgid ""
-"The last time Déjà Dup was successfully run. This time should be in ISO 8601 "
-"format."
+msgid "The last time Déjà Dup was successfully run. This time should be in ISO 8601 format."
 msgstr ""
-"Senaste gången som Déjà Dup kördes med lyckat resultat. Den här tiden ska "
-"vara i ISO 8601-formatet."
+"Senaste gången som Déjà Dup kördes med lyckat resultat. Den här tiden ska vara i ISO 8601-"
+"formatet."
 
 #: data/app.gschema.xml.in:40
 msgid "The last time Déjà Dup backed up"
@@ -551,11 +530,11 @@ msgstr "Senaste gången som Déjà Dup gjorde en säkerhetskopiering"
 
 #: data/app.gschema.xml.in:41
 msgid ""
-"The last time Déjà Dup successfully completed a backup. This time should be "
-"in ISO 8601 format."
+"The last time Déjà Dup successfully completed a backup. This time should be in ISO 8601 "
+"format."
 msgstr ""
-"Senaste gången som Déjà Dup slutförde en säkerhetskopiering. Den här tiden "
-"ska vara i ISO 8601-formatet."
+"Senaste gången som Déjà Dup slutförde en säkerhetskopiering. Den här tiden ska vara i ISO "
+"8601-formatet."
 
 #: data/app.gschema.xml.in:45
 msgid "The last time Déjà Dup restored"
@@ -563,11 +542,11 @@ msgstr "Senaste gången som Déjà Dup gjorde en återställning"
 
 #: data/app.gschema.xml.in:46
 msgid ""
-"The last time Déjà Dup successfully completed a restore. This time should be "
-"in ISO 8601 format."
+"The last time Déjà Dup successfully completed a restore. This time should be in ISO 8601 "
+"format."
 msgstr ""
-"Senaste gången som Déjà Dup slutförde en återställning. Den här tiden ska "
-"vara i ISO 8601-formatet."
+"Senaste gången som Déjà Dup slutförde en återställning. Den här tiden ska vara i ISO 8601-"
+"formatet."
 
 #: data/app.gschema.xml.in:50
 msgid "Whether to periodically back up"
@@ -594,38 +573,33 @@ msgid "This time should be in ISO 8601 format."
 msgstr "Den här tiden ska vara i ISO 8601-formatet."
 
 #: data/app.gschema.xml.in:65
-msgid ""
-"The last time Déjà Dup checked whether it should prompt about backing up"
-msgstr ""
-"Senast Déjà Dup kontrollerade om det skulle fråga om säkerhetskopiering"
+msgid "The last time Déjà Dup checked whether it should prompt about backing up"
+msgstr "Senast Déjà Dup kontrollerade om det skulle fråga om säkerhetskopiering"
 
 #: data/app.gschema.xml.in:66
 msgid ""
-"When a user logs in, the Déjà Dup monitor checks whether it should prompt "
-"about backing up. This is used to increase discoverability for users that "
-"don’t know about backups. This time should be either ‘disabled’ to turn off "
-"this check or in ISO 8601 format."
+"When a user logs in, the Déjà Dup monitor checks whether it should prompt about backing up. "
+"This is used to increase discoverability for users that don’t know about backups. This time "
+"should be either ‘disabled’ to turn off this check or in ISO 8601 format."
 msgstr ""
-"När en användare loggar in kommer Déjà Dup-övervakaren kontrollera om den "
-"ska fråga om säkerhetskopiering. Det är ett sätt att göra det mer sannolikt "
-"att användare upptäcker programmet även om de är obekanta med "
-"säkerhetskopiering. Tiden ska antingen vara ”disabled” för att stänga av "
-"kontrollen, eller anges i ISO 8601-format."
+"När en användare loggar in kommer Déjà Dup-övervakaren kontrollera om den ska fråga om "
+"säkerhetskopiering. Det är ett sätt att göra det mer sannolikt att användare upptäcker "
+"programmet även om de är obekanta med säkerhetskopiering. Tiden ska antingen vara ”disabled” "
+"för att stänga av kontrollen, eller anges i ISO 8601-format."
 
 #: data/app.gschema.xml.in:70
-msgid ""
-"The last time Déjà Dup checked whether it should prompt about your password"
+msgid "The last time Déjà Dup checked whether it should prompt about your password"
 msgstr "Senast Déjà Dup kontrollerade om det skulle fråga efter ditt lösenord"
 
 #: data/app.gschema.xml.in:71
 msgid ""
-"In order to prevent you from forgetting your passwords, Déjà Dup will "
-"occasionally notify you to confirm the password. This time should be either "
-"‘disabled’ to turn off this check or in ISO 8601 format."
+"In order to prevent you from forgetting your passwords, Déjà Dup will occasionally notify "
+"you to confirm the password. This time should be either ‘disabled’ to turn off this check or "
+"in ISO 8601 format."
 msgstr ""
-"För att undvika att du glömmer dina lösenord kommer Déjà Dup ibland be dig "
-"bekräfta lösenordet. Tiden ska antingen vara ”disabled” för att stänga av "
-"kontrollen, eller anges i ISO 8601-format."
+"För att undvika att du glömmer dina lösenord kommer Déjà Dup ibland be dig bekräfta "
+"lösenordet. Tiden ska antingen vara ”disabled” för att stänga av kontrollen, eller anges i "
+"ISO 8601-format."
 
 #: data/app.gschema.xml.in:75
 msgid "How long to keep backup files"
@@ -633,13 +607,11 @@ msgstr "Hur länge säkerhetskopior ska behållas"
 
 #: data/app.gschema.xml.in:76
 msgid ""
-"The number of days to keep backup files on the backup location. A value of 0 "
-"means forever. This is a minimum number of days; the files may be kept "
-"longer."
+"The number of days to keep backup files on the backup location. A value of 0 means forever. "
+"This is a minimum number of days; the files may be kept longer."
 msgstr ""
-"Antalet dagar att behålla säkerhetskopior i mappen för säkerhetskopior. Ett "
-"värde på 0 betyder för alltid. Detta är det minsta antalet dagar; filerna "
-"kan behållas längre."
+"Antalet dagar att behålla säkerhetskopior i mappen för säkerhetskopior. Ett värde på 0 "
+"betyder för alltid. Detta är det minsta antalet dagar; filerna kan behållas längre."
 
 #: data/app.gschema.xml.in:80
 msgid "How long to wait between full backups"
@@ -647,11 +619,11 @@ msgstr "Hur länge du vill vänta mellan fullständiga säkerhetskopieringar"
 
 #: data/app.gschema.xml.in:81
 msgid ""
-"Déjà Dup needs to occasionally make fresh full backups. This is the number "
-"of days to wait between full backups."
+"Déjà Dup needs to occasionally make fresh full backups. This is the number of days to wait "
+"between full backups."
 msgstr ""
-"Déjà Dup behöver ibland göra färska fullständiga säkerhetskopior. Det här är "
-"antal dagar mellan varje fullständig säkerhetskopiering."
+"Déjà Dup behöver ibland göra färska fullständiga säkerhetskopior. Det här är antal dagar "
+"mellan varje fullständig säkerhetskopiering."
 
 #: data/app.gschema.xml.in:85
 msgid "Whether to use metered networks"
@@ -659,23 +631,21 @@ msgstr "Om nätverk med datakostnader ska användas"
 
 #: data/app.gschema.xml.in:86
 msgid ""
-"If false, Déjà Dup will refuse to run scheduled backups over metered network "
-"connections (like 4G)."
+"If false, Déjà Dup will refuse to run scheduled backups over metered network connections "
+"(like 4G)."
 msgstr ""
-"Om ”false” (falskt) kommer Déjà Dup vägra att köra schemalagda "
-"säkerhetskopieringar över nätverksanslutningar med datakostnader (som 4G)."
+"Om ”false” (falskt) kommer Déjà Dup vägra att köra schemalagda säkerhetskopieringar över "
+"nätverksanslutningar med datakostnader (som 4G)."
 
 #: data/app.gschema.xml.in:90
 msgid "Whether to ignore Power Saver mode"
 msgstr "Huruvida strömsparläge ska ignoreras"
 
 #: data/app.gschema.xml.in:91
-msgid ""
-"If false, Déjà Dup will refuse to run scheduled backups during Power Saver "
-"mode."
+msgid "If false, Déjà Dup will refuse to run scheduled backups during Power Saver mode."
 msgstr ""
-"Om ”false” (falskt) kommer Déjà Dup vägra att köra schemalagda "
-"säkerhetskopieringar under strömsparläge."
+"Om ”false” (falskt) kommer Déjà Dup vägra att köra schemalagda säkerhetskopieringar under "
+"strömsparläge."
 
 #: data/app.gschema.xml.in:95
 msgid "Command to run before the backup tool"
@@ -683,23 +653,21 @@ msgstr "Kommando att köra innan säkerhetskopieringsverktyget"
 
 #: data/app.gschema.xml.in:96
 msgid ""
-"Useful if you need to manually mount a folder, for example. If this command "
-"fails, the backup won't start."
+"Useful if you need to manually mount a folder, for example. If this command fails, the "
+"backup won't start."
 msgstr ""
-"Användbart om du exempelvis behöver montera en mapp manuellt. Om detta "
-"kommando misslyckas kommer säkerhetskopieringen inte att starta."
+"Användbart om du exempelvis behöver montera en mapp manuellt. Om detta kommando misslyckas "
+"kommer säkerhetskopieringen inte att starta."
 
 #: data/app.gschema.xml.in:100
 msgid "Command to run after the backup tool"
 msgstr "Kommando att köra efter säkerhetskopieringsverktyget"
 
 #: data/app.gschema.xml.in:101
-msgid ""
-"Useful if you need to clean up after your setup command. Failures are "
-"ignored."
+msgid "Useful if you need to clean up after your setup command. Failures are ignored."
 msgstr ""
-"Användbart om du behöver städa upp efter ditt konfigurationskommando. "
-"Misslyckanden ignoreras."
+"Användbart om du behöver städa upp efter ditt konfigurationskommando. Misslyckanden "
+"ignoreras."
 
 #: data/app.gschema.xml.in:105
 msgid "Command to run around the backup tool"
@@ -707,13 +675,13 @@ msgstr "Kommando att köra runt säkerhetskopieringsverktyget"
 
 #: data/app.gschema.xml.in:106
 msgid ""
-"Useful if you need to limit resources or otherwise wrap the execution of the "
-"tool command. An example value might be 'trickle -u 500' which would result "
-"in deja-dup running 'trickle -u 500 duplicity …'."
+"Useful if you need to limit resources or otherwise wrap the execution of the tool command. "
+"An example value might be 'trickle -u 500' which would result in deja-dup running 'trickle "
+"-u 500 duplicity …'."
 msgstr ""
-"Användbart om du behöver begränsa resurser eller av anledning omsluta "
-"körningen av verktygskommandot. Ett exempelvärde kan vara ”trickle -u 500” "
-"som skulle resultera i att deja-dup kör ”trickle -u 500 duplicity …”."
+"Användbart om du behöver begränsa resurser eller av anledning omsluta körningen av "
+"verktygskommandot. Ett exempelvärde kan vara ”trickle -u 500” som skulle resultera i att "
+"deja-dup kör ”trickle -u 500 duplicity …”."
 
 #: data/app.gschema.xml.in:146
 msgid "Type of location to store backup"
@@ -721,25 +689,23 @@ msgstr "Typ av plats för att lagra säkerhetskopior"
 
 #: data/app.gschema.xml.in:147
 msgid ""
-"The type of backup location. If ‘auto’, a default will be chosen based on "
-"what is available."
+"The type of backup location. If ‘auto’, a default will be chosen based on what is available."
 msgstr ""
-"Typ av plats för säkerhetskopia. Vid ”auto” kommer ett standardvärde väljas "
-"baserat på vad som finns tillgängligt."
+"Typ av plats för säkerhetskopia. Vid ”auto” kommer ett standardvärde väljas baserat på vad "
+"som finns tillgängligt."
 
-#: data/app.gschema.xml.in:160 data/app.gschema.xml.in:183
-#: data/app.gschema.xml.in:196 data/app.gschema.xml.in:204
-#: data/app.gschema.xml.in:211 data/app.gschema.xml.in:223
+#: data/app.gschema.xml.in:160 data/app.gschema.xml.in:183 data/app.gschema.xml.in:196
+#: data/app.gschema.xml.in:204 data/app.gschema.xml.in:211 data/app.gschema.xml.in:223
 msgid "The folder where backups are stored"
 msgstr "Mappen där säkerhetskopior sparas"
 
 #: data/app.gschema.xml.in:161
 msgid ""
-"The folder hierarchy where backups are stored. Paths can be absolute or "
-"relative to your home directory."
+"The folder hierarchy where backups are stored. Paths can be absolute or relative to your "
+"home directory."
 msgstr ""
-"Mapphierarkin där säkerhetskopior lagras. Sökvägar kan vara absoluta eller i "
-"förhållande till din hemkatalog."
+"Mapphierarkin där säkerhetskopior lagras. Sökvägar kan vara absoluta eller i förhållande "
+"till din hemkatalog."
 
 #: data/app.gschema.xml.in:168
 msgid "UUID"
@@ -747,11 +713,11 @@ msgstr "UUID"
 
 #: data/app.gschema.xml.in:169
 msgid ""
-"The unique filesystem identifier for the drive, used to recognize the drive "
-"when it is plugged in."
+"The unique filesystem identifier for the drive, used to recognize the drive when it is "
+"plugged in."
 msgstr ""
-"Den unika filsystemsidentifieraren för enheten, används för att känna igen "
-"enheten när den är ansluten."
+"Den unika filsystemsidentifieraren för enheten, används för att känna igen enheten när den "
+"är ansluten."
 
 #: data/app.gschema.xml.in:173 data/ui/Browser.blp:77
 msgid "Name"
@@ -770,12 +736,8 @@ msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "Ikonen för den externa enheten, som en serialiserad GIcon."
 
 #: data/app.gschema.xml.in:184
-msgid ""
-"The folder hierarchy where backups are stored. Paths are relative to the "
-"drive."
-msgstr ""
-"Mapphierarkin där säkerhetskopior lagras. Sökvägar är i förhållande till "
-"enheten."
+msgid "The folder hierarchy where backups are stored. Paths are relative to the drive."
+msgstr "Mapphierarkin där säkerhetskopior lagras. Sökvägar är i förhållande till enheten."
 
 #: data/app.gschema.xml.in:191
 msgid "The server address"
@@ -787,11 +749,10 @@ msgstr "URI för fjärrserverplatsen."
 
 #: data/app.gschema.xml.in:197 data/app.gschema.xml.in:224
 msgid ""
-"The folder hierarchy where backups are stored. Paths can be absolute or "
-"relative to the host."
+"The folder hierarchy where backups are stored. Paths can be absolute or relative to the host."
 msgstr ""
-"Mapphierarkin där säkerhetskopior lagras. Sökvägar kan vara absoluta eller "
-"relativa till värden."
+"Mapphierarkin där säkerhetskopior lagras. Sökvägar kan vara absoluta eller relativa till "
+"värden."
 
 #: data/app.gschema.xml.in:218
 msgid "The Rclone remote"
@@ -799,28 +760,25 @@ msgstr "Rclone-fjärren"
 
 #: data/app.gschema.xml.in:219
 msgid ""
-"The name of a pre-configured Rclone remote. See Rclone documentation for how "
-"to configure one."
+"The name of a pre-configured Rclone remote. See Rclone documentation for how to configure "
+"one."
 msgstr ""
-"Namnet på en förkonfigurerad Rclone-fjärr. Se Rclone-dokumentationen för att "
-"se hur du konfigurerar en sådan."
+"Namnet på en förkonfigurerad Rclone-fjärr. Se Rclone-dokumentationen för att se hur du "
+"konfigurerar en sådan."
 
 #: data/app.metainfo.xml.in:14
 msgid ""
-"Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses Restic behind the "
-"scenes."
+"Déjà Dup is a simple backup tool. It hides the complexity of backing up the Right Way "
+"(encrypted, off-site, and regular) and uses Restic behind the scenes."
 msgstr ""
-"Déjà Dup är ett enkelt verktyg för säkerhetskopiering. Det döljer hur "
-"komplicerat det kan vara att sköta processen på rätt sätt (kryptering, annan "
-"plats, och vanlig) och använder Restic bakom kulisserna."
+"Déjà Dup är ett enkelt verktyg för säkerhetskopiering. Det döljer hur komplicerat det kan "
+"vara att sköta processen på rätt sätt (kryptering, annan plats, och vanlig) och använder "
+"Restic bakom kulisserna."
 
 #: data/app.metainfo.xml.in:16
-msgid ""
-"Support for local, remote, or cloud backup locations such as Google Drive"
+msgid "Support for local, remote, or cloud backup locations such as Google Drive"
 msgstr ""
-"Stöd för lokal placering samt fjärr- eller molnplatser för säkerhetskopior "
-"såsom Google Drive"
+"Stöd för lokal placering samt fjärr- eller molnplatser för säkerhetskopior såsom Google Drive"
 
 #: data/app.metainfo.xml.in:17
 msgid "Securely encrypts and compresses your data"
@@ -829,8 +787,8 @@ msgstr "Krypterar och komprimerar dina data säkert"
 #: data/app.metainfo.xml.in:18
 msgid "Incrementally backs up, letting you restore from any particular backup"
 msgstr ""
-"Säkerhetskopierar stegvis så att du kan återställa från vilken specifik "
-"säkerhetskopia du vill"
+"Säkerhetskopierar stegvis så att du kan återställa från vilken specifik säkerhetskopia du "
+"vill"
 
 #: data/app.metainfo.xml.in:19
 msgid "Schedules regular backups"
@@ -842,46 +800,40 @@ msgstr "Integrerar bra med ditt GNOME-skrivbord"
 
 #: data/app.metainfo.xml.in:22
 msgid ""
-"Déjà Dup focuses on ease of use and recovering from personal, accidental "
-"data loss. If you need a full system backup or an archival program, you may "
-"prefer other backup apps."
+"Déjà Dup focuses on ease of use and recovering from personal, accidental data loss. If you "
+"need a full system backup or an archival program, you may prefer other backup apps."
 msgstr ""
-"Déjà Dup fokuserar på att vara lättanvänt samt tillhandahålla återhämtning "
-"från personlig, oavsiktlig dataförlust. Om du behöver fullständiga "
-"systemsäkerhetskopior eller ett arkiveringsprogram så kanske du föredrar "
-"andra program för säkerhetskopiering."
+"Déjà Dup fokuserar på att vara lättanvänt samt tillhandahålla återhämtning från personlig, "
+"oavsiktlig dataförlust. Om du behöver fullständiga systemsäkerhetskopior eller ett "
+"arkiveringsprogram så kanske du föredrar andra program för säkerhetskopiering."
 
 #: data/app.metainfo.xml.in:96
 msgid "Back up your files automatically — set it and forget it"
 msgstr "Säkerhetskopiera dina filer automatiskt — ställ in det och glöm det"
 
 #: data/app.metainfo.xml.in:100
-msgid ""
-"Restoring is a breeze — choose a backup and then copy files out using your "
-"file manager"
+msgid "Restoring is a breeze — choose a backup and then copy files out using your file manager"
 msgstr ""
-"Återställning är enkelt — välj en säkerhetskopia och kopiera sedan ut filer "
-"med din filhanterare"
+"Återställning är enkelt — välj en säkerhetskopia och kopiera sedan ut filer med din "
+"filhanterare"
 
 #: data/app.metainfo.xml.in:104
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "Säkerhetskopiera till molnet, en nätverksserver eller en lokal enhet"
 
 #: data/app.metainfo.xml.in:108
-msgid ""
-"Take control of your backup by choosing exactly which folders to include"
+msgid "Take control of your backup by choosing exactly which folders to include"
 msgstr ""
-"Ta kontroll över din säkerhetskopiering genom att välja exakt vilka mappar "
-"som ska inkluderas"
+"Ta kontroll över din säkerhetskopiering genom att välja exakt vilka mappar som ska inkluderas"
 
 #. Translators: Monitor in this sense means something akin to 'watcher', not
 #. a computer screen.  This program acts like a daemon that kicks off
 #. backups at scheduled times.
-#: data/monitor.desktop.in:6 monitor/monitor.vala:132
+#: data/monitor.desktop.in:5 monitor/monitor.vala:132
 msgid "Backup Monitor"
 msgstr "Övervakning för säkerhetskopiering"
 
-#: data/monitor.desktop.in:7
+#: data/monitor.desktop.in:6
 msgid "Schedules backups at regular intervals"
 msgstr "Schemalägger säkerhetskopiering vid regelbundna intervaller"
 
@@ -921,7 +873,7 @@ msgstr "Mappar"
 msgid "Re_set All Folders…"
 msgstr "Åter_ställ alla mappar…"
 
-#: data/ui/ConfigFolderRow.blp:35
+#: data/ui/ConfigFolderRow.blp:36
 msgid "Remove"
 msgstr "Ta bort"
 
@@ -954,12 +906,11 @@ msgstr "_Fjärr"
 
 #: data/ui/ConfigLocationGroup.blp:138
 msgid ""
-"Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
-"\">its documentation</a> for how to configure a remote."
+"Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/\">its "
+"documentation</a> for how to configure a remote."
 msgstr ""
-"Rclone är ett avancerat molnlagringsverktyg. Läs <a href=\"https://"
-"rclone.org/\">dess dokumentation</a> för att lära dig hur du konfigurerar en "
-"fjärr."
+"Rclone är ett avancerat molnlagringsverktyg. Läs <a href=\"https://rclone.org/\">dess "
+"dokumentation</a> för att lära dig hur du konfigurerar en fjärr."
 
 #: data/ui/ConfigLocationGroup.blp:156
 msgid "_Reset Config Encryption Password"
@@ -1000,12 +951,12 @@ msgstr "_Behåll säkerhetskopior"
 
 #: data/ui/MainWindow.blp:52
 msgid ""
-"The oldest backups will still be deleted earlier if the location is low on "
-"space or kept up to three months longer to avoid deleting related backups."
+"The oldest backups will still be deleted earlier if the location is low on space or kept up "
+"to three months longer to avoid deleting related backups."
 msgstr ""
-"De äldsta säkerhetskopiorna kommer fortfarande tas bort tidigare om platsen "
-"får ont om utrymme eller behållas upp till tre månader längre för att "
-"undvika att relaterade säkerhetskopior tas bort."
+"De äldsta säkerhetskopiorna kommer fortfarande tas bort tidigare om platsen får ont om "
+"utrymme eller behållas upp till tre månader längre för att undvika att relaterade "
+"säkerhetskopior tas bort."
 
 #: data/ui/OverviewPage.blp:20
 msgid "_Schedule"
@@ -1015,15 +966,15 @@ msgstr "_Schema"
 msgid "_Folders"
 msgstr "_Mappar"
 
-#: data/ui/OverviewPage.blp:55
+#: data/ui/OverviewPage.blp:56
 msgid "Storage _Location"
 msgstr "_Lagringsplats"
 
-#: data/ui/OverviewPage.blp:84
+#: data/ui/OverviewPage.blp:85
 msgid "Bro_wse Backups"
 msgstr "Blä_ddra bland säkerhetskopior"
 
-#: data/ui/OverviewPage.blp:93
+#: data/ui/OverviewPage.blp:94
 msgid "_Back Up Now"
 msgstr "_Säkerhetskopiera nu"
 
@@ -1117,11 +1068,11 @@ msgstr "Serveradresser"
 #. Translators: Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
 #: data/ui/ServerAddressHelp.blp:26
 msgid ""
-"Server addresses are made up of a protocol prefix, an address, and sometimes "
-"a path depending on the protocol. Examples:"
+"Server addresses are made up of a protocol prefix, an address, and sometimes a path "
+"depending on the protocol. Examples:"
 msgstr ""
-"Serveradresser består av ett protokollprefix, en adress och ibland en "
-"sökväg, beroende på protokollet. Exempel:"
+"Serveradresser består av ett protokollprefix, en adress och ibland en sökväg, beroende på "
+"protokollet. Exempel:"
 
 #: data/ui/ServerAddressHelp.blp:50
 msgid "Available Protocols"
@@ -1237,7 +1188,8 @@ msgstr "Markera alla"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:561
+#. translators: this is "folder-name on server-host"
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:555
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s på %2$s"
@@ -1256,12 +1208,10 @@ msgstr "Lagringsplats inte tillgänglig"
 msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Väntar på att ”%s” ska anslutas…"
 
-#: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: libdeja/BackendRclone.vala:43 monitor/ReadyWatcher.vala:164
+#: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58 libdeja/BackendRclone.vala:43
+#: monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
-msgstr ""
-"Säkerhetskopieringen kommer att påbörjas när en nätverksanslutning blir "
-"tillgänglig."
+msgstr "Säkerhetskopieringen kommer att påbörjas när en nätverksanslutning blir tillgänglig."
 
 #. Translators: %s is a folder.
 #: libdeja/BackendGoogle.vala:77
@@ -1271,11 +1221,10 @@ msgstr "%s på Google Drive"
 
 #: libdeja/BackendLocal.vala:69
 msgid ""
-"This folder cannot be used as a storage location because Backups does not "
-"have access to it."
+"This folder cannot be used as a storage location because Backups does not have access to it."
 msgstr ""
-"Denna mapp kan inte användas som lagringsplats för att Säkerhetskopior inte "
-"har åtkomst till den."
+"Denna mapp kan inte användas som lagringsplats för att Säkerhetskopior inte har åtkomst till "
+"den."
 
 #. Translators: %s is a folder.
 #: libdeja/BackendMicrosoft.vala:73
@@ -1325,21 +1274,26 @@ msgstr "%s med Rclone"
 msgid "An Rclone remote needs to be set."
 msgstr "En Rclone-fjärr behöver ställas in."
 
-#: libdeja/BackendRclone.vala:149
+#: libdeja/BackendRclone.vala:195
 msgid "Rclone config encryption password"
 msgstr "Krypteringslösenord för Rclone-konfiguration"
 
-#: libdeja/BackendRclone.vala:181
+#: libdeja/BackendRclone.vala:227
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr "Din Rclone-konfigurationsfil är krypterad. Ange dess lösenord."
 
-#: libdeja/BackendRclone.vala:182
+#: libdeja/BackendRclone.vala:228
 msgid "Rclone Config Encryption _Password"
 msgstr "Krypterings_lösenord för Rclone-konfiguration"
 
-#: libdeja/BackendRclone.vala:183
+#: libdeja/BackendRclone.vala:229
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "Fel krypteringslösenord för Rclone-konfiguration. Försök igen."
+
+#: libdeja/BackendRclone.vala:237
+#, c-format
+msgid "Rclone remote '%s' needs to be configured in Rclone first."
+msgstr "Rclone-fjärren ”%s” behöver konfigureras i Rclone först."
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
@@ -1347,11 +1301,11 @@ msgstr "Nätverksservern är inte tillgänglig"
 
 #: libdeja/BackendRemote.vala:154
 msgid ""
-"You must first install FUSE support for GVfs, likely provided by the gvfs-"
-"fuse package. Then log out, log back in, and try again."
+"You must first install FUSE support for GVfs, likely provided by the gvfs-fuse package. Then "
+"log out, log back in, and try again."
 msgstr ""
-"Du måste först installera FUSE-stöd för GVfs, troligen tillhandahållet av "
-"paketet gvfs-fuse. Logga sedan ut, logga in och försök igen."
+"Du måste först installera FUSE-stöd för GVfs, troligen tillhandahållet av paketet gvfs-fuse. "
+"Logga sedan ut, logga in och försök igen."
 
 #: libdeja/BackendRemote.vala:165
 msgid "Waiting for a network connection…"
@@ -1363,15 +1317,12 @@ msgstr "Kunde inte montera lagringsplats."
 
 #: libdeja/BackendRemote.vala:181
 msgid ""
-"The server’s network location needs to be specified in the storage location "
-"preferences."
-msgstr ""
-"Serverns nätverksplats behöver anges i inställningarna för lagringsplats."
+"The server’s network location needs to be specified in the storage location preferences."
+msgstr "Serverns nätverksplats behöver anges i inställningarna för lagringsplats."
 
 #: libdeja/BackendRemote.vala:186
 #, c-format
-msgid ""
-"The server’s network location ‘%s’ does not look like a network location."
+msgid "The server’s network location ‘%s’ does not look like a network location."
 msgstr "Serverns nätverksplats ”%s” ser inte ut som en nätverksplats."
 
 #: libdeja/BackendRemote.vala:197
@@ -1385,12 +1336,8 @@ msgstr "”%s” verkar inte vara en nätverksplats."
 #. used instead: file:///home/xxx/ftp:/example.com/
 #: libdeja/BackendRemote.vala:206
 #, c-format
-msgid ""
-"You must first install a gvfs backend that can connect to ‘%s’ network "
-"locations."
-msgstr ""
-"Du måste först installera en gvfs-bakände som kan ansluta till ”%s”-"
-"nätverksplatser."
+msgid "You must first install a gvfs backend that can connect to ‘%s’ network locations."
+msgstr "Du måste först installera en gvfs-bakände som kan ansluta till ”%s”-nätverksplatser."
 
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
@@ -1400,42 +1347,40 @@ msgid "Samba network locations must include both a hostname and a share name."
 msgstr "Samba-nätverksplatser måste inkludera både värdnamn och delningsnamn."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:617
+#: libdeja/CommonUtils.vala:611
 #, c-format
 msgid "Home (%s)"
 msgstr "Hem (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:622
+#: libdeja/CommonUtils.vala:616
 msgid "Home"
 msgstr "Hem"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:627
+#: libdeja/CommonUtils.vala:621
 msgid "Trash"
 msgstr "Papperskorg"
 
-#: libdeja/CommonUtils.vala:691
+#: libdeja/CommonUtils.vala:685
 msgid "Backup encryption password"
 msgstr "Lösenord för kryptering av säkerhetskopia"
 
-#: libdeja/InstallEnvFlatpak.vala:111
+#: libdeja/InstallEnvFlatpak.vala:115
 msgid ""
-"Make sure Backups has permission to run in the background in your desktop "
-"session’s settings and try again."
+"Make sure Backups has permission to run in the background in your desktop session’s settings "
+"and try again."
 msgstr ""
-"Säkerställ att Säkerhetskopior har behörighet att köra i bakgrunden i ditt "
-"skrivbords inställningar och försök igen."
+"Säkerställ att Säkerhetskopior har behörighet att köra i bakgrunden i ditt skrivbords "
+"inställningar och försök igen."
 
 #. no portal support :(
-#: libdeja/InstallEnvFlatpak.vala:176
-msgid ""
-"Your desktop session does not support automatically starting Flatpak apps."
+#: libdeja/InstallEnvFlatpak.vala:180
+msgid "Your desktop session does not support automatically starting Flatpak apps."
 msgstr "Din skrivbordssession stöder inte automatisk start av Flatpak-program."
 
 #: libdeja/MountManager.vala:39
-msgid ""
-"The fusermount command is required, but was not found. Please install FUSE."
+msgid "The fusermount command is required, but was not found. Please install FUSE."
 msgstr "Kommandot fusermount krävs, men hittades inte. Installera FUSE."
 
 #: libdeja/Operation.vala:61
@@ -1458,9 +1403,8 @@ msgstr "Listar filer…"
 msgid "Verifying backup…"
 msgstr "Verifierar säkerhetskopian…"
 
-#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:308
-#: libdeja/duplicity/DuplicityJob.vala:319
-#: libdeja/duplicity/DuplicityJob.vala:355
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:303
+#: libdeja/duplicity/DuplicityJob.vala:314 libdeja/duplicity/DuplicityJob.vala:350
 msgid "Preparing…"
 msgstr "Förbereder…"
 
@@ -1474,11 +1418,11 @@ msgstr "När den beviljats kommer Säkerhetskopior automatiskt att fortsätta"
 
 #: libdeja/Operation.vala:272
 msgid ""
-"Note that you will have to grant access every time because your desktop "
-"session does not support saving credentials"
+"Note that you will have to grant access every time because your desktop session does not "
+"support saving credentials"
 msgstr ""
-"Observera att du kommer behöva ge åtkomst varje gång eftersom din "
-"skrivbordssession inte stöder sparande av inloggningsuppgifter"
+"Observera att du kommer behöva ge åtkomst varje gång eftersom din skrivbordssession inte "
+"stöder sparande av inloggningsuppgifter"
 
 #: libdeja/Operation.vala:277
 msgid "_Grant Access…"
@@ -1506,52 +1450,35 @@ msgid "Installing packages…"
 msgstr "Installerar paket…"
 
 #: libdeja/OperationBackup.vala:29
-msgid ""
-"Could not back up the following files.  Please make sure you are able to "
-"open them."
-msgstr ""
-"Kunde inte säkerhetskopia följande filer. Försäkra dig om att du kan öppna "
-"dem."
+msgid "Could not back up the following files.  Please make sure you are able to open them."
+msgstr "Kunde inte säkerhetskopia följande filer. Försäkra dig om att du kan öppna dem."
 
 #: libdeja/OperationBackup.vala:70
-msgid ""
-"The following folders cannot be backed up because Backups does not have "
-"access to them:"
+msgid "The following folders cannot be backed up because Backups does not have access to them:"
 msgstr ""
-"Dessa mappar kan inte säkerhetskopieras för att Säkerhetskopior inte har "
-"åtkomst till dem:"
+"Dessa mappar kan inte säkerhetskopieras för att Säkerhetskopior inte har åtkomst till dem:"
 
 #: libdeja/OperationRestore.vala:35
 msgid "Restoring files…"
 msgstr "Återställer filer…"
 
 #: libdeja/OperationRestore.vala:54
-msgid ""
-"Could not restore the following files.  Please make sure you are able to "
-"write to them."
-msgstr ""
-"Kunde inte återställa följande filer. Försäkra dig om att du kan skriva till "
-"dem."
+msgid "Could not restore the following files.  Please make sure you are able to write to them."
+msgstr "Kunde inte återställa följande filer. Försäkra dig om att du kan skriva till dem."
 
 #. Translators: '%s' is a backup tool name like Restic or Borg
 #: libdeja/ToolSupport.vala:17
 #, c-format
-msgid ""
-"%s backups are not supported in this release. Try using another storage "
-"location."
-msgstr ""
-"%s-säkerhetskopior stöds inte i denna utgåva. Försök använda en annan "
-"lagringsplats."
+msgid "%s backups are not supported in this release. Try using another storage location."
+msgstr "%s-säkerhetskopior stöds inte i denna utgåva. Försök använda en annan lagringsplats."
 
 #. Error case (unrecognized files)
 #: libdeja/ToolSupport.vala:125
 #, c-format
-msgid ""
-"Unrecognized file in storage location: '%s'. Choose an empty folder instead."
+msgid "Unrecognized file in storage location: '%s'. Choose an empty folder instead."
 msgstr "Okända filer i lagringsplats: ”%s”. Välj en tom mapp i stället."
 
-#: libdeja/duplicity/DuplicityJob.vala:78
-#: libdeja/duplicity/DuplicityJob.vala:143
+#: libdeja/duplicity/DuplicityJob.vala:77 libdeja/duplicity/DuplicityJob.vala:138
 msgid "Paused (no network)"
 msgstr "Pausad (inget nätverk)"
 
@@ -1559,38 +1486,34 @@ msgstr "Pausad (inget nätverk)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:480 libdeja/restic/ResticJob.vala:312
+#: libdeja/duplicity/DuplicityJob.vala:475 libdeja/restic/ResticJob.vala:312
 msgid "Backup location is too small."
 msgstr "Plats för säkerhetskopior är för liten."
 
-#: libdeja/duplicity/DuplicityJob.vala:481 libdeja/restic/ResticJob.vala:313
+#: libdeja/duplicity/DuplicityJob.vala:476 libdeja/restic/ResticJob.vala:313
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Prova att använda en plats med minst %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:482
+#: libdeja/duplicity/DuplicityJob.vala:477
 msgid "(Space for two full backups is required.)"
 msgstr "(Utrymme för två fullständiga säkerhetskopior krävs.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:503
+#: libdeja/duplicity/DuplicityJob.vala:498
+#, c-format
+msgid "Backup location does not have enough free space. Please free up at least %s."
+msgstr "Säkerhetskopieringsplatsen har för lite ledigt utrymme. Frigör åtminstone %s."
+
+#: libdeja/duplicity/DuplicityJob.vala:500
 #, c-format
 msgid ""
-"Backup location does not have enough free space. Please free up at least %s."
+"Backup location does not have enough free space. Try using a location with at least %s free."
 msgstr ""
-"Säkerhetskopieringsplatsen har för lite ledigt utrymme. Frigör åtminstone %s."
+"Säkerhetskopieringsplatsen har för lite ledigt utrymme. Prova att använda en plats med minst "
+"%s ledigt."
 
-#: libdeja/duplicity/DuplicityJob.vala:505
-#, c-format
-msgid ""
-"Backup location does not have enough free space. Try using a location with "
-"at least %s free."
-msgstr ""
-"Säkerhetskopieringsplatsen har för lite ledigt utrymme. Prova att använda en "
-"plats med minst %s ledigt."
-
-#: libdeja/duplicity/DuplicityJob.vala:525
-#: libdeja/duplicity/DuplicityJob.vala:539
+#: libdeja/duplicity/DuplicityJob.vala:520 libdeja/duplicity/DuplicityJob.vala:534
 msgid "Cleaning up…"
 msgstr "Rensar upp…"
 
@@ -1601,14 +1524,13 @@ msgstr "Rensar upp…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:631
-#: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:102
-#: libdeja/restic/ResticInstance.vala:177
+#: libdeja/duplicity/DuplicityJob.vala:626 libdeja/duplicity/DuplicityJob.vala:1027
+#: libdeja/libtool/ToolJoblet.vala:102 libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "Misslyckades med ett okänt fel."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:840
+#: libdeja/duplicity/DuplicityJob.vala:836
 msgid "Bad encryption password."
 msgstr "Krypteringslösenord är felaktigt."
 
@@ -1619,92 +1541,88 @@ msgstr "Krypteringslösenord är felaktigt."
 #. (bad configuration files or something).
 #. We also check the English string in case there's a language misconfig
 #. and gpg isn't giving us the translated strings.
-#: libdeja/duplicity/DuplicityJob.vala:853
+#: libdeja/duplicity/DuplicityJob.vala:849
 msgid "No secret key"
 msgstr "Ingen hemlig nyckel"
 
-#: libdeja/duplicity/DuplicityJob.vala:855
+#: libdeja/duplicity/DuplicityJob.vala:851
 msgid "Bad session key"
 msgstr "Felaktig sessionsnyckel"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:891
+#: libdeja/duplicity/DuplicityJob.vala:887
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Kunde inte återställa ”%s”: Filen hittades inte i säkerhetskopian"
 
-#: libdeja/duplicity/DuplicityJob.vala:902
+#: libdeja/duplicity/DuplicityJob.vala:898
 #, c-format
 msgid ""
-"The existing backup is of a computer named %s, but the current computer’s "
-"name is %s.  If this is unexpected, you should back up to a different "
-"location."
+"The existing backup is of a computer named %s, but the current computer’s name is %s.  If "
+"this is unexpected, you should back up to a different location."
 msgstr ""
-"Den befintliga säkerhetskopian är av en dator med namnet %s men namnet för "
-"den aktuella datorn är %s. Om detta inte var väntat så bör du "
-"säkerhetskopiera till en annan plats."
+"Den befintliga säkerhetskopian är av en dator med namnet %s men namnet för den aktuella "
+"datorn är %s. Om detta inte var väntat så bör du säkerhetskopiera till en annan plats."
 
-#: libdeja/duplicity/DuplicityJob.vala:905
+#: libdeja/duplicity/DuplicityJob.vala:901
 msgid "Unexpected computer name encountered"
 msgstr "Oväntat datornamn påträffades"
 
-#: libdeja/duplicity/DuplicityJob.vala:906
+#: libdeja/duplicity/DuplicityJob.vala:902
 msgid "Computer Name Changed"
 msgstr "Datornamnet har ändrats"
 
-#: libdeja/duplicity/DuplicityJob.vala:944
+#: libdeja/duplicity/DuplicityJob.vala:940
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Åtkomst nekades vid försök att skapa ”%s”."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:948
-#: libdeja/duplicity/DuplicityJob.vala:952
+#: libdeja/duplicity/DuplicityJob.vala:944 libdeja/duplicity/DuplicityJob.vala:948
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Åtkomst nekades vid försök att läsa ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:956
+#: libdeja/duplicity/DuplicityJob.vala:952
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Åtkomst nekades vid försök att ta bort ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:963
+#: libdeja/duplicity/DuplicityJob.vala:959
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "Platsen ”%s” för säkerhetskopior finns inte."
 
-#: libdeja/duplicity/DuplicityJob.vala:969
-#: libdeja/duplicity/DuplicityJob.vala:1002
+#: libdeja/duplicity/DuplicityJob.vala:965 libdeja/duplicity/DuplicityJob.vala:998
 msgid "No space left."
 msgstr "Inget ledigt utrymme kvar."
 
-#: libdeja/duplicity/DuplicityJob.vala:991
+#: libdeja/duplicity/DuplicityJob.vala:987
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Fel vid läsning av filen ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:993
+#: libdeja/duplicity/DuplicityJob.vala:989
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Fel vid skrivning av filen ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1004
+#: libdeja/duplicity/DuplicityJob.vala:1000
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Inget ledigt utrymme på ”%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1012
+#: libdeja/duplicity/DuplicityJob.vala:1008
 msgid "No backup files found"
 msgstr "Inga säkerhetskopior hittades"
 
-#: libdeja/duplicity/DuplicityJob.vala:1062
+#: libdeja/duplicity/DuplicityJob.vala:1058
 msgid "Uploading…"
 msgstr "Skickar…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1523
+#: libdeja/duplicity/DuplicityJob.vala:1519
 msgid "could not restore test file"
 msgstr "kunde inte återställa testfil"
 
@@ -1716,11 +1634,10 @@ msgstr "Kunde inte förstå duplicity-versionen ”%s”."
 #: libdeja/duplicity/DuplicityPlugin.vala:39
 #, c-format
 msgid ""
-"Backups requires at least version %d.%d.%.2d of duplicity, but only found "
-"version %d.%d.%.2d"
+"Backups requires at least version %d.%d.%.2d of duplicity, but only found version %d.%d.%.2d"
 msgstr ""
-"Säkerhetskopior kräver minst version %d.%d.%.2d av duplicity, men hittade "
-"endast version %d.%d.%.2d"
+"Säkerhetskopior kräver minst version %d.%d.%.2d av duplicity, men hittade endast version %d."
+"%d.%.2d"
 
 #: libdeja/duplicity/DuplicityPlugin.vala:71
 msgid "Could not understand duplicity version."
@@ -1728,11 +1645,11 @@ msgstr "Kunde inte förstå duplicity-version."
 
 #: libdeja/duplicity/DuplicityPlugin.vala:100
 msgid ""
-"This storage location is no longer supported. You can still use duplicity "
-"directly to back up or restore your files."
+"This storage location is no longer supported. You can still use duplicity directly to back "
+"up or restore your files."
 msgstr ""
-"Denna lagringsplats stöds inte längre. Du kan fortfarande använda duplicity "
-"direkt för att säkerhetskopiera eller återställa dina filer."
+"Denna lagringsplats stöds inte längre. Du kan fortfarande använda duplicity direkt för att "
+"säkerhetskopiera eller återställa dina filer."
 
 #: libdeja/libtool/ToolJoblet.vala:112
 #, c-format
@@ -1747,7 +1664,7 @@ msgstr "Säkerhetskopian kan vara trasig."
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "Undersök problemet eller starta en ny, separat säkerhetskopia."
 
-#: libdeja/restic/ResticJob.vala:180
+#: libdeja/restic/ResticJob.vala:179
 #, c-format
 msgid "Could not find storage location ‘%s’."
 msgstr "Kunde inte hitta lagringsplatsen ”%s”."
@@ -1773,12 +1690,9 @@ msgstr "Kunde inte förstå duplicity-versionen ”%s”."
 
 #: libdeja/restic/ResticPlugin.vala:39
 #, c-format
-msgid ""
-"Backups requires at least version %d.%d.%d of restic, but only found version "
-"%d.%d.%d"
+msgid "Backups requires at least version %d.%d.%d of restic, but only found version %d.%d.%d"
 msgstr ""
-"Säkerhetskopior kräver minst version %d.%d.%d av restic, men hittade endast "
-"version %d.%d.%d"
+"Säkerhetskopior kräver minst version %d.%d.%d av restic, men hittade endast version %d.%d.%d"
 
 #: libdeja/restic/ResticPlugin.vala:86
 msgid "Could not understand restic version."
@@ -1793,11 +1707,9 @@ msgid "Backup will begin when power saver mode is no longer active."
 msgstr "Säkerhetskopiering startar när strömsparläge inte längre är aktivt."
 
 #: monitor/ReadyWatcher.vala:169
-msgid ""
-"Backup will begin when an unmetered network connection becomes available."
+msgid "Backup will begin when an unmetered network connection becomes available."
 msgstr ""
-"Säkerhetskopiering startar när en nätverksanslutning utan datakostnader blir "
-"tillgänglig."
+"Säkerhetskopiering startar när en nätverksanslutning utan datakostnader blir tillgänglig."
 
 #, c-format
 #~ msgid "%x %X"
@@ -1822,11 +1734,9 @@ msgstr ""
 #~ msgid "Preferences"
 #~ msgstr "Inställningar"
 
-#~ msgid ""
-#~ "Restoring is a breeze — browse your files and select which to restore"
+#~ msgid "Restoring is a breeze — browse your files and select which to restore"
 #~ msgstr ""
-#~ "Återställning är enkelt — bläddra bland dina filer och välj vilka du vill "
-#~ "återställa"
+#~ "Återställning är enkelt — bläddra bland dina filer och välj vilka du vill återställa"
 
 #~ msgid "Welcome to Backups"
 #~ msgstr "Välkommen till Säkerhetskopior"
@@ -1849,11 +1759,11 @@ msgstr ""
 #~ msgstr "Skapar första säkerhetskopian. Detta kan ta en stund."
 
 #~ msgid ""
-#~ "Creating a fresh backup to protect against backup corruption.  This will "
-#~ "take longer than normal."
+#~ "Creating a fresh backup to protect against backup corruption.  This will take longer than "
+#~ "normal."
 #~ msgstr ""
-#~ "Skapar en färsk säkerhetskopia för att skydda mot skadade "
-#~ "säkerhetskopior. Detta kommer att ta längre tid än normalt."
+#~ "Skapar en färsk säkerhetskopia för att skydda mot skadade säkerhetskopior. Detta kommer "
+#~ "att ta längre tid än normalt."
 
 #~ msgid "Backing up:"
 #~ msgstr "Säkerhetskopierar:"
@@ -1936,8 +1846,7 @@ msgstr ""
 #~ msgstr "Säkerhetskopieringen slutfördes"
 
 #~ msgid "This snap release is deprecated and might not receive updates."
-#~ msgstr ""
-#~ "Denna snap-utgåva är föråldrad och kanske inte får några uppdateringar."
+#~ msgstr "Denna snap-utgåva är föråldrad och kanske inte får några uppdateringar."
 
 #~ msgid "Backup failed"
 #~ msgstr "Säkerhetskopieringen misslyckades"
@@ -1946,31 +1855,23 @@ msgstr ""
 #~ msgstr "Återställning misslyckades"
 
 #~ msgid ""
-#~ "Restic is a another backup tool that can be used under the hood instead "
-#~ "of Duplicity."
+#~ "Restic is a another backup tool that can be used under the hood instead of Duplicity."
 #~ msgstr ""
-#~ "Restic är ett annat säkerhetskopieringsverktyg som kan användas under "
-#~ "huven i stället för Duplicity."
+#~ "Restic är ett annat säkerhetskopieringsverktyg som kan användas under huven i stället för "
+#~ "Duplicity."
 
-#~ msgid ""
-#~ "It is hoped that Restic will enable new features more easily in the "
-#~ "future."
-#~ msgstr ""
-#~ "Förhoppningen är att Restic kommer möjliggöra nya funktioner lättare i "
-#~ "framtiden."
+#~ msgid "It is hoped that Restic will enable new features more easily in the future."
+#~ msgstr "Förhoppningen är att Restic kommer möjliggöra nya funktioner lättare i framtiden."
 
 #~ msgid "This is an experimental feature and may be removed at any time."
 #~ msgstr "Detta är en experimentell funktion och kan tas bort när som helst."
 
 #~ msgid "Use caution, but any testing you can manage is appreciated."
-#~ msgstr ""
-#~ "Använd med varsamhet, men allt testande som du kan utföra uppskattas."
+#~ msgstr "Använd med varsamhet, men allt testande som du kan utföra uppskattas."
 
 #, c-format
 #~ msgid "Please %sreport%s successes or failures when enabled."
-#~ msgstr ""
-#~ "%sRapportera%s gärna lyckad användning eller misslyckanden när den är "
-#~ "aktiverad."
+#~ msgstr "%sRapportera%s gärna lyckad användning eller misslyckanden när den är aktiverad."
 
 #~ msgid "Back"
 #~ msgstr "Bakåt"
@@ -2008,18 +1909,14 @@ msgstr ""
 
 #, c-format
 #~ msgid "You first need to allow Backups to access your %s account."
-#~ msgstr ""
-#~ "Du måste först ge Säkerhetskopior tillstånd att komma åt ditt %s-konto."
+#~ msgstr "Du måste först ge Säkerhetskopior tillstånd att komma åt ditt %s-konto."
 
 #~ msgid "Use _Restic instead of Duplicity"
 #~ msgstr "Använd _Restic i stället för Duplicity"
 
-#~ msgid ""
-#~ "Your backup appears to be corrupted.  You should delete the backup and "
-#~ "try again."
+#~ msgid "Your backup appears to be corrupted.  You should delete the backup and try again."
 #~ msgstr ""
-#~ "Din säkerhetskopia verkar vara skadad. Du bör radera säkerhetskopian och "
-#~ "försöka igen."
+#~ "Din säkerhetskopia verkar vara skadad. Du bör radera säkerhetskopian och försöka igen."
 
 #~ msgid "Add"
 #~ msgstr "Lägg till"
