@@ -28,7 +28,7 @@ you can use standard meson commands like:
  * `meson compile -C my-build-directory`
 
 See the [meson documentation](https://mesonbuild.com/) for more guidance.
-And look at [meson_options.txt](meson_options.txt) for all the extra build options you can set.
+And look at [meson.options](meson.options) for all the extra build options you can set.
 
 # Building from a Git Clone
 
@@ -101,11 +101,11 @@ If the maintainers get hit by a bus, these are the various pieces of the adminis
 * [Main project page](https://gitlab.gnome.org/World/deja-dup)
 * [Wiki](https://gitlab.gnome.org/World/deja-dup/-/wikis)
 * [Discourse tag](https://discourse.gnome.org/tag/deja-dup)
-* [Snap packaging](https://github.com/deja-dup/snap) (plus the store account)
 * [Flathub packaging](https://github.com/flathub/org.gnome.DejaDup)
-* Google Drive API account (client ID is in `meson_options.txt`)
-* Microsoft OneDrive API account (client ID is in `meson_options.txt`)
-* dejadup.org domain (redirects to wiki above, only currently used for our Google API account, which requires a domain)
+* Google Drive API account (client ID is in `meson.options`)
+* Microsoft OneDrive API account (client ID is in `meson.options`)
+* dejadup.org domain (redirects to main page above, used for our Google API account which requires a domain, and some general redirects)
 * [Liberapay team](https://liberapay.com/DejaDup)
+* [Old snap packaging](https://github.com/deja-dup/snap) (plus the store account)
 * [Old project page](https://launchpad.net/deja-dup)
-* [Old GNOME wiki](https://wiki.gnome.org/Apps/DejaDup?action=LikePages)
+

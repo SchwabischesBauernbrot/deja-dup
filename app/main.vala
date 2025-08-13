@@ -299,7 +299,7 @@ public class DejaDupApp : Adw.Application
     """;
     dialog.translator_credits = _("translator-credits");
     dialog.version = Config.VERSION;
-    dialog.website = "https://apps.gnome.org/DejaDup/";
+    dialog.website = "https://dejadup.org/";
     dialog.present(get_app_window());
   }
 

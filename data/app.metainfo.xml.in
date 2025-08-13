@@ -46,11 +46,11 @@ SPDX-FileCopyrightText: Michael Terry
   <translation type="gettext">@gettext@</translation>
   <content_rating type="oars-1.1" />
 
-  <url type="homepage">https://apps.gnome.org/DejaDup/</url>
+  <url type="homepage">https://dejadup.org/</url>
   <url type="bugtracker">https://gitlab.gnome.org/World/deja-dup/-/issues</url>
   <url type="faq">https://gitlab.gnome.org/World/deja-dup/-/wikis/FAQ</url>
   <url type="help">https://gitlab.gnome.org/World/deja-dup/-/wikis/home</url>
-  <url type="donation">https://liberapay.com/DejaDup</url>
+  <url type="donation">https://dejadup.org/donate</url>
   <url type="translate">https://l10n.gnome.org/module/deja-dup/</url>
   <url type="contact">https://matrix.to/#/#deja-dup:gnome.org</url>
   <url type="vcs-browser">https://gitlab.gnome.org/World/deja-dup</url>
