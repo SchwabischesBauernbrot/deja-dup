@@ -36,7 +36,6 @@ public class DejaDup.DuplicityLogger : Object
       return new DuplicityLogger.for_stream(stream);
     }
     catch (Error e) {
-      warning("%s\n", e.message);
       return null;
     }
   }
