@@ -223,7 +223,6 @@ public class DejaDupApp : Adw.Application
       gtksettings.gtk_decoration_layout = ":close";
       gtksettings.gtk_font_name = "Adwaita Sans 11";
       gtksettings.gtk_icon_theme_name = "Adwaita";
-      style_manager.color_scheme = Adw.ColorScheme.FORCE_LIGHT;
     }
   }
 

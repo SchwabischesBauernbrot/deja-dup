@@ -79,6 +79,17 @@ public class SnapshotsPage : Adw.NavigationPage
     dates.foreach((info) => {
       info.time = info.time.to_local();
 
+      // TODO: find a better way to format the date time.
+      // %c is the correct format to use. But in en_US, %c has:
+      // - an unnecessary timezone (we normalize the timezone)
+      // - uses zero-padding for the hours, but space-padding might feel more
+      //   natural
+      // Other locales might have similar issues.
+      //
+      // And regardless of locale, the width of the string is quite flexible
+      // in non-monospace fonts. So a vertical page of dates (like we have
+      // here) can look a little horizontally-bouncy. But monospace makes it
+      // look too tech-y. Is there a typographic trick to play there?
       var user_str = info.time.format("%c");
       list_view.prepend(make_row(user_str, info.external_description, info.tag));
     });

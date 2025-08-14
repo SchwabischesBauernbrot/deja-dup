@@ -91,20 +91,36 @@ SPDX-FileCopyrightText: Michael Terry
        and that test is a useful pre-release check. So just make sure that you update the
        screenshots first, then edit the link in a second commit once you know the hash. -->
   <screenshots>
-    <screenshot type="default" environment="gnome">
-      <image type="source" width="600" height="510">https://gitlab.gnome.org/World/deja-dup/raw/0525a00fbccefae506107fb0ad62098b82ea6c4f/data/screenshots/1-main.png</image>
+    <screenshot environment="gnome" type="default">
+      <image type="source" width="1200" height="1020">https://gitlab.gnome.org/World/deja-dup/raw/085b9c8e9a8cfa95190ad38b6fc1ca0a69778f4c/data/screenshots/1-main.png</image>
       <caption>Back up your files automatically — set it and forget it</caption>
     </screenshot>
     <screenshot environment="gnome">
-      <image type="source" width="600" height="510">https://gitlab.gnome.org/World/deja-dup/raw/0525a00fbccefae506107fb0ad62098b82ea6c4f/data/screenshots/2-restore.png</image>
+      <image type="source" width="1200" height="1020">https://gitlab.gnome.org/World/deja-dup/raw/085b9c8e9a8cfa95190ad38b6fc1ca0a69778f4c/data/screenshots/2-restore.png</image>
       <caption>Restoring is a breeze — choose a backup and then copy files out using your file manager</caption>
     </screenshot>
     <screenshot environment="gnome">
-      <image type="source" width="600" height="510">https://gitlab.gnome.org/World/deja-dup/raw/0525a00fbccefae506107fb0ad62098b82ea6c4f/data/screenshots/3-storage.png</image>
+      <image type="source" width="1200" height="1020">https://gitlab.gnome.org/World/deja-dup/raw/085b9c8e9a8cfa95190ad38b6fc1ca0a69778f4c/data/screenshots/3-storage.png</image>
       <caption>Back up to the cloud, a network server, or a local drive</caption>
     </screenshot>
     <screenshot environment="gnome">
-      <image type="source" width="600" height="510">https://gitlab.gnome.org/World/deja-dup/raw/0525a00fbccefae506107fb0ad62098b82ea6c4f/data/screenshots/4-folders.png</image>
+      <image type="source" width="1200" height="1020">https://gitlab.gnome.org/World/deja-dup/raw/085b9c8e9a8cfa95190ad38b6fc1ca0a69778f4c/data/screenshots/4-folders.png</image>
+      <caption>Take control of your backup by choosing exactly which folders to include</caption>
+    </screenshot>
+    <screenshot environment="gnome:dark">
+      <image type="source" width="1200" height="1020">https://gitlab.gnome.org/World/deja-dup/raw/085b9c8e9a8cfa95190ad38b6fc1ca0a69778f4c/data/screenshots/5-main-dark.png</image>
+      <caption>Back up your files automatically — set it and forget it</caption>
+    </screenshot>
+    <screenshot environment="gnome:dark">
+      <image type="source" width="1200" height="1020">https://gitlab.gnome.org/World/deja-dup/raw/085b9c8e9a8cfa95190ad38b6fc1ca0a69778f4c/data/screenshots/6-restore-dark.png</image>
+      <caption>Restoring is a breeze — choose a backup and then copy files out using your file manager</caption>
+    </screenshot>
+    <screenshot environment="gnome:dark">
+      <image type="source" width="1200" height="1020">https://gitlab.gnome.org/World/deja-dup/raw/085b9c8e9a8cfa95190ad38b6fc1ca0a69778f4c/data/screenshots/7-storage-dark.png</image>
+      <caption>Back up to the cloud, a network server, or a local drive</caption>
+    </screenshot>
+    <screenshot environment="gnome:dark">
+      <image type="source" width="1200" height="1020">https://gitlab.gnome.org/World/deja-dup/raw/085b9c8e9a8cfa95190ad38b6fc1ca0a69778f4c/data/screenshots/8-folders-dark.png</image>
       <caption>Take control of your backup by choosing exactly which folders to include</caption>
     </screenshot>
   </screenshots>
