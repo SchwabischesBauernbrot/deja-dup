@@ -51,6 +51,14 @@ class RestoreTest(BaseTest):
             self.enter_browser_password(app, "test-restore")
 
         # Select most recent date
+        self.wait_for(
+            lambda: app.findChild(
+                GenericPredicate(roleName="list item"),
+                retry=False,
+                requireResult=False,
+            ),
+            timeout=120,
+        )
         app.child(roleName="list item").click()
 
         if self.restic:
