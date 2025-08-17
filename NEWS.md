@@ -3,6 +3,8 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
+# 49.rc
+
 # 49.beta
 - Use new libadwaita shortcut dialog
 - Use nice & ionice on subprocesses in more cases
