@@ -7,9 +7,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/issues\n"
-"POT-Creation-Date: 2023-04-02 17:34+0000\n"
-"PO-Revision-Date: 2023-06-12 12:21-0400\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
+"POT-Creation-Date: 2025-08-18 16:33+0000\n"
+"PO-Revision-Date: 2025-08-19 14:06+0200\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -18,363 +18,64 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Poedit 3.3.1\n"
+"X-Generator: Poedit 3.6\n"
 
-#: app/Assistant.vala:285
-msgid "Co_ntinue"
-msgstr "_Pokračovať"
-
-#: app/Assistant.vala:291
-msgctxt "verb"
-msgid "_Test"
-msgstr "Od_skúšať"
-
-#: app/Assistant.vala:326
-msgid "_Resume Later"
-msgstr "Po_kračovať neskôr"
-
-#: app/Assistant.vala:332
-msgid "_Back"
-msgstr "_Späť"
-
-#: app/Assistant.vala:334
-msgid "_Close"
-msgstr "_Zavrieť"
-
-#: app/Assistant.vala:340 data/ui/PassphraseDialog.ui:29
-msgid "_Cancel"
-msgstr "_Zrušiť"
-
-#: app/Assistant.vala:350
-msgid "_Forward"
-msgstr "_Dopredu"
-
-#: app/AssistantBackup.vala:21
-msgctxt "back up is verb"
-msgid "Back Up"
-msgstr "Zálohovať"
-
-#: app/AssistantBackup.vala:28
-msgctxt "back up is verb"
-msgid "_Back Up"
-msgstr "_Zálohovať"
-
-#: app/AssistantBackup.vala:67
-msgid ""
-"The following folders cannot be backed up because Backups does not have "
-"access to them:"
-msgstr ""
-"Nasledovné priečinky sa nedajú zálohovať, pretože aplikácia Zálohy nemá k "
-"nim prístup:"
-
-#: app/AssistantBackup.vala:83
-msgid "Creating the first backup.  This may take a while."
-msgstr "Vytvára sa prvá záloha. Môže to chvíľu trvať."
-
-#: app/AssistantBackup.vala:84
-msgid ""
-"Creating a fresh backup to protect against backup corruption.  This will "
-"take longer than normal."
-msgstr ""
-"Vytvára sa nová záloha na ochranu pred poškodením zálohy. Bude to trvať "
-"dlhšie ako zvyčajne."
-
-#. Translators:  This is the phrase 'Backing up' in the larger phrase
-#. "Backing up '%s'".  %s is a filename.
-#: app/AssistantBackup.vala:99
-msgid "Backing up:"
-msgstr "Zálohuje sa:"
-
-#: app/AssistantBackup.vala:108
-msgid "Backup Failed"
-msgstr "Zálohovanie zlyhalo"
-
-#: app/AssistantBackup.vala:111
-msgid "Backup Finished"
-msgstr "Záloha dokončená"
-
-#. Also leave ourselves up if we just finished a restore test.
-#: app/AssistantBackup.vala:115
-msgid "Your files were successfully backed up and tested."
-msgstr "Vaše súbory boli úspešne zálohované a odskúšané."
-
-#: app/AssistantBackup.vala:122
-msgid "Backing Up…"
-msgstr "Zálohuje sa…"
-
-#. In the unlikely event the user turned on automatic backups but never
-#. made a backup, we should tell them if we start up and need to be
-#. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:843
-msgid "Backups needs your input to continue"
-msgstr "Aplikácia Zálohy potrebuje pre pokračovanie váš vstup"
-
-#: app/AssistantBackup.vala:149
-msgid "Backup in progress"
-msgstr "Prebieha zálohovanie"
-
-#: app/AssistantLocation.vala:15
-msgid "Restore From Where?"
-msgstr "Odkiaľ sa má obnoviť?"
-
-#: app/AssistantLocation.vala:25
-msgid "_Search"
-msgstr "_Hľadať"
-
-#: app/AssistantOperation.vala:160
-msgid "Scanning:"
-msgstr "Prehľadáva sa:"
-
-#: app/AssistantOperation.vala:161
-msgid "Scanning…"
-msgstr "Prehľadáva sa…"
-
-#: app/AssistantOperation.vala:265
-msgid "_Details"
-msgstr "_Podrobnosti"
-
-#: app/AssistantOperation.vala:312
-msgid "In order to continue, the following packages need to be installed:"
-msgstr "Pre pokračovanie je potrebné nainštalovať nasledovné balíky:"
-
-#. always default to encrypted
-#: app/AssistantOperation.vala:346
-msgid ""
-"You will need your password to restore your files. You might want to write "
-"it down."
-msgstr "Pre obnovenie súborov bude potrebné vaše heslo. Môžete ho teraz zadať."
-
-#: app/AssistantOperation.vala:347
-msgid "_Password-protect your backup"
-msgstr "_Chrániť zálohu heslom"
-
-#: app/AssistantOperation.vala:354 app/AssistantOperation.vala:398
-#: data/ui/PassphraseDialog.ui:16
-msgid "E_ncryption password"
-msgstr "Šifrovacie _heslo"
-
-#: app/AssistantOperation.vala:363
-msgid "Confir_m password"
-msgstr "Po_tvrdenie hesla"
-
-#: app/AssistantOperation.vala:371 app/MountOperationAssistant.vala:25
-#: data/ui/PassphraseDialog.ui:23
-msgid "_Remember password"
-msgstr "Zapa_mätať si heslo"
-
-#: app/AssistantOperation.vala:386
-msgid ""
-"In order to check that you will be able to retrieve your files in the case "
-"of an emergency, please enter your encryption password again to perform a "
-"brief restore test."
-msgstr ""
-"Kvôli kontrole, či budete schopný obnoviť vaše súbory v prípade núdze, "
-"prosím, zadajte vaše šifrovacie heslo znovu, na vykonanie krátkeho testu "
-"obnovenia."
-
-#: app/AssistantOperation.vala:405
-msgid "Test every two _months"
-msgstr "Odskúšať každé dva _mesiace"
-
-#: app/AssistantOperation.vala:432
-msgid "_Grant Access"
-msgstr "_Udeliť prístup"
-
-#: app/AssistantOperation.vala:494
-msgid "Install Packages"
-msgstr "Inštalácia balíkov"
-
-#: app/AssistantOperation.vala:509
-msgid "Summary"
-msgstr "Súhrn"
-
-#: app/AssistantOperation.vala:531
-msgid "Restore Test"
-msgstr "Skúška obnovenia"
-
-#: app/AssistantOperation.vala:539
-msgid "Grant Access"
-msgstr "Udelenie prístupu"
-
-#: app/AssistantOperation.vala:760
-msgid "Set Encryption Password"
-msgstr "Nastavenie šifrovacieho hesla"
-
-#: app/AssistantOperation.vala:762
-msgid "Require Password?"
-msgstr "Má sa vyžadovať heslo?"
-
-#: app/AssistantOperation.vala:764
-msgid "Encryption Password Needed"
-msgstr "Vyžaduje sa šifrovacie heslo"
-
-#: app/AssistantOperation.vala:811
-msgid "Backups needs your encryption password to continue"
-msgstr "Aplikácia Zálohy potrebuje pre pokračovanie vaše šifrovacie heslo"
-
-#: app/AssistantOperation.vala:885
-msgctxt "verb"
-msgid "_Install"
-msgstr "_Inštalovať"
-
-#: app/AssistantOperation.vala:890
-msgid "Backups needs to install packages to continue"
-msgstr "Aplikácia Zálohy potrebuje pre pokračovanie nainštalovať balíky"
-
-#: app/AssistantRestore.vala:59 data/ui/MainWindow.ui:51
-msgid "Restore"
-msgstr "Obnovenie"
-
-#: app/AssistantRestore.vala:63 data/ui/Browser.ui:356
-msgid "_Restore"
-msgstr "O_bnoviť"
-
-#: app/AssistantRestore.vala:162
-msgid "Restore files to _original locations"
-msgstr "Obnoviť súbory na _pôvodné umiestnenia"
-
-#: app/AssistantRestore.vala:176
-msgid "Restore to _specific folder"
-msgstr "Obnoviť súbory do _určeného priečinka"
-
-#: app/AssistantRestore.vala:191 data/ui/ConfigLocationGroup.ui:19
-#: data/ui/ConfigLocationGroup.ui:42 data/ui/ConfigLocationGroup.ui:81
-#: data/ui/ConfigLocationGroup.ui:90 data/ui/ConfigLocationGroup.ui:99
-msgid "_Folder"
-msgstr "Pri_ečinok"
-
-#: app/AssistantRestore.vala:211
-msgid "Backups does not have permission to restore the following files:"
-msgstr "Aplikácia Zálohy nemá oprávnenie na obnovenie nasledovných súborov:"
-
-#: app/AssistantRestore.vala:274
-msgid "Backup location"
-msgstr "Umiestnenie zálohy"
-
-#. Translators: label for the date from which we are restoring
-#: app/AssistantRestore.vala:289
-msgid "Restore date"
-msgstr "Dátum obnovy"
-
-#. Translators: label for the folder into which we putting restored files
-#: app/AssistantRestore.vala:298
-msgid "Restore folder"
-msgstr "Priečinok obnovy"
-
-#: app/AssistantRestore.vala:322
-msgid "Checking for Backups…"
-msgstr "Kontrolujú sa zálohy…"
-
-#: app/AssistantRestore.vala:330
-msgid "Restore From When?"
-msgstr "Od akého dátumu obnoviť?"
-
-#: app/AssistantRestore.vala:341
-msgid "Restore to Where?"
-msgstr "Kam sa má obnoviť?"
-
-#. Translators:  This is the word 'Restoring' in the phrase
-#. "Restoring '%s'".  %s is a filename.
-#: app/AssistantRestore.vala:374
-msgid "Restoring:"
-msgstr "Obnovuje sa:"
-
-#: app/AssistantRestore.vala:386
-msgid "No backups to restore"
-msgstr "Žiadna zálohy na obnovenie"
-
-#: app/AssistantRestore.vala:469
-msgid "Original location"
-msgstr "Pôvodné umiestnenie"
-
-#: app/AssistantRestore.vala:483
-msgid "File to restore"
-msgid_plural "Files to restore"
-msgstr[0] "Súbory na obnovenie"
-msgstr[1] "Súbor na obnovenie"
-msgstr[2] "Súbory na obnovenie"
-
-#: app/AssistantRestore.vala:508
-msgid "Restore Failed"
-msgstr "Obnovenie zlyhalo"
-
-#: app/AssistantRestore.vala:510
-msgid "Restore Finished"
-msgstr "Obnovenie je hotové"
-
-#. if it *is* visible, a header will be set already
-#: app/AssistantRestore.vala:513
-msgid "Your files were successfully restored."
-msgstr "Vaše súbory boli úspešne obnovené."
-
-#: app/AssistantRestore.vala:516
-msgid "Your file was successfully restored."
-msgid_plural "Your files were successfully restored."
-msgstr[0] "Vaše súbory boli úspešne obnovené."
-msgstr[1] "Váš súbor bol úspešne obnovený."
-msgstr[2] "Vaše súbory boli úspešne obnovené."
-
-#: app/AssistantRestore.vala:523 libdeja/Operation.vala:49
-msgid "Restoring…"
-msgstr "Obnovuje sa…"
-
-#: app/AssistantRestore.vala:593
-msgid "Restore in progress"
-msgstr "Prebieha obnovovanie"
-
-#: app/Background.vala:73
+#: app/Background.vala:79
 msgid "Cannot back up automatically"
 msgstr "Nedá sa vykonať automatické zálohovanie"
 
-#: app/Browser.vala:251
-msgid "Authentication needed"
-msgstr "Je potrebné overenie totožnosti"
+#: app/BrowserPage.vala:130
+#, fuzzy
+#| msgid "Search"
+msgctxt "noun"
+msgid "Search"
+msgstr "Hľadať"
 
-#: app/Browser.vala:372 libdeja/duplicity/DuplicityJob.vala:1055
-msgid "No backup files found"
-msgstr "Nenašli sa žiadne záložné súbory"
+#: app/BrowserPage.vala:134 data/ui/Browser.blp:25 data/ui/Browser.blp:69
+msgid "Files"
+msgstr "Súbory"
 
-#: app/ConfigAutoBackupRow.vala:21
+#: app/ConfigAutoBackupRow.vala:22
 msgid "Back Up _Automatically"
 msgstr "Zálohovať _automaticky"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:37
-msgid "Next backup is today."
-msgstr "Nasledujúca záloha bude dnes."
-
-#. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:39
-msgid "Next backup would be today."
-msgstr "Nasledujúca záloha by mala byť dnes."
-
-#. Translators: this is used when automatic updates are enabled
 #: app/ConfigAutoBackupRow.vala:46
-msgid "Next backup is tomorrow."
-msgstr "Nasledujúce zálohovanie bude zajtra."
+msgid "Next backup is today"
+msgstr "Nasledujúce zálohovanie je dnes"
 
 #. Translators: this is used when automatic updates are disabled
 #: app/ConfigAutoBackupRow.vala:48
-msgid "Next backup would be tomorrow."
-msgstr "Nasledujúce zálohovanie by malo byť zajtra."
+msgid "Next backup would be today"
+msgstr "Nasledujúce zálohovanie by malo byť dnes"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:56
-#, c-format
-msgid "Next backup is %d day from now."
-msgid_plural "Next backup is %d days from now."
-msgstr[0] "Nasledujúce zálohovanie bude o %d dní."
-msgstr[1] "Nasledujúce zálohovanie bude o %d deň."
-msgstr[2] "Nasledujúce zálohovanie bude o %d dni."
+#: app/ConfigAutoBackupRow.vala:55
+msgid "Next backup is tomorrow"
+msgstr "Nasledujúce zálohovanie je zajtra"
 
 #. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:61
+#: app/ConfigAutoBackupRow.vala:57
+msgid "Next backup would be tomorrow"
+msgstr "Nasledujúce zálohovanie by malo byť zajtra"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:65
 #, c-format
-msgid "Next backup would be %d day from now."
-msgid_plural "Next backup would be %d days from now."
-msgstr[0] "Nasledujúce zálohovanie by malo byť o %d dní."
-msgstr[1] "Nasledujúce zálohovanie by malo byť o %d deň."
-msgstr[2] "Nasledujúce zálohovanie by malo byť o %d dni."
+msgid "Next backup is %d day from now"
+msgid_plural "Next backup is %d days from now"
+msgstr[0] "Nasledujúce zálohovanie bude o %d dní"
+msgstr[1] "Nasledujúce zálohovanie bude o %d deň"
+msgstr[2] "Nasledujúce zálohovanie bude o %d dni"
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:70
+#, c-format
+msgid "Next backup would be %d day from now"
+msgid_plural "Next backup would be %d days from now"
+msgstr[0] "Nasledujúce zálohovanie by malo byť o %d dní"
+msgstr[1] "Nasledujúce zálohovanie by malo byť o %d deň"
+msgstr[2] "Nasledujúce zálohovanie by malo byť o %d dni"
 
 #: app/ConfigDeleteRow.vala:12
 msgid "At least three months"
@@ -401,45 +102,79 @@ msgstr[1] "Aspoň %d deň"
 msgstr[2] "Aspoň %d dni"
 
 # dialog chooser
-#: app/ConfigFolderGroup.vala:63
-msgid "Choose Folders"
+#: app/ConfigFolderPage.vala:21
+#, fuzzy
+#| msgid "Choose Folders"
+msgid "Reset All Folders?"
 msgstr "Výber priečinkov"
 
-#: app/ConfigFolderGroup.vala:66 data/ui/ConfigFolderGroup.ui:16
-msgid "Add"
-msgstr "Pridať"
+#: app/ConfigFolderPage.vala:22
+msgid "All changes to backed up and ignored folders will be lost."
+msgstr "Všetky zmeny v zálohovaných a ignorovaných priečinkoch budú stratené."
+
+#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:381
+#: data/ui/ActionDialog.blp:22 data/ui/PassphraseDialog.blp:53
+msgid "_Cancel"
+msgstr "_Zrušiť"
+
+#: app/ConfigFolderPage.vala:25
+msgid "Rese_t"
+msgstr ""
+
+#. Keep this list of rules in sync with OperationBackup's
+#. filter on include/excludes.
+#: app/ConfigFolderRow.vala:39
+#, fuzzy
+#| msgid ""
+#| "This folder cannot be backed up because Backups does not have access to "
+#| "it."
+msgid "This folder cannot be backed up because it is a network folder."
+msgstr ""
+"Tento priečinok sa nedá zálohovať, pretože aplikácia Zálohy nemá k nemu "
+"prístup."
+
+#: app/ConfigFolderRow.vala:42
+msgid ""
+"This folder cannot be backed up because Backups does not have access to it."
+msgstr ""
+"Tento priečinok sa nedá zálohovať, pretože aplikácia Zálohy nemá k nemu "
+"prístup."
 
 #. *** Basic entries ***
-#: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
+#: app/ConfigLocationRow.vala:53 libdeja/BackendGoogle.vala:74
 msgid "Google Drive"
 msgstr "Disk Google"
 
-#: app/ConfigLocationRow.vala:54 libdeja/BackendMicrosoft.vala:70
+#: app/ConfigLocationRow.vala:55 libdeja/BackendMicrosoft.vala:70
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:56
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:66
+msgid "Rclone"
+msgstr ""
+
+#: app/ConfigLocationRow.vala:59
 msgid "Local Folder"
 msgstr "Miestny priečinok"
 
-#: app/ConfigLocationRow.vala:58
+#: app/ConfigLocationRow.vala:61
 msgid "Network Server"
 msgstr "Sieťový server"
 
 #. *** Old deprecated cloud entries, kept just for a kinder migration ***
-#: app/ConfigLocationRow.vala:63
+#: app/ConfigLocationRow.vala:66
 msgid "Google Cloud Storage"
 msgstr "Cloudové úložisko spoločnosti Google"
 
-#: app/ConfigLocationRow.vala:65
+#: app/ConfigLocationRow.vala:68
 msgid "OpenStack Swift"
 msgstr "OpenStack Swift"
 
-#: app/ConfigLocationRow.vala:67
+#: app/ConfigLocationRow.vala:70
 msgid "Rackspace Cloud Files"
 msgstr "Súbory v cloude služby Rackspace"
 
-#: app/ConfigLocationRow.vala:69
+#: app/ConfigLocationRow.vala:72
 msgid "Amazon S3"
 msgstr "Amazon S3"
 
@@ -460,75 +195,38 @@ msgstr[1] "Každý %d deň"
 msgstr[2] "Každé %d dni"
 
 #: app/ConfigResticRow.vala:12
-msgid "Use _Restic instead of Duplicity"
-msgstr "Použiť nástroj _Restic namiesto Duplicity"
+msgid "Use _Restic for new backups"
+msgstr ""
 
-#: app/FolderChooserButton.vala:21 app/FolderChooserButton.vala:27
+#: app/FileStore.vala:193
+msgid "File"
+msgstr "Súbor"
+
+#: app/FileStore.vala:195
+msgid "Link"
+msgstr ""
+
+#: app/FileStore.vala:197
+msgid "Folder"
+msgstr "Priečinok"
+
+#: app/FolderChooserButton.vala:21
 msgid "Choose Folder"
 msgstr "Výber priečinku"
 
-#: app/MountOperationAssistant.vala:23
-msgid "_Username"
-msgstr "_Používateľské meno"
-
-#: app/MountOperationAssistant.vala:24
-msgid "_Password"
-msgstr "_Heslo"
-
-#: app/MountOperationAssistant.vala:62
-msgid "Location not available"
-msgstr "Umiestnenie je nedostupné"
-
-#: app/MountOperationAssistant.vala:77
-msgid "Backups needs your password to continue"
-msgstr "Aplikácia Zálohy potrebuje pre pokračovanie vaše heslo"
-
-#: app/MountOperationAssistant.vala:143
-msgid "Connect _anonymously"
-msgstr "Prihlásiť sa _anonymne"
-
-#: app/MountOperationAssistant.vala:148
-msgid "Connect as u_ser"
-msgstr "P_ripojiť sa ako používateľ"
-
-#. Translators: this is a Windows networking domain
-#: app/MountOperationAssistant.vala:192
-msgid "_Domain"
-msgstr "_Doména"
-
-#: app/Notifications.vala:13
+#: app/Notifications.vala:24
 msgid "Starting scheduled backup"
 msgstr "Spúšťa sa naplánované zálohovanie"
 
-#: app/Notifications.vala:18
+#: app/Notifications.vala:29
 msgid "Scheduled backup delayed"
 msgstr "Naplánovaná záloha bola odložená"
 
-#: app/Notifications.vala:25
-msgid "Backup completed"
-msgstr "Zálohovanie je dokončené"
-
-#: app/Notifications.vala:30
-msgid "Backup finished"
-msgstr "Zálohovanie je hotové"
-
-#: app/Notifications.vala:31
-msgid "But not all files were successfully backed up."
-msgstr "Ale nie všetky súbory boli úspešne zálohované."
-
-#: app/Notifications.vala:38
-msgid "Backup failed"
-msgstr "Zálohovanie zlyhalo"
-
-#: app/Notifications.vala:50
-msgid "Restore failed"
-msgstr "Obnovovanie zlyhalo"
-
-#: app/Notifications.vala:76
+#: app/Notifications.vala:60
 msgid "Keep your files safe by backing up regularly"
 msgstr "Uchovajte vaše súbory v bezpečí pravidelným zálohovaním"
 
-#: app/Notifications.vala:77
+#: app/Notifications.vala:61
 msgid ""
 "Important documents, data, and settings can be protected by storing them in "
 "a backup. In the case of a disaster, you would be able to recover them from "
@@ -537,56 +235,186 @@ msgstr ""
 "Dôležité dokumenty, údaje a nastavenia môžu byť ochránené uložením do "
 "zálohy. V prípade nešťastia si ich budete môcť z tejto zálohy obnoviť."
 
-#: app/Notifications.vala:82
+#: app/Notifications.vala:66
 msgid "Don’t Show Again"
 msgstr "Nezobrazovať znovu"
 
-#: app/Notifications.vala:83
+#: app/Notifications.vala:67
 msgid "Open Backups"
 msgstr "Otvoriť aplikáciu Zálohy"
 
-#: app/PreferencesWindow.vala:28
+#: app/OperationLauncher.vala:60
+msgid "Failed to start backup; there's already an ongoing operation"
+msgstr ""
+
+#: app/OperationLauncher.vala:82
+msgid "Failed to restore; there's already an ongoing operation"
+msgstr ""
+
+#: app/OperationLauncher.vala:101 app/OperationLauncher.vala:118
+msgid "There's already an ongoing operation"
+msgstr ""
+
+#: app/OperationLauncher.vala:212
+msgid "Failed to Open URL"
+msgstr ""
+
+#: app/OperationLauncher.vala:261 app/OperationWrapper.vala:189
+msgid "Backup completed"
+msgstr "Zálohovanie je dokončené"
+
+#: app/OperationLauncher.vala:263
+msgid "But not all files were successfully backed up"
+msgstr "Ale nie všetky súbory boli úspešne zálohované"
+
+#: app/OperationLauncher.vala:266 app/OperationWrapper.vala:191
+msgid "Restore completed"
+msgstr "Obnova bola dokončená"
+
+#: app/OperationLauncher.vala:268
+msgid "But not all files were successfully restored"
+msgstr "Ale nie všetky súbory boli úspešne obnovené"
+
+#: app/OperationLauncher.vala:284
+msgid "Backup in progress"
+msgstr "Prebieha zálohovanie"
+
+#: app/OperationLauncher.vala:295
+msgid "Restore in progress"
+msgstr "Prebieha obnovovanie"
+
+#. Note: keep this language in sync with notification sent from OperationLauncher
+#: app/OperationWrapper.vala:172
+#, fuzzy
+#| msgid "But not all files were successfully backed up."
+msgid "Backup completed, but not all files were successfully backed up"
+msgstr "Ale nie všetky súbory boli úspešne zálohované."
+
+#: app/OperationWrapper.vala:174
+#, fuzzy
+#| msgid "Your files were successfully restored."
+msgid "Restore completed, but not all files were successfully restored"
+msgstr "Vaše súbory boli úspešne obnovené."
+
+#: app/OperationWrapper.vala:176 app/OperationWrapper.vala:247
+#: app/OperationWrapper.vala:294 app/OperationWrapper.vala:377
+msgid "_Details"
+msgstr "_Podrobnosti"
+
+#: app/OperationWrapper.vala:179 app/OperationWrapper.vala:252
+msgid "_Close"
+msgstr "_Zavrieť"
+
+#: app/OperationWrapper.vala:214
+msgid "_Pause"
+msgstr "_Pozastaviť"
+
+#: app/OperationWrapper.vala:216
+msgid "_Stop"
+msgstr "_Zastaviť"
+
+#: app/OperationWrapper.vala:238
+msgid "Failed to back up"
+msgstr "Zálohovanie zlyhalo"
+
+#: app/OperationWrapper.vala:243
+msgid "Failed to list files"
+msgstr "Zlyhalo vypísanie súborov"
+
+#: app/OperationWrapper.vala:245
+msgid "Failed to restore"
+msgstr "Obnovovanie zlyhalo"
+
+#: app/OperationWrapper.vala:265
+msgid "E_ncryption password"
+msgstr "Šifrovacie _heslo"
+
+#: app/OperationWrapper.vala:284 app/OperationWrapper.vala:339
+msgid "_Enter Password…"
+msgstr "Za_dať heslo…"
+
+#: app/OperationWrapper.vala:288
+msgid "Wrong encryption password, try again"
+msgstr "Nesprávne šifrovacie heslo, skúste to znovu"
+
+#: app/OperationWrapper.vala:289
+msgid "Wrong Encryption Password"
+msgstr "Nesprávne šifrovacie heslo"
+
+#: app/OperationWrapper.vala:290
+msgid "Try again."
+msgstr "Skúste to znovu."
+
+#: app/OperationWrapper.vala:293
+msgid "Encryption setup needed"
+msgstr "Požaduje sa nastavenie šifrovania"
+
+#: app/OperationWrapper.vala:295
+msgid "Require Password?"
+msgstr "Má sa vyžadovať heslo?"
+
+#: app/OperationWrapper.vala:296
 msgid ""
-"Restic is a another backup tool that can be used under the hood instead of "
-"Duplicity."
-msgstr ""
-"Restic je ďalším nástrojom na zálohovanie, ktorý môže byť použitý namiesto "
-"nástroja Duplicity."
+"You will need your password to restore your files. You might want to write "
+"it down."
+msgstr "Pre obnovenie súborov bude potrebné vaše heslo. Môžete ho teraz zadať."
 
-#: app/PreferencesWindow.vala:29
+#: app/OperationWrapper.vala:299
+msgid "Encryption password needed"
+msgstr "Požaduje sa šifrovacie heslo"
+
+#: app/OperationWrapper.vala:300
+msgid "Encryption Password Needed"
+msgstr "Vyžaduje sa šifrovacie heslo"
+
+#: app/OperationWrapper.vala:305
 msgid ""
-"It is hoped that Restic will enable new features more easily in the future."
+"In order to check that you will be able to retrieve your files in the case "
+"of an emergency, please enter your encryption password again to perform a "
+"brief restore test."
 msgstr ""
-"Plánuje sa, že nástroj Restic v budúcnosti umožní nové funkcie oveľa "
-"jednoduchšie."
+"Kvôli kontrole, či budete schopný obnoviť vaše súbory v prípade núdze, "
+"prosím, zadajte vaše šifrovacie heslo znovu, na vykonanie krátkeho testu "
+"obnovenia."
 
-#: app/PreferencesWindow.vala:31
-msgid "This is an experimental feature and may be removed at any time."
-msgstr "Toto je experimentálna funkcia a môže byť kedykoľvek odstránená."
+#: app/OperationWrapper.vala:319
+msgid "Enter Password"
+msgstr "Zadanie hesla"
 
-#: app/PreferencesWindow.vala:32
-msgid "Use caution, but any testing you can manage is appreciated."
-msgstr ""
-"Pri používaní dávajte pozor, ale akékoľvek testovanie z vašej strany sa cení."
+#: app/OperationWrapper.vala:355
+msgid "Authentication needed"
+msgstr "Je potrebné overenie totožnosti"
 
-#. Translators: the %s formatting is a link start and end.
-#: app/PreferencesWindow.vala:35
-#, c-format
-msgid "Please %sreport%s successes or failures when enabled."
-msgstr ""
-"Prosím, po povolení nahláste na adrese %sreport%s úspechy alebo zlyhania."
+#: app/OperationWrapper.vala:356
+msgid "_Connect…"
+msgstr "_Pripojiť…"
+
+#: app/OperationWrapper.vala:382
+msgid "Co_ntinue"
+msgstr "_Pokračovať"
+
+#: app/OverviewPage.vala:106
+msgid "Automatic backups disabled"
+msgstr "Automatické zálohy sú zakázané"
+
+#: app/OverviewPage.vala:128
+#, fuzzy
+#| msgctxt "backups"
+#| msgid "None"
+msgid "None"
+msgstr "Žiadna"
 
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:43
+#: app/RecentBackupRow.vala:53
 msgid "Today"
 msgstr "Dnes"
 
-#: app/RecentBackupRow.vala:45
+#: app/RecentBackupRow.vala:55
 msgid "Yesterday"
 msgstr "Včera"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:54
+#: app/RecentBackupRow.vala:64
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
@@ -595,45 +423,44 @@ msgstr[1] "Pred %d dňom"
 msgstr[2] "Pred %d dňami"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:65
+#: app/RecentBackupRow.vala:82
 msgctxt "backups"
 msgid "None"
 msgstr "Žiadna"
 
-#. Translators: %x is the current date, %X is the current time.
-#. This will be in a list with other strings that just have %x (the
-#. current date).  So make sure if you change this, it still makes
-#. sense in that context.
-#: app/TimeCombo.vala:82
-#, c-format
-msgid "%x %X"
-msgstr "%x %X"
+#: app/SavePasswordRow.vala:14
+msgid "_Remember password"
+msgstr "Zapa_mätať si heslo"
 
-#: app/WidgetUtils.vala:15
+#: app/SavePasswordRow.vala:33
+msgid "Cannot remember password"
+msgstr "Nedá sa zapamätať heslo"
+
+#: app/SavePasswordRow.vala:34
+msgid "Your desktop session does not support saving passwords."
+msgstr "Relácia vášho pracovného prostredia nepodporuje ukladanie hesiel."
+
+#: app/SnapshotsPage.vala:136
+msgid "Try closing any open file manager windows and trying again."
+msgstr "Skúste zavrieť všetky okná správcu súborov a skúste to znovu."
+
+#: app/SnapshotsPage.vala:140
+msgid "Failed to Open Backup"
+msgstr "Zlyhalo otvorenie zálohy"
+
+#: app/WidgetUtils.vala:14
 msgid "_OK"
 msgstr "_OK"
 
-#: app/main.vala:22 monitor/monitor.vala:19
+#: app/main.vala:15 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "Zobrazí verziu"
 
-#: app/main.vala:23
-msgid "Restore given files"
-msgstr "Obnoví určené súbory"
-
-#: app/main.vala:24
+#: app/main.vala:16
 msgid "Immediately start a backup"
 msgstr "Ihneď spustí zálohovanie"
 
-#: app/main.vala:90
-msgid "Please list files to restore"
-msgstr "Prosím, vytvorte zoznam súborov na obnovenie"
-
-#: app/main.vala:96 app/main.vala:109
-msgid "An operation is already in progress"
-msgstr "Operácia už prebieha"
-
-#: app/main.vala:362
+#: app/main.vala:299
 msgid "translator-credits"
 msgstr ""
 "Dušan Kazik <prescott66@gmail.com>\n"
@@ -653,25 +480,26 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:468 data/app.metainfo.xml.in:15
+#: app/main.vala:359 data/app.metainfo.xml.in:11 data/ui/MainWindow.blp:11
+#: data/ui/OverviewPage.blp:11 data/ui/WelcomePage.blp:11
 msgid "Déjà Dup Backups"
 msgstr "Zálohy Déjà Dup"
 
-#: data/app.desktop.in:6 data/ui/MainHeaderBar.ui:13 data/ui/MainWindow.ui:9
+#: data/app.desktop.in:5 data/ui/SnapshotsPage.blp:11
 msgid "Backups"
 msgstr "Zálohy"
 
-#: data/app.desktop.in:7 data/app.metainfo.xml.in:16
+#: data/app.desktop.in:6 data/app.metainfo.xml.in:12
 msgid "Protect yourself from data loss"
 msgstr "Ochráňte sa pred stratou údajov"
 
-#. Translators: Add whatever keywords you want in your language, separated by semicolons
 #. These keywords are used when searching for applications in dashes, etc.
-#: data/app.desktop.in:27
-msgid "déjà;deja;dup;"
-msgstr "déjà;deja;dup;zaloha;záloha;zálohovanie;zalohovanie;"
+#. Keep the English keywords and add your own keywords in your language, separated by semicolons.
+#: data/app.desktop.in:26
+msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
+msgstr ""
 
-#: data/app.desktop.in:35
+#: data/app.desktop.in:34
 msgid "Back Up"
 msgstr "Zálohovať"
 
@@ -772,13 +600,21 @@ msgid "The number of days between backups."
 msgstr "Počet dní medzi zálohami."
 
 #: data/app.gschema.xml.in:60
+msgid "When automatic backups were enabled"
+msgstr "Keď boli povolené automatické zálohy"
+
+#: data/app.gschema.xml.in:61
+msgid "This time should be in ISO 8601 format."
+msgstr "Tento čas by mal byť vo formáte ISO 8601."
+
+#: data/app.gschema.xml.in:65
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about backing up"
 msgstr ""
 "Kedy naposledy aplikácia Déjà Dup kontrolovala, či by sa mala opýtať na "
 "zálohovanie"
 
-#: data/app.gschema.xml.in:61
+#: data/app.gschema.xml.in:66
 msgid ""
 "When a user logs in, the Déjà Dup monitor checks whether it should prompt "
 "about backing up. This is used to increase discoverability for users that "
@@ -791,14 +627,14 @@ msgstr ""
 "môžete vypnúť hodnotou „disabled“ alebo môžete nastaviť čas vo formáte ISO "
 "8601."
 
-#: data/app.gschema.xml.in:65
+#: data/app.gschema.xml.in:70
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
 msgstr ""
 "Kedy naposledy aplikácia Déjà Dup kontrolovala, či by sa mala opýtať na vaše "
 "heslo"
 
-#: data/app.gschema.xml.in:66
+#: data/app.gschema.xml.in:71
 msgid ""
 "In order to prevent you from forgetting your passwords, Déjà Dup will "
 "occasionally notify you to confirm the password. This time should be either "
@@ -809,11 +645,11 @@ msgstr ""
 "„disabled“ (zakázané) na vypnutie tejto kontroly, alebo čas vo formáte ISO "
 "8601."
 
-#: data/app.gschema.xml.in:70
+#: data/app.gschema.xml.in:75
 msgid "How long to keep backup files"
 msgstr "Ako dlho udržiavať súbory zálohované"
 
-#: data/app.gschema.xml.in:71
+#: data/app.gschema.xml.in:76
 msgid ""
 "The number of days to keep backup files on the backup location. A value of 0 "
 "means forever. This is a minimum number of days; the files may be kept "
@@ -822,11 +658,11 @@ msgstr ""
 "Počet dní, počas ktorých sa uchová záloha v úložisku. Hodnota 0 znamená "
 "navždy. Toto je minimálny počet dní, súbory by mali byť udržiavané dlhšie."
 
-#: data/app.gschema.xml.in:75
+#: data/app.gschema.xml.in:80
 msgid "How long to wait between full backups"
 msgstr "Ako dlho čakať medzi úplnými zálohami"
 
-#: data/app.gschema.xml.in:76
+#: data/app.gschema.xml.in:81
 msgid ""
 "Déjà Dup needs to occasionally make fresh full backups. This is the number "
 "of days to wait between full backups."
@@ -834,11 +670,11 @@ msgstr ""
 "Aplikácia Déjà Dup požaduje príležitostne vytvárať čerstvé úplné zálohy. "
 "Toto je počet dní, koľko sa má čakať medzi úplnými zálohami."
 
-#: data/app.gschema.xml.in:80
+#: data/app.gschema.xml.in:85
 msgid "Whether to use metered networks"
 msgstr "Či použiť obmedzené siete"
 
-#: data/app.gschema.xml.in:81
+#: data/app.gschema.xml.in:86
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups over metered network "
 "connections (like 4G)."
@@ -846,11 +682,27 @@ msgstr ""
 "Ak je nastavené na hodnotu false, aplikácia Déjà Dup zamietne spustenie "
 "plánovaných záloh cez obmedzené sieťové pripojenia (ako je 4G)."
 
-#: data/app.gschema.xml.in:85
+#: data/app.gschema.xml.in:90
+msgid "Whether to ignore Power Saver mode"
+msgstr "Či sa má ignorovať režim úspory energie"
+
+#: data/app.gschema.xml.in:91
+#, fuzzy
+#| msgid ""
+#| "If false, Déjà Dup will refuse to run scheduled backups over metered "
+#| "network connections (like 4G)."
+msgid ""
+"If false, Déjà Dup will refuse to run scheduled backups during Power Saver "
+"mode."
+msgstr ""
+"Ak je nastavené na hodnotu false, aplikácia Déjà Dup zamietne spustenie "
+"plánovaných záloh cez obmedzené sieťové pripojenia (ako je 4G)."
+
+#: data/app.gschema.xml.in:95
 msgid "Command to run before the backup tool"
 msgstr "Príkaz, ktorý spustiť pred nástrojom pre zálohovanie"
 
-#: data/app.gschema.xml.in:86
+#: data/app.gschema.xml.in:96
 msgid ""
 "Useful if you need to manually mount a folder, for example. If this command "
 "fails, the backup won't start."
@@ -858,11 +710,11 @@ msgstr ""
 "Užitočné, ak potrebujete ručne pripojiť priečinok napríklad. Ak tento príkaz "
 "zlyhá, záloha nebude spustená."
 
-#: data/app.gschema.xml.in:90
+#: data/app.gschema.xml.in:100
 msgid "Command to run after the backup tool"
 msgstr "Príkaz, ktorý spustiť po nástroji pre zálohovanie"
 
-#: data/app.gschema.xml.in:91
+#: data/app.gschema.xml.in:101
 msgid ""
 "Useful if you need to clean up after your setup command. Failures are "
 "ignored."
@@ -870,22 +722,22 @@ msgstr ""
 "Užitočné, ak potrebujete vykonať čistenie po vašom nastavovacom príkaze. "
 "Zlyhania sú ignorované."
 
-#: data/app.gschema.xml.in:95
+#: data/app.gschema.xml.in:105
 msgid "Command to run around the backup tool"
 msgstr ""
 
-#: data/app.gschema.xml.in:96
+#: data/app.gschema.xml.in:106
 msgid ""
 "Useful if you need to limit resources or otherwise wrap the execution of the "
 "tool command. An example value might be 'trickle -u 500' which would result "
 "in deja-dup running 'trickle -u 500 duplicity …'."
 msgstr ""
 
-#: data/app.gschema.xml.in:124
+#: data/app.gschema.xml.in:146
 msgid "Type of location to store backup"
 msgstr "Typ umiestnenia, do ktorého sa uloží záloha"
 
-#: data/app.gschema.xml.in:125
+#: data/app.gschema.xml.in:147
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
@@ -893,13 +745,13 @@ msgstr ""
 "Typ umiestnenia zálohy. Ak je nastavené „auto“, predvolený typ sa vyberie na "
 "základe toho, čo je dostupné."
 
-#: data/app.gschema.xml.in:137 data/app.gschema.xml.in:160
-#: data/app.gschema.xml.in:173 data/app.gschema.xml.in:181
-#: data/app.gschema.xml.in:188
+#: data/app.gschema.xml.in:160 data/app.gschema.xml.in:183
+#: data/app.gschema.xml.in:196 data/app.gschema.xml.in:204
+#: data/app.gschema.xml.in:211 data/app.gschema.xml.in:223
 msgid "The folder where backups are stored"
 msgstr "Priečinok, kde sú ukladané zálohy"
 
-#: data/app.gschema.xml.in:138
+#: data/app.gschema.xml.in:161
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
@@ -907,11 +759,11 @@ msgstr ""
 "Hierarchia priečinkov, kde sú ukladané zálohy. Cesty môžu byť úplné alebo "
 "relatívne k vášmu domovskému priečinku."
 
-#: data/app.gschema.xml.in:145
+#: data/app.gschema.xml.in:168
 msgid "UUID"
 msgstr "UUID"
 
-#: data/app.gschema.xml.in:146
+#: data/app.gschema.xml.in:169
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
@@ -919,38 +771,38 @@ msgstr ""
 "Unikátny identifikátor súborového systému pre jednotku, použitý na "
 "rozpoznanie jednotky po jej pripojení."
 
-#: data/app.gschema.xml.in:150 data/ui/Browser.ui:244
+#: data/app.gschema.xml.in:173 data/ui/Browser.blp:77
 msgid "Name"
 msgstr "Názov"
 
-#: data/app.gschema.xml.in:151
+#: data/app.gschema.xml.in:174
 msgid "The name of the external drive."
 msgstr "Názov externej jednotky."
 
-#: data/app.gschema.xml.in:155
+#: data/app.gschema.xml.in:178
 msgid "Icon"
 msgstr "Ikona"
 
-#: data/app.gschema.xml.in:156
+#: data/app.gschema.xml.in:179
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "Ikona externej jednotky, ako serializovaná ikona GIcon."
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:184
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
 msgstr ""
 "Hierarchia priečinkov, kde sú ukladané zálohy. Cesty sú relatívne k jednotke."
 
-#: data/app.gschema.xml.in:168
+#: data/app.gschema.xml.in:191
 msgid "The server address"
 msgstr "Adresa servera"
 
-#: data/app.gschema.xml.in:169
+#: data/app.gschema.xml.in:192
 msgid "The URI of the remote server location."
 msgstr "URI umiestnenia vzdialeného servera."
 
-#: data/app.gschema.xml.in:174
+#: data/app.gschema.xml.in:197 data/app.gschema.xml.in:224
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
@@ -958,42 +810,57 @@ msgstr ""
 "Hierarchia priečinkov, kde sú ukladané zálohy. Cesty môžu byť úplné alebo "
 "relatívne k hostiteľovi."
 
-#: data/app.metainfo.xml.in:18
+#: data/app.gschema.xml.in:218
+msgid "The Rclone remote"
+msgstr ""
+
+#: data/app.gschema.xml.in:219
+msgid ""
+"The name of a pre-configured Rclone remote. See Rclone documentation for how "
+"to configure one."
+msgstr ""
+
+#: data/app.metainfo.xml.in:14
+#, fuzzy
+#| msgid ""
+#| "Déjà Dup is a simple backup tool. It hides the complexity of backing up "
+#| "the Right Way (encrypted, off-site, and regular) and uses duplicity as "
+#| "the backend."
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses duplicity as the "
-"backend."
+"Right Way (encrypted, off-site, and regular) and uses Restic behind the "
+"scenes."
 msgstr ""
 "Aplikácia Déjà Dup je jednoduchý nástroj na zálohovanie. Zjednodušuje "
 "správne zálohovanie (šifrované, uložené na vzdialenom mieste a pravidelné) a "
 "využíva nástroj duplicity ako podporný program."
 
-#: data/app.metainfo.xml.in:20
+#: data/app.metainfo.xml.in:16
 msgid ""
 "Support for local, remote, or cloud backup locations such as Google Drive"
 msgstr ""
 "Podpora pre miestne, vzdialené alebo cloudové umiestnenia záloh, ako je Disk "
 "Google"
 
-#: data/app.metainfo.xml.in:21
+#: data/app.metainfo.xml.in:17
 msgid "Securely encrypts and compresses your data"
 msgstr "Bezpečné šifrovanie a komprimácia vašich údajov"
 
-#: data/app.metainfo.xml.in:22
+#: data/app.metainfo.xml.in:18
 msgid "Incrementally backs up, letting you restore from any particular backup"
 msgstr ""
 "Postupné zálohovanie, ktoré vám umožňuje vykonať obnovu z ktorejkoľvek "
 "čiastočnej zálohy"
 
-#: data/app.metainfo.xml.in:23
+#: data/app.metainfo.xml.in:19
 msgid "Schedules regular backups"
 msgstr "Plánovanie pravidelných zálohovaní"
 
-#: data/app.metainfo.xml.in:24
+#: data/app.metainfo.xml.in:20
 msgid "Integrates well into your GNOME desktop"
 msgstr "Dobrá integrácia do vášho pracovného prostredia GNOME"
 
-#: data/app.metainfo.xml.in:26
+#: data/app.metainfo.xml.in:22
 msgid ""
 "Déjà Dup focuses on ease of use and recovering from personal, accidental "
 "data loss. If you need a full system backup or an archival program, you may "
@@ -1003,21 +870,22 @@ msgstr ""
 "osobných, neúmyselne stratených údajov. Ak potrebujete zálohovať celý "
 "systém, musíte sa rozhodnúť pre iné zálohovacie aplikácie."
 
-#: data/app.metainfo.xml.in:98
+#: data/app.metainfo.xml.in:96 data/app.metainfo.xml.in:112
 msgid "Back up your files automatically — set it and forget it"
 msgstr ""
 "Zálohujte vaše súbory automaticky — vykonajte nastavenie a pustite to z hlavy"
 
-#: data/app.metainfo.xml.in:102
-msgid "Restoring is a breeze — browse your files and select which to restore"
+#: data/app.metainfo.xml.in:100 data/app.metainfo.xml.in:116
+msgid ""
+"Restoring is a breeze — choose a backup and then copy files out using your "
+"file manager"
 msgstr ""
-"Obnova je hračka — prehliadajte vaše súbory a vyberte, ktoré sa majú obnoviť"
 
-#: data/app.metainfo.xml.in:106
+#: data/app.metainfo.xml.in:104 data/app.metainfo.xml.in:120
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "Zálohujte do cloudu, na sieťový server alebo miestnu jednotku"
 
-#: data/app.metainfo.xml.in:110
+#: data/app.metainfo.xml.in:108 data/app.metainfo.xml.in:124
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr ""
@@ -1026,156 +894,131 @@ msgstr ""
 #. Translators: Monitor in this sense means something akin to 'watcher', not
 #. a computer screen.  This program acts like a daemon that kicks off
 #. backups at scheduled times.
-#: data/monitor.desktop.in:6 monitor/monitor.vala:132
+#: data/monitor.desktop.in:5 monitor/monitor.vala:132
 msgid "Backup Monitor"
 msgstr "Monitor zálohovania"
 
-#: data/monitor.desktop.in:7
+#: data/monitor.desktop.in:6
 msgid "Schedules backups at regular intervals"
 msgstr "Plánuje zálohovania v pravidelných intervaloch"
 
-#: data/ui/Browser.ui:14 data/ui/MainHeaderBar.ui:43
-#: data/ui/MainHeaderBar.ui:45
-msgid "Search"
-msgstr "Hľadať"
-
-#. Translators: this means scanning the storage location data files, not the source folders
-#: data/ui/Browser.ui:82
-msgid "Scanning backup files…"
-msgstr "Prehľadávajú sa súbory záloh…"
-
-#: data/ui/Browser.ui:99
+#: data/ui/Browser.blp:40
 msgid "Folder is Empty"
 msgstr "Priečinok je prázdny"
 
-#: data/ui/Browser.ui:110
+#: data/ui/Browser.blp:49
 msgid "No Results Found"
 msgstr "Nenašli sa žiadne výsledky"
 
-#: data/ui/Browser.ui:111
+#: data/ui/Browser.blp:50
 msgid "Try a different search"
 msgstr "Skúste vyhľadať niečo iné"
 
-#: data/ui/Browser.ui:136
-msgid "_Retry"
-msgstr "_Skúsiť znovu"
-
-#: data/ui/Browser.ui:171
-msgid "_Connect"
-msgstr "_Pripojiť"
-
-#: data/ui/Browser.ui:196
-msgid "Encryption password needed"
-msgstr "Požaduje sa šifrovacie heslo"
-
-#: data/ui/Browser.ui:207
-msgid "_Enter Password"
-msgstr "Za_dať heslo"
-
-#: data/ui/Browser.ui:307
+#: data/ui/Browser.blp:128
 msgid "Location"
 msgstr "Umiestnenie"
 
-#: data/ui/ConfigFolderPage.ui:10
-msgid "Folders"
-msgstr "Priečinky"
+#: data/ui/ConfigExcludeFolderGroup.blp:10
+msgid "Add I_gnored Folder…"
+msgstr "Pridať i_gnorovaný priečinok…"
 
-#: data/ui/ConfigFolderPage.ui:13
-msgid "Folders to Back Up"
-msgstr "Priečinky na zálohovanie"
-
-#: data/ui/ConfigFolderPage.ui:24
-msgid "These folders are always ignored:"
-msgstr "Tieto priečinky sú vždy ignorované:"
-
-#: data/ui/ConfigFolderPage.ui:56
+#: data/ui/ConfigExcludeFolderGroup.blp:12
 msgid "Folders to Ignore"
 msgstr "Priečinky na vynechanie"
 
-#: data/ui/ConfigFolderRow.ui:15
-msgid ""
-"This folder cannot be backed up because Backups does not have access to it."
-msgstr ""
-"Tento priečinok sa nedá zálohovať, pretože aplikácia Zálohy nemá k nemu "
-"prístup."
+#: data/ui/ConfigExcludeFolderGroup.blp:16
+msgid "These folders are always ignored:"
+msgstr "Tieto priečinky sú vždy ignorované:"
 
-#: data/ui/ConfigFolderRow.ui:30
+#: data/ui/ConfigFolderPage.blp:11
+msgid "Folders"
+msgstr "Priečinky"
+
+#: data/ui/ConfigFolderPage.blp:24
+#, fuzzy
+#| msgid "_Choose Folder…"
+msgid "Re_set All Folders…"
+msgstr "Zv_oliť priečinok…"
+
+#: data/ui/ConfigFolderRow.blp:36
 msgid "Remove"
 msgstr "Odobrať"
 
-#: data/ui/ConfigLocationGroup.ui:9
-msgid "Storage"
-msgstr "Úložisko"
+#: data/ui/ConfigIncludeFolderGroup.blp:10
+msgid "Add Backed _Up Folder…"
+msgstr ""
 
-#: data/ui/ConfigLocationGroup.ui:29 data/ui/ConfigLocationGroup.ui:52
+#: data/ui/ConfigIncludeFolderGroup.blp:13
+msgid "Folders to Back Up"
+msgstr "Priečinky na zálohovanie"
+
+#: data/ui/ConfigLocationGroup.blp:17 data/ui/ConfigLocationGroup.blp:42
+#: data/ui/ConfigLocationGroup.blp:81 data/ui/ConfigLocationGroup.blp:88
+#: data/ui/ConfigLocationGroup.blp:96 data/ui/ConfigLocationGroup.blp:146
+#: data/ui/RestoreTargetDialog.blp:57
+msgid "_Folder"
+msgstr "Pri_ečinok"
+
+#: data/ui/ConfigLocationGroup.blp:27 data/ui/ConfigLocationGroup.blp:52
 msgid "_Reset Account Access"
 msgstr "O_bnoviť prístup k účtu"
 
-#: data/ui/ConfigLocationGroup.ui:66
+#: data/ui/ConfigLocationGroup.blp:67
 msgid "Ser_ver Address"
 msgstr "Adresa ser_vera"
 
-#: data/ui/ConfigLocationRow.ui:47
+#: data/ui/ConfigLocationGroup.blp:126
+#, fuzzy
+#| msgid "_Remove"
+msgid "_Remote"
+msgstr "Odo_brať"
+
+#: data/ui/ConfigLocationGroup.blp:138
+msgid ""
+"Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
+"\">its documentation</a> for how to configure a remote."
+msgstr ""
+
+#: data/ui/ConfigLocationGroup.blp:156
+#, fuzzy
+#| msgid "Set Encryption Password"
+msgid "_Reset Config Encryption Password"
+msgstr "Nastavenie šifrovacieho hesla"
+
+#: data/ui/ConfigLocationRow.blp:32
 msgid "_Location"
 msgstr "_Umiestnenie"
 
-#: data/ui/MainHeaderBar.ui:21 data/ui/MainHeaderBar.ui:23
-msgid "Back"
-msgstr "Späť"
+#: data/ui/FirstBackupDialog.blp:10
+msgctxt "back up is verb"
+msgid "_Back Up"
+msgstr "_Zálohovať"
 
-#: data/ui/MainHeaderBar.ui:33 data/ui/MainHeaderBar.ui:35
-msgid "Main Menu"
-msgstr "Hlavná ponuka"
+#: data/ui/FirstBackupDialog.blp:13
+msgid "New Backup"
+msgstr "Nová záloha"
 
-#: data/ui/MainHeaderBar.ui:58
-msgid "_Select All"
-msgstr "Vy_brať všetko"
+#: data/ui/FirstBackupDialog.blp:20 data/ui/MainWindow.blp:68
+msgid "Storage"
+msgstr "Úložisko"
 
-#: data/ui/MainHeaderBar.ui:65
-msgid "_Preferences"
-msgstr "_Predvoľby"
+#: data/ui/HelpButton.blp:26
+msgid "Help"
+msgstr "Pomocník"
 
-#: data/ui/MainHeaderBar.ui:69
-msgid "_Keyboard Shortcuts"
-msgstr "_Klávesové skratky"
-
-#: data/ui/MainHeaderBar.ui:73
-msgid "_Help"
-msgstr "_Pomocník"
-
-#: data/ui/MainHeaderBar.ui:77
-msgid "_About Backups"
-msgstr "_O aplikácii Zálohy"
-
-#: data/ui/MainWindow.ui:24
-msgid "Overview"
-msgstr "Prehľad"
-
-#: data/ui/OverviewPage.ui:34
-msgid "_Back Up Now"
-msgstr "_Zálohovať teraz"
-
-#: data/ui/PassphraseDialog.ui:30
-msgid "Con_tinue"
-msgstr "_Pokračovať"
-
-#: data/ui/PreferencesWindow.ui:15
-msgid "General"
-msgstr "Všeobecné"
-
-#: data/ui/PreferencesWindow.ui:21
+#: data/ui/MainWindow.blp:33
 msgid "Schedule"
 msgstr "Plánovanie"
 
-#: data/ui/PreferencesWindow.ui:27
+#: data/ui/MainWindow.blp:39
 msgid "Automatic Backup _Frequency"
 msgstr "Interval a_utomatického zálohovania"
 
-#: data/ui/PreferencesWindow.ui:33
+#: data/ui/MainWindow.blp:44
 msgid "_Keep Backups"
 msgstr "U_chovať zálohy"
 
-#: data/ui/PreferencesWindow.ui:40
+#: data/ui/MainWindow.blp:52
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
@@ -1184,24 +1027,115 @@ msgstr ""
 "keď boli uchované o tri mesiace dlhšie, aby sa predišlo odstráneniu "
 "súvisiacich záloh."
 
-#: data/ui/PreferencesWindow.ui:61
-msgid "Labs"
-msgstr "Laboratórium"
+#: data/ui/OverviewPage.blp:20
+msgid "_Schedule"
+msgstr "_Plánovanie"
 
-#: data/ui/PreferencesWindow.ui:65
-msgid "Restic"
-msgstr "Restic"
+#: data/ui/OverviewPage.blp:39
+msgid "_Folders"
+msgstr "Pri_ečinky"
 
-#: data/ui/RecentBackupRow.ui:9
+#: data/ui/OverviewPage.blp:56
+msgid "Storage _Location"
+msgstr "U_miestnenie úložiska"
+
+#: data/ui/OverviewPage.blp:85
+msgid "Bro_wse Backups"
+msgstr "Preh_liadať zálohy"
+
+#: data/ui/OverviewPage.blp:94
+msgid "_Back Up Now"
+msgstr "_Zálohovať teraz"
+
+#: data/ui/PassphraseDialog.blp:19
+msgid "_Password-protect your backup"
+msgstr "_Chrániť zálohu heslom"
+
+#: data/ui/PassphraseDialog.blp:34
+msgid "Confir_m password"
+msgstr "Po_tvrdenie hesla"
+
+#: data/ui/PassphraseDialog.blp:47
+msgid "Test every two _months"
+msgstr "Odskúšať každé dva _mesiace"
+
+#: data/ui/PassphraseDialog.blp:54
+msgid "Con_tinue"
+msgstr "_Pokračovať"
+
+#: data/ui/PrimaryMenuButton.blp:16
+msgid "Main Menu"
+msgstr "Hlavná ponuka"
+
+#: data/ui/PrimaryMenuButton.blp:23
+msgid "_Select All"
+msgstr "Vy_brať všetko"
+
+#: data/ui/PrimaryMenuButton.blp:31
+msgid "_Keyboard Shortcuts"
+msgstr "_Klávesové skratky"
+
+#: data/ui/PrimaryMenuButton.blp:36
+msgid "_Help"
+msgstr "_Pomocník"
+
+#: data/ui/PrimaryMenuButton.blp:41
+msgid "_About Déjà Dup Backups"
+msgstr "_O aplikácii Zálohy Déjà Dup"
+
+#: data/ui/RecentBackupRow.blp:12
 msgid "Most Recent Backup"
 msgstr "Najnovšia záloha"
 
-#: data/ui/ServerAddressHelp.ui:15
+#: data/ui/RestoreLocationDialog.blp:10
+msgctxt "verb"
+msgid "_Search"
+msgstr "_Hľadať"
+
+#: data/ui/RestoreLocationDialog.blp:13
+msgid "Restore From Where?"
+msgstr "Odkiaľ sa má obnoviť?"
+
+#: data/ui/RestoreTargetDialog.blp:11
+msgid "_Restore"
+msgstr "O_bnoviť"
+
+#: data/ui/RestoreTargetDialog.blp:14
+msgid "Restore to Where?"
+msgstr "Kam sa má obnoviť?"
+
+#: data/ui/RestoreTargetDialog.blp:19
+msgid "Restore files to their _original locations"
+msgstr "Obnoviť súbory na _pôvodné umiestnenia"
+
+#: data/ui/RestoreTargetDialog.blp:37
+msgid "Restore files to a _specific folder"
+msgstr "Obnoviť súbory do _určeného priečinka"
+
+#: data/ui/RestoreTargetWarningButton.blp:22
+msgid "Backups does not have permission to restore the following files:"
+msgstr "Aplikácia Zálohy nemá oprávnenie na obnovenie nasledovných súborov:"
+
+#: data/ui/RestoreToolbarView.blp:23 data/ui/RestoreToolbarView.blp:25
+msgid "Up"
+msgstr ""
+
+#: data/ui/RestoreToolbarView.blp:32 data/ui/RestoreToolbarView.blp:81
+msgid "_Restore…"
+msgstr "_Obnoviť…"
+
+#: data/ui/RestoreToolbarView.blp:49 data/ui/RestoreToolbarView.blp:51
+#: data/ui/RestoreToolbarView.blp:73 data/ui/RestoreToolbarView.blp:96
+#: data/ui/RestoreToolbarView.blp:98
+msgid "Search"
+msgstr "Hľadať"
+
+#: data/ui/ServerAddressHelp.blp:15
 msgid "Server Addresses"
 msgstr "Adresy serverov"
 
-#. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
-#: data/ui/ServerAddressHelp.ui:27
+#. Translators: Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
+#: data/ui/ServerAddressHelp.blp:26
 msgid ""
 "Server addresses are made up of a protocol prefix, an address, and sometimes "
 "a path depending on the protocol. Examples:"
@@ -1209,126 +1143,122 @@ msgstr ""
 "Adresy serverov sú tvorené z predpony protokolu, adresy a niekedy z cesty v "
 "závislosti od protokolu. Príklady:"
 
-#: data/ui/ServerAddressHelp.ui:53
+#: data/ui/ServerAddressHelp.blp:50
 msgid "Available Protocols"
 msgstr "Dostupné protokoly"
 
-#: data/ui/ServerAddressHelp.ui:66
+#: data/ui/ServerAddressHelp.blp:60
 msgid "AppleTalk"
 msgstr "AppleTalk"
 
-#: data/ui/ServerAddressHelp.ui:76
+#: data/ui/ServerAddressHelp.blp:70
 msgid "File Transfer Protocol"
 msgstr "Protokol prenosu súborov (FTP)"
 
-#: data/ui/ServerAddressHelp.ui:86
+#: data/ui/ServerAddressHelp.blp:80
 msgid "Network File System"
 msgstr "Sieťový súborový systém"
 
-#: data/ui/ServerAddressHelp.ui:96
+#: data/ui/ServerAddressHelp.blp:90
 msgid "Samba"
 msgstr "Samba"
 
-#: data/ui/ServerAddressHelp.ui:106
+#: data/ui/ServerAddressHelp.blp:100
 msgid "SSH File Transfer Protocol"
 msgstr "Protokol prenosu súborov SSH"
 
-#: data/ui/ServerAddressHelp.ui:116
+#: data/ui/ServerAddressHelp.blp:110
 msgid "WebDAV"
 msgstr "WebDAV"
 
-#: data/ui/ServerAddressHelp.ui:126
+#: data/ui/ServerAddressHelp.blp:120
 msgid "Prefix"
 msgstr "Predpona"
 
-#. Translators: do not translate ftp:// and ftps://
-#: data/ui/ServerAddressHelp.ui:149
+#. Translators: Translators: do not translate ftp:// and ftps://
+#: data/ui/ServerAddressHelp.blp:141
 msgid "ftp:// or ftps://"
 msgstr "ftp:// alebo ftps://"
 
-#: data/ui/ServerAddressHelp.ui:169
+#: data/ui/ServerAddressHelp.blp:161
 msgid "smb://"
 msgstr "smb://"
 
-#. Translators: do not translate sftp:// and ssh://
-#: data/ui/ServerAddressHelp.ui:179
+#. Translators: Translators: do not translate sftp:// and ssh://
+#: data/ui/ServerAddressHelp.blp:172
 msgid "sftp:// or ssh://"
 msgstr "sftp:// alebo ssh://"
 
-#. Translators: do not translate dav:// and davs://
-#: data/ui/ServerAddressHelp.ui:189
+#. Translators: Translators: do not translate dav:// and davs://
+#: data/ui/ServerAddressHelp.blp:183
 msgid "dav:// or davs://"
 msgstr "dav:// alebo davs://"
 
-#: data/ui/TimeCombo.ui:15
-msgid "_Date"
-msgstr "_Dátum"
+#: data/ui/SnapshotsPage.blp:51
+msgid "No Backups Found"
+msgstr "Nenašli sa žiadne zálohy"
 
-#: data/ui/WelcomePage.ui:12
-msgid "Welcome to Backups"
-msgstr "Vitajte v aplikácii Zálohy"
+#: data/ui/SnapshotsPage.blp:52
+msgid "This storage location is empty"
+msgstr "Toto umiestnenie úložiska je prázdne"
 
-#: data/ui/WelcomePage.ui:36
-msgid "Create Your First _Backup"
-msgstr "Vytvoriť vašu _prvú zálohu"
+#: data/ui/WelcomePage.blp:40
+msgid "Create Your First _Backup…"
+msgstr "Vytvoriť vašu _prvú zálohu…"
 
-#: data/ui/WelcomePage.ui:57
-msgid "_Restore From a Previous Backup"
-msgstr "_Obnoviť z predchádzajúcej zálohy"
+#: data/ui/WelcomePage.blp:63
+msgid "_Restore From a Previous Backup…"
+msgstr "_Obnoviť z predchádzajúcej zálohy…"
 
-#: data/ui/help-overlay.ui:16
+#: data/ui/shortcuts-dialog.blp:12
 msgctxt "shortcut window"
 msgid "General"
 msgstr "Všeobecné"
 
-#: data/ui/help-overlay.ui:20
+#: data/ui/shortcuts-dialog.blp:16
 msgctxt "shortcut window"
 msgid "Show help"
 msgstr "Zobrazenie pomocníka"
 
-#: data/ui/help-overlay.ui:26
+#: data/ui/shortcuts-dialog.blp:21
 msgctxt "shortcut window"
 msgid "Open menu"
 msgstr "Otvorenie ponuky"
 
-#: data/ui/help-overlay.ui:32
+#: data/ui/shortcuts-dialog.blp:26
 msgctxt "shortcut window"
 msgid "Quit"
 msgstr "Ukončenie"
 
-#: data/ui/help-overlay.ui:38
-msgctxt "shortcut window"
-msgid "Preferences"
-msgstr "Predvoľby"
-
-#: data/ui/help-overlay.ui:44
+#: data/ui/shortcuts-dialog.blp:31
 msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "Klávesové skratky"
 
-#: data/ui/help-overlay.ui:51
+#: data/ui/shortcuts-dialog.blp:36
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "Prehliadanie zálohovaných súborov"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/shortcuts-dialog.blp:40
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "Hľadanie"
 
-#: data/ui/help-overlay.ui:61
+#: data/ui/shortcuts-dialog.blp:45
 msgctxt "shortcut window"
-msgid "Go back"
-msgstr "Prejdenie späť"
+msgid "Go up"
+msgstr "Prejdenie nahor"
 
-#: data/ui/help-overlay.ui:67
+#: data/ui/shortcuts-dialog.blp:50
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "Výber všetkého"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:487
+#. translators: this is "folder-name on server-host"
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:555
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s na %2$s"
@@ -1338,17 +1268,17 @@ msgstr "%1$s na %2$s"
 msgid "Backup will begin when %s is connected."
 msgstr "Zálohovanie začne po pripojení účtu %s."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:157
+#: libdeja/BackendDrive.vala:251 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
 msgstr "Umiestnenie úložiska nie je dostupné"
 
-#: libdeja/BackendDrive.vala:250
+#: libdeja/BackendDrive.vala:251
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Čaká sa na pripojenie jednotky „%s“…"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:160
+#: libdeja/BackendRclone.vala:43 monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr "Zálohovanie sa začne, keď bude dostupné sieťové pripojenie."
 
@@ -1358,6 +1288,14 @@ msgstr "Zálohovanie sa začne, keď bude dostupné sieťové pripojenie."
 msgid "%s on Google Drive"
 msgstr "%s na Disku Google"
 
+#: libdeja/BackendLocal.vala:69
+msgid ""
+"This folder cannot be used as a storage location because Backups does not "
+"have access to it."
+msgstr ""
+"Tento priečinok sa nedá použiť ako umiestnenie úložiska, pretože aplikácia "
+"Zálohy nemá k nemu prístup."
+
 #. Translators: %s is a folder.
 #: libdeja/BackendMicrosoft.vala:73
 #, c-format
@@ -1365,7 +1303,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s na Microsoft OneDrive"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:111
+#: libdeja/BackendMicrosoft.vala:100
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "Musíte poskytnúť priečinok v cloude Microsoft OneDrive."
 
@@ -1376,7 +1314,7 @@ msgid "Could not log into %s servers."
 msgstr "Nepodarilo sa prihlásiť na servery spoločnosti %s."
 
 #. Translators: %s is a brand name like Google or Microsoft
-#: libdeja/BackendOAuth.vala:169
+#: libdeja/BackendOAuth.vala:201
 #, c-format
 msgid "%s credentials for Déjà Dup"
 msgstr "Poverenia účtu spoločnosti %s pre aplikáciu Déjà Dup"
@@ -1385,25 +1323,71 @@ msgstr "Poverenia účtu spoločnosti %s pre aplikáciu Déjà Dup"
 #. to get random strings, but they are only 37 chars long. So just add two.
 #. And show the oauth consent page finally
 #. Translators: %s is a brand name like Google or Microsoft
-#: libdeja/BackendOAuth.vala:228
+#: libdeja/BackendOAuth.vala:260
 #, c-format
-msgid "You first need to allow Backups to access your %s account."
+msgid "Access to your %s account is required"
 msgstr ""
-"Najskôr musíte umožniť aplikácii Zálohy prístup k vášmu účtu spoločnosti %s."
 
-#: libdeja/BackendRemote.vala:98
+#. Translators: %s is a brand name like Google or Microsoft
+#: libdeja/BackendOAuth.vala:262
+#, c-format
+msgid "Grant Access to %s"
+msgstr "Udelenie prístupu spoločnosti %s"
+
+#. Translators: %s is a folder.
+#: libdeja/BackendRclone.vala:69
+#, c-format
+msgid "%s with Rclone"
+msgstr ""
+
+#: libdeja/BackendRclone.vala:84
+msgid "An Rclone remote needs to be set."
+msgstr ""
+
+#: libdeja/BackendRclone.vala:195
+#, fuzzy
+#| msgid "Backup encryption password"
+msgid "Rclone config encryption password"
+msgstr "Šifrovacie heslo pre zálohovanie"
+
+#: libdeja/BackendRclone.vala:227
+msgid "Your Rclone config file is encrypted. Please provide its password."
+msgstr ""
+
+#: libdeja/BackendRclone.vala:228
+#, fuzzy
+#| msgid "Set Encryption Password"
+msgid "Rclone Config Encryption _Password"
+msgstr "Nastavenie šifrovacieho hesla"
+
+#: libdeja/BackendRclone.vala:229
+msgid "Wrong Rclone config encryption password. Try again."
+msgstr ""
+
+#: libdeja/BackendRclone.vala:237
+#, c-format
+msgid "Rclone remote '%s' needs to be configured in Rclone first."
+msgstr ""
+
+#: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
 msgstr "Sieťový server nie je dostupný"
 
-#: libdeja/BackendRemote.vala:158
+#: libdeja/BackendRemote.vala:154
+msgid ""
+"You must first install FUSE support for GVfs, likely provided by the gvfs-"
+"fuse package. Then log out, log back in, and try again."
+msgstr ""
+
+#: libdeja/BackendRemote.vala:165
 msgid "Waiting for a network connection…"
 msgstr "Čaká sa na pripojenie k sieti…"
 
-#: libdeja/BackendRemote.vala:170
+#: libdeja/BackendRemote.vala:177
 msgid "Could not mount storage location."
 msgstr "Nepodarilo sa pripojiť umiestnenie úložiska."
 
-#: libdeja/BackendRemote.vala:174
+#: libdeja/BackendRemote.vala:181
 msgid ""
 "The server’s network location needs to be specified in the storage location "
 "preferences."
@@ -1411,70 +1395,143 @@ msgstr ""
 "Umiestnenie sieťového servera musí byť určené v predvoľbách umiestnenia "
 "úložiska."
 
-#: libdeja/BackendRemote.vala:179
+#: libdeja/BackendRemote.vala:186
 #, c-format
 msgid ""
 "The server’s network location ‘%s’ does not look like a network location."
 msgstr "Umiestnenie sieťového servera „%s“ sa nezdá byť sieťovým umiestnením."
 
+#: libdeja/BackendRemote.vala:197
+#, c-format
+msgid "‘%s’ does not appear to be a network location."
+msgstr "Umiestnenie „%s“ sa nezdá byť sieťovým umiestnením."
+
+#. This means that we either couldn't talk to the gvfs daemon or the
+#. specific backend we need isn't installed - for whatever reason, the
+#. real scheme isn't being used and a path like the following is being
+#. used instead: file:///home/xxx/ftp:/example.com/
+#: libdeja/BackendRemote.vala:206
+#, c-format
+msgid ""
+"You must first install a gvfs backend that can connect to ‘%s’ network "
+"locations."
+msgstr ""
+
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:187
+#: libdeja/BackendRemote.vala:214
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr ""
 "Sieťové umiestnenia Samba musia zahŕňať názov hostiteľa aj názov zdieľania."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:540
+#: libdeja/CommonUtils.vala:611
 #, c-format
 msgid "Home (%s)"
 msgstr "Domov (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:545
+#: libdeja/CommonUtils.vala:616
 msgid "Home"
 msgstr "Domov"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:550
+#: libdeja/CommonUtils.vala:621
 msgid "Trash"
 msgstr "Kôš"
 
-#: libdeja/CommonUtils.vala:612
+#: libdeja/CommonUtils.vala:685
 msgid "Backup encryption password"
 msgstr "Šifrovacie heslo pre zálohovanie"
 
-#: libdeja/InstallEnvFlatpak.vala:110
+#: libdeja/InstallEnvFlatpak.vala:115
+#, fuzzy
+#| msgid ""
+#| "Make sure Backups has permission to run in the background in Settings → "
+#| "Applications → Backups and try again."
 msgid ""
-"Make sure Backups has permission to run in the background in Settings → "
-"Applications → Backups and try again."
+"Make sure Backups has permission to run in the background in your desktop "
+"session’s settings and try again."
 msgstr ""
 "Uistite sa, že aplikácia Zálohy má oprávnenie na spúšťanie na pozadí v "
 "ponuke Nastavenia → Aplikácie → Zálohy a skúste to znovu."
 
-#: libdeja/Operation.vala:47
+#. no portal support :(
+#: libdeja/InstallEnvFlatpak.vala:180
+msgid ""
+"Your desktop session does not support automatically starting Flatpak apps."
+msgstr ""
+
+#: libdeja/MountManager.vala:39
+msgid ""
+"The fusermount command is required, but was not found. Please install FUSE."
+msgstr ""
+
+#: libdeja/Operation.vala:61
 msgid "Backing up…"
 msgstr "Zálohuje sa…"
 
-#: libdeja/Operation.vala:51
+#: libdeja/Operation.vala:63
+msgid "Restoring…"
+msgstr "Obnovuje sa…"
+
+#: libdeja/Operation.vala:65
 msgid "Checking for backups…"
 msgstr "Kontrolujú sa zálohy…"
 
-#: libdeja/Operation.vala:53
+#: libdeja/Operation.vala:67
 msgid "Listing files…"
 msgstr "Vytvára sa zoznam súborov…"
 
-#: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:368
-#: libdeja/duplicity/DuplicityJob.vala:379
-#: libdeja/duplicity/DuplicityJob.vala:415
+#: libdeja/Operation.vala:70 libdeja/OperationBackup.vala:46
+msgid "Verifying backup…"
+msgstr "Overuje sa záloha…"
+
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:303
+#: libdeja/duplicity/DuplicityJob.vala:314
+#: libdeja/duplicity/DuplicityJob.vala:350
 msgid "Preparing…"
 msgstr "Pripravuje sa…"
 
-#: libdeja/Operation.vala:96
+#: libdeja/Operation.vala:141
 msgid "Custom tool setup failed."
 msgstr "Zlyhalo nastavenie vlastného nástroja."
+
+#: libdeja/Operation.vala:269
+msgid "Once granted, Backups will automatically continue"
+msgstr ""
+
+#: libdeja/Operation.vala:272
+msgid ""
+"Note that you will have to grant access every time because your desktop "
+"session does not support saving credentials"
+msgstr ""
+
+#: libdeja/Operation.vala:277
+msgid "_Grant Access…"
+msgstr "_Udeliť prístup…"
+
+#: libdeja/Operation.vala:613
+msgid "In order to continue, the following packages need to be installed:"
+msgstr "Pre pokračovanie je potrebné nainštalovať nasledovné balíky:"
+
+#: libdeja/Operation.vala:617
+msgid "Required packages need to be installed."
+msgstr "Musia byť nainštalované požadované balíky."
+
+#: libdeja/Operation.vala:618
+msgid "Required Packages"
+msgstr "Požadované balíky"
+
+#: libdeja/Operation.vala:618
+msgctxt "verb"
+msgid "_Install"
+msgstr "_Inštalovať"
+
+#: libdeja/Operation.vala:640
+msgid "Installing packages…"
+msgstr "Inštalujú sa balíky…"
 
 #: libdeja/OperationBackup.vala:29
 msgid ""
@@ -1484,9 +1541,13 @@ msgstr ""
 "Nepodarilo sa zálohovať nasledujúce súbory. Prosím, uistite sa, že sa dajú "
 "otvoriť."
 
-#: libdeja/OperationBackup.vala:55 libdeja/OperationVerify.vala:42
-msgid "Verifying backup…"
-msgstr "Overuje sa záloha…"
+#: libdeja/OperationBackup.vala:70
+msgid ""
+"The following folders cannot be backed up because Backups does not have "
+"access to them:"
+msgstr ""
+"Nasledovné priečinky sa nedajú zálohovať, pretože aplikácia Zálohy nemá k "
+"nim prístup:"
 
 #: libdeja/OperationRestore.vala:35
 msgid "Restoring files…"
@@ -1500,15 +1561,22 @@ msgstr ""
 "Nepodarilo sa obnoviť nasledujúce súbory. Uistite sa, prosím, že sú "
 "zapisovateľné."
 
-#: libdeja/OperationVerify.vala:81
+#. Translators: '%s' is a backup tool name like Restic or Borg
+#: libdeja/ToolSupport.vala:17
+#, c-format
 msgid ""
-"Your backup appears to be corrupted.  You should delete the backup and try "
-"again."
+"%s backups are not supported in this release. Try using another storage "
+"location."
 msgstr ""
-"Zdá sa, že vaša záloha je poškodená. Mali by ste túto zálohu odstrániť a "
-"skúsiť to znovu."
 
-#: libdeja/duplicity/DuplicityJob.vala:68
+#. Error case (unrecognized files)
+#: libdeja/ToolSupport.vala:125
+#, c-format
+msgid ""
+"Unrecognized file in storage location: '%s'. Choose an empty folder instead."
+msgstr ""
+
+#: libdeja/duplicity/DuplicityJob.vala:77
 #: libdeja/duplicity/DuplicityJob.vala:138
 msgid "Paused (no network)"
 msgstr "Pozastavené (bez siete)"
@@ -1517,21 +1585,21 @@ msgstr "Pozastavené (bez siete)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:543 libdeja/restic/ResticJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:475 libdeja/restic/ResticJob.vala:312
 msgid "Backup location is too small."
 msgstr "Umiestnenie zálohy je príliš malé."
 
-#: libdeja/duplicity/DuplicityJob.vala:544 libdeja/restic/ResticJob.vala:320
+#: libdeja/duplicity/DuplicityJob.vala:476 libdeja/restic/ResticJob.vala:313
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Skúste použiť umiestnenie aspoň s veľkosťou %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:545
+#: libdeja/duplicity/DuplicityJob.vala:477
 msgid "(Space for two full backups is required.)"
 msgstr "(Vyžaduje sa priestor pre dve úplné zálohy.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:566
+#: libdeja/duplicity/DuplicityJob.vala:498
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
@@ -1539,7 +1607,7 @@ msgstr ""
 "Umiestnenie pre zálohu nemá dostatok voľného miesta. Prosím, uvoľnite aspoň "
 "%s."
 
-#: libdeja/duplicity/DuplicityJob.vala:568
+#: libdeja/duplicity/DuplicityJob.vala:500
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1548,8 +1616,8 @@ msgstr ""
 "Umiestnenie pre zálohu nemá dostatok voľného miesta. Skúste použiť "
 "umiestnenie s voľným miestom aspoň %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:588
-#: libdeja/duplicity/DuplicityJob.vala:602
+#: libdeja/duplicity/DuplicityJob.vala:520
+#: libdeja/duplicity/DuplicityJob.vala:534
 msgid "Cleaning up…"
 msgstr "Čistí sa…"
 
@@ -1560,25 +1628,41 @@ msgstr "Čistí sa…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:686
-#: libdeja/duplicity/DuplicityJob.vala:1074 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:626
+#: libdeja/duplicity/DuplicityJob.vala:1027 libdeja/libtool/ToolJoblet.vala:102
+#: libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "Zlyhanie s neznámou chybou."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:889
+#: libdeja/duplicity/DuplicityJob.vala:836
 msgid "Bad encryption password."
 msgstr "Nesprávne šifrovacie heslo."
+
+#. GPG does not expose the true reason in a machine-readable way for duplicity
+#. to pass on.  So we try to find out why it failed by looking for the
+#. "bad session key" error message that is given if the password was incorrect.
+#. Any other error should be presented to the user so they can maybe fix it
+#. (bad configuration files or something).
+#. We also check the English string in case there's a language misconfig
+#. and gpg isn't giving us the translated strings.
+#: libdeja/duplicity/DuplicityJob.vala:849
+msgid "No secret key"
+msgstr "Žiadny tajný kľúč"
+
+#: libdeja/duplicity/DuplicityJob.vala:851
+msgid "Bad session key"
+msgstr "Nesprávny kľúč relácie"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:938
+#: libdeja/duplicity/DuplicityJob.vala:887
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "Nepodarilo sa obnoviť „%s“: Súbor nebol nájdený v zálohe"
 
-#: libdeja/duplicity/DuplicityJob.vala:949
+#: libdeja/duplicity/DuplicityJob.vala:898
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1588,66 +1672,74 @@ msgstr ""
 "Existujúca záloha je z počítača z názvom %s, no aktuálny názov počítača je "
 "%s.  Ak je to neočakávané, mali by ste zálohovať na iné miesto."
 
-#: libdeja/duplicity/DuplicityJob.vala:952
-msgid "Computer name changed"
+#: libdeja/duplicity/DuplicityJob.vala:901
+msgid "Unexpected computer name encountered"
+msgstr "Vyskytol sa neočakávaný názov počítača"
+
+#: libdeja/duplicity/DuplicityJob.vala:902
+msgid "Computer Name Changed"
 msgstr "Názov počítača bol zmenený"
 
-#: libdeja/duplicity/DuplicityJob.vala:987
+#: libdeja/duplicity/DuplicityJob.vala:940
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Prístup zamietnutý pri pokuse o vytvorenie súboru „%s“."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:991
-#: libdeja/duplicity/DuplicityJob.vala:995
+#: libdeja/duplicity/DuplicityJob.vala:944
+#: libdeja/duplicity/DuplicityJob.vala:948
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Prístup zamietnutý pri pokuse o čítanie súboru „%s“."
 
-#: libdeja/duplicity/DuplicityJob.vala:999
+#: libdeja/duplicity/DuplicityJob.vala:952
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Prístup zamietnutý pri pokuse o odstránenie súboru „%s“."
 
-#: libdeja/duplicity/DuplicityJob.vala:1006
+#: libdeja/duplicity/DuplicityJob.vala:959
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "Umiestnenie zálohy „%s“ neexistuje."
 
-#: libdeja/duplicity/DuplicityJob.vala:1012
-#: libdeja/duplicity/DuplicityJob.vala:1045
+#: libdeja/duplicity/DuplicityJob.vala:965
+#: libdeja/duplicity/DuplicityJob.vala:998
 msgid "No space left."
 msgstr "Nezostalo žiadne voľné miesto."
 
-#: libdeja/duplicity/DuplicityJob.vala:1034
+#: libdeja/duplicity/DuplicityJob.vala:987
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Chyba pri čítaní súboru „%s“."
 
-#: libdeja/duplicity/DuplicityJob.vala:1036
+#: libdeja/duplicity/DuplicityJob.vala:989
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Chyba pri zapisovaní do súboru „%s“’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1047
+#: libdeja/duplicity/DuplicityJob.vala:1000
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "V umiestnení „%s“ nezostalo žiadne voľné miesto."
 
-#: libdeja/duplicity/DuplicityJob.vala:1105
+#: libdeja/duplicity/DuplicityJob.vala:1008
+msgid "No backup files found"
+msgstr "Nenašli sa žiadne záložné súbory"
+
+#: libdeja/duplicity/DuplicityJob.vala:1058
 msgid "Uploading…"
 msgstr "Odovzdáva sa…"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:40
-msgid "Could not understand duplicity version."
-msgstr "Nepodarilo sa porozumieť verzii nástroja duplicity."
+#: libdeja/duplicity/DuplicityJob.vala:1519
+msgid "could not restore test file"
+msgstr "nepodarilo sa obnoviť testovací súbor"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:51
+#: libdeja/duplicity/DuplicityPlugin.vala:36
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
 msgstr "Nepodarilo sa porozumieť verzii „%s“ nástroja duplicity."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:54
+#: libdeja/duplicity/DuplicityPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
@@ -1656,12 +1748,11 @@ msgstr ""
 "Aplikácia Zálohy vyžaduje aspoň verziu %d.%d.%.2d nástroja duplicity, ale "
 "bola nájdená iba verzia %d.%d.%.2d"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:96
-#: libdeja/restic/ResticPlugin.vala:91
-msgid "This storage location is not yet supported."
-msgstr "Toto umiestnenie úložiska nie je zatiaľ podporované."
+#: libdeja/duplicity/DuplicityPlugin.vala:71
+msgid "Could not understand duplicity version."
+msgstr "Nepodarilo sa porozumieť verzii nástroja duplicity."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:101
+#: libdeja/duplicity/DuplicityPlugin.vala:100
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
@@ -1670,16 +1761,45 @@ msgstr ""
 "používať nástroj duplicity priamo na zálohovanie alebo obnovenie vašich "
 "súborov."
 
-#: libdeja/restic/ResticPlugin.vala:42
-msgid "Could not understand restic version."
-msgstr "Nepodarilo sa porozumieť verzii nástroja restic."
+#: libdeja/libtool/ToolJoblet.vala:112
+#, c-format
+msgid "An error occurred while validating your backup: ‘%s’."
+msgstr ""
 
-#: libdeja/restic/ResticPlugin.vala:49
+#: libdeja/libtool/ToolJoblet.vala:114
+msgid "The backup might be corrupted."
+msgstr "Záloha môže byť poškodená."
+
+#: libdeja/libtool/ToolJoblet.vala:116
+msgid "Please investigate the problem or start a new, separate backup."
+msgstr ""
+
+#: libdeja/restic/ResticJob.vala:179
+#, c-format
+msgid "Could not find storage location ‘%s’."
+msgstr "Nepodarilo sa nájsť umiestnenie úložiska „%s“."
+
+#: libdeja/restic/ResticJob.vala:519
+#, fuzzy
+msgid "The storage location is out of space but busy."
+msgstr "Umiestnenie úložiska je plné ale zaneprázdnené."
+
+#: libdeja/restic/ResticJob.vala:520
+msgid "Try closing any open file manager windows and try again."
+msgstr "Skúste zavrieť všetky otvorené okná správcu súborov a skúste to znovu."
+
+#. Translators: "external" here means a backup that Deja Dup didn't make
+#: libdeja/restic/ResticJob.vala:599
+msgctxt "non-Deja-Dup backup"
+msgid "external"
+msgstr ""
+
+#: libdeja/restic/ResticPlugin.vala:36
 #, c-format
 msgid "Could not understand restic version ‘%s’."
 msgstr "Nepodarilo sa porozumieť verzii „%s“ nástroja restic."
 
-#: libdeja/restic/ResticPlugin.vala:52
+#: libdeja/restic/ResticPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%d of restic, but only found version "
@@ -1688,27 +1808,267 @@ msgstr ""
 "Aplikácia Zálohy vyžaduje aspoň verziu %d.%d.%d nástroja restic, ale bola "
 "nájdená iba verzia %d.%d.%d"
 
-#: monitor/ReadyWatcher.vala:151
+#: libdeja/restic/ResticPlugin.vala:86
+msgid "Could not understand restic version."
+msgstr "Nepodarilo sa porozumieť verzii nástroja restic."
+
+#: libdeja/restic/ResticPlugin.vala:115
+msgid "This storage location is not yet supported."
+msgstr "Toto umiestnenie úložiska nie je zatiaľ podporované."
+
+#: monitor/ReadyWatcher.vala:155
 msgid "Backup will begin when power saver mode is no longer active."
 msgstr "Zálohovanie začne, keď nebude aktívny režim úspory energie."
 
-#: monitor/ReadyWatcher.vala:165
+#: monitor/ReadyWatcher.vala:169
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr ""
 "Zálohovanie sa začne, keď bude dostupné neobmedzené sieťové pripojenie."
 
+#~ msgctxt "verb"
+#~ msgid "_Test"
+#~ msgstr "Od_skúšať"
+
+#~ msgid "_Resume Later"
+#~ msgstr "Po_kračovať neskôr"
+
+#~ msgid "_Back"
+#~ msgstr "_Späť"
+
+#~ msgid "_Forward"
+#~ msgstr "_Dopredu"
+
+#~ msgctxt "back up is verb"
+#~ msgid "Back Up"
+#~ msgstr "Zálohovať"
+
+#~ msgid "Creating the first backup.  This may take a while."
+#~ msgstr "Vytvára sa prvá záloha. Môže to chvíľu trvať."
+
+#~ msgid ""
+#~ "Creating a fresh backup to protect against backup corruption.  This will "
+#~ "take longer than normal."
+#~ msgstr ""
+#~ "Vytvára sa nová záloha na ochranu pred poškodením zálohy. Bude to trvať "
+#~ "dlhšie ako zvyčajne."
+
+#~ msgid "Backing up:"
+#~ msgstr "Zálohuje sa:"
+
+#~ msgid "Backup Failed"
+#~ msgstr "Zálohovanie zlyhalo"
+
+#~ msgid "Backup Finished"
+#~ msgstr "Záloha dokončená"
+
+#~ msgid "Your files were successfully backed up and tested."
+#~ msgstr "Vaše súbory boli úspešne zálohované a odskúšané."
+
+#~ msgid "Backing Up…"
+#~ msgstr "Zálohuje sa…"
+
+#~ msgid "Backups needs your input to continue"
+#~ msgstr "Aplikácia Zálohy potrebuje pre pokračovanie váš vstup"
+
+#~ msgid "Scanning:"
+#~ msgstr "Prehľadáva sa:"
+
+#~ msgid "Scanning…"
+#~ msgstr "Prehľadáva sa…"
+
+#~ msgid "Summary"
+#~ msgstr "Súhrn"
+
+#~ msgid "Restore Test"
+#~ msgstr "Skúška obnovenia"
+
+#~ msgid "Backups needs your encryption password to continue"
+#~ msgstr "Aplikácia Zálohy potrebuje pre pokračovanie vaše šifrovacie heslo"
+
+#~ msgid "Backups needs to install packages to continue"
+#~ msgstr "Aplikácia Zálohy potrebuje pre pokračovanie nainštalovať balíky"
+
+#~ msgid "Restore"
+#~ msgstr "Obnovenie"
+
+#~ msgid "Backup location"
+#~ msgstr "Umiestnenie zálohy"
+
+#~ msgid "Restore date"
+#~ msgstr "Dátum obnovy"
+
+#~ msgid "Checking for Backups…"
+#~ msgstr "Kontrolujú sa zálohy…"
+
+#~ msgid "Restore From When?"
+#~ msgstr "Od akého dátumu obnoviť?"
+
+#~ msgid "Restoring:"
+#~ msgstr "Obnovuje sa:"
+
+#~ msgid "No backups to restore"
+#~ msgstr "Žiadna zálohy na obnovenie"
+
+#~ msgid "Original location"
+#~ msgstr "Pôvodné umiestnenie"
+
+#~ msgid "Restore Failed"
+#~ msgstr "Obnovenie zlyhalo"
+
+#~ msgid "Restore Finished"
+#~ msgstr "Obnovenie je hotové"
+
+#~ msgid "Your file was successfully restored."
+#~ msgid_plural "Your files were successfully restored."
+#~ msgstr[0] "Vaše súbory boli úspešne obnovené."
+#~ msgstr[1] "Váš súbor bol úspešne obnovený."
+#~ msgstr[2] "Vaše súbory boli úspešne obnovené."
+
+#~ msgid "Add"
+#~ msgstr "Pridať"
+
+#~ msgid "Use _Restic instead of Duplicity"
+#~ msgstr "Použiť nástroj _Restic namiesto Duplicity"
+
+#~ msgid "_Username"
+#~ msgstr "_Používateľské meno"
+
+#~ msgid "_Password"
+#~ msgstr "_Heslo"
+
+#~ msgid "Location not available"
+#~ msgstr "Umiestnenie je nedostupné"
+
+#~ msgid "Backups needs your password to continue"
+#~ msgstr "Aplikácia Zálohy potrebuje pre pokračovanie vaše heslo"
+
+#~ msgid "Connect _anonymously"
+#~ msgstr "Prihlásiť sa _anonymne"
+
+#~ msgid "Connect as u_ser"
+#~ msgstr "P_ripojiť sa ako používateľ"
+
+#~ msgid "_Domain"
+#~ msgstr "_Doména"
+
+#~ msgid "Backup finished"
+#~ msgstr "Zálohovanie je hotové"
+
+#~ msgid "Backup failed"
+#~ msgstr "Zálohovanie zlyhalo"
+
+#~ msgid "Restore failed"
+#~ msgstr "Obnovovanie zlyhalo"
+
+#~ msgid ""
+#~ "Restic is a another backup tool that can be used under the hood instead "
+#~ "of Duplicity."
+#~ msgstr ""
+#~ "Restic je ďalším nástrojom na zálohovanie, ktorý môže byť použitý "
+#~ "namiesto nástroja Duplicity."
+
+#~ msgid ""
+#~ "It is hoped that Restic will enable new features more easily in the "
+#~ "future."
+#~ msgstr ""
+#~ "Plánuje sa, že nástroj Restic v budúcnosti umožní nové funkcie oveľa "
+#~ "jednoduchšie."
+
+#~ msgid "This is an experimental feature and may be removed at any time."
+#~ msgstr "Toto je experimentálna funkcia a môže byť kedykoľvek odstránená."
+
+#~ msgid "Use caution, but any testing you can manage is appreciated."
+#~ msgstr ""
+#~ "Pri používaní dávajte pozor, ale akékoľvek testovanie z vašej strany sa "
+#~ "cení."
+
+#, c-format
+#~ msgid "Please %sreport%s successes or failures when enabled."
+#~ msgstr ""
+#~ "Prosím, po povolení nahláste na adrese %sreport%s úspechy alebo zlyhania."
+
+#, c-format
+#~ msgid "%x %X"
+#~ msgstr "%x %X"
+
+#~ msgid "Restore given files"
+#~ msgstr "Obnoví určené súbory"
+
+#~ msgid "Please list files to restore"
+#~ msgstr "Prosím, vytvorte zoznam súborov na obnovenie"
+
+#~ msgid "An operation is already in progress"
+#~ msgstr "Operácia už prebieha"
+
+#~ msgid "déjà;deja;dup;"
+#~ msgstr "déjà;deja;dup;zaloha;záloha;zálohovanie;zalohovanie;"
+
+#~ msgid ""
+#~ "Restoring is a breeze — browse your files and select which to restore"
+#~ msgstr ""
+#~ "Obnova je hračka — prehliadajte vaše súbory a vyberte, ktoré sa majú "
+#~ "obnoviť"
+
+#~ msgid "Scanning backup files…"
+#~ msgstr "Prehľadávajú sa súbory záloh…"
+
+#~ msgid "_Retry"
+#~ msgstr "_Skúsiť znovu"
+
+#~ msgid "Back"
+#~ msgstr "Späť"
+
+#~ msgid "_Preferences"
+#~ msgstr "_Predvoľby"
+
+#~ msgid "_About Backups"
+#~ msgstr "_O aplikácii Zálohy"
+
+#~ msgid "Overview"
+#~ msgstr "Prehľad"
+
+#~ msgid "General"
+#~ msgstr "Všeobecné"
+
+#~ msgid "Labs"
+#~ msgstr "Laboratórium"
+
+#~ msgid "Restic"
+#~ msgstr "Restic"
+
+#~ msgid "_Date"
+#~ msgstr "_Dátum"
+
+#~ msgid "Welcome to Backups"
+#~ msgstr "Vitajte v aplikácii Zálohy"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Preferences"
+#~ msgstr "Predvoľby"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Go back"
+#~ msgstr "Prejdenie späť"
+
+#, c-format
+#~ msgid "You first need to allow Backups to access your %s account."
+#~ msgstr ""
+#~ "Najskôr musíte umožniť aplikácii Zálohy prístup k vášmu účtu spoločnosti "
+#~ "%s."
+
+#~ msgid ""
+#~ "Your backup appears to be corrupted.  You should delete the backup and "
+#~ "try again."
+#~ msgstr ""
+#~ "Zdá sa, že vaša záloha je poškodená. Mali by ste túto zálohu odstrániť a "
+#~ "skúsiť to znovu."
+
 #~ msgid "Restore to _specific folder:"
 #~ msgstr "Obnoviť do _určeného priečinka:"
 
-#~ msgid "_Choose Folder…"
-#~ msgstr "Zv_oliť priečinok…"
-
 #~ msgid "@icon@"
 #~ msgstr "@icon@"
-
-#~ msgid "_Storage Location"
-#~ msgstr "U_miestnenie úložiska"
 
 #~ msgid "_Network Location"
 #~ msgstr "_Sieťové umiestnenie"
@@ -1756,9 +2116,6 @@ msgstr ""
 
 #~ msgid "Keep your important files safe in a backup."
 #~ msgstr "Uchovajte vaše dôležité súbory pomocou zálohy."
-
-#~ msgid "Automatic backup"
-#~ msgstr "Automatická záloha"
 
 #~ msgid "Back up _automatically"
 #~ msgstr "Zálohovať _automaticky"
@@ -1820,17 +2177,11 @@ msgstr ""
 #~ msgid "Connect to Server"
 #~ msgstr "Pripojiť k serveru"
 
-#~ msgid "File"
-#~ msgstr "Súbor"
-
 #~ msgid "Categories"
 #~ msgstr "Kategórie"
 
 #~ msgid "Ubuntu One"
 #~ msgstr "Ubuntu One"
-
-#~ msgid "Could not restore ‘%s’: Not a valid file location"
-#~ msgstr "Nepodarilo sa obnoviť „%s“: Nie je to platné umiestnenie súboru"
 
 #~ msgid "Backup location is too small.  Try using one with more space."
 #~ msgstr ""
@@ -1953,12 +2304,6 @@ msgstr ""
 #~ msgid "Only one directory can be shown at once"
 #~ msgstr "Naraz môže byť zobrazený iba jeden adresár"
 
-#~ msgid "_Restore…"
-#~ msgstr "_Obnoviť..."
-
-#~ msgid "_Remove"
-#~ msgstr "Odo_brať"
-
 #~ msgid "_Container"
 #~ msgstr "_Kontajner"
 
@@ -2013,9 +2358,6 @@ msgstr ""
 
 #~ msgid "Invalid ID."
 #~ msgstr "Neplatné identifikátor."
-
-#~ msgid "Invalid secret key."
-#~ msgstr "Neplatný tajný kľúč."
 
 #~ msgid ""
 #~ "Your Amazon Web Services account is not signed up for the S3 service."
