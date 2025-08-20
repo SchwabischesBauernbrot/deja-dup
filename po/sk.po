@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
 "POT-Creation-Date: 2025-08-18 16:33+0000\n"
-"PO-Revision-Date: 2025-08-19 14:06+0200\n"
+"PO-Revision-Date: 2025-08-20 07:06+0200\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -124,14 +124,8 @@ msgstr ""
 #. Keep this list of rules in sync with OperationBackup's
 #. filter on include/excludes.
 #: app/ConfigFolderRow.vala:39
-#, fuzzy
-#| msgid ""
-#| "This folder cannot be backed up because Backups does not have access to "
-#| "it."
 msgid "This folder cannot be backed up because it is a network folder."
-msgstr ""
-"Tento priečinok sa nedá zálohovať, pretože aplikácia Zálohy nemá k nemu "
-"prístup."
+msgstr "Tento priečinok nemôže byť zálohovaný, pretože je sieťovým priečinkom."
 
 #: app/ConfigFolderRow.vala:42
 msgid ""
@@ -204,7 +198,7 @@ msgstr "Súbor"
 
 #: app/FileStore.vala:195
 msgid "Link"
-msgstr ""
+msgstr "Odkaz"
 
 #: app/FileStore.vala:197
 msgid "Folder"
@@ -257,7 +251,7 @@ msgstr ""
 
 #: app/OperationLauncher.vala:212
 msgid "Failed to Open URL"
-msgstr ""
+msgstr "Zlyhalo otvorenie odkazu URL"
 
 #: app/OperationLauncher.vala:261 app/OperationWrapper.vala:189
 msgid "Backup completed"
@@ -285,16 +279,13 @@ msgstr "Prebieha obnovovanie"
 
 #. Note: keep this language in sync with notification sent from OperationLauncher
 #: app/OperationWrapper.vala:172
-#, fuzzy
-#| msgid "But not all files were successfully backed up."
 msgid "Backup completed, but not all files were successfully backed up"
-msgstr "Ale nie všetky súbory boli úspešne zálohované."
+msgstr ""
+"Zálohovanie je dokončené, ale nie všetky súbory boli úspešne zálohované"
 
 #: app/OperationWrapper.vala:174
-#, fuzzy
-#| msgid "Your files were successfully restored."
 msgid "Restore completed, but not all files were successfully restored"
-msgstr "Vaše súbory boli úspešne obnovené."
+msgstr "Obnovovanie je dokončené, ale nie všetky súbory boli úspešne obnovené"
 
 #: app/OperationWrapper.vala:176 app/OperationWrapper.vala:247
 #: app/OperationWrapper.vala:294 app/OperationWrapper.vala:377
@@ -398,11 +389,8 @@ msgid "Automatic backups disabled"
 msgstr "Automatické zálohy sú zakázané"
 
 #: app/OverviewPage.vala:128
-#, fuzzy
-#| msgctxt "backups"
-#| msgid "None"
 msgid "None"
-msgstr "Žiadna"
+msgstr "Žiadny"
 
 #. Check for some really simple/common friendly names
 #: app/RecentBackupRow.vala:53
@@ -946,7 +934,7 @@ msgstr "Odobrať"
 
 #: data/ui/ConfigIncludeFolderGroup.blp:10
 msgid "Add Backed _Up Folder…"
-msgstr ""
+msgstr "Pridať zálohovaný _priečinok…"
 
 #: data/ui/ConfigIncludeFolderGroup.blp:13
 msgid "Folders to Back Up"
@@ -1326,7 +1314,7 @@ msgstr "Poverenia účtu spoločnosti %s pre aplikáciu Déjà Dup"
 #: libdeja/BackendOAuth.vala:260
 #, c-format
 msgid "Access to your %s account is required"
-msgstr ""
+msgstr "Vyžaduje sa prístup k vášmu účtu služby %s"
 
 #. Translators: %s is a brand name like Google or Microsoft
 #: libdeja/BackendOAuth.vala:262
@@ -1764,7 +1752,7 @@ msgstr ""
 #: libdeja/libtool/ToolJoblet.vala:112
 #, c-format
 msgid "An error occurred while validating your backup: ‘%s’."
-msgstr ""
+msgstr "Počas overovania vašej zálohy sa vyskytla chyba: „%s“."
 
 #: libdeja/libtool/ToolJoblet.vala:114
 msgid "The backup might be corrupted."
@@ -1772,7 +1760,7 @@ msgstr "Záloha môže byť poškodená."
 
 #: libdeja/libtool/ToolJoblet.vala:116
 msgid "Please investigate the problem or start a new, separate backup."
-msgstr ""
+msgstr "Prosím, preskúmajte problém, alebo spustite nové osobitné zálohovanie."
 
 #: libdeja/restic/ResticJob.vala:179
 #, c-format
@@ -1792,7 +1780,7 @@ msgstr "Skúste zavrieť všetky otvorené okná správcu súborov a skúste to 
 #: libdeja/restic/ResticJob.vala:599
 msgctxt "non-Deja-Dup backup"
 msgid "external"
-msgstr ""
+msgstr "externá"
 
 #: libdeja/restic/ResticPlugin.vala:36
 #, c-format
