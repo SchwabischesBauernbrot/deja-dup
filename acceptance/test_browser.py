@@ -35,12 +35,7 @@ class BrowserTest(BaseTest):
     def use_backup_dir(self, path):
         basedir = os.path.realpath(os.path.join(os.path.dirname(__file__)))
         srcfiles = basedir + "/" + path
-
-        backupdir = GLib.get_home_dir() + "/.deja-dup-test/dest"
-        os.makedirs(backupdir, exist_ok=True)
-        shutil.rmtree(backupdir, ignore_errors=True)
-        shutil.copytree(srcfiles, backupdir, ignore=shutil.ignore_patterns("*.license"))
-        self.set_string("folder", backupdir, child="local")
+        self.set_string("folder", srcfiles, child="local")
 
     def scan(self, error=None):
         self.app.button("Browse Backups").click()
