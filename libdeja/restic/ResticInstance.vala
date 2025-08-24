@@ -76,7 +76,7 @@ internal class ResticInstance : ToolInstance
     }
 
     var parser = new Json.Parser.immutable_new();
-    parser.load_from_data(stanza);
+    parser.load_from_data(line);
 
     var root = parser.get_root();
     var reader = new Json.Reader(root);

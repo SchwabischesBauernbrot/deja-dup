@@ -19,6 +19,8 @@ internal class ResticJoblet : DejaDup.ToolJoblet
   protected bool ignore_errors = false;
   string rclone_remote = null;
   string tmpdir = null;
+  protected bool fatal_error_issued = false;
+  string last_error_message = null;
 
   // Joblet interface
   protected override ToolInstance make_instance() {
@@ -123,6 +125,8 @@ internal class ResticJoblet : DejaDup.ToolJoblet
   {
     if (ignore_errors)
       success = true;
+    else if (!fatal_error_issued && last_error_message != null)
+      show_error(last_error_message.strip());
     base.handle_done(success, cancelled);
   }
 
@@ -144,6 +148,8 @@ internal class ResticJoblet : DejaDup.ToolJoblet
 
     if (ignore_errors)
       return;
+
+    fatal_error_issued = true;
 
     // Because we use the gvfs fuse path instead of the URI,
     // error messages might be extra confusing - replace the
@@ -182,9 +188,28 @@ internal class ResticJoblet : DejaDup.ToolJoblet
     return "--repo=" + repo;
   }
 
+  void process_error(Json.Reader reader)
+  {
+    reader.read_member("item");
+    var item = reader.get_string_value();
+    reader.end_member();
+
+    reader.read_member("message");
+    var message = reader.get_string_value();
+    reader.end_member();
+
+    if (item != null && item != "")
+      local_file_error(item);
+    else if (message != null && message != "")
+      last_error_message = message;
+  }
+
   void handle_message(string? msgid, Json.Reader reader)
   {
-    process_message(msgid, reader);
+    if (msgid == "error")
+      process_error(reader);
+    else
+      process_message(msgid, reader);
   }
 
   string? restic_cachedir()
@@ -339,18 +364,6 @@ internal class ResticBackupJoblet : ResticJoblet
     return true;
   }
 
-  bool process_error(Json.Reader reader)
-  {
-    reader.read_member("item");
-    var item = reader.get_string_value();
-    reader.end_member();
-
-    if (item != null && item != "")
-      local_file_error(item);
-
-    return true;
-  }
-
   bool process_summary(Json.Reader reader)
   {
     reader.read_member("snapshot_id");
@@ -365,8 +378,6 @@ internal class ResticBackupJoblet : ResticJoblet
 
   protected override bool process_message(string? msgid, Json.Reader reader)
   {
-    if (msgid == "error")
-      return process_error(reader);
     if (msgid == "status")
       return process_status(reader);
     if (msgid == "summary")
@@ -684,14 +695,6 @@ internal class ResticRestoreJoblet : ResticJoblet
     Object(restore_file: restore_file, percentage: percentage);
   }
 
-  bool fatal_error_issued = false;
-
-  protected override void handle_fatal_error(int code, string msg)
-  {
-    fatal_error_issued = true;
-    base.handle_fatal_error(code, msg);
-  }
-
   protected override void handle_done(bool success, bool cancelled)
   {
     // Restic returns a 1 exit status without an exit_error message
@@ -704,27 +707,6 @@ internal class ResticRestoreJoblet : ResticJoblet
       progress(percentage);
 
     base.handle_done(success, cancelled);
-  }
-
-  bool process_error(Json.Reader reader)
-  {
-    reader.read_member("item");
-    var item = reader.get_string_value();
-    reader.end_member();
-
-    if (item != null && item != "") {
-      local_file_error(item);
-    }
-
-    return true;
-  }
-
-  protected override bool process_message(string? msgid, Json.Reader reader)
-  {
-    if (msgid == "error")
-      return process_error(reader);
-
-    return false;
   }
 
   protected override void prepare_args(ref List<string> argv, ref List<string> envp) throws Error

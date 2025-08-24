@@ -4,6 +4,7 @@ SPDX-FileCopyrightText: Michael Terry
 -->
 
 # 49.rc
+- Restic: surface some errors that were slipping through the cracks
 
 # 49.beta
 - Use new libadwaita shortcut dialog

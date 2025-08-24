@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-FileCopyrightText: Michael Terry
+
+# https://bugs.launchpad.net/ubuntu/+source/deja-dup/+bug/2121314
+
+[Operation]
+Type=backup
+Error=The repository is damaged and must be repaired
+Success=false
+
+[Restic]
+Runs=unlock;status;backup;
+
+[Restic backup]
+#{"message_type":"error","message":"pack 70e7da7078ebea8eb2af8474846e1e982ad7ad6a19fa764cdb276c4c79d21dd3: does not exist\n"}
+#{"message_type":"error","message":"\nThe repository is damaged and must be repaired\n"}
+#{"message_type":"exit_error","code":1,"message":"Fatal: repository contains errors"}
+Output=^
+Return=1

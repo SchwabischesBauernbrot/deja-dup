@@ -47,6 +47,7 @@ tests = [
   'old-version',
   'permission',
   'read-error',
+  'restic-stray-error',
   'restore-full',
   'restore-specific',
   'special-chars',
