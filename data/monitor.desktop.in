@@ -9,8 +9,6 @@ Icon=@icon@
 
 Exec=@pkglibexecdir@/deja-dup-monitor
 
-X-GNOME-Autostart-Delay=120
-
 StartupNotify=false
 NoDisplay=true
 
