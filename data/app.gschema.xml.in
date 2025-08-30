@@ -57,6 +57,7 @@ SPDX-FileCopyrightText: Michael Terry
     </key>
     <key name="periodic-timestamp" type="s">
       <default>''</default>
+      <!-- Translators: This tracks the most recent time the user flipped the "automatic backups" switch -->
       <summary>When automatic backups were enabled</summary>
       <description>This time should be in ISO 8601 format.</description>
     </key>
