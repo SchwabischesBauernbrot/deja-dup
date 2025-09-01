@@ -2,14 +2,14 @@
 # Copyright (c) 2014, 2021, 2022, 2023, 2024, 2025 Free Software Foundation, Inc.
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
-# Balázs Meskó <mesko.balazs at fsf dot hu>, 2021, 2022, 2024.
+# Balázs Meskó <mesko.balazs at fsf dot hu>, 2021, 2022, 2024, 2025.
 # Balázs Úr <ur.balazs at fsf dot hu>, 2021, 2022, 2023, 2024, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-03-07 20:49+0000\n"
-"PO-Revision-Date: 2025-03-08 09:55+0100\n"
+"POT-Creation-Date: 2025-08-30 13:20+0000\n"
+"PO-Revision-Date: 2025-09-01 13:34+0200\n"
 "Last-Translator: Balázs Úr <ur.balazs at fsf dot hu>\n"
 "Language-Team: Hungarian <openscope at fsf dot hu>\n"
 "Language: hu\n"
@@ -18,361 +18,69 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Lokalize 23.08.5\n"
-
-#: app/Assistant.vala:287 app/MountOperationAssistant.vala:161
-msgid "Co_ntinue"
-msgstr "_Folytatás"
-
-#: app/Assistant.vala:293
-msgctxt "verb"
-msgid "_Test"
-msgstr "_Tesztelés"
-
-#: app/Assistant.vala:329
-msgid "_Pause"
-msgstr "_Szüneteltetés"
-
-#: app/Assistant.vala:332
-msgid "_Back"
-msgstr "_Vissza"
-
-#: app/Assistant.vala:334
-msgid "_Close"
-msgstr "_Bezárás"
-
-#: app/Assistant.vala:340 app/ConfigFolderPage.vala:26
-#: data/ui/PassphraseDialog.ui:29
-msgid "_Cancel"
-msgstr "Mé_gse"
-
-#: app/Assistant.vala:350
-msgid "_Forward"
-msgstr "T_ovább"
-
-#: app/AssistantBackup.vala:21
-msgctxt "back up is verb"
-msgid "Back Up"
-msgstr "Biztonsági mentés"
-
-#: app/AssistantBackup.vala:28
-msgctxt "back up is verb"
-msgid "_Back Up"
-msgstr "_Biztonsági mentés"
-
-#: app/AssistantBackup.vala:67
-msgid ""
-"The following folders cannot be backed up because Backups does not have "
-"access to them:"
-msgstr ""
-"A következő mappákról nem készíthető biztonsági mentés, mert a Biztonsági "
-"mentések nem fér hozzájuk:"
-
-#: app/AssistantBackup.vala:83
-msgid "Creating the first backup.  This may take a while."
-msgstr "Első biztonsági mentés létrehozása. Ez eltarthat egy ideig."
-
-#: app/AssistantBackup.vala:84
-msgid ""
-"Creating a fresh backup to protect against backup corruption.  This will "
-"take longer than normal."
-msgstr ""
-"Friss biztonsági mentés létrehozása a meghibásodások elkerülésére. Ez "
-"hosszabb időt vesz igénybe."
-
-#. Translators:  This is the phrase 'Backing up' in the larger phrase
-#. "Backing up '%s'".  %s is a filename.
-#: app/AssistantBackup.vala:99
-msgid "Backing up:"
-msgstr "Biztonsági mentés:"
-
-#: app/AssistantBackup.vala:108
-msgid "Backup Failed"
-msgstr "Biztonsági mentés sikertelen"
-
-#: app/AssistantBackup.vala:111
-msgid "Backup Finished"
-msgstr "Biztonsági mentés befejeződött"
-
-#. Also leave ourselves up if we just finished a restore test.
-#: app/AssistantBackup.vala:115
-msgid "Your files were successfully backed up and tested."
-msgstr "A fájlok mentése és ellenőrzésre sikeres."
-
-#: app/AssistantBackup.vala:122
-msgid "Backing Up…"
-msgstr "Biztonsági mentés…"
-
-#. In the unlikely event the user turned on automatic backups but never
-#. made a backup, we should tell them if we start up and need to be
-#. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:867
-msgid "Backups needs your input to continue"
-msgstr "A Biztonsági mentéseknek a válaszára van szüksége a folytatáshoz"
-
-#: app/AssistantBackup.vala:149
-msgid "Backup in progress"
-msgstr "Biztonsági mentés folyamatban"
-
-#: app/AssistantLocation.vala:15
-msgid "Restore From Where?"
-msgstr "Honnan állítson helyre?"
-
-#: app/AssistantLocation.vala:23
-msgid "_Search"
-msgstr "_Keresés"
-
-#: app/AssistantOperation.vala:166
-msgid "Scanning:"
-msgstr "Keresés:"
-
-#: app/AssistantOperation.vala:167
-msgid "Scanning…"
-msgstr "Keresés…"
-
-#: app/AssistantOperation.vala:271
-msgid "_Details"
-msgstr "_Részletek"
-
-#: app/AssistantOperation.vala:318 app/Browser.vala:276
-msgid "In order to continue, the following packages need to be installed:"
-msgstr "A folytatáshoz telepíteni kell az alábbi csomagokat:"
-
-#: app/AssistantOperation.vala:350
-msgid "Wrong encryption password. Try again."
-msgstr "Rossz titkosítási jelszó. Próbálja újra."
-
-#. always default to encrypted
-#: app/AssistantOperation.vala:361
-msgid ""
-"You will need your password to restore your files. You might want to write "
-"it down."
-msgstr ""
-"A jelszóra szüksége lesz a fájlok helyreállításhoz. Talán érdemes lenne "
-"feljegyeznie."
-
-#: app/AssistantOperation.vala:362
-msgid "_Password-protect your backup"
-msgstr "_Védje jelszóval a biztonsági mentést"
-
-#: app/AssistantOperation.vala:369 app/AssistantOperation.vala:412
-#: data/ui/PassphraseDialog.ui:18
-msgid "E_ncryption password"
-msgstr "Titkosítási _jelszó"
-
-#: app/AssistantOperation.vala:378
-msgid "Confir_m password"
-msgstr "Jelszó _megerősítése"
-
-#: app/AssistantOperation.vala:400
-msgid ""
-"In order to check that you will be able to retrieve your files in the case "
-"of an emergency, please enter your encryption password again to perform a "
-"brief restore test."
-msgstr ""
-"Annak ellenőrzésére, hogy vészhelyzet esetén valóban helyreállíthatók a "
-"fájlok, adja meg a titkosítási jelszót egy gyors helyreállítási teszt "
-"elvégzéséhez."
-
-#: app/AssistantOperation.vala:419
-msgid "Test every two _months"
-msgstr "Ellenőrzés két _havonta"
-
-#: app/AssistantOperation.vala:446
-msgid "_Grant Access"
-msgstr "_Hozzáférés megadása"
-
-#: app/AssistantOperation.vala:511
-msgid "Install Packages"
-msgstr "Csomagok telepítése"
-
-#: app/AssistantOperation.vala:526
-msgid "Summary"
-msgstr "Összegzés"
-
-#: app/AssistantOperation.vala:548
-msgid "Restore Test"
-msgstr "Helyreállítási teszt"
-
-#: app/AssistantOperation.vala:556
-msgid "Grant Access"
-msgstr "Hozzáférés megadása"
-
-#: app/AssistantOperation.vala:786
-msgid "Require Password?"
-msgstr "Szükséges legyen a jelszó megadása?"
-
-#: app/AssistantOperation.vala:788
-msgid "Encryption Password Needed"
-msgstr "Titkosítási jelszó szükséges"
-
-#: app/AssistantOperation.vala:835
-msgid "Backups needs your encryption password to continue"
-msgstr ""
-"A Biztonsági mentéseknek a titkosítási jelszavára van szüksége a folytatáshoz"
-
-#: app/AssistantOperation.vala:909 data/ui/Browser.ui:240
-msgctxt "verb"
-msgid "_Install"
-msgstr "_Telepítés"
-
-#: app/AssistantOperation.vala:914 app/Browser.vala:278
-msgid "Backups needs to install packages to continue"
-msgstr ""
-"A Biztonsági mentéseknek csomagok telepítésére van szüksége a folytatáshoz"
-
-#: app/AssistantRestore.vala:59 data/ui/MainWindow.ui:38
-msgid "Restore"
-msgstr "Helyreállítás"
-
-#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:43
-msgid "_Restore"
-msgstr "_Helyreállítás"
-
-#: app/AssistantRestore.vala:152
-msgid "Restore files to _original locations"
-msgstr "Fájlok helyreállítása az _eredeti helyükre"
-
-#: app/AssistantRestore.vala:166
-msgid "Restore to _specific folder"
-msgstr "Helyreállítás egy _megadott mappába"
-
-#: app/AssistantRestore.vala:181 data/ui/ConfigLocationGroup.ui:19
-#: data/ui/ConfigLocationGroup.ui:50 data/ui/ConfigLocationGroup.ui:97
-#: data/ui/ConfigLocationGroup.ui:106 data/ui/ConfigLocationGroup.ui:115
-msgid "_Folder"
-msgstr "_Mappa"
-
-#: app/AssistantRestore.vala:201
-msgid "Backups does not have permission to restore the following files:"
-msgstr ""
-"A Biztonsági mentéseknek nincs engedélye a következő fájlok "
-"helyreállításához:"
-
-#: app/AssistantRestore.vala:264
-msgid "Backup location"
-msgstr "Biztonsági mentés helye"
-
-#. Translators: label for the date from which we are restoring
-#: app/AssistantRestore.vala:279
-msgid "Restore date"
-msgstr "Helyreállítási dátum"
-
-#. Translators: label for the folder into which we putting restored files
-#: app/AssistantRestore.vala:288
-msgid "Restore folder"
-msgstr "Helyreállítási mappa"
-
-#: app/AssistantRestore.vala:312
-msgid "Checking for Backups…"
-msgstr "Biztonsági mentések ellenőrzése…"
-
-#: app/AssistantRestore.vala:320
-msgid "Restore From When?"
-msgstr "Mikortól állítson helyre?"
-
-#: app/AssistantRestore.vala:331
-msgid "Restore to Where?"
-msgstr "Hova állítson helyre?"
-
-#. Translators:  This is the word 'Restoring' in the phrase
-#. "Restoring '%s'".  %s is a filename.
-#: app/AssistantRestore.vala:364
-msgid "Restoring:"
-msgstr "Helyreállítás:"
-
-#: app/AssistantRestore.vala:376
-msgid "No backups to restore"
-msgstr "Nincsenek helyreállítható biztonsági mentések"
-
-#: app/AssistantRestore.vala:454
-msgid "Original location"
-msgstr "Eredeti hely"
-
-#: app/AssistantRestore.vala:468
-msgid "File to restore"
-msgid_plural "Files to restore"
-msgstr[0] "Helyreállítandó fájl"
-msgstr[1] "Helyreállítandó fájlok"
-
-#: app/AssistantRestore.vala:493
-msgid "Restore Failed"
-msgstr "Helyreállítás sikertelen"
-
-#: app/AssistantRestore.vala:495
-msgid "Restore Finished"
-msgstr "Helyreállítás befejeződött"
-
-#. if it *is* visible, a header will be set already
-#: app/AssistantRestore.vala:498
-msgid "Your files were successfully restored."
-msgstr "A fájljai sikeresen helyreállításra kerültek."
-
-#: app/AssistantRestore.vala:501
-msgid "Your file was successfully restored."
-msgid_plural "Your files were successfully restored."
-msgstr[0] "A fájlja sikeresen helyreállításra került."
-msgstr[1] "A fájljai sikeresen helyreállításra kerültek."
-
-#: app/AssistantRestore.vala:508 libdeja/Operation.vala:49
-msgid "Restoring…"
-msgstr "Helyreállítás…"
-
-#: app/AssistantRestore.vala:578
-msgid "Restore in progress"
-msgstr "Helyreállítás folyamatban"
+"X-Generator: Lokalize 24.12.3\n"
 
 #: app/Background.vala:79
 msgid "Cannot back up automatically"
 msgstr "A biztonsági mentés nem készíthető el automatikusan"
 
-#: app/Browser.vala:217
-msgid "Authentication needed"
-msgstr "Hitelesítés szükséges"
+#: app/BrowserPage.vala:130
+#| msgid "Search"
+msgctxt "noun"
+msgid "Search"
+msgstr "Keresés"
 
-#: app/Browser.vala:384 libdeja/duplicity/DuplicityJob.vala:1016
-msgid "No backup files found"
-msgstr "Nem találhatóak biztonsági mentési fájlok"
+#: app/BrowserPage.vala:134 data/ui/Browser.blp:25 data/ui/Browser.blp:69
+msgid "Files"
+msgstr "Fájlok"
 
-#: app/ConfigAutoBackupRow.vala:21
+#: app/ConfigAutoBackupRow.vala:22
 msgid "Back Up _Automatically"
 msgstr "Biztonsági mentés _automatikusan"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:37
-msgid "Next backup is today."
-msgstr "A következő mentés ma lesz."
-
-#. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:39
-msgid "Next backup would be today."
-msgstr "A következő mentés ma lenne."
-
-#. Translators: this is used when automatic updates are enabled
 #: app/ConfigAutoBackupRow.vala:46
-msgid "Next backup is tomorrow."
-msgstr "A következő mentés holnap lesz."
+#| msgid "Next backup is today."
+msgid "Next backup is today"
+msgstr "A következő mentés ma lesz"
 
 #. Translators: this is used when automatic updates are disabled
 #: app/ConfigAutoBackupRow.vala:48
-msgid "Next backup would be tomorrow."
-msgstr "A következő mentés holnap lenne."
+#| msgid "Next backup would be today."
+msgid "Next backup would be today"
+msgstr "A következő mentés ma lenne"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:56
-#, c-format
-msgid "Next backup is %d day from now."
-msgid_plural "Next backup is %d days from now."
-msgstr[0] "A következő mentés %d nap múlva lesz."
-msgstr[1] "A következő mentés %d nap múlva lesz."
+#: app/ConfigAutoBackupRow.vala:55
+#| msgid "Next backup is tomorrow."
+msgid "Next backup is tomorrow"
+msgstr "A következő mentés holnap lesz"
 
 #. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:61
+#: app/ConfigAutoBackupRow.vala:57
+#| msgid "Next backup would be tomorrow."
+msgid "Next backup would be tomorrow"
+msgstr "A következő mentés holnap lenne"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:65
 #, c-format
-msgid "Next backup would be %d day from now."
-msgid_plural "Next backup would be %d days from now."
-msgstr[0] "A következő mentés %d nap múlva lenne."
-msgstr[1] "A következő mentés %d nap múlva lenne."
+#| msgid "Next backup is %d day from now."
+#| msgid_plural "Next backup is %d days from now."
+msgid "Next backup is %d day from now"
+msgid_plural "Next backup is %d days from now"
+msgstr[0] "A következő mentés %d nap múlva lesz"
+msgstr[1] "A következő mentés %d nap múlva lesz"
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:70
+#, c-format
+#| msgid "Next backup would be %d day from now."
+#| msgid_plural "Next backup would be %d days from now."
+msgid "Next backup would be %d day from now"
+msgid_plural "Next backup would be %d days from now"
+msgstr[0] "A következő mentés %d nap múlva lenne"
+msgstr[1] "A következő mentés %d nap múlva lenne"
 
 #: app/ConfigDeleteRow.vala:12
 msgid "At least three months"
@@ -397,15 +105,20 @@ msgid_plural "At least %d days"
 msgstr[0] "Legalább %d napig"
 msgstr[1] "Legalább %d napig"
 
-#: app/ConfigFolderPage.vala:23
+#: app/ConfigFolderPage.vala:21
 msgid "Reset All Folders?"
 msgstr "Visszaállítja az összes mappát?"
 
-#: app/ConfigFolderPage.vala:24
+#: app/ConfigFolderPage.vala:22
 msgid "All changes to backed up and ignored folders will be lost."
 msgstr "Az összes mentendő változtatás és mellőzött mappa el fog veszni."
 
-#: app/ConfigFolderPage.vala:27
+#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:381
+#: data/ui/ActionDialog.blp:22 data/ui/PassphraseDialog.blp:53
+msgid "_Cancel"
+msgstr "Mé_gse"
+
+#: app/ConfigFolderPage.vala:25
 msgid "Rese_t"
 msgstr "_Visszaállítás"
 
@@ -422,36 +135,40 @@ msgstr ""
 "Ez a mappa nem menthető, mert a Biztonsági mentéseknek nincs hozzáférése."
 
 #. *** Basic entries ***
-#: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
+#: app/ConfigLocationRow.vala:53 libdeja/BackendGoogle.vala:74
 msgid "Google Drive"
 msgstr "Google Drive"
 
-#: app/ConfigLocationRow.vala:54 libdeja/BackendMicrosoft.vala:70
+#: app/ConfigLocationRow.vala:55 libdeja/BackendMicrosoft.vala:70
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:56
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:66
+msgid "Rclone"
+msgstr "Rclone"
+
+#: app/ConfigLocationRow.vala:59
 msgid "Local Folder"
 msgstr "Helyi mappa"
 
-#: app/ConfigLocationRow.vala:58
+#: app/ConfigLocationRow.vala:61
 msgid "Network Server"
 msgstr "Hálózati kiszolgáló"
 
 #. *** Old deprecated cloud entries, kept just for a kinder migration ***
-#: app/ConfigLocationRow.vala:63
+#: app/ConfigLocationRow.vala:66
 msgid "Google Cloud Storage"
 msgstr "Google felhőtárhely"
 
-#: app/ConfigLocationRow.vala:65
+#: app/ConfigLocationRow.vala:68
 msgid "OpenStack Swift"
 msgstr "OpenStack Swift"
 
-#: app/ConfigLocationRow.vala:67
+#: app/ConfigLocationRow.vala:70
 msgid "Rackspace Cloud Files"
 msgstr "Rackspace felhő fájlok"
 
-#: app/ConfigLocationRow.vala:69
+#: app/ConfigLocationRow.vala:72
 msgid "Amazon S3"
 msgstr "Amazon S3"
 
@@ -474,25 +191,21 @@ msgstr[1] "Minden %d nap"
 msgid "Use _Restic for new backups"
 msgstr "_Restic használata az új biztonsági mentésekhez"
 
-#: app/FileStore.vala:196
+#: app/FileStore.vala:193
 msgid "File"
 msgstr "Fájl"
 
-#: app/FileStore.vala:198
+#: app/FileStore.vala:195
 msgid "Link"
 msgstr "Hivatkozás"
 
-#: app/FileStore.vala:200
+#: app/FileStore.vala:197
 msgid "Folder"
 msgstr "Mappa"
 
 #: app/FolderChooserButton.vala:21
 msgid "Choose Folder"
 msgstr "Válasszon mappát"
-
-#: app/MountOperationAssistant.vala:68
-msgid "Location not available"
-msgstr "Érvénytelen hely"
 
 #: app/Notifications.vala:24
 msgid "Starting scheduled backup"
@@ -502,35 +215,11 @@ msgstr "Ütemezett biztonsági mentés elkezdése"
 msgid "Scheduled backup delayed"
 msgstr "Ütemezett biztonsági mentés késleltetve"
 
-#: app/Notifications.vala:36
-msgid "Backup completed"
-msgstr "A biztonsági mentés befejeződött"
-
-#: app/Notifications.vala:41
-msgid "Backup finished"
-msgstr "Biztonsági mentés kész"
-
-#: app/Notifications.vala:42
-msgid "But not all files were successfully backed up."
-msgstr "De nem minden fájl lett sikeresen mentve."
-
-#: app/Notifications.vala:46 data/ui/SnapBanner.ui:12
-msgid "This snap release is deprecated and might not receive updates."
-msgstr "Ez a snap kiadás elavult, és lehet, hogy nem kap frissítéseket."
-
-#: app/Notifications.vala:58
-msgid "Backup failed"
-msgstr "Biztonsági mentés sikertelen"
-
-#: app/Notifications.vala:70
-msgid "Restore failed"
-msgstr "Helyreállítás sikertelen"
-
-#: app/Notifications.vala:96
+#: app/Notifications.vala:60
 msgid "Keep your files safe by backing up regularly"
 msgstr "Tartsa fájljait biztonságban rendszeres biztonsági mentéssel"
 
-#: app/Notifications.vala:97
+#: app/Notifications.vala:61
 msgid ""
 "Important documents, data, and settings can be protected by storing them in "
 "a backup. In the case of a disaster, you would be able to recover them from "
@@ -539,54 +228,204 @@ msgstr ""
 "A fontos dokumentumok, adatok és beállítások megóvhatók, ha biztonsági "
 "mentést készít róluk. Így bármilyen esetben helyreállíthatja azokat."
 
-#: app/Notifications.vala:102
+#: app/Notifications.vala:66
 msgid "Don’t Show Again"
 msgstr "Ne jelenjen meg újra"
 
-#: app/Notifications.vala:103
+#: app/Notifications.vala:67
 msgid "Open Backups"
 msgstr "Biztonsági mentések megnyitása"
 
-#: app/PreferencesDialog.vala:28
-msgid ""
-"Restic is a another backup tool that can be used under the hood instead of "
-"Duplicity."
+#: app/OperationLauncher.vala:60
+msgid "Failed to start backup; there's already an ongoing operation"
 msgstr ""
-"A Restic egy másik biztonsági mentési eszköz, amelyet a Duplicity helyett "
-"használhat a háttérben."
+"Nem sikerült a biztonsági mentés indítása, már van egy folyamatban lévő művele"
+"t"
 
-#: app/PreferencesDialog.vala:29
-msgid ""
-"It is hoped that Restic will enable new features more easily in the future."
+#: app/OperationLauncher.vala:82
+msgid "Failed to restore; there's already an ongoing operation"
+msgstr "Nem sikerült a helyreállítás, már van egy folyamatban lévő művelet"
+
+#: app/OperationLauncher.vala:101 app/OperationLauncher.vala:118
+msgid "There's already an ongoing operation"
+msgstr "Már van egy folyamatban lévő művelet"
+
+#: app/OperationLauncher.vala:212
+msgid "Failed to Open URL"
+msgstr "Nem sikerült az URL megnyitása"
+
+#: app/OperationLauncher.vala:261 app/OperationWrapper.vala:189
+msgid "Backup completed"
+msgstr "A biztonsági mentés befejeződött"
+
+#: app/OperationLauncher.vala:263
+#| msgid "But not all files were successfully backed up."
+msgid "But not all files were successfully backed up"
+msgstr "De nem minden fájl lett sikeresen mentve"
+
+#: app/OperationLauncher.vala:266 app/OperationWrapper.vala:191
+#| msgid "Restore folder"
+msgid "Restore completed"
+msgstr "Helyreállítás befejeződött"
+
+#: app/OperationLauncher.vala:268
+#| msgid "But not all files were successfully backed up."
+msgid "But not all files were successfully restored"
+msgstr "De nem minden fájl lett sikeresen helyreállítva"
+
+#: app/OperationLauncher.vala:284
+msgid "Backup in progress"
+msgstr "Biztonsági mentés folyamatban"
+
+#: app/OperationLauncher.vala:295
+msgid "Restore in progress"
+msgstr "Helyreállítás folyamatban"
+
+#. Note: keep this language in sync with notification sent from OperationLauncher
+#: app/OperationWrapper.vala:172
+#| msgid "But not all files were successfully backed up."
+msgid "Backup completed, but not all files were successfully backed up"
 msgstr ""
-"Azt reméljük, hogy a Restic egyszerűbben fog új funkciókat lehetővé tenni a "
-"jövőben."
+"A biztonsági mentés befejeződött, de nem minden fájl lett sikeresen mentve"
 
-#: app/PreferencesDialog.vala:31
-msgid "This is an experimental feature and may be removed at any time."
-msgstr "Ez egy kísérleti funkció, és bármikor eltávolításra kerülhet."
+#: app/OperationWrapper.vala:174
+#| msgid "Your files were successfully restored."
+msgid "Restore completed, but not all files were successfully restored"
+msgstr ""
+"A helyreállítás befejeződött, de nem minden fájl lett sikeresen helyreállítva"
 
-#: app/PreferencesDialog.vala:32
-msgid "Use caution, but any testing you can manage is appreciated."
-msgstr "Használja óvatosan, de a tesztelést nagyra értékeljük."
+#: app/OperationWrapper.vala:176 app/OperationWrapper.vala:247
+#: app/OperationWrapper.vala:294 app/OperationWrapper.vala:377
+msgid "_Details"
+msgstr "_Részletek"
 
-#. Translators: the %s formatting is a link start and end.
-#: app/PreferencesDialog.vala:35
-#, c-format
-msgid "Please %sreport%s successes or failures when enabled."
-msgstr "Ha engedélyezve van, akkor %sjelentse%s a sikereit vagy a hibákat."
+#: app/OperationWrapper.vala:179 app/OperationWrapper.vala:252
+msgid "_Close"
+msgstr "_Bezárás"
+
+#: app/OperationWrapper.vala:214
+msgid "_Pause"
+msgstr "_Szüneteltetés"
+
+#: app/OperationWrapper.vala:216
+msgid "_Stop"
+msgstr "_Leállítás"
+
+#: app/OperationWrapper.vala:238
+#| msgid "Folders to Back Up"
+msgid "Failed to back up"
+msgstr "Nem sikerült a biztonsági mentés"
+
+#: app/OperationWrapper.vala:243
+#| msgid "File to restore"
+#| msgid_plural "Files to restore"
+msgid "Failed to list files"
+msgstr "Nem sikerült a fájlok felsorolása"
+
+#: app/OperationWrapper.vala:245
+#| msgid "File to restore"
+#| msgid_plural "Files to restore"
+msgid "Failed to restore"
+msgstr "Nem sikerült a helyreállítás"
+
+#: app/OperationWrapper.vala:265
+msgid "E_ncryption password"
+msgstr "Titkosítási _jelszó"
+
+#: app/OperationWrapper.vala:284 app/OperationWrapper.vala:339
+#| msgid "_Enter Password"
+msgid "_Enter Password…"
+msgstr "Jelszó _megadása…"
+
+#: app/OperationWrapper.vala:288
+#| msgid "Wrong encryption password. Try again."
+msgid "Wrong encryption password, try again"
+msgstr "Hibás titkosítási jelszó, próbálja újra"
+
+#: app/OperationWrapper.vala:289
+#| msgid "E_ncryption password"
+msgid "Wrong Encryption Password"
+msgstr "Hibás titkosítási jelszó"
+
+#: app/OperationWrapper.vala:290
+msgid "Try again."
+msgstr "Próbálja újra."
+
+#: app/OperationWrapper.vala:293
+#| msgid "Encryption password needed"
+msgid "Encryption setup needed"
+msgstr "Titkosítási beállítás szükséges"
+
+#: app/OperationWrapper.vala:295
+msgid "Require Password?"
+msgstr "Szükséges legyen a jelszó megadása?"
+
+#: app/OperationWrapper.vala:296
+msgid ""
+"You will need your password to restore your files. You might want to write "
+"it down."
+msgstr ""
+"A jelszóra szüksége lesz a fájlok helyreállításhoz. Talán érdemes lenne "
+"feljegyeznie."
+
+#: app/OperationWrapper.vala:299
+msgid "Encryption password needed"
+msgstr "Titkosítási jelszó szükséges"
+
+#: app/OperationWrapper.vala:300
+msgid "Encryption Password Needed"
+msgstr "Titkosítási jelszó szükséges"
+
+#: app/OperationWrapper.vala:305
+msgid ""
+"In order to check that you will be able to retrieve your files in the case "
+"of an emergency, please enter your encryption password again to perform a "
+"brief restore test."
+msgstr ""
+"Annak ellenőrzésére, hogy vészhelyzet esetén valóban helyreállíthatók a "
+"fájlok, adja meg a titkosítási jelszót egy gyors helyreállítási teszt "
+"elvégzéséhez."
+
+#: app/OperationWrapper.vala:319
+#| msgid "_Enter Password"
+msgid "Enter Password"
+msgstr "Jelszó megadása"
+
+#: app/OperationWrapper.vala:355
+msgid "Authentication needed"
+msgstr "Hitelesítés szükséges"
+
+#: app/OperationWrapper.vala:356
+#| msgid "_Connect"
+msgid "_Connect…"
+msgstr "_Kapcsolódás…"
+
+#: app/OperationWrapper.vala:382
+msgid "Co_ntinue"
+msgstr "_Folytatás"
+
+#: app/OverviewPage.vala:106
+#| msgid "Automatic Backup _Frequency"
+msgid "Automatic backups disabled"
+msgstr "Automatikus biztonsági mentések letiltva"
+
+#: app/OverviewPage.vala:128
+#| msgctxt "backups"
+#| msgid "None"
+msgid "None"
+msgstr "Nincs"
 
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:39
+#: app/RecentBackupRow.vala:53
 msgid "Today"
 msgstr "Ma"
 
-#: app/RecentBackupRow.vala:41
+#: app/RecentBackupRow.vala:55
 msgid "Yesterday"
 msgstr "Tegnap"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:50
+#: app/RecentBackupRow.vala:64
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
@@ -594,19 +433,10 @@ msgstr[0] "%d napja"
 msgstr[1] "%d napja"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:62
+#: app/RecentBackupRow.vala:82
 msgctxt "backups"
 msgid "None"
 msgstr "Nincs"
-
-#: app/RestoreHeaderBar.vala:19 app/RestoreHeaderBar.vala:20
-msgid "Back"
-msgstr "Vissza"
-
-#: app/RestoreHeaderBar.vala:26 app/RestoreHeaderBar.vala:27
-#: data/ui/RestoreToolbarView.ui:22
-msgid "Search"
-msgstr "Keresés"
 
 #: app/SavePasswordRow.vala:14
 msgid "_Remember password"
@@ -620,48 +450,30 @@ msgstr "Nem lehet megjegyezni a jelszót"
 msgid "Your desktop session does not support saving passwords."
 msgstr "Az asztali munkamenete nem támogatja a jelszavak mentését."
 
-#. Translators: %x is the current date, %X is the current time.
-#. This will be in a list with other strings that just have %x (the
-#. current date).  So make sure if you change this, it still makes
-#. sense in that context.
-#: app/TimeCombo.vala:94
-#, c-format
-msgid "%x %X"
-msgstr "%x %X"
+#: app/SnapshotsPage.vala:136
+msgid "Try closing any open file manager windows and trying again."
+msgstr ""
+"Próbáljon meg bezárni minden megnyitott fájlkezelő ablakot, és próbálja meg új"
+"ra."
 
-#: app/WidgetUtils.vala:15
+#: app/SnapshotsPage.vala:140
+#| msgid "Open Backups"
+msgid "Failed to Open Backup"
+msgstr "Nem sikerült a biztonsági mentés megnyitása"
+
+#: app/WidgetUtils.vala:14
 msgid "_OK"
 msgstr "_OK"
 
-#: app/WidgetUtils.vala:22
-msgid ""
-"(Note that you will have to grant access every time because your desktop "
-"session does not support saving credentials.)"
-msgstr ""
-"(Ne feledje, hogy minden alkalommal engedélyeznie kell a hozzáférést, mert "
-"az asztali munkamenete nem támogatja a hitelesítési adatok mentését.)"
-
-#: app/main.vala:22 monitor/monitor.vala:19
+#: app/main.vala:15 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "Verziószám megjelenítése"
 
-#: app/main.vala:23
-msgid "Restore given files"
-msgstr "Adott fájlok helyreállítása"
-
-#: app/main.vala:24
+#: app/main.vala:16
 msgid "Immediately start a backup"
 msgstr "Biztonsági mentés azonnali indítása"
 
-#: app/main.vala:90
-msgid "Please list files to restore"
-msgstr "Sorolja fel a helyreállítandó fájlokat"
-
-#: app/main.vala:95 app/main.vala:107
-msgid "An operation is already in progress"
-msgstr "Már folyamatban van egy művelet"
-
-#: app/main.vala:377
+#: app/main.vala:299
 msgid "translator-credits"
 msgstr ""
 "Meskó Balázs <mesko dot balazs at fsf dot hu>\n"
@@ -690,25 +502,26 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:482 data/app.metainfo.xml.in:11
+#: app/main.vala:359 data/app.metainfo.xml.in:11 data/ui/MainWindow.blp:11
+#: data/ui/OverviewPage.blp:11 data/ui/WelcomePage.blp:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Biztonsági mentések"
 
-#: data/app.desktop.in:6 data/ui/MainWindow.ui:9
+#: data/app.desktop.in:5 data/ui/SnapshotsPage.blp:11
 msgid "Backups"
 msgstr "Biztonsági mentések"
 
-#: data/app.desktop.in:7 data/app.metainfo.xml.in:12
+#: data/app.desktop.in:6 data/app.metainfo.xml.in:12
 msgid "Protect yourself from data loss"
 msgstr "Védje meg magát az adatvesztés ellen"
 
 #. These keywords are used when searching for applications in dashes, etc.
 #. Keep the English keywords and add your own keywords in your language, separated by semicolons.
-#: data/app.desktop.in:29
+#: data/app.desktop.in:26
 msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 msgstr "déjà;deja;dup;archívum;archiválás;biztonsági mentés;"
 
-#: data/app.desktop.in:37
+#: data/app.desktop.in:34
 msgid "Back Up"
 msgstr "Biztonsági mentés"
 
@@ -806,14 +619,27 @@ msgstr "Rendszeres mentések gyakorisága"
 msgid "The number of days between backups."
 msgstr "A biztonsági mentések közti napok."
 
-#: data/app.gschema.xml.in:60
+#. Translators: This tracks the most recent time the user flipped the "automatic backups" switch
+#: data/app.gschema.xml.in:61
+#| msgid "Automatic Backup _Frequency"
+msgid "When automatic backups were enabled"
+msgstr "Ha az automatikus biztonsági mentések engedélyezve voltak"
+
+#: data/app.gschema.xml.in:62
+#| msgid ""
+#| "The last time Déjà Dup was successfully run. This time should be in ISO "
+#| "8601 format."
+msgid "This time should be in ISO 8601 format."
+msgstr "Ennek az időnek ISO 8601 formátumban kell lennie."
+
+#: data/app.gschema.xml.in:66
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about backing up"
 msgstr ""
 "A legutóbbi időpont, amikor a Déjà Dup ellenőrizte, hogy ideje van-e "
 "felhívni a figyelmet a mentésre"
 
-#: data/app.gschema.xml.in:61
+#: data/app.gschema.xml.in:67
 msgid ""
 "When a user logs in, the Déjà Dup monitor checks whether it should prompt "
 "about backing up. This is used to increase discoverability for users that "
@@ -825,14 +651,14 @@ msgstr ""
 "ismerő felhasználók tájékoztatását szolgálja. Az ellenőrzést ez alkalommal "
 "letilthatja, vagy az ISO 8601-es formátummal kapcsolhatja ki."
 
-#: data/app.gschema.xml.in:65
+#: data/app.gschema.xml.in:71
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
 msgstr ""
 "A legutóbbi időpont, amikor a Déjà Dup ellenőrizte, hogy be kell-e kérnie az "
 "Ön jelszavát"
 
-#: data/app.gschema.xml.in:66
+#: data/app.gschema.xml.in:72
 msgid ""
 "In order to prevent you from forgetting your passwords, Déjà Dup will "
 "occasionally notify you to confirm the password. This time should be either "
@@ -842,11 +668,11 @@ msgstr ""
 "elfelejtse azt. Az itt megadott időnek ISO 8601 formátumúnak kell lennie, "
 "vagy letilthatja az ellenőrzést a „disabled” érték megadásával."
 
-#: data/app.gschema.xml.in:70
+#: data/app.gschema.xml.in:76
 msgid "How long to keep backup files"
 msgstr "Milyen hosszú ideig őrizze meg a biztonsági mentés fájljait"
 
-#: data/app.gschema.xml.in:71
+#: data/app.gschema.xml.in:77
 msgid ""
 "The number of days to keep backup files on the backup location. A value of 0 "
 "means forever. This is a minimum number of days; the files may be kept "
@@ -856,11 +682,11 @@ msgstr ""
 "biztonsági mentés helyén. 0 érték megadása esetén örökké. Ez a minimális "
 "napok száma, ameddig a fájlok tárolódnak."
 
-#: data/app.gschema.xml.in:75
+#: data/app.gschema.xml.in:81
 msgid "How long to wait between full backups"
 msgstr "Teljes mentések közti idő"
 
-#: data/app.gschema.xml.in:76
+#: data/app.gschema.xml.in:82
 msgid ""
 "Déjà Dup needs to occasionally make fresh full backups. This is the number "
 "of days to wait between full backups."
@@ -868,11 +694,11 @@ msgstr ""
 "A Déjà Dup időnként teljes mentést készít. Itt adható meg a teljes mentések "
 "közti idő napokban."
 
-#: data/app.gschema.xml.in:80
+#: data/app.gschema.xml.in:86
 msgid "Whether to use metered networks"
 msgstr "Fizetős hálózatok használata"
 
-#: data/app.gschema.xml.in:81
+#: data/app.gschema.xml.in:87
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups over metered network "
 "connections (like 4G)."
@@ -880,11 +706,11 @@ msgstr ""
 "Ha nem, akkor a Déjà Dup nem fog biztonsági mentést ütemezni fizetős "
 "hálózati kapcsolatokon (pl. 4G)."
 
-#: data/app.gschema.xml.in:85
+#: data/app.gschema.xml.in:91
 msgid "Whether to ignore Power Saver mode"
 msgstr "Hagyja-e figyelmen kívül az energiatakarékos módot"
 
-#: data/app.gschema.xml.in:86
+#: data/app.gschema.xml.in:92
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups during Power Saver "
 "mode."
@@ -892,11 +718,11 @@ msgstr ""
 "Ha hamis, akkor a Déjà Dup megtagadja az ütemezett biztonsági mentések "
 "futtatását energiatakarékos mód alatt."
 
-#: data/app.gschema.xml.in:90
+#: data/app.gschema.xml.in:96
 msgid "Command to run before the backup tool"
 msgstr "A biztonsági mentési eszköz előtt futtatandó parancs"
 
-#: data/app.gschema.xml.in:91
+#: data/app.gschema.xml.in:97
 msgid ""
 "Useful if you need to manually mount a folder, for example. If this command "
 "fails, the backup won't start."
@@ -904,11 +730,11 @@ msgstr ""
 "Hasznos, ha például kézzel kell csatolnia egy mappát. Ha ez a parancs "
 "sikertelen, akkor a biztonsági mentés nem fog elindulni."
 
-#: data/app.gschema.xml.in:95
+#: data/app.gschema.xml.in:101
 msgid "Command to run after the backup tool"
 msgstr "A biztonsági mentési eszköz után futtatandó parancs"
 
-#: data/app.gschema.xml.in:96
+#: data/app.gschema.xml.in:102
 msgid ""
 "Useful if you need to clean up after your setup command. Failures are "
 "ignored."
@@ -916,26 +742,26 @@ msgstr ""
 "Hasznos, ha takarítani kell a beállítási parancs után. A hibák figyelmen "
 "kívül lesznek hagyva."
 
-#: data/app.gschema.xml.in:100
+#: data/app.gschema.xml.in:106
 msgid "Command to run around the backup tool"
 msgstr "A biztonsági mentési eszköz körül futtatandó parancs"
 
-#: data/app.gschema.xml.in:101
+#: data/app.gschema.xml.in:107
 msgid ""
 "Useful if you need to limit resources or otherwise wrap the execution of the "
 "tool command. An example value might be 'trickle -u 500' which would result "
 "in deja-dup running 'trickle -u 500 duplicity …'."
 msgstr ""
 "Hasznos, ha korlátoznia kell az erőforrásokat, vagy más módon kell "
-"körülzárni az eszköz parancsának végrehajtását. Egy példa lehet a „trickle -"
-"u 500”, amely azt eredményezné, hogy így futna a deja-dup: „trickle -u 500 "
+"körülzárni az eszköz parancsának végrehajtását. Egy példa lehet a „trickle "
+"-u 500”, amely azt eredményezné, hogy így futna a deja-dup: „trickle -u 500 "
 "duplicity …”."
 
-#: data/app.gschema.xml.in:140
+#: data/app.gschema.xml.in:147
 msgid "Type of location to store backup"
 msgstr "A hely típusa, a biztonsági mentések tárolásához"
 
-#: data/app.gschema.xml.in:141
+#: data/app.gschema.xml.in:148
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
@@ -943,13 +769,13 @@ msgstr ""
 "A mentés helyének típusa. Automatikus választás esetén az elérhetőkből "
 "kiválasztja az alapértelmezettet."
 
-#: data/app.gschema.xml.in:153 data/app.gschema.xml.in:176
-#: data/app.gschema.xml.in:189 data/app.gschema.xml.in:197
-#: data/app.gschema.xml.in:204
+#: data/app.gschema.xml.in:161 data/app.gschema.xml.in:184
+#: data/app.gschema.xml.in:197 data/app.gschema.xml.in:205
+#: data/app.gschema.xml.in:212 data/app.gschema.xml.in:224
 msgid "The folder where backups are stored"
 msgstr "A mappa, ahol a biztonsági mentések tárolódnak"
 
-#: data/app.gschema.xml.in:154
+#: data/app.gschema.xml.in:162
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
@@ -957,11 +783,11 @@ msgstr ""
 "A biztonsági mentéseket tároló könyvtárstruktúra. Az útvonalak lehetnek "
 "abszolút elérési utak, vagy relatívak a home könyvtárhoz képest."
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:169
 msgid "UUID"
 msgstr "UUID"
 
-#: data/app.gschema.xml.in:162
+#: data/app.gschema.xml.in:170
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
@@ -969,23 +795,23 @@ msgstr ""
 "A meghajtó egyedi fájlrendszer azonosítója. A meghajtó csatlakoztatásakor ez "
 "alapján lehet beazonosítani."
 
-#: data/app.gschema.xml.in:166 data/ui/Browser.ui:313
+#: data/app.gschema.xml.in:174 data/ui/Browser.blp:77
 msgid "Name"
 msgstr "Név"
 
-#: data/app.gschema.xml.in:167
+#: data/app.gschema.xml.in:175
 msgid "The name of the external drive."
 msgstr "Külső meghajtó neve."
 
-#: data/app.gschema.xml.in:171
+#: data/app.gschema.xml.in:179
 msgid "Icon"
 msgstr "Ikon"
 
-#: data/app.gschema.xml.in:172
+#: data/app.gschema.xml.in:180
 msgid "The icon of the external drive, as a serialized GIcon."
-msgstr "A külső meghajtó ikonja, mint szerializált GIcon."
+msgstr "A külső meghajtó ikonja, mint sorosított GIcon."
 
-#: data/app.gschema.xml.in:177
+#: data/app.gschema.xml.in:185
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
@@ -993,15 +819,15 @@ msgstr ""
 "A biztonsági mentéseket tároló könyvtárstruktúra. Az útvonalak a meghajtón "
 "belül relatívak."
 
-#: data/app.gschema.xml.in:184
+#: data/app.gschema.xml.in:192
 msgid "The server address"
-msgstr "A szerver címe"
+msgstr "A kiszolgáló címe"
 
-#: data/app.gschema.xml.in:185
+#: data/app.gschema.xml.in:193
 msgid "The URI of the remote server location."
 msgstr "A távoli szerver URI címe."
 
-#: data/app.gschema.xml.in:190
+#: data/app.gschema.xml.in:198 data/app.gschema.xml.in:225
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
@@ -1009,20 +835,31 @@ msgstr ""
 "A biztonsági mentéseket tároló könyvtárstruktúra. Az útvonalak a kiszolgálón "
 "belül lehetnek abszolút vagy relatív hivatkozások."
 
+#: data/app.gschema.xml.in:219
+msgid "The Rclone remote"
+msgstr "Az Rclone távoli tárolója"
+
+#: data/app.gschema.xml.in:220
+msgid ""
+"The name of a pre-configured Rclone remote. See Rclone documentation for how "
+"to configure one."
+msgstr ""
+"Az előre beállított Rclone távoli tárolójának neve. Nézze meg az Rclone dokume"
+"ntációját a beállításhoz."
+
 #: data/app.metainfo.xml.in:14
 #| msgid ""
 #| "Déjà Dup is a simple backup tool. It hides the complexity of backing up "
-#| "the Right Way (encrypted, off-site, and regular) and uses duplicity as "
-#| "the backend."
+#| "the Right Way (encrypted, off-site, and regular) and uses Restic &amp; "
+#| "Duplicity behind the scenes."
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses Restic &amp; Duplicity "
-"behind the scenes."
+"Right Way (encrypted, off-site, and regular) and uses Restic behind the "
+"scenes."
 msgstr ""
-"A Déjà Dup egy egyszerű biztonsági mentést készítő eszköz. Elrejti a"
-" biztonsági mentések helyes módjának (titkosított, külön helyen lévő és"
-" rendszeres) összetettségét. A Restic és a Duplicity programokat használja a"
-" színfalak mögött."
+"A Déjà Dup egy egyszerű biztonsági mentést készítő eszköz. Elrejti a "
+"biztonsági mentések helyes módjának (titkosított, külön helyen lévő és "
+"rendszeres) összetettségét. A Restic programot használja a színfalak mögött."
 
 #: data/app.metainfo.xml.in:16
 msgid ""
@@ -1059,23 +896,25 @@ msgstr ""
 "biztonsági mentéshez vagy archiváláshoz való programot keres, akkor arra más "
 "program alkalmasabb lehet."
 
-#: data/app.metainfo.xml.in:96
+#: data/app.metainfo.xml.in:96 data/app.metainfo.xml.in:112
 msgid "Back up your files automatically — set it and forget it"
 msgstr ""
 "Készítsen automatikus biztonsági mentést a fájljairól – állítsa be és "
 "felejtse el a problémát"
 
-#: data/app.metainfo.xml.in:100
-msgid "Restoring is a breeze — browse your files and select which to restore"
+#: data/app.metainfo.xml.in:100 data/app.metainfo.xml.in:116
+msgid ""
+"Restoring is a breeze — choose a backup and then copy files out using your "
+"file manager"
 msgstr ""
-"A helyreállítás gyerekjáték – tallózza a fájljait, és válassza ki, amit "
-"helyreállítana"
+"A helyreállítás gyerekjáték – válasszon egy biztonsági mentést, majd másolja k"
+"i a fájlokat a fájlkezelő használatával"
 
-#: data/app.metainfo.xml.in:104
+#: data/app.metainfo.xml.in:104 data/app.metainfo.xml.in:120
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "Mentsen felhőbe, hálózati kiszolgálóra vagy helyi meghajtóra"
 
-#: data/app.metainfo.xml.in:108
+#: data/app.metainfo.xml.in:108 data/app.metainfo.xml.in:124
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr ""
@@ -1085,144 +924,130 @@ msgstr ""
 #. Translators: Monitor in this sense means something akin to 'watcher', not
 #. a computer screen.  This program acts like a daemon that kicks off
 #. backups at scheduled times.
-#: data/monitor.desktop.in:6 monitor/monitor.vala:132
+#: data/monitor.desktop.in:5 monitor/monitor.vala:132
 msgid "Backup Monitor"
 msgstr "Biztonságimentés-figyelő"
 
-#: data/monitor.desktop.in:7
+#: data/monitor.desktop.in:6
 msgid "Schedules backups at regular intervals"
 msgstr "Ütemezett biztonsági mentés rendszeres időközönként"
 
-#: data/ui/Browser.ui:27 data/ui/Browser.ui:306
-msgid "Files"
-msgstr "Fájlok"
-
-#. Translators: this means scanning the storage location data files, not the source folders
-#: data/ui/Browser.ui:72
-msgid "Scanning backup files…"
-msgstr "Biztonsági mentés fájljainak keresése…"
-
-#: data/ui/Browser.ui:89
+#: data/ui/Browser.blp:40
 msgid "Folder is Empty"
 msgstr "A mappa üres"
 
-#: data/ui/Browser.ui:100
+#: data/ui/Browser.blp:49
 msgid "No Results Found"
 msgstr "Nincs találat"
 
-#: data/ui/Browser.ui:101
+#: data/ui/Browser.blp:50
 msgid "Try a different search"
 msgstr "Próbáljon mást keresni"
 
-#: data/ui/Browser.ui:128
-msgid "_Retry"
-msgstr "Új_rapróbálkozás"
-
-#: data/ui/Browser.ui:165
-msgid "_Connect"
-msgstr "_Kapcsolódás"
-
-#: data/ui/Browser.ui:190
-msgid "Encryption password needed"
-msgstr "Titkosítási jelszó szükséges"
-
-#: data/ui/Browser.ui:204
-msgid "_Enter Password"
-msgstr "Jelszó _megadása"
-
-#: data/ui/Browser.ui:277
-msgid "Installing packages…"
-msgstr "Csomagok telepítése…"
-
-#: data/ui/Browser.ui:392
+#: data/ui/Browser.blp:128
 msgid "Location"
 msgstr "Hely"
 
-#: data/ui/ConfigFolderPage.ui:10
-msgid "Folders"
-msgstr "Mappák"
-
-#: data/ui/ConfigFolderPage.ui:13
-msgid "Add Backed _Up Folder…"
-msgstr "M_entendő mappa hozzáadása…"
-
-#: data/ui/ConfigFolderPage.ui:16
-msgid "Folders to Back Up"
-msgstr "Mentendő mappák"
-
-#: data/ui/ConfigFolderPage.ui:21
+#: data/ui/ConfigExcludeFolderGroup.blp:10
 msgid "Add I_gnored Folder…"
 msgstr "Me_llőzendő mappa hozzáadása…"
 
-#: data/ui/ConfigFolderPage.ui:23
+#: data/ui/ConfigExcludeFolderGroup.blp:12
 msgid "Folders to Ignore"
 msgstr "Mellőzendő mappák"
 
-#: data/ui/ConfigFolderPage.ui:28
+#: data/ui/ConfigExcludeFolderGroup.blp:16
 msgid "These folders are always ignored:"
 msgstr "Ezek a mappák mindig mellőzve lesznek:"
 
-#: data/ui/ConfigFolderPage.ui:73
+#: data/ui/ConfigFolderPage.blp:11
+msgid "Folders"
+msgstr "Mappák"
+
+#: data/ui/ConfigFolderPage.blp:24
 msgid "Re_set All Folders…"
 msgstr "Összes mappa vi_sszaállítása…"
 
-#: data/ui/ConfigFolderRow.ui:37
+#: data/ui/ConfigFolderRow.blp:36
 msgid "Remove"
 msgstr "Eltávolítás"
 
-#: data/ui/ConfigLocationGroup.ui:9
-msgid "Storage"
-msgstr "Tároló"
+#: data/ui/ConfigIncludeFolderGroup.blp:10
+msgid "Add Backed _Up Folder…"
+msgstr "M_entendő mappa hozzáadása…"
 
-#: data/ui/ConfigLocationGroup.ui:31 data/ui/ConfigLocationGroup.ui:62
+#: data/ui/ConfigIncludeFolderGroup.blp:13
+msgid "Folders to Back Up"
+msgstr "Mentendő mappák"
+
+#: data/ui/ConfigLocationGroup.blp:17 data/ui/ConfigLocationGroup.blp:42
+#: data/ui/ConfigLocationGroup.blp:81 data/ui/ConfigLocationGroup.blp:88
+#: data/ui/ConfigLocationGroup.blp:96 data/ui/ConfigLocationGroup.blp:146
+#: data/ui/RestoreTargetDialog.blp:57
+msgid "_Folder"
+msgstr "_Mappa"
+
+#: data/ui/ConfigLocationGroup.blp:27 data/ui/ConfigLocationGroup.blp:52
 msgid "_Reset Account Access"
 msgstr "Fiókhozzáférés _visszaállítása"
 
-#: data/ui/ConfigLocationGroup.ui:82
+#: data/ui/ConfigLocationGroup.blp:67
 msgid "Ser_ver Address"
 msgstr "Kiszolgáló _címe"
 
-#: data/ui/ConfigLocationRow.ui:48
+#: data/ui/ConfigLocationGroup.blp:126
+#| msgid "Remove"
+msgid "_Remote"
+msgstr "_Távoli tároló"
+
+#: data/ui/ConfigLocationGroup.blp:138
+msgid ""
+"Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
+"\">its documentation</a> for how to configure a remote."
+msgstr ""
+"Az Rclone egy fejlett felhős tárolási eszköz. Olvassa el a <a href=\"https://r"
+"clone.org/\">dokumentációját</a> a távoli tároló beállításához."
+
+#: data/ui/ConfigLocationGroup.blp:156
+#| msgid "E_ncryption password"
+msgid "_Reset Config Encryption Password"
+msgstr "A beállítás titkosítási jelszavának _visszaállítása"
+
+#: data/ui/ConfigLocationRow.blp:32
 msgid "_Location"
 msgstr "_Hely"
 
-#: data/ui/HelpButton.ui:28
+#: data/ui/FirstBackupDialog.blp:10
+msgctxt "back up is verb"
+msgid "_Back Up"
+msgstr "_Biztonsági mentés"
+
+#: data/ui/FirstBackupDialog.blp:13
+#| msgid "Open Backups"
+msgid "New Backup"
+msgstr "Új biztonsági mentés"
+
+#: data/ui/FirstBackupDialog.blp:20 data/ui/MainWindow.blp:68
+msgid "Storage"
+msgstr "Tároló"
+
+#: data/ui/HelpButton.blp:26
 msgid "Help"
 msgstr "Súgó"
 
-#: data/ui/MainWindow.ui:27
-msgid "Overview"
-msgstr "Áttekintés"
-
-#: data/ui/OverviewPage.ui:37
-msgid "Storage Location"
-msgstr "Tárolási hely"
-
-#: data/ui/OverviewPage.ui:64
-msgid "_Back Up Now"
-msgstr "_Biztonsági mentés most"
-
-#: data/ui/PassphraseDialog.ui:30
-msgid "Con_tinue"
-msgstr "_Folytatás"
-
-#: data/ui/PreferencesDialog.ui:12
-msgid "General"
-msgstr "Általános"
-
-#: data/ui/PreferencesDialog.ui:18
+#: data/ui/MainWindow.blp:33
 msgid "Schedule"
 msgstr "Ütemező"
 
-#: data/ui/PreferencesDialog.ui:24
+#: data/ui/MainWindow.blp:39
 msgid "Automatic Backup _Frequency"
 msgstr "Automatikus biztonsági mentés _gyakorisága"
 
-#: data/ui/PreferencesDialog.ui:30
+#: data/ui/MainWindow.blp:44
 msgid "_Keep Backups"
 msgstr "Biztonsági mentések meg_tartása"
 
-#: data/ui/PreferencesDialog.ui:37
+#: data/ui/MainWindow.blp:52
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
@@ -1231,48 +1056,126 @@ msgstr ""
 "helyen kevés a tárhely, vagy három hónappal tovább lesznek megtartva, hogy "
 "elkerülje a kapcsolódó biztonsági mentések törlését."
 
-#: data/ui/PreferencesDialog.ui:60
-msgid "Labs"
-msgstr "Labor"
+#: data/ui/OverviewPage.blp:20
+#| msgid "Schedule"
+msgid "_Schedule"
+msgstr "Üte_mezés"
 
-#: data/ui/PreferencesDialog.ui:64
-msgid "Restic"
-msgstr "Restic"
+#: data/ui/OverviewPage.blp:39
+#| msgid "_Folder"
+msgid "_Folders"
+msgstr "_Mappák"
 
-#: data/ui/PrimaryMenuButton.ui:15
+#: data/ui/OverviewPage.blp:56
+#| msgid "Storage Location"
+msgid "Storage _Location"
+msgstr "Tárolási _hely"
+
+#: data/ui/OverviewPage.blp:85
+#| msgid "_Keep Backups"
+msgid "Bro_wse Backups"
+msgstr "Biztonsági mentések _tallózása"
+
+#: data/ui/OverviewPage.blp:94
+msgid "_Back Up Now"
+msgstr "_Biztonsági mentés most"
+
+#: data/ui/PassphraseDialog.blp:19
+msgid "_Password-protect your backup"
+msgstr "_Védje jelszóval a biztonsági mentést"
+
+#: data/ui/PassphraseDialog.blp:34
+msgid "Confir_m password"
+msgstr "Jelszó _megerősítése"
+
+#: data/ui/PassphraseDialog.blp:47
+msgid "Test every two _months"
+msgstr "Ellenőrzés két _havonta"
+
+#: data/ui/PassphraseDialog.blp:54
+msgid "Con_tinue"
+msgstr "_Folytatás"
+
+#: data/ui/PrimaryMenuButton.blp:16
 msgid "Main Menu"
 msgstr "Főmenü"
 
-#: data/ui/PrimaryMenuButton.ui:22
+#: data/ui/PrimaryMenuButton.blp:23
 msgid "_Select All"
 msgstr "Ö_sszes kijelölése"
 
-#: data/ui/PrimaryMenuButton.ui:29
-msgid "_Preferences"
-msgstr "_Beállítások"
-
-#: data/ui/PrimaryMenuButton.ui:33
+#: data/ui/PrimaryMenuButton.blp:31
 msgid "_Keyboard Shortcuts"
 msgstr "_Gyorsbillentyűk"
 
-#: data/ui/PrimaryMenuButton.ui:37
+#: data/ui/PrimaryMenuButton.blp:36
 msgid "_Help"
 msgstr "_Súgó"
 
-#: data/ui/PrimaryMenuButton.ui:41
-msgid "_About Backups"
-msgstr "A Biztonsági mentések _névjegye"
+#: data/ui/PrimaryMenuButton.blp:41
+#| msgid "Déjà Dup Backups"
+msgid "_About Déjà Dup Backups"
+msgstr "A Déjà Dup Biztonsági mentések _névjegye"
 
-#: data/ui/RecentBackupRow.ui:10
+#: data/ui/RecentBackupRow.blp:12
 msgid "Most Recent Backup"
 msgstr "Legfrissebb biztonsági mentés"
 
-#: data/ui/ServerAddressHelp.ui:15
+#: data/ui/RestoreLocationDialog.blp:10
+#| msgid "_Search"
+msgctxt "verb"
+msgid "_Search"
+msgstr "_Keresés"
+
+#: data/ui/RestoreLocationDialog.blp:13
+msgid "Restore From Where?"
+msgstr "Honnan állítson helyre?"
+
+#: data/ui/RestoreTargetDialog.blp:11
+msgid "_Restore"
+msgstr "_Helyreállítás"
+
+#: data/ui/RestoreTargetDialog.blp:14
+msgid "Restore to Where?"
+msgstr "Hova állítson helyre?"
+
+#: data/ui/RestoreTargetDialog.blp:19
+#| msgid "Restore files to _original locations"
+msgid "Restore files to their _original locations"
+msgstr "Fájlok helyreállítása az _eredeti helyükre"
+
+#: data/ui/RestoreTargetDialog.blp:37
+#| msgid "Restore to _specific folder"
+msgid "Restore files to a _specific folder"
+msgstr "Fájlok helyreállítása egy _megadott mappába"
+
+#: data/ui/RestoreTargetWarningButton.blp:22
+msgid "Backups does not have permission to restore the following files:"
+msgstr ""
+"A Biztonsági mentéseknek nincs engedélye a következő fájlok "
+"helyreállításához:"
+
+#: data/ui/RestoreToolbarView.blp:23 data/ui/RestoreToolbarView.blp:25
+msgid "Up"
+msgstr "Fel"
+
+#: data/ui/RestoreToolbarView.blp:32 data/ui/RestoreToolbarView.blp:81
+#| msgid "_Restore"
+msgid "_Restore…"
+msgstr "_Helyreállítás…"
+
+#: data/ui/RestoreToolbarView.blp:49 data/ui/RestoreToolbarView.blp:51
+#: data/ui/RestoreToolbarView.blp:73 data/ui/RestoreToolbarView.blp:96
+#: data/ui/RestoreToolbarView.blp:98
+msgid "Search"
+msgstr "Keresés"
+
+#: data/ui/ServerAddressHelp.blp:15
 msgid "Server Addresses"
 msgstr "Kiszolgálócímek"
 
-#. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
-#: data/ui/ServerAddressHelp.ui:27
+#. Translators: Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
+#: data/ui/ServerAddressHelp.blp:26
 msgid ""
 "Server addresses are made up of a protocol prefix, an address, and sometimes "
 "a path depending on the protocol. Examples:"
@@ -1280,130 +1183,126 @@ msgstr ""
 "A kiszolgálócímek protokoll előtagból, címből, valamint esetenként "
 "útvonalból állnak – a protokolltól függően. Példák:"
 
-#: data/ui/ServerAddressHelp.ui:53
+#: data/ui/ServerAddressHelp.blp:50
 msgid "Available Protocols"
 msgstr "Elérhető protokollok"
 
-#: data/ui/ServerAddressHelp.ui:66
+#: data/ui/ServerAddressHelp.blp:60
 msgid "AppleTalk"
 msgstr "AppleTalk"
 
-#: data/ui/ServerAddressHelp.ui:76
+#: data/ui/ServerAddressHelp.blp:70
 msgid "File Transfer Protocol"
 msgstr "Fájlátviteli protokoll (FTP)"
 
-#: data/ui/ServerAddressHelp.ui:86
+#: data/ui/ServerAddressHelp.blp:80
 msgid "Network File System"
 msgstr "Hálózati fájlrendszer (NFS)"
 
-#: data/ui/ServerAddressHelp.ui:96
+#: data/ui/ServerAddressHelp.blp:90
 msgid "Samba"
 msgstr "Samba"
 
-#: data/ui/ServerAddressHelp.ui:106
+#: data/ui/ServerAddressHelp.blp:100
 msgid "SSH File Transfer Protocol"
 msgstr "SSH fájlátviteli protokoll"
 
-#: data/ui/ServerAddressHelp.ui:116
+#: data/ui/ServerAddressHelp.blp:110
 msgid "WebDAV"
 msgstr "WebDAV"
 
-#: data/ui/ServerAddressHelp.ui:126
+#: data/ui/ServerAddressHelp.blp:120
 msgid "Prefix"
 msgstr "Előtag"
 
-#. Translators: do not translate ftp:// and ftps://
-#: data/ui/ServerAddressHelp.ui:149
+#. Translators: Translators: do not translate ftp:// and ftps://
+#: data/ui/ServerAddressHelp.blp:141
 msgid "ftp:// or ftps://"
 msgstr "ftp:// vagy ftps://"
 
-#: data/ui/ServerAddressHelp.ui:169
+#: data/ui/ServerAddressHelp.blp:161
 msgid "smb://"
 msgstr "smb://"
 
-#. Translators: do not translate sftp:// and ssh://
-#: data/ui/ServerAddressHelp.ui:179
+#. Translators: Translators: do not translate sftp:// and ssh://
+#: data/ui/ServerAddressHelp.blp:172
 msgid "sftp:// or ssh://"
 msgstr "sftp:// vagy ssh://"
 
-#. Translators: do not translate dav:// and davs://
-#: data/ui/ServerAddressHelp.ui:189
+#. Translators: Translators: do not translate dav:// and davs://
+#: data/ui/ServerAddressHelp.blp:183
 msgid "dav:// or davs://"
 msgstr "dav:// vagy davs://"
 
-#: data/ui/SnapBanner.ui:11
-msgid "_Learn More"
-msgstr "_Tudjon meg többet"
+#: data/ui/SnapshotsPage.blp:51
+#| msgid "No backup files found"
+msgid "No Backups Found"
+msgstr "Nem találhatóak biztonsági mentések"
 
-#: data/ui/TimeCombo.ui:15
-msgid "_Date"
-msgstr "Dát_um"
+#: data/ui/SnapshotsPage.blp:52
+#| msgid "This storage location is not yet supported."
+msgid "This storage location is empty"
+msgstr "Ez a tárolási hely üres"
 
-#: data/ui/WelcomePage.ui:17
-msgid "Welcome to Backups"
-msgstr "Üdvözli a Biztonsági mentések"
+#: data/ui/WelcomePage.blp:40
+#| msgid "Create Your First _Backup"
+msgid "Create Your First _Backup…"
+msgstr "Első _biztonsági mentés létrehozása…"
 
-#: data/ui/WelcomePage.ui:40
-msgid "Create Your First _Backup"
-msgstr "Első _biztonsági mentés létrehozása"
+#: data/ui/WelcomePage.blp:63
+#| msgid "_Restore From a Previous Backup"
+msgid "_Restore From a Previous Backup…"
+msgstr "_Helyreállítás egy előző biztonsági mentésből…"
 
-#: data/ui/WelcomePage.ui:61
-msgid "_Restore From a Previous Backup"
-msgstr "_Helyreállítás egy előző biztonsági mentésből"
-
-#: data/ui/help-overlay.ui:16
+#: data/ui/shortcuts-dialog.blp:12
 msgctxt "shortcut window"
 msgid "General"
 msgstr "Általános"
 
-#: data/ui/help-overlay.ui:20
+#: data/ui/shortcuts-dialog.blp:16
 msgctxt "shortcut window"
 msgid "Show help"
 msgstr "Súgó megjelenítése"
 
-#: data/ui/help-overlay.ui:26
+#: data/ui/shortcuts-dialog.blp:21
 msgctxt "shortcut window"
 msgid "Open menu"
 msgstr "Menü megnyitása"
 
-#: data/ui/help-overlay.ui:32
+#: data/ui/shortcuts-dialog.blp:26
 msgctxt "shortcut window"
 msgid "Quit"
 msgstr "Bezárás"
 
-#: data/ui/help-overlay.ui:38
-msgctxt "shortcut window"
-msgid "Preferences"
-msgstr "Beállítások"
-
-#: data/ui/help-overlay.ui:44
+#: data/ui/shortcuts-dialog.blp:31
 msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "Gyorsbillentyűk"
 
-#: data/ui/help-overlay.ui:51
+#: data/ui/shortcuts-dialog.blp:36
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
 msgstr "Mentett fájlok tallózása"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/shortcuts-dialog.blp:40
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "Keresés"
 
-#: data/ui/help-overlay.ui:61
+#: data/ui/shortcuts-dialog.blp:45
 msgctxt "shortcut window"
-msgid "Go back"
-msgstr "Ugrás vissza"
+msgid "Go up"
+msgstr "Ugrás fel"
 
-#: data/ui/help-overlay.ui:67
+#: data/ui/shortcuts-dialog.blp:50
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "Összes kijelölése"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:495
+#. translators: this is "folder-name on server-host"
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:555
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s ezen: %2$s"
@@ -1411,19 +1310,19 @@ msgstr "%1$s ezen: %2$s"
 #: libdeja/BackendDrive.vala:83
 #, c-format
 msgid "Backup will begin when %s is connected."
-msgstr "A biztonsági mentés elindul, amint %s csatlakozik."
+msgstr "A biztonsági mentés elindul, amint a(z) %s kapcsolódik."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:164
+#: libdeja/BackendDrive.vala:251 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
-msgstr "A tárolási hely elérhetetlen"
+msgstr "A tárolási hely nem érhető el"
 
-#: libdeja/BackendDrive.vala:250
+#: libdeja/BackendDrive.vala:251
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
-msgstr "Várakozás %s kapcsolódására…"
+msgstr "Várakozás a(z) „%s” kapcsolódására…"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:164
+#: libdeja/BackendRclone.vala:43 monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr ""
 "A biztonsági mentés megkezdődik, amikor a hálózati kapcsolat elérhetővé "
@@ -1440,8 +1339,8 @@ msgid ""
 "This folder cannot be used as a storage location because Backups does not "
 "have access to it."
 msgstr ""
-"Ez a mappa nem használható tárolási helyként, mert a Biztonsági mentéseknek"
-" nincs hozzáférése."
+"Ez a mappa nem használható tárolási helyként, mert a Biztonsági mentéseknek "
+"nincs hozzáférése."
 
 #. Translators: %s is a folder.
 #: libdeja/BackendMicrosoft.vala:73
@@ -1450,7 +1349,7 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s a Microsoft OneDrive-on"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:116
+#: libdeja/BackendMicrosoft.vala:100
 msgid "You must provide a Microsoft OneDrive folder."
 msgstr "Meg kell adnia egy Microsoft OneDrive mappát."
 
@@ -1472,10 +1371,50 @@ msgstr "%s hitelesítési adatok a Déjà Dup számára"
 #. Translators: %s is a brand name like Google or Microsoft
 #: libdeja/BackendOAuth.vala:260
 #, c-format
-msgid "You first need to allow Backups to access your %s account."
+msgid "Access to your %s account is required"
+msgstr "Hozzáférés szükséges a(z) %s-fiókjához"
+
+#. Translators: %s is a brand name like Google or Microsoft
+#: libdeja/BackendOAuth.vala:262
+#, c-format
+#| msgid "Grant Access"
+msgid "Grant Access to %s"
+msgstr "Hozzáférés megadása ehhez: %s"
+
+#. Translators: %s is a folder.
+#: libdeja/BackendRclone.vala:69
+#, c-format
+msgid "%s with Rclone"
+msgstr "%s az Rclone-nal"
+
+#: libdeja/BackendRclone.vala:84
+msgid "An Rclone remote needs to be set."
+msgstr "Be kell állítani egy Rclone távoli tárolót."
+
+#: libdeja/BackendRclone.vala:195
+#| msgid "Backup encryption password"
+msgid "Rclone config encryption password"
+msgstr "Az Rclone beállításának titkosítási jelszava"
+
+#: libdeja/BackendRclone.vala:227
+msgid "Your Rclone config file is encrypted. Please provide its password."
+msgstr "Az Rclone beállítófájlja titkosítva van. Adja meg a jelszavát."
+
+#: libdeja/BackendRclone.vala:228
+#| msgid "E_ncryption password"
+msgid "Rclone Config Encryption _Password"
+msgstr "Rclone beállításának titkosítási jelszava"
+
+#: libdeja/BackendRclone.vala:229
+#| msgid "Wrong encryption password. Try again."
+msgid "Wrong Rclone config encryption password. Try again."
+msgstr "Hibás titkosítási jelszó az Rclone beállításához. Próbálja újra."
+
+#: libdeja/BackendRclone.vala:237
+#, c-format
+msgid "Rclone remote '%s' needs to be configured in Rclone first."
 msgstr ""
-"Először engedélyeznie kell, hogy a Biztonsági mentések hozzáférjen a(z) %s "
-"fiókjához."
+"A(z) „%s” Rclone távoli tárolót először be kell állítani az Rclone programban."
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
@@ -1538,26 +1477,26 @@ msgstr ""
 "A Samba hálózati helyeknek gépnevet és megosztásnevet is tartalmaznia kell."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:551
+#: libdeja/CommonUtils.vala:611
 #, c-format
 msgid "Home (%s)"
 msgstr "Saját mappa (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:556
+#: libdeja/CommonUtils.vala:616
 msgid "Home"
 msgstr "Saját mappa"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:561
+#: libdeja/CommonUtils.vala:621
 msgid "Trash"
 msgstr "Kuka"
 
-#: libdeja/CommonUtils.vala:623
+#: libdeja/CommonUtils.vala:685
 msgid "Backup encryption password"
 msgstr "Biztonsági mentést titkosító jelszó"
 
-#: libdeja/InstallEnvFlatpak.vala:111
+#: libdeja/InstallEnvFlatpak.vala:115
 msgid ""
 "Make sure Backups has permission to run in the background in your desktop "
 "session’s settings and try again."
@@ -1567,37 +1506,92 @@ msgstr ""
 "újra."
 
 #. no portal support :(
-#: libdeja/InstallEnvFlatpak.vala:176
+#: libdeja/InstallEnvFlatpak.vala:180
 msgid ""
 "Your desktop session does not support automatically starting Flatpak apps."
 msgstr ""
 "Az asztali munkamenete nem támogatja a Flatpak-alkalmazások automatikus "
 "indítását."
 
-#: libdeja/Operation.vala:47
+#: libdeja/MountManager.vala:39
+msgid ""
+"The fusermount command is required, but was not found. Please install FUSE."
+msgstr "A fusermount parancs szükséges, de nem található. Telepítse a FUSE-t."
+
+#: libdeja/Operation.vala:61
 msgid "Backing up…"
 msgstr "Biztonsági mentés…"
 
-#: libdeja/Operation.vala:51
+#: libdeja/Operation.vala:63
+msgid "Restoring…"
+msgstr "Helyreállítás…"
+
+#: libdeja/Operation.vala:65
 msgid "Checking for backups…"
 msgstr "Biztonsági mentések ellenőrzése…"
 
-#: libdeja/Operation.vala:53
+#: libdeja/Operation.vala:67
 msgid "Listing files…"
 msgstr "Fájlok listázása…"
 
-#: libdeja/Operation.vala:55 libdeja/Operation.vala:86
-#: libdeja/duplicity/DuplicityJob.vala:313
-#: libdeja/duplicity/DuplicityJob.vala:324
-#: libdeja/duplicity/DuplicityJob.vala:360
+#: libdeja/Operation.vala:70 libdeja/OperationBackup.vala:46
+msgid "Verifying backup…"
+msgstr "A biztonsági mentés ellenőrzése…"
+
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:303
+#: libdeja/duplicity/DuplicityJob.vala:314
+#: libdeja/duplicity/DuplicityJob.vala:350
 msgid "Preparing…"
 msgstr "Előkészítés…"
 
-#: libdeja/Operation.vala:106
+#: libdeja/Operation.vala:141
 msgid "Custom tool setup failed."
-msgstr "Az egyéni eszköz beállítása sikertelen."
+msgstr "Nem sikerült az egyéni eszköz beállítása."
 
-#: libdeja/OperationBackup.vala:27
+#: libdeja/Operation.vala:269
+msgid "Once granted, Backups will automatically continue"
+msgstr "Ha megadta, akkor a biztonsági mentések automatikusan folytatódnak"
+
+#: libdeja/Operation.vala:272
+#| msgid ""
+#| "(Note that you will have to grant access every time because your desktop "
+#| "session does not support saving credentials.)"
+msgid ""
+"Note that you will have to grant access every time because your desktop "
+"session does not support saving credentials"
+msgstr ""
+"Ne feledje, hogy minden alkalommal engedélyeznie kell a hozzáférést, mert az "
+"asztali munkamenete nem támogatja a hitelesítési adatok mentését"
+
+#: libdeja/Operation.vala:277
+#| msgid "_Grant Access"
+msgid "_Grant Access…"
+msgstr "_Hozzáférés megadása…"
+
+#: libdeja/Operation.vala:613
+msgid "In order to continue, the following packages need to be installed:"
+msgstr "A folytatáshoz telepíteni kell az alábbi csomagokat:"
+
+#: libdeja/Operation.vala:617
+#| msgid "In order to continue, the following packages need to be installed:"
+msgid "Required packages need to be installed."
+msgstr "A szükséges csomagokat telepíteni kell."
+
+#: libdeja/Operation.vala:618
+#| msgid "Require Password?"
+msgid "Required Packages"
+msgstr "Szükséges csomagok"
+
+#: libdeja/Operation.vala:618
+msgctxt "verb"
+msgid "_Install"
+msgstr "_Telepítés"
+
+#: libdeja/Operation.vala:640
+msgid "Installing packages…"
+msgstr "Csomagok telepítése…"
+
+#: libdeja/OperationBackup.vala:29
 msgid ""
 "Could not back up the following files.  Please make sure you are able to "
 "open them."
@@ -1605,9 +1599,13 @@ msgstr ""
 "Nem sikerült biztonsági mentést készíteni a következő fájlokról. Győződjön "
 "meg arról, hogy meg tudja-e ezeket nyitni."
 
-#: libdeja/OperationBackup.vala:44 libdeja/OperationVerify.vala:39
-msgid "Verifying backup…"
-msgstr "A biztonsági mentés ellenőrzése…"
+#: libdeja/OperationBackup.vala:70
+msgid ""
+"The following folders cannot be backed up because Backups does not have "
+"access to them:"
+msgstr ""
+"A következő mappákról nem készíthető biztonsági mentés, mert a Biztonsági "
+"mentések nem fér hozzájuk:"
 
 #: libdeja/OperationRestore.vala:35
 msgid "Restoring files…"
@@ -1628,18 +1626,22 @@ msgid ""
 "%s backups are not supported in this release. Try using another storage "
 "location."
 msgstr ""
-"A(z) %s biztonsági mentések nem támogatottak ebben a kiadásban. Próbáljon"
-" másik tárolóhelyet használni."
+"A(z) %s biztonsági mentések nem támogatottak ebben a kiadásban. Próbáljon "
+"másik tárolóhelyet használni."
 
 #. Error case (unrecognized files)
-#: libdeja/ToolSupport.vala:127
-msgid "Unrecognized files in storage location. Choose an empty folder instead."
+#: libdeja/ToolSupport.vala:125
+#, c-format
+#| msgid ""
+#| "Unrecognized files in storage location. Choose an empty folder instead."
+msgid ""
+"Unrecognized file in storage location: '%s'. Choose an empty folder instead."
 msgstr ""
-"Felismerhetetlen fájlok vannak a tárolási helyen. Válasszon inkább egy üres"
-" mappát."
+"Felismerhetetlen fájlok vannak ezen a tárolási helyen: „%s”. Válasszon "
+"inkább egy üres mappát."
 
-#: libdeja/duplicity/DuplicityJob.vala:75
-#: libdeja/duplicity/DuplicityJob.vala:136
+#: libdeja/duplicity/DuplicityJob.vala:77
+#: libdeja/duplicity/DuplicityJob.vala:138
 msgid "Paused (no network)"
 msgstr "Szüneteltetve (nincs hálózat)"
 
@@ -1647,21 +1649,21 @@ msgstr "Szüneteltetve (nincs hálózat)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:489 libdeja/restic/ResticJob.vala:335
+#: libdeja/duplicity/DuplicityJob.vala:475 libdeja/restic/ResticJob.vala:337
 msgid "Backup location is too small."
 msgstr "A biztonsági mentés helye túl kicsi."
 
-#: libdeja/duplicity/DuplicityJob.vala:490 libdeja/restic/ResticJob.vala:336
+#: libdeja/duplicity/DuplicityJob.vala:476 libdeja/restic/ResticJob.vala:338
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Próbálkozzon egy legalább %s szabad területtel rendelkező hellyel."
 
-#: libdeja/duplicity/DuplicityJob.vala:491
+#: libdeja/duplicity/DuplicityJob.vala:477
 msgid "(Space for two full backups is required.)"
 msgstr "(Két teljes biztonsági mentésnek elegendő hely szükséges.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:512
+#: libdeja/duplicity/DuplicityJob.vala:498
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
@@ -1669,7 +1671,7 @@ msgstr ""
 "A biztonsági mentésre kiválasztott helyen nincs elég szabad kapacitás. "
 "Legalább %s felszabadítása szükséges."
 
-#: libdeja/duplicity/DuplicityJob.vala:514
+#: libdeja/duplicity/DuplicityJob.vala:500
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1678,8 +1680,8 @@ msgstr ""
 "A biztonsági mentésre kiválasztott helyen nincs elég szabad kapacitás. "
 "Próbálkozzon egy legalább %s szabad területtel rendelkező hellyel."
 
+#: libdeja/duplicity/DuplicityJob.vala:520
 #: libdeja/duplicity/DuplicityJob.vala:534
-#: libdeja/duplicity/DuplicityJob.vala:548
 msgid "Cleaning up…"
 msgstr "Tisztítás…"
 
@@ -1690,33 +1692,42 @@ msgstr "Tisztítás…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#. Sometimes Restic doesn't emit an exit_error message like it should.
-#. But we only care if we can detect/process the code.
-#. It also returns an error without an actual message in cases like
-#. restoring where there are some per-file errors, which we don't want
-#. to handle as an error. So we only process this if the code is above 1.
-#. Generic ToolInstance handling will handle the 1 case.
-#: libdeja/duplicity/DuplicityJob.vala:640
-#: libdeja/duplicity/DuplicityJob.vala:1035 libdeja/libtool/ToolJoblet.vala:114
-#: libdeja/restic/ResticInstance.vala:130
+#: libdeja/duplicity/DuplicityJob.vala:626
+#: libdeja/duplicity/DuplicityJob.vala:1027 libdeja/libtool/ToolJoblet.vala:102
+#: libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "Ismeretlen hiba lépett fel."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:850
+#: libdeja/duplicity/DuplicityJob.vala:836
 msgid "Bad encryption password."
-msgstr "Rossz titkosítási jelszó."
+msgstr "Hibás titkosítási jelszó."
+
+#. GPG does not expose the true reason in a machine-readable way for duplicity
+#. to pass on.  So we try to find out why it failed by looking for the
+#. "bad session key" error message that is given if the password was incorrect.
+#. Any other error should be presented to the user so they can maybe fix it
+#. (bad configuration files or something).
+#. We also check the English string in case there's a language misconfig
+#. and gpg isn't giving us the translated strings.
+#: libdeja/duplicity/DuplicityJob.vala:849
+msgid "No secret key"
+msgstr "Nincs titkos kulcs"
+
+#: libdeja/duplicity/DuplicityJob.vala:851
+msgid "Bad session key"
+msgstr "Hibás munkamenetkulcs"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:899
+#: libdeja/duplicity/DuplicityJob.vala:887
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr ""
 "Nem állítható helyre: „%s”. A fájl nem található meg a biztonsági mentésben"
 
-#: libdeja/duplicity/DuplicityJob.vala:910
+#: libdeja/duplicity/DuplicityJob.vala:898
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1726,57 +1737,66 @@ msgstr ""
 "A meglévő biztonsági mentés neve %s, de a jelenlegi gépnév %s. Ha ez nem "
 "várt fejlemény, inkább készítsen biztonsági mentést egy másik helyre."
 
-#: libdeja/duplicity/DuplicityJob.vala:913
-msgid "Computer name changed"
+#: libdeja/duplicity/DuplicityJob.vala:901
+msgid "Unexpected computer name encountered"
+msgstr "Váratlan számítógépnév észlelve"
+
+#: libdeja/duplicity/DuplicityJob.vala:902
+#| msgid "Computer name changed"
+msgid "Computer Name Changed"
 msgstr "A számítógép neve megváltozott"
 
-#: libdeja/duplicity/DuplicityJob.vala:948
+#: libdeja/duplicity/DuplicityJob.vala:940
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Hozzáférés megtagadva a következő készítése közben: „%s”."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:952
-#: libdeja/duplicity/DuplicityJob.vala:956
+#: libdeja/duplicity/DuplicityJob.vala:944
+#: libdeja/duplicity/DuplicityJob.vala:948
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Hozzáférés megtagadva a következő olvasása közben: „%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:960
+#: libdeja/duplicity/DuplicityJob.vala:952
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Hozzáférés megtagadva a következő törlése közben: „%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:967
+#: libdeja/duplicity/DuplicityJob.vala:959
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "A biztonsági mentés helye nem létezik: „%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:973
-#: libdeja/duplicity/DuplicityJob.vala:1006
+#: libdeja/duplicity/DuplicityJob.vala:965
+#: libdeja/duplicity/DuplicityJob.vala:998
 msgid "No space left."
 msgstr "Nincs több hely."
 
-#: libdeja/duplicity/DuplicityJob.vala:995
+#: libdeja/duplicity/DuplicityJob.vala:987
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Hiba a(z) „%s” fájl olvasásakor."
 
-#: libdeja/duplicity/DuplicityJob.vala:997
+#: libdeja/duplicity/DuplicityJob.vala:989
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Hiba a(z) „%s” fájl írásakor."
 
-#: libdeja/duplicity/DuplicityJob.vala:1008
+#: libdeja/duplicity/DuplicityJob.vala:1000
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Nem maradt több hely itt: „%s”."
 
-#: libdeja/duplicity/DuplicityJob.vala:1066
+#: libdeja/duplicity/DuplicityJob.vala:1008
+msgid "No backup files found"
+msgstr "Nem találhatóak biztonsági mentési fájlok"
+
+#: libdeja/duplicity/DuplicityJob.vala:1058
 msgid "Uploading…"
 msgstr "Feltöltés…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1527
+#: libdeja/duplicity/DuplicityJob.vala:1519
 msgid "could not restore test file"
 msgstr "nem sikerült helyreállítani a tesztfájlt"
 
@@ -1791,43 +1811,54 @@ msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
 "version %d.%d.%.2d"
 msgstr ""
-"A biztonsági mentéshez legalább %d.%d.%.2d verziójú duplicity programra van"
-" szükség, de csak %d.%d.%.2d található."
+"A biztonsági mentéshez legalább %d.%d.%.2d verziójú duplicity programra van "
+"szükség, de csak %d.%d.%.2d található."
 
 #: libdeja/duplicity/DuplicityPlugin.vala:71
 msgid "Could not understand duplicity version."
 msgstr "Nem sikerült értelmezni a duplicity verzióját."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:106
+#: libdeja/duplicity/DuplicityPlugin.vala:100
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
 msgstr ""
-"Ez a tárolási hely már nem támogatott. Továbbra is használhatja közvetlenül a"
-" duplicity programot, hogy mentse és helyreállítsa a fájljait."
+"Ez a tárolási hely már nem támogatott. Továbbra is használhatja közvetlenül "
+"a duplicity programot, hogy mentse és helyreállítsa a fájljait."
 
-#: libdeja/libtool/ToolJoblet.vala:124
+#: libdeja/libtool/ToolJoblet.vala:112
 #, c-format
 msgid "An error occurred while validating your backup: ‘%s’."
 msgstr "Hiba történt a biztonsági mentés ellenőrzése során: „%s”."
 
-#: libdeja/libtool/ToolJoblet.vala:126
+#: libdeja/libtool/ToolJoblet.vala:114
 msgid "The backup might be corrupted."
 msgstr "A biztonsági mentés sérült lehet."
 
-#: libdeja/libtool/ToolJoblet.vala:128
+#: libdeja/libtool/ToolJoblet.vala:116
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr ""
 "Vizsgálja meg a problémát, vagy indítson egy új, különálló biztonsági "
 "mentést."
 
-#: libdeja/restic/ResticJob.vala:177
+#: libdeja/restic/ResticJob.vala:185
 #, c-format
 msgid "Could not find storage location ‘%s’."
 msgstr "Nem sikerült megtalálni a(z) „%s” tárolási helyet."
 
+#: libdeja/restic/ResticJob.vala:530
+#| msgid "This storage location is not yet supported."
+msgid "The storage location is out of space but busy."
+msgstr "A tárolási helyen nincs szabad hely, de elfoglalt."
+
+#: libdeja/restic/ResticJob.vala:531
+msgid "Try closing any open file manager windows and try again."
+msgstr ""
+"Próbáljon meg bezárni minden megnyitott fájlkezelő ablakot, és próbálja meg új"
+"ra."
+
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:589
+#: libdeja/restic/ResticJob.vala:610
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "külső"
@@ -1850,7 +1881,7 @@ msgstr ""
 msgid "Could not understand restic version."
 msgstr "Nem sikerült értelmezni a restic verzióját."
 
-#: libdeja/restic/ResticPlugin.vala:121
+#: libdeja/restic/ResticPlugin.vala:115
 msgid "This storage location is not yet supported."
 msgstr "Ez a tárolási hely még nem támogatott."
 
