@@ -35,7 +35,7 @@ fi
 FD_ARGS=
 if [ -n "$_FUSE_COMMFD" ]; then
   FD_ARGS="--env=_FUSE_COMMFD=${_FUSE_COMMFD}"
-  [ "$_FUSE_COMMFD" -gt 2 ] && FD_ARGS+=" --forward-fd=${_FUSE_COMMFD}"
+  [ "$_FUSE_COMMFD" -gt 2 ] && FD_ARGS="$FD_ARGS --forward-fd=${_FUSE_COMMFD}"
 fi
 
 # Inspired by:
