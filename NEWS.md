@@ -3,7 +3,8 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
-# 49.rc
+# 49.0
+- Restic: fix bashism in fusermount script that mounts restore files
 - Restic: surface some errors that were slipping through the cracks
 
 # 49.beta
