@@ -86,8 +86,8 @@ internal abstract class ToolInstance : Object
   bool reading_done;
   bool process_done;
   int status;
-  int stdout;
-  int stderr;
+  int dd_stdout;
+  int dd_stderr;
   MainLoop read_loop;
 
   ~ToolInstance()
@@ -143,7 +143,7 @@ internal abstract class ToolInstance : Object
                                       // and helps restic with rclone support.
                                       Posix.setsid();
                                    },
-                                   out child_pid, null, out stdout, out stderr);
+                                   out child_pid, null, out dd_stdout, out dd_stderr);
 
     var cmd_msg = "Running the following tool (%i) command: %s".printf(
       (int)child_pid, user_cmd
@@ -219,10 +219,10 @@ internal abstract class ToolInstance : Object
     *
     * Stream initiated either from log file or pipe
     */
-    var err_stream = new UnixInputStream(stderr, true);
+    var err_stream = new UnixInputStream(dd_stderr, true);
     var err_reader = new DataInputStream(err_stream);
 
-    var out_stream = new UnixInputStream(stdout, true);
+    var out_stream = new UnixInputStream(dd_stdout, true);
     var out_reader = new DataInputStream(out_stream);
 
     // This loop goes on while rest of class is doing its work.  We ref
