@@ -126,6 +126,13 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
+    <release version="49.0" date="2025-09-13">
+      <description>
+        <p>Restic is now always enabled by default, the UI has had an overhaul,
+           and restoring with Restic now uses your native file manager</p>
+      </description>
+      <url>https://gitlab.gnome.org/World/deja-dup/-/releases/49.0</url>
+    </release>
     <release version="49~beta" date="2025-08-16" type="development">
       <description>
         <p>Use new shortcuts dialog, use nice &amp; ionice more, and warn

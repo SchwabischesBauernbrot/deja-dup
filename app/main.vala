@@ -275,24 +275,19 @@ public class DejaDupApp : Adw.Application
     dialog.issue_url = "https://gitlab.gnome.org/World/deja-dup/-/issues/new";
     dialog.license_type = Gtk.License.GPL_3_0;
     dialog.release_notes = """
-      <p>49.beta</p>
-      <ul>
-        <li>Use new libadwaita shortcut dialog</li>
-        <li>Use nice &amp; ionice on subprocesses in more cases</li>
-        <li>Rclone: confirm remotes are actually valid before trying to use them</li>
-        <li>Duplicity: support ~/.cache/deja-dup being a symlink</li>
-      </ul>
-      <p>49.alpha</p>
+      <p>49.0</p>
       <ul>
         <li>Enable Restic by default in all builds</li>
         <li>Redesign the UI to be a bit more modern</li>
-        <li>Fix stale "last backed up" timestamps when open for more than a
-            day</li>
+        <li>Fix stale "last backed up" timestamps when open for more than a day</li>
         <li>Tweak when automatic backups are scheduled to be less surprising
             (base them directly off the last backup, not off predetermined windows)</li>
+        <li>Use nice &amp; ionice on subprocesses in more cases</li>
+        <li>Rclone: confirm remotes are actually valid before trying to use them</li>
         <li>Restic: use the file manager instead of our custom browser when
             restoring</li>
-        <li>Restic: fix cache files accidentally being included in backup</li>
+        <li>Restic: surface some errors that were slipping through the cracks</li>
+        <li>Duplicity: support ~/.cache/deja-dup being a symlink</li>
       </ul>
     """;
     dialog.translator_credits = _("translator-credits");
