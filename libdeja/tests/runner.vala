@@ -432,7 +432,8 @@ string run_script(string in)
   string errstr;
   int status;
   try {
-    Process.spawn_sync(null, {"sh", "-c", in}, null, 0, null, out output, out errstr, out status);
+    Process.spawn_sync(null, {"sh", "-c", in}, null, SpawnFlags.SEARCH_PATH,
+                       null, out output, out errstr, out status);
     if (output != null && output != "")
       print("Output from script: '%s'\n", output);
     if (errstr != null && errstr != "")
