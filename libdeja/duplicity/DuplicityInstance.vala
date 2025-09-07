@@ -103,9 +103,14 @@ internal class DuplicityInstance : Object
     // We already are pretty sure we don't have other duplicities in our
     // archive directories, because we use our own and we ensure we only have
     // one deja-dup running at a time via DBus.
-    var lockfile_glob = Shell.quote(cache_dir) + "/*/lockfile.lock";
-    if (Posix.system("/bin/rm -f " + lockfile_glob) != 0)
-      warning("Could not delete '%s'", lockfile_glob);
+    var lockfile_pattern = cache_dir + "/*/lockfile\\.lock";
+    var lockfiles = Posix.Glob();
+    if (lockfiles.glob(lockfile_pattern, Posix.GLOB_NOSORT) == 0) {
+      for (i = 0; i < lockfiles.pathc; i++) {
+        if (FileUtils.remove(lockfiles.pathv[i]) != 0)
+          warning("Could not delete '%s'", lockfiles.pathv[i]);
+      }
+    }
 
     Process.spawn_async_with_pipes(null, real_argv, real_envp,
                         SpawnFlags.SEARCH_PATH |
