@@ -13,16 +13,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
-"POT-Creation-Date: 2025-07-06 00:59+0000\n"
-"PO-Revision-Date: 2025-07-13 08:00+0300\n"
-"Last-Translator: Emin Tufan Çetin <etcetin@gmail.com>\n"
+"POT-Creation-Date: 2025-08-24 23:41+0000\n"
+"PO-Revision-Date: 2025-08-28 21:57+0300\n"
+"Last-Translator: Sabri Ünal <yakushabb@gmail.com>\n"
 "Language-Team: Türkçe <takim@gnome.org.tr>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.6\n"
 
 #: app/Background.vala:79
 msgid "Cannot back up automatically"
@@ -416,11 +416,11 @@ msgstr "Parola anımsanmıyor"
 msgid "Your desktop session does not support saving passwords."
 msgstr "Masaüstü oturumunuz parolaları kaydetmeyi desteklemiyor."
 
-#: app/SnapshotsPage.vala:125
+#: app/SnapshotsPage.vala:136
 msgid "Try closing any open file manager windows and trying again."
 msgstr "Tüm açık dosya yönetici pencerelerini kapatın ve yeniden deneyin."
 
-#: app/SnapshotsPage.vala:129
+#: app/SnapshotsPage.vala:140
 msgid "Failed to Open Backup"
 msgstr "Yedek açılamadı"
 
@@ -436,7 +436,7 @@ msgstr "Sürümü göster"
 msgid "Immediately start a backup"
 msgstr "Hemen yedekleme başlat"
 
-#: app/main.vala:293
+#: app/main.vala:299
 msgid "translator-credits"
 msgstr "Emin Tufan Çetin <etcetin@gmail.com>"
 
@@ -445,28 +445,28 @@ msgstr "Emin Tufan Çetin <etcetin@gmail.com>"
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:353 data/app.metainfo.xml.in:11 data/ui/MainWindow.blp:11
+#: app/main.vala:359 data/app.metainfo.xml.in:11 data/ui/MainWindow.blp:11
 #: data/ui/OverviewPage.blp:11 data/ui/WelcomePage.blp:11
 msgid "Déjà Dup Backups"
 msgstr "Déjà Dup Yedekleri"
 
-#: data/app.desktop.in:6 data/ui/SnapshotsPage.blp:11
+#: data/app.desktop.in:5 data/ui/SnapshotsPage.blp:11
 msgid "Backups"
 msgstr "Yedekler"
 
-#: data/app.desktop.in:7 data/app.metainfo.xml.in:12
+#: data/app.desktop.in:6 data/app.metainfo.xml.in:12
 msgid "Protect yourself from data loss"
 msgstr "Kendinizi veri yitiminden koruyun"
 
 #. These keywords are used when searching for applications in dashes, etc.
 #. Keep the English keywords and add your own keywords in your language, separated by semicolons.
-#: data/app.desktop.in:27
+#: data/app.desktop.in:26
 msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
 msgstr ""
 "déjà;deja;dup;archive;archiving;backup;backups;back up;arşiv;arşivleme;yedek;"
 "yedekle;yedekleme;"
 
-#: data/app.desktop.in:35
+#: data/app.desktop.in:34
 msgid "Back Up"
 msgstr "Yedekle"
 
@@ -823,11 +823,11 @@ msgstr ""
 "odaklanmıştır. Eğer tam sistem yedekleme veya arşivleme programına "
 "gereksiniyorsanız başka yeek uygulamalarını yeğleyebilirsiniz."
 
-#: data/app.metainfo.xml.in:96
+#: data/app.metainfo.xml.in:96 data/app.metainfo.xml.in:112
 msgid "Back up your files automatically — set it and forget it"
 msgstr "Dosyalarınızı kendiliğinden yedekleyin — ayarlayın ve unutun"
 
-#: data/app.metainfo.xml.in:100
+#: data/app.metainfo.xml.in:100 data/app.metainfo.xml.in:116
 msgid ""
 "Restoring is a breeze — choose a backup and then copy files out using your "
 "file manager"
@@ -835,11 +835,11 @@ msgstr ""
 "Geri yüklemek çocuk oyuncağı — yedek seçin ve dosyaları dosya yöneticinizi "
 "kullanarak dışarı kopyalayın"
 
-#: data/app.metainfo.xml.in:104
+#: data/app.metainfo.xml.in:104 data/app.metainfo.xml.in:120
 msgid "Back up to the cloud, a network server, or a local drive"
 msgstr "Buluta, ağ sunucusuna veya yerel sürücüye yedekleyin"
 
-#: data/app.metainfo.xml.in:108
+#: data/app.metainfo.xml.in:108 data/app.metainfo.xml.in:124
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr ""
@@ -849,11 +849,11 @@ msgstr ""
 #. Translators: Monitor in this sense means something akin to 'watcher', not
 #. a computer screen.  This program acts like a daemon that kicks off
 #. backups at scheduled times.
-#: data/monitor.desktop.in:6 monitor/monitor.vala:132
+#: data/monitor.desktop.in:5 monitor/monitor.vala:132
 msgid "Backup Monitor"
 msgstr "Yedek Gözlemcisi"
 
-#: data/monitor.desktop.in:7
+#: data/monitor.desktop.in:6
 msgid "Schedules backups at regular intervals"
 msgstr "Düzenli aralıklarla planlanmış yedeklemeler"
 
@@ -893,7 +893,7 @@ msgstr "Klasörler"
 msgid "Re_set All Folders…"
 msgstr "_Tüm Klasörleri Sıfırla…"
 
-#: data/ui/ConfigFolderRow.blp:35
+#: data/ui/ConfigFolderRow.blp:36
 msgid "Remove"
 msgstr "Kaldır"
 
@@ -985,15 +985,15 @@ msgstr "_Zamanlama"
 msgid "_Folders"
 msgstr "_Klasörler"
 
-#: data/ui/OverviewPage.blp:55
+#: data/ui/OverviewPage.blp:56
 msgid "Storage _Location"
 msgstr "Depolama _Konumu"
 
-#: data/ui/OverviewPage.blp:84
+#: data/ui/OverviewPage.blp:85
 msgid "Bro_wse Backups"
 msgstr "Yedeklere _Göz At"
 
-#: data/ui/OverviewPage.blp:93
+#: data/ui/OverviewPage.blp:94
 msgid "_Back Up Now"
 msgstr "Şimdi _Yedekle"
 
@@ -1207,7 +1207,8 @@ msgstr "Tümünü seç"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:561
+#. translators: this is "folder-name on server-host"
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:555
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%2$s üzerinde %1$s"
@@ -1293,21 +1294,26 @@ msgstr "Rclone ile %s"
 msgid "An Rclone remote needs to be set."
 msgstr "Rclone uzağı ayarlanmalıdır."
 
-#: libdeja/BackendRclone.vala:149
+#: libdeja/BackendRclone.vala:195
 msgid "Rclone config encryption password"
 msgstr "Rclone yapılandırma şifreleme parolası"
 
-#: libdeja/BackendRclone.vala:181
+#: libdeja/BackendRclone.vala:227
 msgid "Your Rclone config file is encrypted. Please provide its password."
 msgstr "Rclone yapılandırma dosyanız şifrelidir. Lütfen parolasını sağlayın."
 
-#: libdeja/BackendRclone.vala:182
+#: libdeja/BackendRclone.vala:228
 msgid "Rclone Config Encryption _Password"
 msgstr "Rclone Yapılandırma Şifreleme _Parolası"
 
-#: libdeja/BackendRclone.vala:183
+#: libdeja/BackendRclone.vala:229
 msgid "Wrong Rclone config encryption password. Try again."
 msgstr "Yanlış Rclone yapılandırma şifreleme parolası. Yeniden deneyin."
+
+#: libdeja/BackendRclone.vala:237
+#, c-format
+msgid "Rclone remote '%s' needs to be configured in Rclone first."
+msgstr "Rclone uzağı '%s' önce Rclone içinde ayarlanmalıdır."
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
@@ -1367,26 +1373,26 @@ msgstr ""
 "Samba ağ konumları, hem ana bilgisayar adı hem de paylaşım adı içermelidir."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:617
+#: libdeja/CommonUtils.vala:611
 #, c-format
 msgid "Home (%s)"
 msgstr "Ev dizini (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:622
+#: libdeja/CommonUtils.vala:616
 msgid "Home"
 msgstr "Ev Dizini"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:627
+#: libdeja/CommonUtils.vala:621
 msgid "Trash"
 msgstr "Çöp"
 
-#: libdeja/CommonUtils.vala:691
+#: libdeja/CommonUtils.vala:685
 msgid "Backup encryption password"
 msgstr "Yedek şifreleme parolası"
 
-#: libdeja/InstallEnvFlatpak.vala:111
+#: libdeja/InstallEnvFlatpak.vala:115
 msgid ""
 "Make sure Backups has permission to run in the background in your desktop "
 "session’s settings and try again."
@@ -1395,7 +1401,7 @@ msgstr ""
 "ayarlarına bakarak emin olun ve yeniden deneyin."
 
 #. no portal support :(
-#: libdeja/InstallEnvFlatpak.vala:176
+#: libdeja/InstallEnvFlatpak.vala:180
 msgid ""
 "Your desktop session does not support automatically starting Flatpak apps."
 msgstr ""
@@ -1427,9 +1433,9 @@ msgstr "Dosyalar listeleniyor…"
 msgid "Verifying backup…"
 msgstr "Yedekleme doğrulanıyor…"
 
-#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:308
-#: libdeja/duplicity/DuplicityJob.vala:319
-#: libdeja/duplicity/DuplicityJob.vala:355
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:303
+#: libdeja/duplicity/DuplicityJob.vala:314
+#: libdeja/duplicity/DuplicityJob.vala:350
 msgid "Preparing…"
 msgstr "Hazırlanıyor…"
 
@@ -1517,8 +1523,8 @@ msgid ""
 msgstr ""
 "Depolama konumunda tanınmayan dosya: '%s'. Bunun yerine boş klasör seçin."
 
-#: libdeja/duplicity/DuplicityJob.vala:78
-#: libdeja/duplicity/DuplicityJob.vala:143
+#: libdeja/duplicity/DuplicityJob.vala:77
+#: libdeja/duplicity/DuplicityJob.vala:138
 msgid "Paused (no network)"
 msgstr "Duraklatıldı (ağ yok)"
 
@@ -1526,27 +1532,27 @@ msgstr "Duraklatıldı (ağ yok)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:480 libdeja/restic/ResticJob.vala:312
+#: libdeja/duplicity/DuplicityJob.vala:475 libdeja/restic/ResticJob.vala:337
 msgid "Backup location is too small."
 msgstr "Yedekleme konumu çok küçük."
 
-#: libdeja/duplicity/DuplicityJob.vala:481 libdeja/restic/ResticJob.vala:313
+#: libdeja/duplicity/DuplicityJob.vala:476 libdeja/restic/ResticJob.vala:338
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "En az %s alanlı bir konum kullanmayı deneyin."
 
-#: libdeja/duplicity/DuplicityJob.vala:482
+#: libdeja/duplicity/DuplicityJob.vala:477
 msgid "(Space for two full backups is required.)"
 msgstr "(İki tam yedekleme için alan gereklidir.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:503
+#: libdeja/duplicity/DuplicityJob.vala:498
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr "Yedekleme konumunda yeterli boş alan yok. En az %s boşaltmayı deneyin."
 
-#: libdeja/duplicity/DuplicityJob.vala:505
+#: libdeja/duplicity/DuplicityJob.vala:500
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
@@ -1555,8 +1561,8 @@ msgstr ""
 "Yedekleme konumunda yeterli boş alan yok. En az %s boş alanlı bir konum "
 "kullanmayı deneyin."
 
-#: libdeja/duplicity/DuplicityJob.vala:525
-#: libdeja/duplicity/DuplicityJob.vala:539
+#: libdeja/duplicity/DuplicityJob.vala:520
+#: libdeja/duplicity/DuplicityJob.vala:534
 msgid "Cleaning up…"
 msgstr "Temizleniyor…"
 
@@ -1567,14 +1573,14 @@ msgstr "Temizleniyor…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:631
-#: libdeja/duplicity/DuplicityJob.vala:1031 libdeja/libtool/ToolJoblet.vala:102
+#: libdeja/duplicity/DuplicityJob.vala:626
+#: libdeja/duplicity/DuplicityJob.vala:1027 libdeja/libtool/ToolJoblet.vala:102
 #: libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "Bilinmeyen nedenden dolayı başarısız."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:840
+#: libdeja/duplicity/DuplicityJob.vala:836
 msgid "Bad encryption password."
 msgstr "Kötü şifreleme parolası."
 
@@ -1585,23 +1591,23 @@ msgstr "Kötü şifreleme parolası."
 #. (bad configuration files or something).
 #. We also check the English string in case there's a language misconfig
 #. and gpg isn't giving us the translated strings.
-#: libdeja/duplicity/DuplicityJob.vala:853
+#: libdeja/duplicity/DuplicityJob.vala:849
 msgid "No secret key"
 msgstr "Giz anahtarı yok"
 
-#: libdeja/duplicity/DuplicityJob.vala:855
+#: libdeja/duplicity/DuplicityJob.vala:851
 msgid "Bad session key"
 msgstr "Kötü oturum anahtarı"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:891
+#: libdeja/duplicity/DuplicityJob.vala:887
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
 msgstr "‘%s’ geri yüklenemedi: Dosya, yedek içerisinde bulunamadı"
 
-#: libdeja/duplicity/DuplicityJob.vala:902
+#: libdeja/duplicity/DuplicityJob.vala:898
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
@@ -1611,65 +1617,65 @@ msgstr ""
 "Var olan yedek %s adında bilgisayarın, ama şu anki bilgisayarın adı %s. Eğer "
 "bu beklenmedikse başka konuma yedeklemelisiniz."
 
-#: libdeja/duplicity/DuplicityJob.vala:905
+#: libdeja/duplicity/DuplicityJob.vala:901
 msgid "Unexpected computer name encountered"
 msgstr "Beklenmedik bilgisayar adıyla karşılaşıldı"
 
-#: libdeja/duplicity/DuplicityJob.vala:906
+#: libdeja/duplicity/DuplicityJob.vala:902
 msgid "Computer Name Changed"
 msgstr "Bilgisayar Adı Değişmiş"
 
-#: libdeja/duplicity/DuplicityJob.vala:944
+#: libdeja/duplicity/DuplicityJob.vala:940
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "‘%s’ oluşturmaya çalışılırken izin verilmedi."
 
 #. assume error is on backend side
+#: libdeja/duplicity/DuplicityJob.vala:944
 #: libdeja/duplicity/DuplicityJob.vala:948
-#: libdeja/duplicity/DuplicityJob.vala:952
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "‘%s’ okunmaya çalışılırken izin verilmedi."
 
-#: libdeja/duplicity/DuplicityJob.vala:956
+#: libdeja/duplicity/DuplicityJob.vala:952
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "‘%s’ silinmeye çalışılırken izin verilmedi."
 
-#: libdeja/duplicity/DuplicityJob.vala:963
+#: libdeja/duplicity/DuplicityJob.vala:959
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
 msgstr "‘%s’ yedekleme konumu yok."
 
-#: libdeja/duplicity/DuplicityJob.vala:969
-#: libdeja/duplicity/DuplicityJob.vala:1002
+#: libdeja/duplicity/DuplicityJob.vala:965
+#: libdeja/duplicity/DuplicityJob.vala:998
 msgid "No space left."
 msgstr "Boş alan kalmadı."
 
-#: libdeja/duplicity/DuplicityJob.vala:991
+#: libdeja/duplicity/DuplicityJob.vala:987
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "‘%s’ dosyası okunurken hata."
 
-#: libdeja/duplicity/DuplicityJob.vala:993
+#: libdeja/duplicity/DuplicityJob.vala:989
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "‘%s’ dosyası yazılırken hata."
 
-#: libdeja/duplicity/DuplicityJob.vala:1004
+#: libdeja/duplicity/DuplicityJob.vala:1000
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "‘%s’ içerisinde boş alan kalmadı."
 
-#: libdeja/duplicity/DuplicityJob.vala:1012
+#: libdeja/duplicity/DuplicityJob.vala:1008
 msgid "No backup files found"
 msgstr "Yedekleme dosyası bulunamadı"
 
-#: libdeja/duplicity/DuplicityJob.vala:1062
+#: libdeja/duplicity/DuplicityJob.vala:1058
 msgid "Uploading…"
 msgstr "Yükleniyor…"
 
-#: libdeja/duplicity/DuplicityJob.vala:1523
+#: libdeja/duplicity/DuplicityJob.vala:1519
 msgid "could not restore test file"
 msgstr "sınama dosyası geri yüklenemedi"
 
@@ -1712,21 +1718,21 @@ msgstr "Yedek bozulmuş olabilir."
 msgid "Please investigate the problem or start a new, separate backup."
 msgstr "Lütfen sorunu araştırın ya da yeni, ayrı bir yedekleme başlatın."
 
-#: libdeja/restic/ResticJob.vala:180
+#: libdeja/restic/ResticJob.vala:185
 #, c-format
 msgid "Could not find storage location ‘%s’."
 msgstr "‘%s’ depolama konumu bulunamadı."
 
-#: libdeja/restic/ResticJob.vala:519
+#: libdeja/restic/ResticJob.vala:530
 msgid "The storage location is out of space but busy."
 msgstr "Depolama konumunda boşluk yok ve meşgul."
 
-#: libdeja/restic/ResticJob.vala:520
+#: libdeja/restic/ResticJob.vala:531
 msgid "Try closing any open file manager windows and try again."
 msgstr "Tüm açık dosya yönetici pencerelerini kapatın ve yeniden deneyin."
 
 #. Translators: "external" here means a backup that Deja Dup didn't make
-#: libdeja/restic/ResticJob.vala:599
+#: libdeja/restic/ResticJob.vala:610
 msgctxt "non-Deja-Dup backup"
 msgid "external"
 msgstr "dış"
