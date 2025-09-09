@@ -16,6 +16,8 @@ SPDX-FileCopyrightText: Michael Terry
   restoring
 - Restic: surface some errors that were slipping through the cracks
 - Duplicity: support ~/.cache/deja-dup being a symlink
+- Duplicity: fix possibility of accidentally changing password for new full
+  backups, with newer versions of duplicity
 
 ##### Packaging Changes Since 48.x
 Below is a summary. More details can be found on the wiki:
@@ -40,6 +42,8 @@ https://gitlab.gnome.org/World/deja-dup/-/wikis/Packaging-Changes
 ##### Just the Changes Since 49.beta
 - Restic: fix bashism in fusermount script that mounts restore files
 - Restic: surface some errors that were slipping through the cracks
+- Duplicity: fix possibility of accidentally changing password for new full
+  backups, with newer versions of duplicity
 
 # 49.beta
 - Use new libadwaita shortcut dialog

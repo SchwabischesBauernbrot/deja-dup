@@ -20,6 +20,7 @@ internal class DuplicityJob : DejaDup.ToolJob
     NORMAL,
     DRY_RUN, // used when backing up, and we need to first get time estimate
     STATUS, // used when backing up, and we need to first get collection info
+    CHECK_PASSWORD, // used when backing up, and we need to first check password
     CLEANUP,
     DELETE,
   }
@@ -32,6 +33,7 @@ internal class DuplicityJob : DejaDup.ToolJob
   List<string> saved_argv;
   List<string> saved_envp;
   bool is_full_backup = false;
+  bool full_backup_password_checked = false;
   bool cleaned_up_once = false;
   bool detected_encryption = false;
   bool existing_encrypted = false;
@@ -321,21 +323,27 @@ internal class DuplicityJob : DejaDup.ToolJob
       else {
         if (has_progress_total)
           progress(0f);
-        if (is_full_backup) {
-          // Make sure duplicity has to verify new password against the
-          // existing backup files by deleting any local manifests.
-          // Duplicity will re-download and re-decrypt them with the
-          // currently provided passphrase.
-          // This avoids a duplicity bug/feature(?) where you can have
-          // different passphrases for each full backup chain, as long
-          // as you never re-download past metadata.
-          // https://bugs.launchpad.net/duplicity/+bug/918489
+
+        // Duplicity allows each backup set to have a different password.
+        // It does no validation of the old password when making a new full
+        // backup set. So to work around this feature (we want a consistent
+        // password across backup sets), we need to do some sort of action
+        // using the user's current password against the old sets. So we start
+        // a list-files action, and abort it as soon as we get results.
+        var has_prev_backups = got_collection_info && collection_info != null;
+        var needs_check = using_encryption() && !full_backup_password_checked;
+        if (is_full_backup && has_prev_backups && needs_check) {
           try {
             delete_cache(new Regex("^duplicity-full\\..*\\.manifest$", 0, 0));
           }
           catch (Error e) {
             warning("%s\n", e.message);
           }
+          mode = DejaDup.ToolJob.Mode.LIST_FILES;
+          state = State.CHECK_PASSWORD;
+          action_desc = _("Preparing…");
+        } else {
+          mode = DejaDup.ToolJob.Mode.BACKUP;
         }
       }
 
@@ -1068,6 +1076,14 @@ internal class DuplicityJob : DejaDup.ToolJob
   {
     if (mode != DejaDup.ToolJob.Mode.LIST_FILES)
       return;
+    if (state == State.CHECK_PASSWORD) {
+      // OK we got as far as seeing actual files - the password is valid.
+      // Let's stop the current file list and go back to backing up.
+      full_backup_password_checked = true;
+      if (!restart())
+        done(false, false);
+      return;
+    }
     if (file == ".")
       return;
 
@@ -1407,13 +1423,7 @@ internal class DuplicityJob : DejaDup.ToolJob
     foreach (string s in saved_envp) envp.append(s);
     foreach (string s in envp_extra) envp.append(s);
 
-    bool use_encryption = false;
-    if (detected_encryption)
-      use_encryption = existing_encrypted;
-    else if (encrypt_password != null)
-      use_encryption = encrypt_password != "";
-
-    if (use_encryption) {
+    if (using_encryption()) {
       if (encrypt_password != null && encrypt_password != "")
         envp.append("PASSPHRASE=%s".printf(encrypt_password));
       // else duplicity will try to prompt user and we'll get an exception,
@@ -1428,6 +1438,13 @@ internal class DuplicityJob : DejaDup.ToolJob
 
     /* Start duplicity instance */
     inst.start.begin(argv, envp);
+  }
+
+  bool using_encryption()
+  {
+    if (detected_encryption)
+      return existing_encrypted;
+    return encrypt_password != null && encrypt_password != "";
   }
 
   // **************************************************************************

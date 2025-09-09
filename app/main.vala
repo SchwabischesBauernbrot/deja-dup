@@ -288,6 +288,8 @@ public class DejaDupApp : Adw.Application
             restoring</li>
         <li>Restic: surface some errors that were slipping through the cracks</li>
         <li>Duplicity: support ~/.cache/deja-dup being a symlink</li>
+        <li>Duplicity: fix possibility of accidentally changing password for new full
+            backups, with newer versions of duplicity</li>
       </ul>
     """;
     dialog.translator_credits = _("translator-credits");
