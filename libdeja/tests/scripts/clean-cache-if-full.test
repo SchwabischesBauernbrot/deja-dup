@@ -12,16 +12,23 @@ IsFull=true
 Script=mkdir -p @XDG_CACHE_HOME@/deja-dup/canary && touch @XDG_CACHE_HOME@/deja-dup/duplicity-full.time.manifest
 
 [Duplicity]
-Runs=status;dry;backup;status-restore;verify;
+Runs=status;dry;list;backup;status-restore;verify;
 
 [Duplicity status]
 #echo "INFO 3"
 #echo "chain-complete"
-#echo " full $(date --utc --date='2023-08-23 - 91 days' +%Y%m%dT%H%M%SZ) 1 noenc"
+#echo " full $(date --utc --date='2023-08-23 - 91 days' +%Y%m%dT%H%M%SZ) 1 enc"
 OutputScript=true
 Script=test -d @XDG_CACHE_HOME@/deja-dup/canary && test -e @XDG_CACHE_HOME@/deja-dup/duplicity-full.time.manifest
 
+[Duplicity dry]
+Encrypted=true
+
+[Duplicity list]
+Encrypted=true
+
 [Duplicity backup]
+Encrypted=true
 Script=test -d @XDG_CACHE_HOME@/deja-dup/canary && test ! -e @XDG_CACHE_HOME@/deja-dup/duplicity-full.time.manifest
 
 # No Restic test

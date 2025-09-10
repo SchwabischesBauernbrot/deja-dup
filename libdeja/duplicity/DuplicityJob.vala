@@ -621,6 +621,11 @@ internal class DuplicityJob : DejaDup.ToolJob
         break;
 
       case CHECK_PASSWORD:
+        full_backup_password_checked = true;
+        if (restart())
+          return;
+        break;
+
       case NOT_STARTED:
         break;
       }
@@ -1080,9 +1085,8 @@ internal class DuplicityJob : DejaDup.ToolJob
     if (state == State.CHECK_PASSWORD) {
       // OK we got as far as seeing actual files - the password is valid.
       // Let's stop the current file list and go back to backing up.
-      full_backup_password_checked = true;
-      if (!restart())
-        done(false, false);
+      disconnect_inst();
+      handle_done(null, true, false);
       return;
     }
     if (file == ".")
