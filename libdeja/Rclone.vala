@@ -14,6 +14,13 @@ internal class Rclone : Object
     // never wait for user input and just bail right away.
     envp.append("RCLONE_ASK_PASSWORD=false");
 
+    // If we're inside a container with a custom XDG_CONFIG_HOME, clear it out,
+    // so that we use the user's normal ~/.config/rclone/rclone.conf file.
+    // If they are typically overriding XDG_CONFIG_HOME themselves... well.
+    // It wouldn't have been right before anyway.
+    if (DejaDup.InstallEnv.instance().has_custom_config_home())
+      envp.append("XDG_CONFIG_HOME=");
+
     var google_backend = backend as DejaDup.BackendGoogle;
     if (google_backend != null)
       return google_backend.fill_envp(ref envp);

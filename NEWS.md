@@ -11,6 +11,7 @@ SPDX-FileCopyrightText: Michael Terry
 - Tweak when automatic backups are scheduled to be less surprising
   (base them directly off the last backup, not off predetermined windows)
 - Use nice & ionice on subprocesses in more cases
+- Rclone: when running under flatpak, look for config in ~/.config/rclone/
 - Rclone: confirm remotes are actually valid before trying to use them
 - Restic: use the file manager instead of our custom browser when
   restoring
@@ -40,6 +41,7 @@ https://gitlab.gnome.org/World/deja-dup/-/wikis/Packaging-Changes
 - Drop the libgpg-error dependency
 
 ##### Just the Changes Since 49.beta
+- Rclone: when running under flatpak, look for config in ~/.config/rclone/
 - Restic: fix bashism in fusermount script that mounts restore files
 - Restic: surface some errors that were slipping through the cracks
 - Duplicity: fix possibility of accidentally changing password for new full

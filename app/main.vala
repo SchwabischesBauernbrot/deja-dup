@@ -283,6 +283,7 @@ public class DejaDupApp : Adw.Application
         <li>Tweak when automatic backups are scheduled to be less surprising
             (base them directly off the last backup, not off predetermined windows)</li>
         <li>Use nice &amp; ionice on subprocesses in more cases</li>
+        <li>Rclone: when running under flatpak, look for config in ~/.config/rclone/</li>
         <li>Rclone: confirm remotes are actually valid before trying to use them</li>
         <li>Restic: use the file manager instead of our custom browser when
             restoring</li>

@@ -17,6 +17,8 @@ class DejaDup.InstallEnvFlatpak : DejaDup.InstallEnv
 {
   public override string? get_name() { return "flatpak"; }
 
+  public override bool has_custom_config_home() { return true; }
+
   public override string get_trash_dir() {
     // The normal default would have us claim that the trash is in ~/.var/...,
     // so hardcode the normal $HOME location.

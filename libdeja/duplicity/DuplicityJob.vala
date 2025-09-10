@@ -620,6 +620,7 @@ internal class DuplicityJob : DejaDup.ToolJob
         new DejaDup.RecursiveDelete(metadir).start();
         break;
 
+      case CHECK_PASSWORD:
       case NOT_STARTED:
         break;
       }

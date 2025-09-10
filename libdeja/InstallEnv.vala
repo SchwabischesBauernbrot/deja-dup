@@ -34,6 +34,8 @@ public class DejaDup.InstallEnv : Object
     return true;
   }
 
+  public virtual bool has_custom_config_home() { return false; }
+
   public virtual string[] get_system_tempdirs()
   {
     // Prefer directories that have their own cleanup logic in case ours isn't
