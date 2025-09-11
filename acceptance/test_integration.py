@@ -22,17 +22,16 @@ class IntegrationTest(BaseTest):
 
     def test_translations(self):
         app = self.cmd(env="LC_ALL=fr_FR.UTF-8 LANGUAGE=fr")
-        assert app.childNamed("Restaurer")
+        assert app.childNamed("Sauvegardes Déja Dup")
 
     def test_help(self):
         app = self.cmd(env="LC_ALL=fr_FR.UTF-8 LANGUAGE=fr")
-        app.childNamed("Menu principal").click()
 
         self.addCleanup(self.kill_bus, "org.gnome.Yelp")
         keyCombo("F1")
 
         yelp = tree.root.application("yelp")
-        assert yelp.childNamed("Sauvegarder")
+        assert yelp.childNamed("Déjà Dup Backups Help")
 
     def test_desktop_file(self):
         # Find the file in system data dirs

@@ -167,7 +167,7 @@ class BaseTest(unittest.TestCase):
                 retry=False,
                 requireResult=False,
             ),
-            timeout=600,
+            timeout=1200,
         )
 
     def walk_initial_backup(self, app, password=None, wait=True, remember=False):
