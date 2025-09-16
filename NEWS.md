@@ -21,7 +21,9 @@ SPDX-FileCopyrightText: Michael Terry
   backups, with newer versions of duplicity
 
 ##### Packaging Changes Since 48.x
-Below is a summary. More details can be found on the wiki:
+There are several updates to make, as Restic is now the default tool backend.
+Below is a summary. More details can be found on the wiki,
+including advice on the version of Restic to use:
 https://gitlab.gnome.org/World/deja-dup/-/wikis/Packaging-Changes
 
 - The `enable_restic` and `restic_by_default` meson options are now ignored
