@@ -3,6 +3,8 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
+# 49.1
+
 # 49.0
 ##### Changes Since 48.x
 - Enable Restic by default in all builds
