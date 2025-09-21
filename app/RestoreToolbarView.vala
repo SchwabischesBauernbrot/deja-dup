@@ -55,12 +55,6 @@ public class RestoreToolbarView : Adw.Bin
   }
 
   [GtkCallback]
-  void go_up() {
-    if (browser != null)
-      browser.go_up();
-  }
-
-  [GtkCallback]
   void on_search_changed()
   {
     if (browser != null)

@@ -4,6 +4,7 @@ SPDX-FileCopyrightText: Michael Terry
 -->
 
 # 49.1
+- Duplicity: fix the Up browse button from triggering twice on a single click
 
 # 49.0
 ##### Changes Since 48.x

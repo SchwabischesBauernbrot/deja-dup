@@ -24,7 +24,6 @@ template $RestoreToolbarView: Adw.Bin {
         receives-default: true;
         tooltip-text: _("Up");
         sensitive: bind template.browser as <$Browser>.can-go-up;
-        clicked => $go_up();
       }
 
       [start]
