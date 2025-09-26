@@ -19,7 +19,7 @@ if [ -n "$EXISTING" ]; then
 fi
 
 export LANG=C.UTF
-export TZ=HST # hawaii time zone
+export TZ=Pacific/Honolulu # hawaii time zone
 export DEJA_DUP_TEST_FAST_FAIL=1
 export DEJA_DUP_DEBUG=1
 export GDK_DEBUG=no-portals

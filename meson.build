@@ -116,7 +116,7 @@ add_test_setup(
     'GSETTINGS_BACKEND': 'memory',
     'GSETTINGS_SCHEMA_DIR': meson.project_build_root() + '/data',
     'LC_ALL': 'C.UTF-8',
-    'TZ': 'HST',
+    'TZ': 'Pacific/Honolulu',
   },
   is_default: true,
 )
