@@ -7,6 +7,7 @@
 set -e
 
 test -d .git || exit 0
+command -v git || exit 0
 
 sources=$(git ls-files |
           grep -e '\.vala$' -e '^data/ui/' -e '^data/.*\.in$' |
