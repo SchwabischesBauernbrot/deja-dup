@@ -20,10 +20,10 @@
 if [ ! -f /.flatpak-info ]; then
   if [ -n "@FUSERMOUNT_CMD@" ]; then
     exec echo "@FUSERMOUNT_CMD@"
-  elif command -v fusermount3 > /dev/null; then
-    exec echo fusermount3
-  elif command -v fusermount > /dev/null; then
-    exec echo fusermount
+  elif command -pv fusermount3 > /dev/null; then
+    exec command -pv fusermount3
+  elif command -pv fusermount > /dev/null; then
+    exec command -pv fusermount
   else
     exit 10  # fusermount not found
   fi
