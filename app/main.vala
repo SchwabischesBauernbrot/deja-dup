@@ -275,6 +275,13 @@ public class DejaDupApp : Adw.Application
     dialog.issue_url = "https://gitlab.gnome.org/World/deja-dup/-/issues/new";
     dialog.license_type = Gtk.License.GPL_3_0;
     dialog.release_notes = """
+      <p>49.1</p>
+      <ul>
+        <li>Correctly exclude some extra cache folders even if HOME is a symlink</li>
+        <li>Restic: fix broken restore flow by correctly finding fusermount executable</li>
+        <li>Duplicity: fix the Up browse button from triggering twice on a single click
+            or going insensitive when scrolling via gestures</li>
+      </ul>
       <p>49.0</p>
       <ul>
         <li>Enable Restic by default in all builds</li>

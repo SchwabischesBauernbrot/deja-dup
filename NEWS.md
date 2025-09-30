@@ -4,7 +4,10 @@ SPDX-FileCopyrightText: Michael Terry
 -->
 
 # 49.1
+- Correctly exclude some extra cache folders even if HOME is a symlink
+- Restic: fix broken restore flow by correctly finding fusermount executable
 - Duplicity: fix the Up browse button from triggering twice on a single click
+  or going insensitive when scrolling via gestures
 
 # 49.0
 ##### Changes Since 48.x
