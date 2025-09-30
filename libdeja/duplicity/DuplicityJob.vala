@@ -202,9 +202,10 @@ internal class DuplicityJob : DejaDup.ToolJob
     // duplicity will stop at that symlink and only backup the broken link.
     // So we try to work around that behavior by checking for symlinks and only
     // passing duplicity symlinks as leaf elements.
-    DejaDup.expand_links_in_list(ref includes, true);
-    DejaDup.expand_links_in_list(ref includes_priority, true);
-    DejaDup.expand_links_in_list(ref excludes, false);
+    DejaDup.expand_links_in_list(ref includes, true, false);
+    DejaDup.expand_links_in_list(ref includes_priority, true, false);
+    DejaDup.expand_links_in_list(ref excludes, false, false);
+    DejaDup.expand_links_in_list(ref exclude_regexps, false, true);
 
     // We need to make sure that the most specific includes/excludes will
     // be first in the list (duplicity uses only first matched dir).  Includes
@@ -224,8 +225,8 @@ internal class DuplicityJob : DejaDup.ToolJob
     // For now, just stick regexps near the beginning, to make sure they get
     // applied, as they are currently used for cache dirs and thus unlikely
     // to be overridden.
-    foreach (string r in exclude_regexps) {
-      includes_argv.append("--exclude=" + prefix_local(r));
+    foreach (var r in exclude_regexps) {
+      includes_argv.append("--exclude=" + prefix_local(r.get_path()));
     }
 
     var excludes2 = excludes.copy();

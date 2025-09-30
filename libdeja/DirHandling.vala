@@ -85,7 +85,7 @@ public File[] parse_dir_list(string*[] dirs)
   return rv;
 }
 
-void expand_links_in_file(File file, ref List<File> all, bool keep_internal, List<File>? seen = null)
+void expand_links_in_file(File file, ref List<File> all, bool keep_internal, bool keep_missing, List<File>? seen = null)
 {
   // For symlinks, we want to add the link and its target to the list.
   // This is mostly for the convenience of tools, where we want to back up
@@ -139,7 +139,7 @@ void expand_links_in_file(File file, ref List<File> all, bool keep_internal, Lis
 
         seen.prepend(so_far);
 
-        expand_links_in_file(full_target, ref all, keep_internal, seen);
+        expand_links_in_file(full_target, ref all, keep_internal, keep_missing, seen);
         return;
       }
     }
@@ -150,19 +150,22 @@ void expand_links_in_file(File file, ref List<File> all, bool keep_internal, Lis
       all.append(file);
   }
   catch (IOError.NOT_FOUND e) {
-    // Don't bother keeping this file in the list
-    all.remove(file);
+    // Should we bother keeping this file in the list?
+    if (!keep_missing)
+      all.remove(file);
+    else if (seen != null)
+      all.append(file);
   }
   catch (Error e) {
     warning("%s\n", e.message);
   }
 }
 
-void expand_links_in_list(ref List<File> all, bool keep_internal)
+void expand_links_in_list(ref List<File> all, bool keep_internal, bool keep_missing)
 {
   var all2 = all.copy();
   foreach (File file in all2)
-    expand_links_in_file(file, ref all, keep_internal);
+    expand_links_in_file(file, ref all, keep_internal, keep_missing);
 }
 
 // Resolves a user-input directory to a full path.

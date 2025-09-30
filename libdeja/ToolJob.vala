@@ -89,7 +89,7 @@ public abstract class DejaDup.ToolJob : Object
 
   public List<File> includes; // BACKUP
   public List<File> excludes; // BACKUP
-  public List<string> exclude_regexps; // BACKUP
+  public List<File> exclude_regexps; // BACKUP
 
   protected List<File> _restore_files;
   public List<File> restore_files { // RESTORE

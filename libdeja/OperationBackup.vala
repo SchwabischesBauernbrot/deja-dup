@@ -104,7 +104,7 @@ public class DejaDup.OperationBackup : Operation
     return null;
   }
 
-  void add_always_excluded_dirs(ref List<File> files, ref List<string> regexps)
+  void add_always_excluded_dirs(ref List<File> files, ref List<File> regexps)
   {
     var cache_dir = Environment.get_user_cache_dir();
     var config_dir = Environment.get_user_config_dir();
@@ -139,20 +139,22 @@ public class DejaDup.OperationBackup : Operation
     // offchance we'd hit an innocent app's actual config files (stored
     // in a folder called "Cache" for some reason).
     if (config_dir != null) {
-      regexps.prepend(Path.build_filename(config_dir, "*/Cache"));
-      regexps.prepend(Path.build_filename(config_dir, "*/Code Cache"));
+      var config = File.new_for_path(config_dir);
+      regexps.prepend(config.resolve_relative_path("*/Cache"));
+      regexps.prepend(config.resolve_relative_path("*/Code Cache"));
     }
     if (home_dir != null) {
+      var home = File.new_for_path(home_dir);
       // And hard code a bunch of other places this will show up (uncontained,
       // flatpak, and snap)
       if (config_dir != Path.build_filename(home_dir, ".config")) {
-        regexps.prepend(Path.build_filename(home_dir, ".config/*/Cache"));
-        regexps.prepend(Path.build_filename(home_dir, ".config/*/Code Cache"));
+        regexps.prepend(home.resolve_relative_path(".config/*/Cache"));
+        regexps.prepend(home.resolve_relative_path(".config/*/Code Cache"));
       }
-      regexps.prepend(Path.build_filename(home_dir, ".var/app/*/config/Cache"));
-      regexps.prepend(Path.build_filename(home_dir, ".var/app/*/config/Code Cache"));
-      regexps.prepend(Path.build_filename(home_dir, "snap/*/*/.config/Cache"));
-      regexps.prepend(Path.build_filename(home_dir, "snap/*/*/.config/Code Cache"));
+      regexps.prepend(home.resolve_relative_path(".var/app/*/config/Cache"));
+      regexps.prepend(home.resolve_relative_path(".var/app/*/config/Code Cache"));
+      regexps.prepend(home.resolve_relative_path("snap/*/*/.config/Cache"));
+      regexps.prepend(home.resolve_relative_path("snap/*/*/.config/Code Cache"));
     }
 
     // Likewise, user doesn't care about cache-like directories in $HOME.
@@ -168,8 +170,8 @@ public class DejaDup.OperationBackup : Operation
       files.prepend(home.resolve_relative_path(".steam/root"));
       files.prepend(home.resolve_relative_path(".var/app/com.valvesoftware.Steam/.steam/root"));
       files.prepend(home.resolve_relative_path(".xsession-errors"));
-      regexps.prepend(Path.build_filename(home_dir, ".var/app/*/cache")); // flatpak
-      regexps.prepend(Path.build_filename(home_dir, "snap/*/*/.cache"));
+      regexps.prepend(home.resolve_relative_path(".var/app/*/cache")); // flatpak
+      regexps.prepend(home.resolve_relative_path("snap/*/*/.cache"));
     }
 
     // Skip all of our temporary directories

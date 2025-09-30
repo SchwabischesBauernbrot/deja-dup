@@ -414,8 +414,9 @@ internal class ResticBackupJoblet : ResticJoblet
     // symlinks in parent paths, it will treat them as normal directories.
     // These calls make sure we include the symlink and the target dirs.
     // (Which is consistent behavior with our Duplicity tool support.)
-    DejaDup.expand_links_in_list(ref includes, true);
-    DejaDup.expand_links_in_list(ref excludes, false);
+    DejaDup.expand_links_in_list(ref includes, true, false);
+    DejaDup.expand_links_in_list(ref excludes, false, false);
+    DejaDup.expand_links_in_list(ref exclude_regexps, false, true);
 
     var all_exclude_paths = new List<string>();
 
@@ -447,7 +448,7 @@ internal class ResticBackupJoblet : ResticJoblet
 
     // End with regexes, to avoid being overridden by the un-exclusions using !
     foreach (var regexp in exclude_regexps) {
-      argv.append("--exclude=" + escape_pattern(regexp));
+      argv.append("--exclude=" + escape_pattern(regexp.get_path()));
     }
   }
 }

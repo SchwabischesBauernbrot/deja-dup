@@ -226,8 +226,8 @@ BORG: }
 
     // TODO: Figure out a more reasonable way to order regexps and files.
     // For now, just stick regexps in the beginning, as they are more general.
-    foreach (string r in exclude_regexps) {
-      argv.append("--pattern=-" + r);
+    foreach (var r in exclude_regexps) {
+      argv.append("--pattern=-" + r.get_path());
     }
 
     // We need to make sure that the most specific includes/excludes will

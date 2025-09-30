@@ -84,7 +84,7 @@ internal class DejaDup.ToolJobChain : DejaDup.ToolJob
     // Not actual gobject properties:
     job.includes = includes.copy_deep ((CopyFunc) Object.ref);
     job.excludes = excludes.copy_deep ((CopyFunc) Object.ref);
-    job.exclude_regexps = exclude_regexps.copy_deep ((CopyFunc) strdup);
+    job.exclude_regexps = exclude_regexps.copy_deep ((CopyFunc) Object.ref);
 
     job.chain = this;
   }
