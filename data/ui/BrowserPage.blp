@@ -9,7 +9,7 @@ using Adw 1;
 
 template $BrowserPage: Adw.NavigationPage {
   title: bind $calculate_title(browser.folder-name, browser.search-filter) as <string>;
-  hiding => $handle_hiding();
+  hidden => $handle_hidden();
   showing => $handle_showing();
 
   child: Adw.BreakpointBin {

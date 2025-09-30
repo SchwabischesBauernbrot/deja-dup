@@ -55,7 +55,7 @@ public class SnapshotsPage : Adw.NavigationPage
   }
 
   [GtkCallback]
-  void handle_hiding()
+  void handle_hidden()
   {
     cancel_mount.cancel();
     var op = operation.get() as DejaDup.Operation;

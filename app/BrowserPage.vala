@@ -113,7 +113,7 @@ public class BrowserPage : Adw.NavigationPage
   }
 
   [GtkCallback]
-  void handle_hiding()
+  void handle_hidden()
   {
     window.insert_action_group("restore", null);
 

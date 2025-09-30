@@ -23,7 +23,6 @@ template $RestoreToolbarView: Adw.Bin {
         name: _("Up");
         receives-default: true;
         tooltip-text: _("Up");
-        sensitive: bind template.browser as <$Browser>.can-go-up;
       }
 
       [start]
