@@ -19,14 +19,15 @@
 # If not in a flatpak, just call onward.
 if [ ! -f /.flatpak-info ]; then
   if [ -n "@FUSERMOUNT_CMD@" ]; then
-    exec echo "@FUSERMOUNT_CMD@"
+    echo "@FUSERMOUNT_CMD@"
   elif command -pv fusermount3 > /dev/null; then
-    exec command -pv fusermount3
+    command -pv fusermount3
   elif command -pv fusermount > /dev/null; then
-    exec command -pv fusermount
+    command -pv fusermount
   else
     exit 10  # fusermount not found
   fi
+  exit
 fi
 
 # Inspired by:
@@ -51,4 +52,4 @@ else
   exit 10  # fusermount not found
 fi
 
-exec echo flatpak-spawn --host $FD_ARGS $FUSERMOUNT
+echo flatpak-spawn --host $FD_ARGS $FUSERMOUNT
