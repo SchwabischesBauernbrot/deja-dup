@@ -275,6 +275,10 @@ public class DejaDupApp : Adw.Application
     dialog.issue_url = "https://gitlab.gnome.org/World/deja-dup/-/issues/new";
     dialog.license_type = Gtk.License.GPL_3_0;
     dialog.release_notes = """
+      <p>49.2</p>
+      <ul>
+        <li>Restic: fix broken restore flow (again) by correcting find-fusermount script</li>
+      </ul>
       <p>49.1</p>
       <ul>
         <li>Correctly exclude some extra cache folders even if HOME is a symlink</li>

@@ -3,6 +3,9 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 SPDX-FileCopyrightText: Michael Terry
 -->
 
+# 49.2
+- Restic: fix broken restore flow (again) by correcting find-fusermount script
+
 # 49.1
 - Correctly exclude some extra cache folders even if HOME is a symlink
 - Restic: fix broken restore flow by correctly finding fusermount executable

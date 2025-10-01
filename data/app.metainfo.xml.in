@@ -126,6 +126,12 @@ SPDX-FileCopyrightText: Michael Terry
   </screenshots>
 
   <releases>
+    <release version="49.2" date="2025-10-01">
+      <description>
+        <p>Fix another issue with restoring with Restic in non-flatpak installs</p>
+      </description>
+      <url>https://gitlab.gnome.org/World/deja-dup/-/releases/49.2</url>
+    </release>
     <release version="49.1" date="2025-09-30">
       <description>
         <p>Fix restoring with Restic in non-flatpak installs and fix a couple
