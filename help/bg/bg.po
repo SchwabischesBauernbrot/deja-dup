@@ -1,28 +1,148 @@
 # Bulgarian translation for deja-dup
 # Copyright (c) 2017 Rosetta Contributors and Canonical Ltd 2017
 # SPDX-License-Identifier: CC-BY-SA-4.0
+# twlvnn kraftwerk <kraft_werk@tutanota.com>, 2024.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2020-07-05 21:49-0400\n"
-"PO-Revision-Date: 2019-02-23 09:41+0000\n"
-"Last-Translator: Michael Terry <mike@mterry.name>\n"
-"Language-Team: Bulgarian <bg@li.org>\n"
+"POT-Creation-Date: 2024-07-29 17:46+0000\n"
+"PO-Revision-Date: 2024-08-31 20:21+0200\n"
+"Last-Translator: twlvnn kraftwerk <kraft_werk@tutanota.com>\n"
+"Language-Team: Bulgarian <dict-notifications@fsa-bg.org>\n"
+"Language: bg\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Launchpad-Export-Date: 2020-07-07 06:22+0000\n"
-"X-Generator: Launchpad (build ffd32ad7291fe66b5578d7c1407aaae58d1e0170)\n"
-"Language: bg\n"
+"X-Generator: Gtranslator 46.1\n"
+"Plural-Forms: nplurals=2; plural=(n != 1)\n"
 
 #. Put one translator per line, in the form NAME <EMAIL>, YEAR1, YEAR2
 msgctxt "_"
 msgid "translator-credits"
 msgstr ""
 "Atanas Kovachki <https://launchpad.net/~zdar>, \n"
-"Valentin Laskov <https://launchpad.net/~laskov>, "
+"Valentin Laskov <https://launchpad.net/~laskov>, \n"
+"twlvnn kraftwerk <kraft_werk@tutanota.com>"
+
+#. (itstool) path: info/desc
+#: C/restore-revert.page:13
+msgid "Restore a previous version of a file"
+msgstr "Възстановяване на предишна версия на файл"
+
+#. (itstool) path: license/p
+#: C/restore-revert.page:18 C/support.page:18 C/contribute.page:18
+#: C/restore-worst-case.page:18 C/prefs.page:18 C/restore-full.page:18
+#: C/index.page:20
+msgid "Creative Commons Attribution-Share Alike 4.0 Unported License"
+msgstr "Признание-Споделяне на споделеното 4.0 Нелокализиран"
+
+#. (itstool) path: page/title
+#: C/restore-revert.page:20
+msgid "Restoring Specific Files"
+msgstr "Възстановяване на конкретни файлове"
+
+#. (itstool) path: item/p
+#: C/restore-revert.page:22
+msgid "Switch to the <gui>Restore</gui> tab."
+msgstr "Преминете към раздела <gui>Възстановяване</gui>."
+
+#. (itstool) path: item/p
+#: C/restore-revert.page:23
+msgid "Wait for the storage location to be scanned."
+msgstr "Изчакайте местоположението за съхранение да бъде сканирано."
+
+#. (itstool) path: item/p
+#: C/restore-revert.page:24
+msgid "Browse to the folder containing the file you want to restore."
+msgstr "Преминете към папката, съдържаща файла, който искате да възстановите."
+
+#. (itstool) path: item/p
+#: C/restore-revert.page:25
+msgid "Select the file or files you want to restore by clicking on them."
+msgstr ""
+"Изберете файла или файловете, които искате да възстановите, като натиснете "
+"върху тях."
+
+#. (itstool) path: item/p
+#: C/restore-revert.page:26
+msgid "Click <gui style=\"button\">Restore</gui> on the bottom left."
+msgstr ""
+"Натиснете <gui style=\"button\">Възстановяване</gui>  в долния ляв ъгъл."
+
+#. (itstool) path: item/p
+#: C/restore-revert.page:27
+msgid ""
+"A restore dialog will appear. Choose whether you want to override the "
+"original backed up files or restore to a new location."
+msgstr ""
+"Ще се появи прозорец за възстановяване. Изберете дали искате да замените "
+"оригиналните резервни файлове или да ги възстановите на ново местоположение."
+
+#. (itstool) path: item/p
+#: C/restore-revert.page:28
+msgid ""
+"Click <gui style=\"button\">Restore</gui> and wait for the restore to finish."
+msgstr ""
+"Натиснете <gui style=\"button\">Възстановяване</gui> и изчакайте "
+"възстановяването да завърши."
+
+#. (itstool) path: note/p
+#: C/restore-revert.page:30
+msgid ""
+"You can also choose the backup date from which you are restoring in the "
+"bottom right of the <gui>Restore</gui> tab."
+msgstr ""
+"Може също така да изберете датата на резервното копие, от което "
+"възстановявате, в долния десен ъгъл на раздела <gui>Възстановяване</gui>."
+
+#. (itstool) path: note/p
+#: C/restore-revert.page:31
+msgid "You can also revert files on the command line:"
+msgstr "Може да върнете файлове също и от командния ред:"
+
+#. (itstool) path: note/screen
+#: C/restore-revert.page:32
+#, no-wrap
+msgid "<_:span-1/>FILE1 FILE2"
+msgstr "<_:span-1/>FILE1 FILE2"
+
+#. (itstool) path: info/desc
+#: C/support.page:13
+msgid "Get more help"
+msgstr "Още помощ"
+
+#. (itstool) path: page/title
+#. (itstool) path: section/title
+#: C/support.page:20 C/contribute.page:45
+msgid "Support"
+msgstr "Поддръжка"
+
+#. (itstool) path: page/p
+#: C/support.page:22
+msgid ""
+"If you have unanswered questions or a problem you don’t understand, please "
+"<link href=\"https://gitlab.gnome.org/World/deja-dup/-/issues/new\">file a "
+"help request</link> in our issue tracker."
+msgstr ""
+"Ако имате още въпроси без отговор или проблем, който не можете да решите, "
+"моля <link href=\"https://gitlab.gnome.org/World/deja-dup/-/issues/"
+"new\">попитайте</link> във форума за поддръжка."
+
+#. (itstool) path: page/p
+#: C/support.page:24
+msgid ""
+"Keep in mind that the people answering your questions are volunteers and "
+"that while <app>Déjà Dup</app> is intended to work well, it <link "
+"xref=\"license\">comes with no warranty</link>. So please be polite and "
+"patient."
+msgstr ""
+"Имайте предвид, че хората, които отговарят на въпросите Ви са доброволци и "
+"че въпреки, че <app>Déjà Dup</app> е замислено да работи добре, то <link "
+"xref=\"license\">е без каквато и да е гаранция</link>. Така че, моля бъдете "
+"учтиви и търпеливи."
 
 #. (itstool) path: info/desc
 #: C/contribute.page:13
@@ -30,12 +150,12 @@ msgid "Help make <app>Déjà Dup</app> better"
 msgstr "Помогнете да направим <app>Déjà Dup</app> по-добър"
 
 #. (itstool) path: page/title
-#: C/contribute.page:16
+#: C/contribute.page:20
 msgid "Getting Involved"
 msgstr "Чувствайте се поканени"
 
 #. (itstool) path: page/p
-#: C/contribute.page:18
+#: C/contribute.page:22
 msgid ""
 "So you want to help make <app>Déjà Dup</app> even better? Excellent! Here "
 "are some suggestions."
@@ -44,55 +164,39 @@ msgstr ""
 "Ето няколко напътствия."
 
 #. (itstool) path: section/title
-#: C/contribute.page:21
+#: C/contribute.page:25
 msgid "Report Issues"
 msgstr "Докладвайте проблемите"
 
 #. (itstool) path: section/p
-#: C/contribute.page:23
+#: C/contribute.page:27
 msgid ""
 "Did you see a flaw? Do you have an idea for a new feature? Simply <link "
-"href=\"https://bugs.launchpad.net/deja-dup/+filebug\">report it as a "
-"bug</link>. Be patient for a reply."
+"href=\"https://gitlab.gnome.org/World/deja-dup/-/issues/new\">report it as "
+"an issue</link>. Be patient for a reply."
 msgstr ""
 "Забелязали сте недостатък? Имате идея за нова функционалност? <link "
-"href=\"https://bugs.launchpad.net/deja-dup/+filebug\">Докладвайте го като "
-"бъг</link>. Бъдете търпеливи за отговора."
+"href=\"https://gitlab.gnome.org/World/deja-dup/-/issues/new\">Докладвайте го "
+"като бъг</link>. Бъдете търпеливи за отговора."
 
 #. (itstool) path: section/p
-#: C/contribute.page:25
+#: C/contribute.page:29
 msgid "Note that bug reports should be in English only."
 msgstr "Имайте предвид, че рапортите трябва да са само на английски."
 
 #. (itstool) path: section/title
-#: C/contribute.page:29
+#: C/contribute.page:33
 msgid "Talk to Us"
 msgstr "Говорете с нас"
 
 #. (itstool) path: section/p
-#: C/contribute.page:31
-msgid ""
-"We don’t bite. Send an email to the <link href=\"mailto:deja-dup-"
-"list@gnome.org\">mailing list</link>."
-msgstr ""
-"Ние не хапем. Пратете ни имейл на <link href=\"mailto:deja-dup-"
-"list@gnome.org\">пощенския списък</link>."
-
-#. (itstool) path: section/p
-#: C/contribute.page:33
-msgid ""
-"Or <link href=\"https://mail.gnome.org/mailman/listinfo/deja-dup-"
-"list\">subscribe to the list</link>. The list is very low traffic."
-msgstr ""
-"Или <link href=\"https://mail.gnome.org/mailman/listinfo/deja-dup-list\">се "
-"абонирайте за писмата</link> в пощенския списък. Трафикът в него е много "
-"малък."
-
-#. (itstool) path: section/p
 #: C/contribute.page:35
-msgid "Note that the list is English only."
+msgid ""
+"We don’t bite. Start a discussion with us on the <link href=\"https://"
+"discourse.gnome.org/tags/c/applications/7/deja-dup\">forums</link>."
 msgstr ""
-"Имайте предвид, че кореспонденцията в списъка е само на английски език."
+"Ние не хапем. Започнете дискусия с нас в <link href=\"https://discourse."
+"gnome.org/tags/c/applications/7/deja-dup\">форумите</link>."
 
 #. (itstool) path: section/title
 #: C/contribute.page:39
@@ -102,32 +206,26 @@ msgstr "Превод"
 #. (itstool) path: section/p
 #: C/contribute.page:41
 msgid ""
-"Do you speak both English and another language? Good! You can help translate "
-"<app>Déjà Dup</app> through <link "
-"href=\"https://translations.launchpad.net/deja-dup\">a web interface</link>. "
-"It’s really quite easy and is very appreciated."
+"Do you speak both English and another language? Great! You can help "
+"translate <link href=\"https://l10n.gnome.org/module/deja-dup/\"><app>Déjà "
+"Dup</app></link> through <link href=\"https://wiki.gnome.org/"
+"TranslationProject/JoiningTranslation\">the GNOME translation project</"
+"link>. It’s really quite easy and is very appreciated."
 msgstr ""
 "Освен английски, Вие говорите и друг език? Много добре! Може да помогнете в "
-"превода на <app>Déjà Dup</app> чрез този <link "
-"href=\"https://translations.launchpad.net/deja-dup\">уеб интерфейс</link>. "
-"Наистина е лесно и много ценно."
-
-#. (itstool) path: section/title
-#. (itstool) path: page/title
-#: C/contribute.page:45
-#: C/support.page:16
-msgid "Support"
-msgstr "Поддръжка"
+"превода на „<app>Déjà Dup</app>“ чрез този <link href=\"https://l10n.gnome."
+"org/module/deja-dup/\">уеб интерфейс</link>. Наистина е лесно и много ценно."
 
 #. (itstool) path: section/p
 #: C/contribute.page:47
 msgid ""
-"Do you like helping people? <link href=\"https://answers.launchpad.net/deja-"
-"dup\">Answer user questions</link> and support requests."
+"Do you like helping people? Subscribe to <link href=\"https://gitlab.gnome."
+"org/World/deja-dup/-/labels\">the <var>support</var> issue label</link> and "
+"help answer requests for help."
 msgstr ""
-"Харесва ли ви да помагате на хората? <link "
-"href=\"https://answers.launchpad.net/deja-dup\">Можете да отговаряте на "
-"въпроси на потребители</link> и на молби за помощ."
+"Харесва ли ви да помагате на хората? <link href=\"https://gitlab.gnome.org/"
+"World/deja-dup/-/labels\">Можете да отговаряте на въпроси на потребители</"
+"link> и на молби за помощ."
 
 #. (itstool) path: section/p
 #: C/contribute.page:49
@@ -147,183 +245,469 @@ msgstr "Програмиране"
 #: C/contribute.page:55
 msgid ""
 "There are always more bugs to fix. If you want to find out what needs doing, "
-"talk to us on the mailing list as described above."
+"talk to us on the forums as described above."
 msgstr ""
 "Винаги има бъгове за отстраняване. Ако искате да видите какво има да се "
-"прави, пишете ни в пощенския списък, споменат по-горе."
+"прави, пишете ни във форумите, споменати по-горе."
 
 #. (itstool) path: info/desc
-#: C/credits.page:13
-msgid "Meet the team"
-msgstr "Запознайте се с колектива"
+#: C/restore-worst-case.page:13
+msgid "What to do if you can’t restore your files"
+msgstr "Какво да направите, ако не можете да възстановите файловете си"
 
 #. (itstool) path: page/title
-#: C/credits.page:16
-msgid "Credits"
-msgstr "Заслуги"
-
-#. (itstool) path: section/title
-#: C/credits.page:19
-msgid "Development"
-msgstr "Разработка"
-
-#. (itstool) path: section/title
-#: C/credits.page:27
-msgid "Art"
-msgstr "Художествено оформление"
-
-#. (itstool) path: section/title
-#: C/credits.page:36
-msgid "Documentation"
-msgstr "Документация"
-
-#. (itstool) path: section/title
-#: C/credits.page:43
-msgid "Translation"
-msgstr "Превод"
-
-#. (itstool) path: info/title
-#: C/index.page:14
-msgctxt "link"
-msgid "Backups Help"
-msgstr ""
-
-#. (itstool) path: info/title
-#: C/index.page:15
-msgctxt "text"
-msgid "Backups Help"
-msgstr ""
-
-#. (itstool) path: license/p
-#: C/index.page:21
-msgid "Creative Commons Attribution-Share Alike 4.0 Unported License"
-msgstr ""
-
-#. (itstool) path: page/title
-#: C/index.page:24
-msgid "Backups Help"
-msgstr ""
-
-#. (itstool) path: section/title
-#: C/index.page:27
-msgid "Backing Up"
-msgstr "Създаване на резервно копие"
-
-#. (itstool) path: section/title
-#: C/index.page:31
-msgid "Restoring Files"
-msgstr "Възстановяване на файлове"
-
-#. (itstool) path: section/title
-#: C/index.page:35
-msgid "About <app>Backups</app>"
-msgstr ""
-
-#. (itstool) path: info/desc
-#: C/license.page:11
-msgid "Know your rights"
-msgstr "Знайте Вашите права"
-
-#. (itstool) path: page/title
-#: C/license.page:14
-msgid "License"
-msgstr "Лиценз"
+#: C/restore-worst-case.page:21
+msgid "When Everything Goes Wrong"
+msgstr "Когато всичко завършва зле"
 
 #. (itstool) path: page/p
-#: C/license.page:15
+#: C/restore-worst-case.page:23
 msgid ""
-"This program is free software; you can redistribute it and/or modify it "
-"under the terms of the GNU General Public License as published by the Free "
-"Software Foundation; either version 3 of the License, or (at your option) "
-"any later version."
+"<app>Déjà Dup</app> may fail. Maybe it crashes or gives you an error when "
+"you try to restore. When you really need your data back, the last thing you "
+"want do deal with is a bug. Consider filing a <link href=\"https://gitlab."
+"gnome.org/World/deja-dup/-/issues/new\">help request</link> but in the "
+"meantime, here are some approaches to workaround a misbehaving <app>Déjà "
+"Dup</app> and get your data back."
 msgstr ""
-"Тази програма е свободен софтуер; Вие можете да я разпространяване и/или да "
-"я променяте съобразно условията на лиценза GNU General Public License, "
-"публикуван от фондацията Free Software Foundation; версия 3 на лиценза, или "
-"(по ваше усмотрение) която и да е по-късна версия."
+"„<app>Déjà Dup</app>“ може да се провали. Може да спре или да Ви даде "
+"някакво съобщение за грешка, когато се опитвате да възстановявате. Когато "
+"действително се нуждаете да си върнете данните, последното нещо, с което "
+"бихте искали да се занимавате е да си имате работа с бъг. Помислете дали да "
+"не попълните <link href=\"https://gitlab.gnome.org/World/deja-dup/-/issues/"
+"new\">рапорт за бъг</link>, но междувременно, ето някои подходи за "
+"заобикаляне на проблема при лошо поведение на „<app>Déjà Dup</app>“ за да си "
+"върнете данните."
 
-#. (itstool) path: page/p
-#: C/license.page:16
+#. (itstool) path: note/p
+#: C/restore-worst-case.page:25
 msgid ""
-"This program is distributed in the hope that it will be useful, but WITHOUT "
-"ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
-"FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for "
-"more details."
+"This is going to get technical. If none of this makes sense to you, don’t be "
+"afraid to <link xref=\"support\">ask for help</link>."
 msgstr ""
-"Тази програма се разпространява с надеждата че може да бъде полезна, но БЕЗ "
-"ВСЯКАКВА ГАРАНЦИЯ; дори без подразбиращата се гаранция за ПРОДАВАЕМОСТ или "
-"ПОДХОДЯЩА ЗА ЛИЧНА УПОТРЕБА. Вижте GNU General Public License за подробности."
+"Тук вече е за техничари. Ако не разбирате нищо от това,  не се притеснявайте "
+"да <link xref=\"support\">помолите за помощ</link>."
 
-#. (itstool) path: page/p
-#: C/license.page:17
+#. (itstool) path: item/p
+#: C/restore-worst-case.page:28
 msgid ""
-"You should have received a copy of the GNU General Public License along with "
-"this program. If not, see <link "
-"href=\"http://www.gnu.org/licenses/\">http://www.gnu.org/licenses/</link>."
+"Open a <app>Terminal</app> window by pressing <keyseq><key>Ctrl</"
+"key><key>Alt</key><key>T</key></keyseq>."
 msgstr ""
-"Вие би трябвало да сте получили копие на GNU General Public License заедно с "
-"тази програма. Ако не, вижте <link "
-"href=\"http://www.gnu.org/licenses/\">http://www.gnu.org/licenses/</link>."
+"Отворете прозорец с <app>Terminal</app> като натиснете <keyseq><key>Ctrl</"
+"key><key>Alt</key><key>T</key></keyseq>."
+
+#. (itstool) path: item/p
+#: C/restore-worst-case.page:29
+msgid ""
+"Create the directory in which you will place your restored files. This guide "
+"will use <_:file-1/>:"
+msgstr ""
+"Създайте директорията, в която ще поставите възстановените от Вас файлове. В "
+"това ръководство ще ползваме <_:file-1/>:"
+
+#. (itstool) path: section/title
+#: C/restore-worst-case.page:34
+msgid "Restoring with Duplicity"
+msgstr "Възстановяване чрез Duplicity"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:36
+msgid ""
+"On the assumption that <app>Déjà Dup</app> is just not working for you right "
+"now, you’re going to use the command line tool <app>duplicity</app> that is "
+"used by <app>Déjà Dup</app> behind the scenes to back up and restore your "
+"files."
+msgstr ""
+"Ако предположим, че в момента <app>Déjà Dup</app> Ви създава проблем, ще "
+"трябва от командния ред да използвате инструмента <app>duplicity</app>, "
+"който <app>Déjà Dup</app> използва за работата си зад прозорците, които "
+"виждате, при създаването и възстановяването на резервните копия за Вашите "
+"файлове."
+
+#. (itstool) path: note/p
+#: C/restore-worst-case.page:38
+msgid ""
+"If you want more information about <app>duplicity</app> than presented here, "
+"run <cmd>man duplicity</cmd>."
+msgstr ""
+"Ако се нуждаете от повече информация за <app>duplicity</app> от "
+"предоставената тук, стартирайте <cmd>man duplicity</cmd>."
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:40
+msgid ""
+"The first thing we’ll try is a simple restore of all your data. Assuming "
+"your files are on an external drive mounted as <_:file-1/> and you chose to "
+"encrypt the backup, try this:"
+msgstr ""
+"Първото нещо, което ще опитаме, е обикновено възстановяване на Всичките Ви "
+"данни. Предполагайки, че файловете Ви са на външен диск, монтиран като <_:"
+"file-1/> и сте избрали криптиране на резервното копие, пробвайте така:"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:43
+msgid "If you didn’t encrypt the backup, add <_:cmd-1/> to the command."
+msgstr ""
+"Ако не сте криптирали резервното копие, добавете към командата <_:cmd-1/> ."
+
+#. (itstool) path: section/title
+#: C/restore-worst-case.page:46
+msgid "Other Backup Locations"
+msgstr "Други местоположения на резервното копие"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:47
+msgid ""
+"If you backed up to a remote or cloud server, the syntax you use with "
+"<app>duplicity</app> will be different than the external drive example "
+"above. See below for how to connect to your chosen backup location."
+msgstr ""
+"Ако сте архивирали върху отдалечен сървър или облачна услуга, командата за "
+"стартиране на <app>duplicity</app> ще е различна от тази, за външен диск в "
+"примера по-горе. Вижте по-долу за това, как да се свържете към избраното от "
+"Вас местоположение на резервни копия."
+
+#. (itstool) path: note/p
+#: C/restore-worst-case.page:48
+msgid ""
+"Remember to add <_:cmd-1/> to any example commands if your backup is not "
+"encrypted."
+msgstr ""
+"Не забравяйте да добавяте <_:cmd-1/> към всяка от примерните команди, ако "
+"архивът Ви не е криптиран."
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:49
+msgid ""
+"If <app>duplicity</app> appears to be having trouble connecting to your "
+"server, try downloading all the <app>duplicity</app> files yourself to a "
+"local folder and following the simpler example above."
+msgstr ""
+"Ако се окаже, че <app>duplicity</app> не успява да се свърже към сървъра Ви, "
+"пробвайте да свалите всички файлове на <app>duplicity</app> сами в локална "
+"папка и да продължите с по-опростения пример по-горе."
+
+#. (itstool) path: item/title
+#: C/restore-worst-case.page:52
+msgid "FTP"
+msgstr "FTP"
+
+#. (itstool) path: item/p
+#: C/restore-worst-case.page:53 C/restore-worst-case.page:62
+#: C/restore-worst-case.page:70
+msgid ""
+"Look up your server address, port, username, and password and replace "
+"instances of <var>SERVER</var>, <var>PORT</var>, <var>USERNAME</var>, and "
+"<var>PASSWORD</var> in the example below with those respective values."
+msgstr ""
+"Намерете адреса на Вашия сървър, порт, потребителско име и парола, и ги "
+"поставете на съответните места за <var>SERVER</var>, <var>PORT</var>, "
+"<var>USERNAME</var> и <var>PASSWORD</var> в примера по-долу."
+
+#. (itstool) path: item/p
+#: C/restore-worst-case.page:54 C/restore-worst-case.page:63
+#: C/restore-worst-case.page:71 C/restore-worst-case.page:80
+msgid ""
+"You may have specified a folder in which to put the backup files. In the "
+"example below, replace any instance of <var>FOLDER</var> with that path."
+msgstr ""
+"Може да трябва да зададете папката, в която да се поставят архивните "
+"файлове. В примера по-долу, заменете навсякъде <var>FOLDER</var> с този път."
+
+#. (itstool) path: item/p
+#: C/restore-worst-case.page:55
+msgid ""
+"If you chose to not log in with a username, use <_:var-1/> as your "
+"<var>USERNAME</var> below."
+msgstr ""
+"Ако изберете да не влизате с потребителско име, ползвайте <_:var-1/> като "
+"Ваше <var>USERNAME</var> по-долу."
+
+#. (itstool) path: screen/var
+#: C/restore-worst-case.page:57 C/restore-worst-case.page:58
+#: C/restore-worst-case.page:65 C/restore-worst-case.page:66
+#: C/restore-worst-case.page:74 C/restore-worst-case.page:75
+#: C/restore-worst-case.page:83 C/restore-worst-case.page:84
+#, no-wrap
+msgid "USERNAME"
+msgstr "ПОТРЕБИТЕЛСКО ИМЕ"
+
+#. (itstool) path: screen/var
+#: C/restore-worst-case.page:57 C/restore-worst-case.page:58
+#: C/restore-worst-case.page:65 C/restore-worst-case.page:66
+#: C/restore-worst-case.page:74 C/restore-worst-case.page:75
+#: C/restore-worst-case.page:83 C/restore-worst-case.page:84
+#, no-wrap
+msgid "SERVER"
+msgstr "СЪРВЪР"
+
+#. (itstool) path: screen/var
+#: C/restore-worst-case.page:57 C/restore-worst-case.page:58
+#: C/restore-worst-case.page:65 C/restore-worst-case.page:66
+#: C/restore-worst-case.page:74 C/restore-worst-case.page:75
+#, no-wrap
+msgid "PORT"
+msgstr "ПОРТ"
+
+#. (itstool) path: screen/var
+#: C/restore-worst-case.page:57 C/restore-worst-case.page:58
+#: C/restore-worst-case.page:65 C/restore-worst-case.page:66
+#: C/restore-worst-case.page:74 C/restore-worst-case.page:75
+#: C/restore-worst-case.page:83 C/restore-worst-case.page:84
+#, no-wrap
+msgid "FOLDER"
+msgstr "ПАПКА"
+
+#. (itstool) path: item/title
+#: C/restore-worst-case.page:61
+msgid "SSH"
+msgstr "SSH"
+
+#. (itstool) path: item/title
+#: C/restore-worst-case.page:69
+msgid "WebDAV"
+msgstr "WebDAV"
+
+#. (itstool) path: item/p
+#: C/restore-worst-case.page:72
+msgid ""
+"If you chose to use a secure connection (HTTPS) when backing up, use <_:"
+"var-1/> instead of <_:var-2/> in the example below."
+msgstr ""
+"Ако изберете да ползвате сигурна връзка (HTTPS), когато архивирате, "
+"ползвайте <_:var-1/> вместо <_:var-2/> в примера по-долу."
+
+#. (itstool) path: item/title
+#: C/restore-worst-case.page:78
+msgid "Windows Share"
+msgstr "Споделено Windows устройство"
+
+#. (itstool) path: item/p
+#: C/restore-worst-case.page:79
+msgid ""
+"Look up your server address, username, and password and replace instances of "
+"<var>SERVER</var>, <var>USERNAME</var>, and <var>PASSWORD</var> in the "
+"example below with those respective values."
+msgstr ""
+"Намерете Вашите адрес на сървър, потребителско име и парола и заменете "
+"съответно <var>SERVER</var>, <var>USERNAME</var> и <var>PASSWORD</var>, "
+"където се появяват в примера по-долу."
+
+#. (itstool) path: item/p
+#: C/restore-worst-case.page:81
+msgid ""
+"If you specified a domain for your Windows server, add it to the beginning "
+"of <var>USERNAME</var> with a semicolon between them. For example, "
+"<var>domain;username</var>."
+msgstr ""
+"Ако сте задали домейн за Вашия Windows сървър, добавете го пред "
+"<var>USERNAME</var> с двоеточие между тях. Например, <var>domain;username</"
+"var>."
+
+#. (itstool) path: section/title
+#: C/restore-worst-case.page:92
+msgid "Restoring by Hand"
+msgstr "Ръчно възстановяване"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:94
+msgid ""
+"If even <app>duplicity</app> isn’t working for you, there may be little "
+"hope. The backup file format is complicated and not easily manipulated. But "
+"if you’re desperate, it’s worth a try."
+msgstr ""
+"Ако и <app>duplicity</app> не Ви свърши работа, все още има някаква надежда. "
+"Форматът на архивните файлове е сложен и труден за обработка. Но ако сте на "
+"прага на отчаянието, струва си да опитате."
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:96
+msgid ""
+"If you used a remote or cloud server to store your backup, first download "
+"all the <app>duplicity</app> files and place them in a folder on your "
+"computer. Then enter that folder in your terminal."
+msgstr ""
+"Ако сте използвали отдалечен сървър или облачна услуга за съхранение на "
+"резервните Ви копия, първо свалете всичките <app>duplicity</app> файлове и "
+"ги поставете в папка на Вашия компютър. След това в терминал, влезте в тази "
+"папка."
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:98
+msgid ""
+"<app>Duplicity</app> stores your data in small chunks called volumes. Some "
+"volumes belong to the periodic ‘full’ or fresh backups and others to the "
+"‘inc’ or incremental backups. Starting with a full backup set of volumes at "
+"volume 1, you’ll need to restore files volume by volume."
+msgstr ""
+"<app>Duplicity</app> записва данните Ви в малки парчета, наречени томове. "
+"Някои томове принадлежат към периодичните ‘пълни’ или свежи архиви, а други "
+"към ‘inc’ или последващи архиви. Започвайки с пълен комплект от томове "
+"архиви с том 1, Вие ще трябва да възстановите файловете том по том."
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:100
+msgid ""
+"If you encrypted your backup, first you must decrypt the volume with <_:"
+"cmd-1/>. Say you have <_:file-2/>:"
+msgstr ""
+"Ако сте криптирали Вашето резервно копие, първо трябва да декриптирате тома "
+"с <_:cmd-1/>. Да речем, че имате <_:file-2/>:"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:103
+msgid "Or to do all at once (make sure you have plenty of space!):"
+msgstr ""
+"Или за да направите всичко наведнъж (убедете се, че имате предостатъчно "
+"пространство!):"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:106
+msgid ""
+"Now you have either a <_:file-1/> or a <_:file-2/> volume (depending on "
+"whether you had to decrypt it or not). Use <_:cmd-3/> on whichever one you "
+"have to extract the individual patch files:"
+msgstr ""
+"Сега Вие имате или <_:file-1/> или <_:file-2/> том (в зависимост от това "
+"дали трябва да го декриптирате или не). Използвайте <_:cmd-3/> върху който "
+"имате за да извлечете отделните patch файлове:"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:109
+msgid "Or again, to do all at once:"
+msgstr "Или отново, за да направите всичко наведнъж:"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:112
+msgid ""
+"Now the patch files will be in <_:file-1/> and <_:file-2/> folders. Each "
+"file that spanned multiple volumes will be in <_:file-3/>. Let’s say you "
+"backed up <_:file-4/>:"
+msgstr ""
+"Сега patch файловете ще са в <_:file-1/> и <_:file-2/> папки. Всеки файл, "
+"който обхваща няколко тома ще бъде в <_:file-3/>. Да предположим, че сте "
+"архивирали <_:file-4/>:"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:116
+msgid ""
+"To recover data from incremental backups, use <_:cmd-1/> to stitch the files "
+"together. See <_:cmd-2/> for usage."
+msgstr ""
+"За да възстановите данни от последователни (incremental) архиви, използвайте "
+"<_:cmd-1/> да зашиете файловете заедно. Вижте <_:cmd-2/> за начина на "
+"употреба."
 
 #. (itstool) path: info/desc
 #: C/prefs.page:13
 msgid "Adjust your backup preferences"
-msgstr ""
+msgstr "Нагласете настройките си за резерви"
 
 #. (itstool) path: page/title
-#: C/prefs.page:16
+#: C/prefs.page:20
 msgid "Preferences"
-msgstr ""
+msgstr "Настройки"
 
 #. (itstool) path: page/p
-#: C/prefs.page:18
+#: C/prefs.page:22
 msgid ""
 "To review your backup preferences, press the menu button in the top-right "
-"corner of the window and select <guiseq><gui "
-"style=\"menuitem\">Preferences</gui></guiseq>."
+"corner of the window and select <guiseq><gui style=\"menuitem\">Preferences</"
+"gui></guiseq>."
 msgstr ""
+"За да прегледате настройките си за резерви, натиснете бутона за меню в "
+"горния десен ъгъл на прозореца и изберете <guiseq><gui "
+"style=\"menuitem\">Настройки</gui></guiseq>."
 
 #. (itstool) path: item/title
-#: C/prefs.page:22
+#: C/prefs.page:26
 msgid "<gui>Storage location</gui>"
-msgstr ""
+msgstr "<gui>Местоположение за съхранение</gui>"
 
 #. (itstool) path: item/p
-#: C/prefs.page:23
+#: C/prefs.page:27
 msgid ""
 "The storage location is where <app>Déjà Dup</app> will put its copies of "
 "your files so that they can be restored later."
 msgstr ""
+"Местоположението за съхранение е мястото, където „<app>Déjà Dup</app>“ ще "
+"постави своите копия на вашите файлове, за да могат да бъдат възстановени по-"
+"късно."
 
 #. (itstool) path: item/p
-#: C/prefs.page:24
+#: C/prefs.page:28
 msgid ""
 "Note that backups can be quite large, so make sure you have enough free disk "
 "space."
 msgstr ""
+"Имайте предвид, че резервните копия могат да бъдат доста големи, затова се "
+"уверете, че разполагате с достатъчно свободно дисково пространство."
 
 #. (itstool) path: item/p
-#: C/prefs.page:25
+#: C/prefs.page:29
 msgid ""
 "If you'd like to use an external drive as a storage location, plug it in and "
 "it will show up in the list."
 msgstr ""
+"Ако искате да използвате външен диск като местоположение за съхранение, "
+"включете го и той ще се появи в списъка."
 
 #. (itstool) path: note/p
-#: C/prefs.page:26
+#: C/prefs.page:30
 msgid ""
 "While you can choose a local folder for your backups, this is not "
 "recommended. If your hardware fails, you will lose both your original data "
 "and your backups all at once."
 msgstr ""
+"Въпреки че може да изберете локална папка за резервните си копия, това не е "
+"препоръчително. Ако хардуерът ви се повреди, ще загубите едновременно и "
+"оригиналните данни, и резервните копия."
 
 #. (itstool) path: item/title
-#: C/prefs.page:29
-msgid "<gui>Keep Backups</gui>"
-msgstr ""
+#: C/prefs.page:33
+msgid "<gui>Back Up Automatically</gui>"
+msgstr "<gui>Автоматично създаване на резервно копие</gui>"
 
 #. (itstool) path: item/p
-#: C/prefs.page:30
+#: C/prefs.page:34
+msgid ""
+"Turn this option on to have <app>Déjà Dup</app> automatically back up for "
+"you. This is recommended so that you don’t forget to do it yourself. Backups "
+"are more useful the more recent they are, so it is important to back up "
+"regularly."
+msgstr ""
+"Включете тази опция, за да направите автоматично резервно копие на "
+"„<app>Déjà Dup</app>“. Това е препоръчително, за да не забравяте да го "
+"правите сами. Резервните копия са толкова по-полезни, колкото по-нови са, "
+"така че е важно да ги създавате редовно."
+
+#. (itstool) path: item/title
+#: C/prefs.page:37
+msgid "<gui>Automatic Backup Frequency</gui>"
+msgstr "<gui>Период на автоматично създаване на резерва</gui>"
+
+#. (itstool) path: item/p
+#: C/prefs.page:38
+msgid ""
+"Choose how frequently you want your automatic backups to be scheduled. Exact "
+"timing of the day is not customizable, but backups will be occur in the "
+"middle of the night if possible. Additionally, automatic backups are paused "
+"and/or not scheduled when in Power Saver or Game Mode."
+msgstr ""
+"Изберете колко често да се насрочват автоматичните резервни копия. Точното "
+"време на деня не може да се настройва, но по възможност резервните копия ще "
+"се правят посред нощ. Освен това автоматичните резервни копия се спират и/"
+"или не се насрочват, когато сте в режим на пестене на енергия или в режим на "
+"игра."
+
+#. (itstool) path: item/title
+#: C/prefs.page:41
+msgid "<gui>Keep Backups</gui>"
+msgstr "<gui>Съхраняване на резервите</gui>"
+
+#. (itstool) path: item/p
+#: C/prefs.page:42
 msgid ""
 "Choose the minimum amount of time to keep backup files. If you find that the "
 "backup files are taking up too much space, you may want to decrease this "
@@ -336,55 +720,50 @@ msgstr ""
 "от зададеното, но няма да се трият преждевременно."
 
 #. (itstool) path: note/p
-#: C/prefs.page:31
+#: C/prefs.page:43
 msgid ""
 "Backups are kept forever by default, but still may be deleted earlier if the "
 "storage location begins to run out of space."
 msgstr ""
+"Резервните копия се съхраняват завинаги по подразбиране, но все пак могат да "
+"бъдат изтрити по-рано, ако местоположението за съхранение започне да се "
+"изчерпва от свободно пространство."
 
 #. (itstool) path: item/title
-#: C/prefs.page:34
-msgid "<gui>Back Up Automatically</gui>"
-msgstr ""
-
-#. (itstool) path: item/p
-#: C/prefs.page:35
-msgid ""
-"Turn this option on to have <app>Déjà Dup</app> automatically back up for "
-"you. This is recommended so that you don’t forget to do it yourself. Backups "
-"are more useful the more recent they are, so it is important to back up "
-"regularly."
-msgstr ""
-
-#. (itstool) path: item/title
-#: C/prefs.page:38
+#: C/prefs.page:46
 msgid "<gui>Folders to Back Up</gui>"
-msgstr ""
+msgstr "<gui>Папки, на които да се правят резервни копия</gui>"
 
 #. (itstool) path: item/p
-#: C/prefs.page:39
+#: C/prefs.page:47
 msgid ""
 "Choose a list of folders to save in your backup. Press the <gui "
 "style=\"button\">Add</gui> or <gui style=\"button\">Remove</gui> buttons to "
 "modify the list. If you are only interested in backing up your own data, the "
 "default of <gui>Home</gui> is sufficient."
 msgstr ""
+"Изберете списък с папки, които да бъдат включени в резервното копие. "
+"Натиснете бутоните <gui style=\"button\">Добавяне</gui>  или <gui "
+"style=\"button\">Премахване</gui>, за да промените списъка."
 
 #. (itstool) path: item/title
-#: C/prefs.page:42
+#: C/prefs.page:50
 msgid "<gui>Folders to Ignore</gui>"
-msgstr ""
+msgstr "<gui>Папки, на които да не се правят резервни копия</gui>"
 
 #. (itstool) path: item/p
-#: C/prefs.page:43
+#: C/prefs.page:51
 msgid ""
 "Choose a list of folders to not save in your backup. Press the <gui "
 "style=\"button\">Add</gui> or <gui style=\"button\">Remove</gui> buttons to "
 "modify the list."
 msgstr ""
+"Изберете списък с папки, които да не бъдат включени в резервното копие. "
+"Натиснете бутоните <gui style=\"button\">Добавяне</gui> или <gui "
+"style=\"button\">Премахване</gui>, за да промените списъка."
 
 #. (itstool) path: item/p
-#: C/prefs.page:44
+#: C/prefs.page:52
 msgid ""
 "Some of your data may be large and not very important to you. In that case, "
 "you can save yourself some time and space by not backing them up."
@@ -394,37 +773,37 @@ msgstr ""
 "изключите от архива."
 
 #. (itstool) path: note/p
-#: C/prefs.page:46
+#: C/prefs.page:54
 msgid "Some locations are always ignored by default:"
 msgstr "Някои местоположения се игнорират по подразбиране:"
 
 #. (itstool) path: p/span
-#: C/prefs.page:55
+#: C/prefs.page:60
 msgid "(which by default also ignores <_:file-1/>)"
 msgstr "(което по подразбиране игнорира също <_:file-1/>)"
 
 #. (itstool) path: item/p
-#: C/prefs.page:64
+#: C/prefs.page:69
 msgid "Any folder with a <_:file-1/> or <_:file-2/> file in it."
-msgstr ""
+msgstr "Всяка папка, в която има файл <_:file-1/> или <_:file-2/>."
 
 #. (itstool) path: info/desc
-#: C/restore-full.page:11
+#: C/restore-full.page:13
 msgid "Recover from total system failure"
 msgstr "Възстановяване от пълен срив на системата"
 
 #. (itstool) path: page/title
-#: C/restore-full.page:14
+#: C/restore-full.page:20
 msgid "Full System Restore"
 msgstr "Пълно възстановяване на система"
 
 #. (itstool) path: section/title
-#: C/restore-full.page:16
+#: C/restore-full.page:22
 msgid "Setup"
 msgstr "Настройка"
 
 #. (itstool) path: item/p
-#: C/restore-full.page:18
+#: C/restore-full.page:24
 msgid ""
 "Get your system to a fresh state. For example, a fresh install or a new "
 "account on an old computer. Don’t worry about getting comfortable and "
@@ -439,50 +818,54 @@ msgstr ""
 "бъдат променени при възстановяването."
 
 #. (itstool) path: item/p
-#: C/restore-full.page:19
+#: C/restore-full.page:25
 msgid ""
 "Next, you need to install <app>Déjà Dup</app>. Your distribution vendor may "
 "package it for you. Otherwise, install it from flathub or the snap store."
 msgstr ""
+"След това трябва да инсталирате „<app>Déjà Dup</app>“. Вашият доставчик на "
+"дистрибуция може да го пакетира за вас. В противен случай го инсталирайте от "
+"flathub или от snap магазина."
 
 #. (itstool) path: section/title
-#: C/restore-full.page:23
+#: C/restore-full.page:29
 msgid "Restore"
 msgstr "Възстановяване"
 
 #. (itstool) path: item/p
-#: C/restore-full.page:25
+#: C/restore-full.page:31
 msgid "Open <gui>Backups</gui>."
-msgstr ""
+msgstr "Отворете „<gui>Резерви</gui>“."
 
 #. (itstool) path: item/p
-#: C/restore-full.page:26
+#: C/restore-full.page:32
 msgid ""
 "Click on the <gui style=\"button\">Restore From a Previous Backup</gui> "
 "button on the <gui>Overview</gui> page."
 msgstr ""
+"Натиснете върху бутона <gui style=\"button\">Възстановете от предишна "
+"резерва</gui> на страницата <gui>Общ преглед</gui>."
 
 #. (itstool) path: item/p
-#: C/restore-full.page:27
+#: C/restore-full.page:33
 msgid ""
-"A <gui>Restore</gui> dialog will appear asking where your backup files are "
-"stored (your <gui>Backup location</gui>)."
+"A restore dialog will appear asking where your backup files are stored (your "
+"<gui>Backup location</gui>)."
 msgstr ""
-"Ще се появи диалогът <gui>Възстановяване</gui>, в който трябва да посочите "
-"къде се съхраняват Вашите резервни копия (Вашето <gui>Местоположение на "
-"резервните копия</gui>)."
+"Ще се появи прозорецът за възстановяване, в който се съхраняват Вашите "
+"резервни копия (Вашето <gui>Местоположение на резервните копия</gui>)."
 
 #. (itstool) path: item/p
-#: C/restore-full.page:28
+#: C/restore-full.page:34
 msgid ""
-"Click <gui style=\"button\">Forward</gui> and wait for <app>Déjà Dup</app> "
-"to scan the backup location."
+"Click <gui style=\"button\">Search</gui> and wait for <app>Déjà Dup</app> to "
+"scan the backup location."
 msgstr ""
-"Цъкнете върху бутона <gui style=\"button\">Напред</gui> и изчакайте "
-"<app>Déjà Dup</app> да разучи местоположението на резервните копия."
+"Натиснете върху бутона <gui style=\"button\">Търсене</gui> и изчакайте "
+"„<app>Déjà Dup</app>“ да разучи местоположението на резервните копия."
 
 #. (itstool) path: item/p
-#: C/restore-full.page:29
+#: C/restore-full.page:35
 msgid ""
 "Choose the date you want to restore from. Usually you can just leave this "
 "alone, as the default is the most recent backup."
@@ -492,13 +875,12 @@ msgstr ""
 "архив."
 
 #. (itstool) path: item/p
-#: C/restore-full.page:30
-#: C/restore-full.page:32
+#: C/restore-full.page:36 C/restore-full.page:38
 msgid "Click <gui style=\"button\">Forward</gui>."
 msgstr "Цъкнете върху бутона <gui style=\"button\">Напред</gui>."
 
 #. (itstool) path: item/p
-#: C/restore-full.page:31
+#: C/restore-full.page:37
 msgid ""
 "Choose where to restore. Since this is a full system backup, leave it as the "
 "default (which restores over your current install)."
@@ -508,19 +890,19 @@ msgstr ""
 "инсталация)."
 
 #. (itstool) path: item/p
-#: C/restore-full.page:33
+#: C/restore-full.page:39
 msgid "Review your selections and click <gui style=\"button\">Restore</gui>."
 msgstr ""
-"Прегледайте избраното и цъкнете върху <gui "
-"style=\"button\">Възстановяване</gui>."
+"Прегледайте избраното и цъкнете върху <gui style=\"button\">Възстановяване</"
+"gui>."
 
 #. (itstool) path: item/p
-#: C/restore-full.page:34
+#: C/restore-full.page:40
 msgid "Wait. It may take a long time to finish restoring."
 msgstr "Изчакайте. До края на възстановяването може да е нужно доста време."
 
 #. (itstool) path: item/p
-#: C/restore-full.page:35
+#: C/restore-full.page:41
 msgid ""
 "Finally, reinstall any programs that you enjoyed in your previous install."
 msgstr ""
@@ -528,7 +910,7 @@ msgstr ""
 "предишната Ви инсталация."
 
 #. (itstool) path: note/p
-#: C/restore-full.page:37
+#: C/restore-full.page:43
 msgid ""
 "If for whatever reason you have a problem after trying to restore with the "
 "<gui style=\"checkbox\">Restore files to original locations</gui> option, "
@@ -541,7 +923,7 @@ msgstr ""
 "след това да ги преместите там, където трябва да са."
 
 #. (itstool) path: note/p
-#: C/restore-full.page:38
+#: C/restore-full.page:44
 msgid ""
 "If that still doesn’t work, there are <link xref=\"restore-worst-case\">more "
 "drastic things</link> you can try."
@@ -549,466 +931,117 @@ msgstr ""
 "Ако това също не помогне, има <link xref=\"restore-worst-case\">по-драстични "
 "методи</link>, които може да опитате."
 
-#. (itstool) path: info/desc
-#: C/restore-revert.page:13
-msgid "Restore a previous version of a file"
-msgstr "Възстановяване на предишна версия на файл"
+#. (itstool) path: info/title
+#: C/index.page:14
+msgctxt "link:trail"
+msgid "<app>Backups</app> Help"
+msgstr "„<app>Резерви</app>“ Помощ"
+
+#. (itstool) path: info/title
+#: C/index.page:15
+msgctxt "link"
+msgid "<app>Backups</app> Help"
+msgstr "„<app>Резерви</app>“ Помощ"
+
+#. (itstool) path: info/title
+#: C/index.page:16
+msgctxt "text"
+msgid "<app>Backups</app> Help"
+msgstr "„<app>Резерви</app>“ Помощ"
 
 #. (itstool) path: page/title
-#: C/restore-revert.page:16
-msgid "Restoring Specific Files"
-msgstr ""
-
-#. (itstool) path: item/p
-#: C/restore-revert.page:18
-msgid "Switch to the <gui>Restore</gui> tab."
-msgstr ""
-
-#. (itstool) path: item/p
-#: C/restore-revert.page:19
-msgid "Wait for the storage location to be scanned."
-msgstr ""
-
-#. (itstool) path: item/p
-#: C/restore-revert.page:20
-msgid "Browse to the folder containing the file you want to restore."
-msgstr ""
-
-#. (itstool) path: item/p
-#: C/restore-revert.page:21
-msgid "Select the file or files you want to restore by clicking on them."
-msgstr ""
-
-#. (itstool) path: item/p
-#: C/restore-revert.page:22
-msgid "Click <gui style=\"button\">Restore</gui> on the bottom left."
-msgstr ""
-
-#. (itstool) path: item/p
-#: C/restore-revert.page:23
-msgid ""
-"A restore dialog will appear. Choose whether you want to override the "
-"original backed up files or restore to a new location."
-msgstr ""
-
-#. (itstool) path: item/p
-#: C/restore-revert.page:24
-msgid ""
-"Click <gui style=\"button\">Restore</gui> and wait for the restore to finish."
-msgstr ""
-
-#. (itstool) path: note/p
-#: C/restore-revert.page:26
-msgid ""
-"You can also choose the backup date from which you are restoring in the "
-"bottom right of the <gui>Restore</gui> tab."
-msgstr ""
-
-#. (itstool) path: note/p
-#: C/restore-revert.page:27
-msgid "You can also revert files on the command line:"
-msgstr "Може да върнете файлове също и от командния ред:"
-
-#. (itstool) path: note/screen
-#: C/restore-revert.page:28
-#, no-wrap
-msgid "<_:span-1/>FILE1 FILE2"
-msgstr "<_:span-1/>FILE1 FILE2"
-
-#. (itstool) path: info/desc
-#: C/restore-worst-case.page:13
-msgid "What to do if you can’t restore your files"
-msgstr "Какво да направите, ако не можете да възстановите файловете си"
-
-#. (itstool) path: page/title
-#: C/restore-worst-case.page:17
-msgid "When Everything Goes Wrong"
-msgstr "Когато всичко завършва зле"
-
-#. (itstool) path: page/p
-#: C/restore-worst-case.page:19
-msgid ""
-"<app>Déjà Dup</app> may fail. Maybe it crashes or gives you an error when "
-"you try to restore. When you really need your data back, the last thing you "
-"want do deal with is a bug. Consider filing a <link "
-"href=\"https://launchpad.net/deja-dup/+filebug\">bug report</link> but in "
-"the meantime, here are some approaches to workaround a misbehaving <app>Déjà "
-"Dup</app> and get your data back."
-msgstr ""
-"<app>Déjà Dup</app> може да се провали. Може да спре или да Ви даде някакво "
-"съобщение за грешка, когато се опитвате да възстановявате. Когато "
-"действително се нуждаете да си върнете данните, последното нещо, с което "
-"бихте искали да се занимавате е да си имате работа с бъг. Помислете дали да "
-"не попълните <link href=\"https://launchpad.net/deja-dup/+filebug\">рапорт "
-"за бъг</link>, но междувременно, ето някои подходи за заобикаляне на "
-"проблема при лошо поведение на <app>Déjà Dup</app> за да си върнете данните."
-
-#. (itstool) path: note/p
-#: C/restore-worst-case.page:21
-msgid ""
-"This is going to get technical. If none of this makes sense to you, don’t be "
-"afraid to <link xref=\"support\">ask for help</link>."
-msgstr ""
-"Тук вече е за техничари. Ако не разбирате нищо от това,  не се притеснявайте "
-"да <link xref=\"support\">помолите за помощ</link>."
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:24
-msgid ""
-"Open a <app>Terminal</app> window by pressing "
-"<keyseq><key>Ctrl</key><key>Alt</key><key>T</key></keyseq>."
-msgstr ""
-"Отворете прозорец с <app>Terminal</app> като натиснете "
-"<keyseq><key>Ctrl</key><key>Alt</key><key>T</key></keyseq>."
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:25
-msgid ""
-"Create the directory in which you will place your restored files. This guide "
-"will use <_:file-1/>:"
-msgstr ""
-"Създайте директорията, в която ще поставите възстановените от Вас файлове. В "
-"това ръководство ще ползваме <_:file-1/>:"
+#: C/index.page:23
+msgid "<_:media-1/> <app>Backups</app> Help"
+msgstr "<_:media-1/> „<app>Резерви</app>“ Помощ"
 
 #. (itstool) path: section/title
-#: C/restore-worst-case.page:30
-msgid "Restoring with Duplicity"
-msgstr "Възстановяване чрез Duplicity"
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:32
-msgid ""
-"On the assumption that <app>Déjà Dup</app> is just not working for you right "
-"now, you’re going to use the command line tool <app>duplicity</app> that is "
-"used by <app>Déjà Dup</app> behind the scenes to back up and restore your "
-"files."
-msgstr ""
-"Ако предположим, че в момента <app>Déjà Dup</app> Ви създава проблем, ще "
-"трябва от командния ред да използвате инструмента <app>duplicity</app>, "
-"който <app>Déjà Dup</app> използва за работата си зад прозорците, които "
-"виждате, при създаването и възстановяването на резервните копия за Вашите "
-"файлове."
-
-#. (itstool) path: note/p
-#: C/restore-worst-case.page:34
-msgid ""
-"If you want more information about <app>duplicity</app> than presented here, "
-"run <cmd>man duplicity</cmd>."
-msgstr ""
-"Ако се нуждаете от повече информация за <app>duplicity</app> от "
-"предоставената тук, стартирайте <cmd>man duplicity</cmd>."
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:36
-msgid ""
-"The first thing we’ll try is a simple restore of all your data. Assuming "
-"your files are on an external drive mounted as <_:file-1/> and you chose to "
-"encrypt the backup, try this:"
-msgstr ""
-"Първото нещо, което ще опитаме, е обикновено възстановяване на Всичките Ви "
-"данни. Предполагайки, че файловете Ви са на външен диск, монтиран като "
-"<_:file-1/> и сте избрали криптиране на резервното копие, пробвайте така:"
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:39
-msgid "If you didn’t encrypt the backup, add <_:cmd-1/> to the command."
-msgstr ""
-"Ако не сте криптирали резервното копие, добавете към командата <_:cmd-1/> ."
+#: C/index.page:29
+msgid "Backing Up"
+msgstr "Създаване на резервно копие"
 
 #. (itstool) path: section/title
-#: C/restore-worst-case.page:42
-msgid "Other Backup Locations"
-msgstr "Други местоположения на резервното копие"
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:43
-msgid ""
-"If you backed up to a remote or cloud server, the syntax you use with "
-"<app>duplicity</app> will be different than the external drive example "
-"above. See below for how to connect to your chosen backup location."
-msgstr ""
-"Ако сте архивирали върху отдалечен сървър или облачна услуга, командата за "
-"стартиране на <app>duplicity</app> ще е различна от тази, за външен диск в "
-"примера по-горе. Вижте по-долу за това, как да се свържете към избраното от "
-"Вас местоположение на резервни копия."
-
-#. (itstool) path: note/p
-#: C/restore-worst-case.page:44
-msgid ""
-"Remember to add <_:cmd-1/> to any example commands if your backup is not "
-"encrypted."
-msgstr ""
-"Не забравяйте да добавяте <_:cmd-1/> към всяка от примерните команди, ако "
-"архивът Ви не е криптиран."
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:45
-msgid ""
-"If <app>duplicity</app> appears to be having trouble connecting to your "
-"server, try downloading all the <app>duplicity</app> files yourself to a "
-"local folder and following the simpler example above."
-msgstr ""
-"Ако се окаже, че <app>duplicity</app> не успява да се свърже към сървъра Ви, "
-"пробвайте да свалите всички файлове на <app>duplicity</app> сами в локална "
-"папка и да продължите с по-опростения пример по-горе."
-
-#. (itstool) path: item/title
-#: C/restore-worst-case.page:48
-msgid "FTP"
-msgstr "FTP"
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:49
-#: C/restore-worst-case.page:58
-#: C/restore-worst-case.page:66
-msgid ""
-"Look up your server address, port, username, and password and replace "
-"instances of <var>SERVER</var>, <var>PORT</var>, <var>USERNAME</var>, and "
-"<var>PASSWORD</var> in the example below with those respective values."
-msgstr ""
-"Намерете адреса на Вашия сървър, порт, потребителско име и парола, и ги "
-"поставете на съответните места за <var>SERVER</var>, <var>PORT</var>, "
-"<var>USERNAME</var> и <var>PASSWORD</var> в примера по-долу."
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:50
-#: C/restore-worst-case.page:59
-#: C/restore-worst-case.page:67
-#: C/restore-worst-case.page:76
-msgid ""
-"You may have specified a folder in which to put the backup files. In the "
-"example below, replace any instance of <var>FOLDER</var> with that path."
-msgstr ""
-"Може да трябва да зададете папката, в която да се поставят архивните "
-"файлове. В примера по-долу, заменете навсякъде <var>FOLDER</var> с този път."
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:51
-msgid ""
-"If you chose to not log in with a username, use <_:var-1/> as your "
-"<var>USERNAME</var> below."
-msgstr ""
-"Ако изберете да не влизате с потребителско име, ползвайте <_:var-1/> като "
-"Ваше <var>USERNAME</var> по-долу."
-
-#. (itstool) path: screen/var
-#: C/restore-worst-case.page:53
-#: C/restore-worst-case.page:54
-#: C/restore-worst-case.page:61
-#: C/restore-worst-case.page:62
-#: C/restore-worst-case.page:70
-#: C/restore-worst-case.page:71
-#: C/restore-worst-case.page:79
-#: C/restore-worst-case.page:80
-#, no-wrap
-msgid "USERNAME"
-msgstr "ПОТРЕБИТЕЛСКО ИМЕ"
-
-#. (itstool) path: screen/var
-#: C/restore-worst-case.page:53
-#: C/restore-worst-case.page:54
-#: C/restore-worst-case.page:61
-#: C/restore-worst-case.page:62
-#: C/restore-worst-case.page:70
-#: C/restore-worst-case.page:71
-#: C/restore-worst-case.page:79
-#: C/restore-worst-case.page:80
-#, no-wrap
-msgid "SERVER"
-msgstr "СЪРВЪР"
-
-#. (itstool) path: screen/var
-#: C/restore-worst-case.page:53
-#: C/restore-worst-case.page:54
-#: C/restore-worst-case.page:61
-#: C/restore-worst-case.page:62
-#: C/restore-worst-case.page:70
-#: C/restore-worst-case.page:71
-#, no-wrap
-msgid "PORT"
-msgstr "ПОРТ"
-
-#. (itstool) path: screen/var
-#: C/restore-worst-case.page:53
-#: C/restore-worst-case.page:54
-#: C/restore-worst-case.page:61
-#: C/restore-worst-case.page:62
-#: C/restore-worst-case.page:70
-#: C/restore-worst-case.page:71
-#: C/restore-worst-case.page:79
-#: C/restore-worst-case.page:80
-#, no-wrap
-msgid "FOLDER"
-msgstr "ПАПКА"
-
-#. (itstool) path: item/title
-#: C/restore-worst-case.page:57
-msgid "SSH"
-msgstr "SSH"
-
-#. (itstool) path: item/title
-#: C/restore-worst-case.page:65
-msgid "WebDAV"
-msgstr "WebDAV"
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:68
-msgid ""
-"If you chose to use a secure connection (HTTPS) when backing up, use <_:var-"
-"1/> instead of <_:var-2/> in the example below."
-msgstr ""
-"Ако изберете да ползвате сигурна връзка (HTTPS), когато архивирате, "
-"ползвайте <_:var-1/> вместо <_:var-2/> в примера по-долу."
-
-#. (itstool) path: item/title
-#: C/restore-worst-case.page:74
-msgid "Windows Share"
-msgstr "Споделено Windows устройство"
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:75
-msgid ""
-"Look up your server address, username, and password and replace instances of "
-"<var>SERVER</var>, <var>USERNAME</var>, and <var>PASSWORD</var> in the "
-"example below with those respective values."
-msgstr ""
-"Намерете Вашите адрес на сървър, потребителско име и парола и заменете "
-"съответно <var>SERVER</var>, <var>USERNAME</var> и <var>PASSWORD</var>, "
-"където се появяват в примера по-долу."
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:77
-msgid ""
-"If you specified a domain for your Windows server, add it to the beginning "
-"of <var>USERNAME</var> with a semicolon between them. For example, "
-"<var>domain;username</var>."
-msgstr ""
-"Ако сте задали домейн за Вашия Windows сървър, добавете го пред "
-"<var>USERNAME</var> с двоеточие между тях. Например, "
-"<var>domain;username</var>."
+#: C/index.page:33
+msgid "Restoring Files"
+msgstr "Възстановяване на файлове"
 
 #. (itstool) path: section/title
-#: C/restore-worst-case.page:88
-msgid "Restoring by Hand"
-msgstr "Ръчно възстановяване"
+#: C/index.page:37
+msgid "About <app>Backups</app>"
+msgstr "Относно „<app>Backups</app>“"
 
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:90
-msgid ""
-"If even <app>duplicity</app> isn’t working for you, there may be little "
-"hope. The backup file format is complicated and not easily manipulated. But "
-"if you’re desperate, it’s worth a try."
-msgstr ""
-"Ако и <app>duplicity</app> не Ви свърши работа, все още има някаква надежда. "
-"Форматът на архивните файлове е сложен и труден за обработка. Но ако сте на "
-"прага на отчаянието, струва си да опитате."
+#~ msgid ""
+#~ "We don’t bite. Send an email to the <link href=\"mailto:deja-dup-"
+#~ "list@gnome.org\">mailing list</link>."
+#~ msgstr ""
+#~ "Ние не хапем. Пратете ни имейл на <link href=\"mailto:deja-dup-list@gnome."
+#~ "org\">пощенския списък</link>."
 
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:92
-msgid ""
-"If you used a remote or cloud server to store your backup, first download "
-"all the <app>duplicity</app> files and place them in a folder on your "
-"computer. Then enter that folder in your terminal."
-msgstr ""
-"Ако сте използвали отдалечен сървър или облачна услуга за съхранение на "
-"резервните Ви копия, първо свалете всичките <app>duplicity</app> файлове и "
-"ги поставете в папка на Вашия компютър. След това в терминал, влезте в тази "
-"папка."
+#~ msgid ""
+#~ "Or <link href=\"https://mail.gnome.org/mailman/listinfo/deja-dup-"
+#~ "list\">subscribe to the list</link>. The list is very low traffic."
+#~ msgstr ""
+#~ "Или <link href=\"https://mail.gnome.org/mailman/listinfo/deja-dup-"
+#~ "list\">се абонирайте за писмата</link> в пощенския списък. Трафикът в "
+#~ "него е много малък."
 
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:94
-msgid ""
-"<app>Duplicity</app> stores your data in small chunks called volumes. Some "
-"volumes belong to the periodic ‘full’ or fresh backups and others to the "
-"‘inc’ or incremental backups. Starting with a full backup set of volumes at "
-"volume 1, you’ll need to restore files volume by volume."
-msgstr ""
-"<app>Duplicity</app> записва данните Ви в малки парчета, наречени томове. "
-"Някои томове принадлежат към периодичните ‘пълни’ или свежи архиви, а други "
-"към ‘inc’ или последващи архиви. Започвайки с пълен комплект от томове "
-"архиви с том 1, Вие ще трябва да възстановите файловете том по том."
+#~ msgid "Note that the list is English only."
+#~ msgstr ""
+#~ "Имайте предвид, че кореспонденцията в списъка е само на английски език."
 
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:96
-msgid ""
-"If you encrypted your backup, first you must decrypt the volume with <_:cmd-"
-"1/>. Say you have <_:file-2/>:"
-msgstr ""
-"Ако сте криптирали Вашето резервно копие, първо трябва да декриптирате тома "
-"с <_:cmd-1/>. Да речем, че имате <_:file-2/>:"
+#~ msgid "Meet the team"
+#~ msgstr "Запознайте се с колектива"
 
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:99
-msgid "Or to do all at once (make sure you have plenty of space!):"
-msgstr ""
-"Или за да направите всичко наведнъж (убедете се, че имате предостатъчно "
-"пространство!):"
+#~ msgid "Credits"
+#~ msgstr "Заслуги"
 
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:102
-msgid ""
-"Now you have either a <_:file-1/> or a <_:file-2/> volume (depending on "
-"whether you had to decrypt it or not). Use <_:cmd-3/> on whichever one you "
-"have to extract the individual patch files:"
-msgstr ""
-"Сега Вие имате или <_:file-1/> или <_:file-2/> том (в зависимост от това "
-"дали трябва да го декриптирате или не). Използвайте <_:cmd-3/> върху който "
-"имате за да извлечете отделните patch файлове:"
+#~ msgid "Development"
+#~ msgstr "Разработка"
 
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:105
-msgid "Or again, to do all at once:"
-msgstr "Или отново, за да направите всичко наведнъж:"
+#~ msgid "Art"
+#~ msgstr "Художествено оформление"
 
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:108
-msgid ""
-"Now the patch files will be in <_:file-1/> and <_:file-2/> folders. Each "
-"file that spanned multiple volumes will be in <_:file-3/>. Let’s say you "
-"backed up <_:file-4/>:"
-msgstr ""
-"Сега patch файловете ще са в <_:file-1/> и <_:file-2/> папки. Всеки файл, "
-"който обхваща няколко тома ще бъде в <_:file-3/>. Да предположим, че сте "
-"архивирали <_:file-4/>:"
+#~ msgid "Documentation"
+#~ msgstr "Документация"
 
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:112
-msgid ""
-"To recover data from incremental backups, use <_:cmd-1/> to stitch the files "
-"together. See <_:cmd-2/> for usage."
-msgstr ""
-"За да възстановите данни от последователни (incremental) архиви, използвайте "
-"<_:cmd-1/> да зашиете файловете заедно. Вижте <_:cmd-2/> за начина на "
-"употреба."
+#~ msgid "Translation"
+#~ msgstr "Превод"
 
-#. (itstool) path: info/desc
-#: C/support.page:13
-msgid "Get more help"
-msgstr "Още помощ"
+#~ msgid "Know your rights"
+#~ msgstr "Знайте Вашите права"
 
-#. (itstool) path: page/p
-#: C/support.page:18
-msgid ""
-"If you have unanswered questions or a problem you don’t understand, please "
-"<link href=\"https://answers.launchpad.net/deja-dup\">ask about it</link> it "
-"in the support forum."
-msgstr ""
-"Ако имате още въпроси без отговор или проблем, който не можете да решите, "
-"моля <link href=\"https://answers.launchpad.net/deja-dup\">попитайте</link> "
-"във форума за поддръжка."
+#~ msgid "License"
+#~ msgstr "Лиценз"
 
-#. (itstool) path: page/p
-#: C/support.page:20
-msgid ""
-"Keep in mind that the people answering your questions are volunteers and "
-"that while <app>Déjà Dup</app> is intended to work well, it <link "
-"xref=\"license\">comes with no warranty</link>. So please be polite and "
-"patient."
-msgstr ""
-"Имайте предвид, че хората, които отговарят на въпросите Ви са доброволци и "
-"че въпреки, че <app>Déjà Dup</app> е замислено да работи добре, то <link "
-"xref=\"license\">е без каквато и да е гаранция</link>. Така че, моля бъдете "
-"учтиви и търпеливи."
+#~ msgid ""
+#~ "This program is free software; you can redistribute it and/or modify it "
+#~ "under the terms of the GNU General Public License as published by the "
+#~ "Free Software Foundation; either version 3 of the License, or (at your "
+#~ "option) any later version."
+#~ msgstr ""
+#~ "Тази програма е свободен софтуер; Вие можете да я разпространяване и/или "
+#~ "да я променяте съобразно условията на лиценза GNU General Public License, "
+#~ "публикуван от фондацията Free Software Foundation; версия 3 на лиценза, "
+#~ "или (по ваше усмотрение) която и да е по-късна версия."
+
+#~ msgid ""
+#~ "This program is distributed in the hope that it will be useful, but "
+#~ "WITHOUT ANY WARRANTY; without even the implied warranty of "
+#~ "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General "
+#~ "Public License for more details."
+#~ msgstr ""
+#~ "Тази програма се разпространява с надеждата че може да бъде полезна, но "
+#~ "БЕЗ ВСЯКАКВА ГАРАНЦИЯ; дори без подразбиращата се гаранция за "
+#~ "ПРОДАВАЕМОСТ или ПОДХОДЯЩА ЗА ЛИЧНА УПОТРЕБА. Вижте GNU General Public "
+#~ "License за подробности."
+
+#~ msgid ""
+#~ "You should have received a copy of the GNU General Public License along "
+#~ "with this program. If not, see <link href=\"http://www.gnu.org/licenses/"
+#~ "\">http://www.gnu.org/licenses/</link>."
+#~ msgstr ""
+#~ "Вие би трябвало да сте получили копие на GNU General Public License "
+#~ "заедно с тази програма. Ако не, вижте <link href=\"http://www.gnu.org/"
+#~ "licenses/\">http://www.gnu.org/licenses/</link>."
 
 #~ msgid "Give yourself peace of mind"
 #~ msgstr "Направете съня си по-спокоен"
@@ -1017,20 +1050,20 @@ msgstr ""
 #~ msgstr "Създаване на резервно копие сега"
 
 #~ msgid ""
-#~ "Turn on the <gui>Automatic backups</gui> option on the <gui>Overview</gui> "
-#~ "page."
+#~ "Turn on the <gui>Automatic backups</gui> option on the <gui>Overview</"
+#~ "gui> page."
 #~ msgstr ""
 #~ "Включете опцията <gui>Автоматични резервни копия</gui> в менюто <gui>Общ "
 #~ "преглед</gui>."
 
 #~ msgid ""
-#~ "Wait. It may take a long time to backup, especially if you are backing up to "
-#~ "a remote server. Just let it run in the background while you do something "
-#~ "else."
+#~ "Wait. It may take a long time to backup, especially if you are backing up "
+#~ "to a remote server. Just let it run in the background while you do "
+#~ "something else."
 #~ msgstr ""
-#~ "Изчакайте. Създаването на резервно копие може да отнеме доста време, особено "
-#~ "ако архивирате на отдалечен сървър. Просто го оставете да работи, докато "
-#~ "правите нещо друго."
+#~ "Изчакайте. Създаването на резервно копие може да отнеме доста време, "
+#~ "особено ако архивирате на отдалечен сървър. Просто го оставете да работи, "
+#~ "докато правите нещо друго."
 
 #~ msgid "Creative Commons Attribution-Share Alike 3.0 Unported License"
 #~ msgstr "Creative Commons Attribution-Share Alike 3.0 Unported License"
@@ -1048,22 +1081,24 @@ msgstr ""
 #~ msgstr "Локална папка"
 
 #~ msgid ""
-#~ "You may see removable media like external hard drives or thumb drives listed."
+#~ "You may see removable media like external hard drives or thumb drives "
+#~ "listed."
 #~ msgstr ""
-#~ "В списъка може да видите премахваеми носители като външни твърди дискове или "
-#~ "флашки."
+#~ "В списъка може да видите премахваеми носители като външни твърди дискове "
+#~ "или флашки."
 
 #~ msgid "Remote Servers"
 #~ msgstr "Отдалечени сървъри"
 
 #~ msgid ""
-#~ "Choose the type of remote server to which you want to connect. Then you can "
-#~ "enter the server information. Alternatively, if you know your server’s URL, "
-#~ "choose <gui>Custom Location</gui> and enter it."
+#~ "Choose the type of remote server to which you want to connect. Then you "
+#~ "can enter the server information. Alternatively, if you know your "
+#~ "server’s URL, choose <gui>Custom Location</gui> and enter it."
 #~ msgstr ""
-#~ "Изберете типа на отдалечения сървър, към който искате да се свържете. След "
-#~ "това, може да въведете информацията за сървъра. Алтернативно, ако знаете URL "
-#~ "на сървъра, изберете <gui>Потребителско местоположение</gui> и го въведете."
+#~ "Изберете типа на отдалечения сървър, към който искате да се свържете. "
+#~ "След това, може да въведете информацията за сървъра. Алтернативно, ако "
+#~ "знаете URL на сървъра, изберете <gui>Потребителско местоположение</gui> и "
+#~ "го въведете."
 
 #~ msgid "Removable Media"
 #~ msgstr "Премахваеми носители"
@@ -1072,19 +1107,19 @@ msgstr ""
 #~ msgstr "<gui>Папки, на които да не се правят резервни копия</gui>"
 
 #~ msgid ""
-#~ "This is not recommended, because if your hardware fails, you will lose both "
-#~ "your original data and your backups."
+#~ "This is not recommended, because if your hardware fails, you will lose "
+#~ "both your original data and your backups."
 #~ msgstr ""
 #~ "Този вариант не е за препоръчване, понеже, ако Вашият хардуер се повреди, "
 #~ "Вие може да загубите както оригиналните данни, така и резервните копия."
 
 #~ msgid ""
-#~ "Next, you need to install <app>Déjà Dup</app>. Your distribution vendor may "
-#~ "package it for you. Otherwise, download and compile it."
+#~ "Next, you need to install <app>Déjà Dup</app>. Your distribution vendor "
+#~ "may package it for you. Otherwise, download and compile it."
 #~ msgstr ""
-#~ "След това, трябва да инсталирате <app>Déjà Dup</app>. Доставчикът на Вашата "
-#~ "дистрибуция може би е създал за нея пакет с програмата. Иначе ще трябва да я "
-#~ "свалите и компилирате."
+#~ "След това, трябва да инсталирате <app>Déjà Dup</app>. Доставчикът на "
+#~ "Вашата дистрибуция може би е създал за нея пакет с програмата. Иначе ще "
+#~ "трябва да я свалите и компилирате."
 
 #~ msgid ""
 #~ "Click on the <gui style=\"button\">Restore…</gui> button on the "
@@ -1124,8 +1159,8 @@ msgstr ""
 #~ msgstr "Цъкнете върху файла, който искате да замените, за да го маркирате."
 
 #~ msgid ""
-#~ "When the <gui>Restore</gui> dialog appears, it will scan for files that are "
-#~ "in the backup but no longer in the folder."
+#~ "When the <gui>Restore</gui> dialog appears, it will scan for files that "
+#~ "are in the backup but no longer in the folder."
 #~ msgstr ""
 #~ "Когато се появи прозорецът <gui>Възстановяване</gui>, той ще провери за "
 #~ "файлове, намиращи се в архива, но липсващи в текущата папка."
@@ -1137,19 +1172,19 @@ msgstr ""
 #~ "You can restore lost files from the command line as well, if you remember "
 #~ "what their filenames were:"
 #~ msgstr ""
-#~ "Можете да възстановите изгубени файлове също и от командния ред, ако помните "
-#~ "какви са били техните имена:"
+#~ "Можете да възстановите изгубени файлове също и от командния ред, ако "
+#~ "помните какви са били техните имена:"
 
 #~ msgid ""
-#~ "When you see the file you want to restore appear, select it and click <gui "
-#~ "style=\"button\">Forward</gui>."
+#~ "When you see the file you want to restore appear, select it and click "
+#~ "<gui style=\"button\">Forward</gui>."
 #~ msgstr ""
-#~ "Когато видите файла, който искате да възстановите, маркирайте го и цъкнете "
-#~ "<gui style=\"button\">Напред</gui>."
+#~ "Когато видите файла, който искате да възстановите, маркирайте го и "
+#~ "цъкнете <gui style=\"button\">Напред</gui>."
 
 #~ msgid ""
-#~ "Review your selections and click <gui style=\"button\">Restore</gui>. Note "
-#~ "that this will overwrite your current version of the file."
+#~ "Review your selections and click <gui style=\"button\">Restore</gui>. "
+#~ "Note that this will overwrite your current version of the file."
 #~ msgstr ""
 #~ "Проверете избора и цъкнете <gui style=\"button\">Възстанови</gui>. Имайте "
 #~ "предвид, че ще препокриете текущия файл."
@@ -1170,16 +1205,17 @@ msgstr ""
 
 #~ msgid "You can select multiple files at once before reverting."
 #~ msgstr ""
-#~ "Може да маркирате няколко файла, които да бъдат върнати към предишна версия."
+#~ "Може да маркирате няколко файла, които да бъдат върнати към предишна "
+#~ "версия."
 
 #~ msgid ""
 #~ "Look up your Amazon S3 access key ID and secret access key and replace "
-#~ "instances of <var>ID</var> and <var>SECRET</var> in the example below with "
-#~ "those respective values."
+#~ "instances of <var>ID</var> and <var>SECRET</var> in the example below "
+#~ "with those respective values."
 #~ msgstr ""
-#~ "Намерете Вашите ключ за достъп ID и секретния ключ за достъп за Amazon S3 и "
-#~ "ги поставете на съответните им места <var>ID</var> и <var>SECRET</var> в "
-#~ "примера по-долу."
+#~ "Намерете Вашите ключ за достъп ID и секретния ключ за достъп за Amazon S3 "
+#~ "и ги поставете на съответните им места <var>ID</var> и <var>SECRET</var> "
+#~ "в примера по-долу."
 
 #, no-wrap
 #~ msgid "ID"
@@ -1203,12 +1239,13 @@ msgstr ""
 #~ "примера по-долу."
 
 #~ msgid ""
-#~ "You may have specified a container in which to put the backup files. In the "
-#~ "example below, replace any instance of <var>CONTAINER</var> with that name."
+#~ "You may have specified a container in which to put the backup files. In "
+#~ "the example below, replace any instance of <var>CONTAINER</var> with that "
+#~ "name."
 #~ msgstr ""
 #~ "Може да трябва да зададете контейнер, в който да се  поставят архивните "
-#~ "файлове. В примера по-долу, заменете където се появява <var>CONTAINER</var>, "
-#~ "с това име."
+#~ "файлове. В примера по-долу, заменете където се появява <var>CONTAINER</"
+#~ "var>, с това име."
 
 #, no-wrap
 #~ msgid "CONTAINER"
@@ -1219,22 +1256,20 @@ msgstr ""
 #~ msgstr "КЛЮЧ"
 
 #~ msgid ""
-#~ "Review your <link xref=\"prefs\">backup settings</link>, to confirm they are "
-#~ "what you want."
+#~ "Review your <link xref=\"prefs\">backup settings</link>, to confirm they "
+#~ "are what you want."
 #~ msgstr ""
-#~ "Прегледайте своите <link xref=\"prefs\">настройки за резервно копие</link>, "
-#~ "за да се убедите, че са такива, каквито искате да бъдат."
+#~ "Прегледайте своите <link xref=\"prefs\">настройки за резервно копие</"
+#~ "link>, за да се убедите, че са такива, каквито искате да бъдат."
 
 #~ msgid "Your First Backup"
 #~ msgstr "Вашето първо резервно копие"
 
-#~ msgid "Backup Help"
-#~ msgstr "Ръководство за ползване на резервните копия"
-
 #~ msgid ""
 #~ "Consider only saving your backups for a certain length of time, using the "
-#~ "<gui>Keep backups</gui> option on the <gui>Schedule</gui> page. Otherwise, "
-#~ "they may end up consuming a lot of space while you’re not paying attention."
+#~ "<gui>Keep backups</gui> option on the <gui>Schedule</gui> page. "
+#~ "Otherwise, they may end up consuming a lot of space while you’re not "
+#~ "paying attention."
 #~ msgstr ""
 #~ "Помислете само за определянето на периода от време, за който ще се пазят "
 #~ "резервните копия, като използвате опцията <gui>Запазване на резервни "
@@ -1246,11 +1281,11 @@ msgstr ""
 #~ msgstr "Нагласете настройките за резервните копия"
 
 #~ msgid ""
-#~ "If you only back up when you remember to do so, you’re not backing up often "
-#~ "enough. Fortunately, it’s easy to set up automatic backups."
+#~ "If you only back up when you remember to do so, you’re not backing up "
+#~ "often enough. Fortunately, it’s easy to set up automatic backups."
 #~ msgstr ""
-#~ "Ако правите резервни копия само когато се сетите за това, то това няма да е "
-#~ "достатъчно често. За щастие, лесно е да зададете резервните копия да се "
+#~ "Ако правите резервни копия само когато се сетите за това, то това няма да "
+#~ "е достатъчно често. За щастие, лесно е да зададете резервните копия да се "
 #~ "правят автоматично."
 
 #~ msgid "Automatic Backups"
