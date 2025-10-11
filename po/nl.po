@@ -1,381 +1,83 @@
 # Dutch translation for deja-dup
 # Copyright (c) 2014 Rosetta Contributors and Canonical Ltd 2014
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Nathan Follens <nfollens@gnome.org>, 2021-2023.
+# Nathan Follens <nfollens@gnome.org>, 2021-2023, 2025.
+# Dick Groskamp <dikgro@yahoo.co.uk>, 2025.
+# Reinout van Schouwen <reinout+gnome@vanschouwen.info>, 2025.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/issues\n"
-"POT-Creation-Date: 2023-09-02 20:04+0000\n"
-"PO-Revision-Date: 2023-09-04 21:16+0200\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/issues\n"
+"POT-Creation-Date: 2025-10-01 15:09+0000\n"
+"PO-Revision-Date: 2025-10-11 21:52+0200\n"
 "Last-Translator: Nathan Follens <nfollens@gnome.org>\n"
 "Language-Team: GNOME-NL https://matrix.to/#/#nl:gnome.org\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Launchpad-Export-Date: 2020-06-23 06:14+0000\n"
-"X-Generator: Poedit 3.3.2\n"
-
-#: app/Assistant.vala:285
-msgid "Co_ntinue"
-msgstr "Doorgaa_n"
-
-#: app/Assistant.vala:291
-msgctxt "verb"
-msgid "_Test"
-msgstr "_Testen"
-
-#: app/Assistant.vala:326
-msgid "_Resume Later"
-msgstr "Later he_rvatten"
-
-#: app/Assistant.vala:332
-msgid "_Back"
-msgstr "V_orige"
-
-#: app/Assistant.vala:334
-msgid "_Close"
-msgstr "Sl_uiten"
-
-#: app/Assistant.vala:340 data/ui/PassphraseDialog.ui:29
-msgid "_Cancel"
-msgstr "_Annuleren"
-
-#: app/Assistant.vala:350
-msgid "_Forward"
-msgstr "_Volgende"
-
-#: app/AssistantBackup.vala:21
-msgctxt "back up is verb"
-msgid "Back Up"
-msgstr "Back-up maken"
-
-#: app/AssistantBackup.vala:28
-msgctxt "back up is verb"
-msgid "_Back Up"
-msgstr "_Back-up maken"
-
-#: app/AssistantBackup.vala:67
-msgid ""
-"The following folders cannot be backed up because Backups does not have "
-"access to them:"
-msgstr ""
-"De volgende mappen kunnen niet aan de back-up toegevoegd worden omdat Back-"
-"ups er geen toegang tot heeft:"
-
-#: app/AssistantBackup.vala:83
-msgid "Creating the first backup.  This may take a while."
-msgstr "Dit is de eerste back-up die wordt gemaakt. Dit kan enige tijd duren."
-
-#: app/AssistantBackup.vala:84
-msgid ""
-"Creating a fresh backup to protect against backup corruption.  This will "
-"take longer than normal."
-msgstr ""
-"Er wordt een nieuwe back-up gemaakt om back-upfouten uit te sluiten. Dit zal "
-"langer duren dan normaal."
-
-#. Translators:  This is the phrase 'Backing up' in the larger phrase
-#. "Backing up '%s'".  %s is a filename.
-#: app/AssistantBackup.vala:99
-msgid "Backing up:"
-msgstr "Back-up maken van:"
-
-#: app/AssistantBackup.vala:108
-msgid "Backup Failed"
-msgstr "Back-up maken is mislukt"
-
-#: app/AssistantBackup.vala:111
-msgid "Backup Finished"
-msgstr "Back-up is voltooid"
-
-#. Also leave ourselves up if we just finished a restore test.
-#: app/AssistantBackup.vala:115
-msgid "Your files were successfully backed up and tested."
-msgstr ""
-"Er werd een back-up van uw bestanden gemaakt en deze is succesvol getest."
-
-#: app/AssistantBackup.vala:122
-msgid "Backing Up…"
-msgstr "Back-up wordt gemaakt…"
-
-#. In the unlikely event the user turned on automatic backups but never
-#. made a backup, we should tell them if we start up and need to be
-#. configured for first time.
-#: app/AssistantBackup.vala:128 app/AssistantOperation.vala:844
-msgid "Backups needs your input to continue"
-msgstr "Back-ups heeft uw aandacht nodig om verder te gaan"
-
-#: app/AssistantBackup.vala:149
-msgid "Backup in progress"
-msgstr "Back-up wordt gemaakt"
-
-#: app/AssistantLocation.vala:15
-msgid "Restore From Where?"
-msgstr "Herstellen van waar?"
-
-#: app/AssistantLocation.vala:25
-msgid "_Search"
-msgstr "_Zoeken"
-
-#: app/AssistantOperation.vala:160
-msgid "Scanning:"
-msgstr "Zoeken:"
-
-#: app/AssistantOperation.vala:161
-msgid "Scanning…"
-msgstr "Zoeken…"
-
-#: app/AssistantOperation.vala:265
-msgid "_Details"
-msgstr "_Details"
-
-#: app/AssistantOperation.vala:312
-msgid "In order to continue, the following packages need to be installed:"
-msgstr ""
-"Om verder te kunnen gaan dienen de volgende pakketten geïnstalleerd te "
-"worden:"
-
-#. always default to encrypted
-#: app/AssistantOperation.vala:346
-msgid ""
-"You will need your password to restore your files. You might want to write "
-"it down."
-msgstr ""
-"U zult het wachtwoord nodig hebben wanneer u uw gegevens wilt herstellen. "
-"Misschien kunt u het opschrijven."
-
-#: app/AssistantOperation.vala:347
-msgid "_Password-protect your backup"
-msgstr "Beveilig uw back-up met een _wachtwoord"
-
-#: app/AssistantOperation.vala:354 app/AssistantOperation.vala:398
-#: data/ui/PassphraseDialog.ui:16
-msgid "E_ncryption password"
-msgstr "Versleuteli_ngswachtwoord"
-
-#: app/AssistantOperation.vala:363
-msgid "Confir_m password"
-msgstr "_Bevestig wachtwoord"
-
-#: app/AssistantOperation.vala:371 app/MountOperationAssistant.vala:25
-#: data/ui/PassphraseDialog.ui:23
-msgid "_Remember password"
-msgstr "Wachtwoo_rd onthouden"
-
-#: app/AssistantOperation.vala:386
-msgid ""
-"In order to check that you will be able to retrieve your files in the case "
-"of an emergency, please enter your encryption password again to perform a "
-"brief restore test."
-msgstr ""
-"Voer uw versleutelingswachtwoord opnieuw in om een korte hersteltest uit te "
-"voeren, om te controleren of u bij uw bestanden kunt komen in een noodgeval."
-
-#: app/AssistantOperation.vala:405
-msgid "Test every two _months"
-msgstr "Elke twee _maanden testen"
-
-#: app/AssistantOperation.vala:432
-msgid "_Grant Access"
-msgstr "_Toegang verlenen"
-
-#: app/AssistantOperation.vala:495
-msgid "Install Packages"
-msgstr "Pakketten installeren"
-
-#: app/AssistantOperation.vala:510
-msgid "Summary"
-msgstr "Samenvatting"
-
-#: app/AssistantOperation.vala:532
-msgid "Restore Test"
-msgstr "Hersteltest"
-
-#: app/AssistantOperation.vala:540
-msgid "Grant Access"
-msgstr "Toegang verlenen"
-
-#: app/AssistantOperation.vala:761
-msgid "Set Encryption Password"
-msgstr "Versleutelingswachtwoord instellen"
-
-#: app/AssistantOperation.vala:763
-msgid "Require Password?"
-msgstr "Wachtwoord vereisen?"
-
-#: app/AssistantOperation.vala:765
-msgid "Encryption Password Needed"
-msgstr "Versleutelingswachtwoord vereist"
-
-#: app/AssistantOperation.vala:812
-msgid "Backups needs your encryption password to continue"
-msgstr "Back-ups heeft uw versleutelingswachtwoord nodig om verder te gaan"
-
-#: app/AssistantOperation.vala:886
-msgctxt "verb"
-msgid "_Install"
-msgstr "_Installeren"
-
-#: app/AssistantOperation.vala:891
-msgid "Backups needs to install packages to continue"
-msgstr "Back-ups moet pakketten installeren om verder te gaan"
-
-#: app/AssistantRestore.vala:59 data/ui/MainWindow.ui:38
-msgid "Restore"
-msgstr "Herstellen"
-
-#: app/AssistantRestore.vala:63 data/ui/RestoreToolbarView.ui:35
-msgid "_Restore"
-msgstr "He_rstellen"
-
-#: app/AssistantRestore.vala:162
-msgid "Restore files to _original locations"
-msgstr "Bestanden herstellen naar hun _oorspronkelijke locatie"
-
-#: app/AssistantRestore.vala:176
-msgid "Restore to _specific folder"
-msgstr "Herstellen naar een _specifieke map"
-
-#: app/AssistantRestore.vala:191 data/ui/ConfigLocationGroup.ui:19
-#: data/ui/ConfigLocationGroup.ui:42 data/ui/ConfigLocationGroup.ui:81
-#: data/ui/ConfigLocationGroup.ui:90 data/ui/ConfigLocationGroup.ui:99
-msgid "_Folder"
-msgstr "_Map"
-
-#: app/AssistantRestore.vala:211
-msgid "Backups does not have permission to restore the following files:"
-msgstr ""
-"Back-ups beschikt niet over de vereiste toegangsrechten om de volgende "
-"bestanden terug te zetten:"
-
-#: app/AssistantRestore.vala:274
-msgid "Backup location"
-msgstr "Back-uplocatie"
-
-#. Translators: label for the date from which we are restoring
-#: app/AssistantRestore.vala:289
-msgid "Restore date"
-msgstr "Hersteldatum"
-
-#. Translators: label for the folder into which we putting restored files
-#: app/AssistantRestore.vala:298
-msgid "Restore folder"
-msgstr "Map herstellen"
-
-#: app/AssistantRestore.vala:322
-msgid "Checking for Backups…"
-msgstr "Zoeken naar back-ups…"
-
-#: app/AssistantRestore.vala:330
-msgid "Restore From When?"
-msgstr "Herstellen van welke datum?"
-
-#: app/AssistantRestore.vala:341
-msgid "Restore to Where?"
-msgstr "Waar naartoe herstellen?"
-
-#. Translators:  This is the word 'Restoring' in the phrase
-#. "Restoring '%s'".  %s is a filename.
-#: app/AssistantRestore.vala:374
-msgid "Restoring:"
-msgstr "Herstellen van:"
-
-#: app/AssistantRestore.vala:386
-msgid "No backups to restore"
-msgstr "Geen back-ups om te herstellen"
-
-#: app/AssistantRestore.vala:469
-msgid "Original location"
-msgstr "Oorspronkelijke locatie"
-
-#: app/AssistantRestore.vala:483
-msgid "File to restore"
-msgid_plural "Files to restore"
-msgstr[0] "Bestand om te herstellen"
-msgstr[1] "Bestanden om te herstellen"
-
-#: app/AssistantRestore.vala:508
-msgid "Restore Failed"
-msgstr "Herstellen mislukt"
-
-#: app/AssistantRestore.vala:510
-msgid "Restore Finished"
-msgstr "Herstellen voltooid"
-
-#. if it *is* visible, a header will be set already
-#: app/AssistantRestore.vala:513
-msgid "Your files were successfully restored."
-msgstr "Uw bestanden zijn hersteld."
-
-#: app/AssistantRestore.vala:516
-msgid "Your file was successfully restored."
-msgid_plural "Your files were successfully restored."
-msgstr[0] "Uw bestand is hersteld."
-msgstr[1] "Uw bestanden zijn hersteld."
-
-#: app/AssistantRestore.vala:523 libdeja/Operation.vala:49
-msgid "Restoring…"
-msgstr "Herstellen…"
-
-#: app/AssistantRestore.vala:593
-msgid "Restore in progress"
-msgstr "Back-up wordt teruggezet"
-
-#: app/Background.vala:73
+"X-Generator: Poedit 3.6\n"
+"X-DL-Lang: nl\n"
+"X-DL-Module: deja-dup\n"
+"X-DL-Branch: main\n"
+"X-DL-Domain: po\n"
+"X-DL-State: Translated\n"
+
+#: app/Background.vala:79
 msgid "Cannot back up automatically"
-msgstr "Kan geen automatische back-ups maken"
+msgstr "Kan geen automatische reservekopieën maken"
 
-#: app/Browser.vala:213
-msgid "Authentication needed"
-msgstr "Aanmelding vereist"
+#: app/BrowserPage.vala:130
+msgctxt "noun"
+msgid "Search"
+msgstr "Zoekopdracht"
 
-#: app/Browser.vala:334 libdeja/duplicity/DuplicityJob.vala:1067
-msgid "No backup files found"
-msgstr "Geen back-upbestanden gevonden"
+#: app/BrowserPage.vala:134 data/ui/Browser.blp:25 data/ui/Browser.blp:69
+msgid "Files"
+msgstr "Bestanden"
 
-#: app/ConfigAutoBackupRow.vala:21
+#: app/ConfigAutoBackupRow.vala:22
 msgid "Back Up _Automatically"
-msgstr "_Automatisch back-ups maken"
-
-#. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:37
-msgid "Next backup is today."
-msgstr "De eerstvolgende back-up is vandaag."
-
-#. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:39
-msgid "Next backup would be today."
-msgstr "De eerstvolgende back-up zou vandaag zijn."
+msgstr "_Automatisch reservekopieën maken"
 
 #. Translators: this is used when automatic updates are enabled
 #: app/ConfigAutoBackupRow.vala:46
-msgid "Next backup is tomorrow."
-msgstr "De eerstvolgende back-up is morgen."
+msgid "Next backup is today"
+msgstr "De eerstvolgende reservekopie is vandaag"
 
 #. Translators: this is used when automatic updates are disabled
 #: app/ConfigAutoBackupRow.vala:48
-msgid "Next backup would be tomorrow."
-msgstr "De eerstvolgende back-up zou morgen zijn."
+msgid "Next backup would be today"
+msgstr "De eerstvolgende reservekopie zou vandaag zijn"
 
 #. Translators: this is used when automatic updates are enabled
-#: app/ConfigAutoBackupRow.vala:56
-#, c-format
-msgid "Next backup is %d day from now."
-msgid_plural "Next backup is %d days from now."
-msgstr[0] "De eerstvolgende back-up is binnen %d dag."
-msgstr[1] "De eerstvolgende back-up is binnen %d dagen."
+#: app/ConfigAutoBackupRow.vala:55
+msgid "Next backup is tomorrow"
+msgstr "De eerstvolgende reservekopie is morgen"
 
 #. Translators: this is used when automatic updates are disabled
-#: app/ConfigAutoBackupRow.vala:61
+#: app/ConfigAutoBackupRow.vala:57
+msgid "Next backup would be tomorrow"
+msgstr "De eerstvolgende reservekopie zou morgen zijn"
+
+#. Translators: this is used when automatic updates are enabled
+#: app/ConfigAutoBackupRow.vala:65
 #, c-format
-msgid "Next backup would be %d day from now."
-msgid_plural "Next backup would be %d days from now."
-msgstr[0] "De eerstvolgende back-up zou binnen %d dag zijn."
-msgstr[1] "De eerstvolgende back-up zou binnen %d dagen zijn."
+msgid "Next backup is %d day from now"
+msgid_plural "Next backup is %d days from now"
+msgstr[0] "De eerstvolgende reservekopie is binnen %d dag"
+msgstr[1] "De eerstvolgende reservekopie is binnen %d dagen"
+
+#. Translators: this is used when automatic updates are disabled
+#: app/ConfigAutoBackupRow.vala:70
+#, c-format
+msgid "Next backup would be %d day from now"
+msgid_plural "Next backup would be %d days from now"
+msgstr[0] "De eerstvolgende reservekopie zou binnen %d dag zijn"
+msgstr[1] "De eerstvolgende reservekopie zou binnen %d dagen zijn"
 
 #: app/ConfigDeleteRow.vala:12
 msgid "At least three months"
@@ -400,37 +102,75 @@ msgid_plural "At least %d days"
 msgstr[0] "Minstens %d dag"
 msgstr[1] "Minstens %d dagen"
 
+#: app/ConfigFolderPage.vala:21
+msgid "Reset All Folders?"
+msgstr "Alle mappen terugzetten?"
+
+#: app/ConfigFolderPage.vala:22
+msgid "All changes to backed up and ignored folders will be lost."
+msgstr ""
+"Alle wijzigingen in mappen die opgenomen zijn in de reservekopie en in "
+"genegeerde mappen zullen verloren gaan."
+
+#: app/ConfigFolderPage.vala:24 app/OperationWrapper.vala:381
+#: data/ui/ActionDialog.blp:22 data/ui/PassphraseDialog.blp:53
+msgid "_Cancel"
+msgstr "_Annuleren"
+
+#: app/ConfigFolderPage.vala:25
+msgid "Rese_t"
+msgstr "_Terugzetten"
+
+#. Keep this list of rules in sync with OperationBackup's
+#. filter on include/excludes.
+#: app/ConfigFolderRow.vala:39
+msgid "This folder cannot be backed up because it is a network folder."
+msgstr ""
+"Deze map kan niet aan de reservekopie toegevoegd worden omdat het een "
+"netwerkmap is."
+
+#: app/ConfigFolderRow.vala:42
+msgid ""
+"This folder cannot be backed up because Backups does not have access to it."
+msgstr ""
+"Deze map kan niet aan de reservekopie toegevoegd worden omdat Reservekopieën "
+"er geen toegang toe heeft."
+
 #. *** Basic entries ***
-#: app/ConfigLocationRow.vala:52 libdeja/BackendGoogle.vala:74
+#: app/ConfigLocationRow.vala:53 libdeja/BackendGoogle.vala:74
 msgid "Google Drive"
 msgstr "Google Drive"
 
-#: app/ConfigLocationRow.vala:54 libdeja/BackendMicrosoft.vala:70
+#: app/ConfigLocationRow.vala:55 libdeja/BackendMicrosoft.vala:70
 msgid "Microsoft OneDrive"
 msgstr "Microsoft OneDrive"
 
-#: app/ConfigLocationRow.vala:56
+#: app/ConfigLocationRow.vala:57 libdeja/BackendRclone.vala:66
+msgid "Rclone"
+msgstr "Rclone"
+
+#: app/ConfigLocationRow.vala:59
 msgid "Local Folder"
 msgstr "Lokale map"
 
-#: app/ConfigLocationRow.vala:58
+#: app/ConfigLocationRow.vala:61
 msgid "Network Server"
 msgstr "Netwerkserver"
 
 #. *** Old deprecated cloud entries, kept just for a kinder migration ***
-#: app/ConfigLocationRow.vala:63
+#: app/ConfigLocationRow.vala:66
 msgid "Google Cloud Storage"
 msgstr "Google Cloud Storage"
 
-#: app/ConfigLocationRow.vala:65
+#: app/ConfigLocationRow.vala:68
 msgid "OpenStack Swift"
 msgstr "OpenStack Swift"
 
-#: app/ConfigLocationRow.vala:67
+#: app/ConfigLocationRow.vala:70
 msgid "Rackspace Cloud Files"
 msgstr "Rackspace Cloud Files"
 
-#: app/ConfigLocationRow.vala:69
+#: app/ConfigLocationRow.vala:72
 msgid "Amazon S3"
 msgstr "Amazon S3"
 
@@ -450,135 +190,222 @@ msgstr[0] "Iedere dag"
 msgstr[1] "Iedere %d dagen"
 
 #: app/ConfigResticRow.vala:12
-msgid "Use _Restic instead of Duplicity"
-msgstr "_Restic gebruiken in plaats van Duplicity"
+msgid "Use _Restic for new backups"
+msgstr "_Restic gebruiken voor nieuwe reservekopieën"
+
+#: app/FileStore.vala:193
+msgid "File"
+msgstr "Bestand"
+
+#: app/FileStore.vala:195
+msgid "Link"
+msgstr "Verwijzing"
+
+#: app/FileStore.vala:197
+msgid "Folder"
+msgstr "Map"
 
 #: app/FolderChooserButton.vala:21
 msgid "Choose Folder"
 msgstr "Selecteer map"
 
-#: app/MountOperationAssistant.vala:23
-msgid "_Username"
-msgstr "Gebr_uikersnaam"
-
-#: app/MountOperationAssistant.vala:24
-msgid "_Password"
-msgstr "_Wachtwoord"
-
-#: app/MountOperationAssistant.vala:62
-msgid "Location not available"
-msgstr "Locatie niet beschikbaar"
-
-#: app/MountOperationAssistant.vala:77
-msgid "Backups needs your password to continue"
-msgstr "Back-ups heeft uw wachtwoord nodig om verder te gaan"
-
-#: app/MountOperationAssistant.vala:143
-msgid "Connect _anonymously"
-msgstr "_Anoniem verbinden"
-
-#: app/MountOperationAssistant.vala:148
-msgid "Connect as u_ser"
-msgstr "Verbinden al_s gebruiker"
-
-#. Translators: this is a Windows networking domain
-#: app/MountOperationAssistant.vala:192
-msgid "_Domain"
-msgstr "_Domein"
-
-#: app/Notifications.vala:13
+#: app/Notifications.vala:24
 msgid "Starting scheduled backup"
-msgstr "Maken van geplande back-up wordt gestart"
+msgstr "Maken van geplande reservekopie wordt gestart"
 
-#: app/Notifications.vala:18
+#: app/Notifications.vala:29
 msgid "Scheduled backup delayed"
-msgstr "Maken van geplande back-up is uitgesteld"
+msgstr "Maken van geplande reservekopie is uitgesteld"
 
-#: app/Notifications.vala:25
-msgid "Backup completed"
-msgstr "Back-up is voltooid"
-
-#: app/Notifications.vala:30
-msgid "Backup finished"
-msgstr "Back-up is voltooid"
-
-#: app/Notifications.vala:31
-msgid "But not all files were successfully backed up."
-msgstr "Maar niet alle bestanden zijn toegevoegd aan de back-up."
-
-#: app/Notifications.vala:38
-msgid "Backup failed"
-msgstr "Back-up maken is mislukt"
-
-#: app/Notifications.vala:50
-msgid "Restore failed"
-msgstr "Herstellen mislukt"
-
-#: app/Notifications.vala:76
+#: app/Notifications.vala:60
 msgid "Keep your files safe by backing up regularly"
-msgstr "Houd uw bestanden veilig door regelmatig een back-up te maken"
+msgstr "Houd uw bestanden veilig door regelmatig een reservekopie te maken"
 
-#: app/Notifications.vala:77
+#: app/Notifications.vala:61
 msgid ""
 "Important documents, data, and settings can be protected by storing them in "
 "a backup. In the case of a disaster, you would be able to recover them from "
 "that backup."
 msgstr ""
 "Belangrijke documenten, gegevens en instellingen kunnen beveiligd worden "
-"door er een back-up van te maken. In geval van een ramp zult u met deze back-"
-"up toch uw gegevens kunnen herstellen."
+"door er een reservekopie van te maken. In noodgevallen zult u met deze "
+"reservekopie toch uw gegevens kunnen herstellen."
 
-#: app/Notifications.vala:82
+#: app/Notifications.vala:66
 msgid "Don’t Show Again"
 msgstr "Niet meer tonen"
 
-#: app/Notifications.vala:83
+#: app/Notifications.vala:67
 msgid "Open Backups"
-msgstr "Back-ups openen"
+msgstr "Reservekopieën openen"
 
-#: app/PreferencesWindow.vala:28
+#: app/OperationLauncher.vala:60
+msgid "Failed to start backup; there's already an ongoing operation"
+msgstr "Reservekopie starten mislukt; er is al een operatie bezig"
+
+#: app/OperationLauncher.vala:82
+msgid "Failed to restore; there's already an ongoing operation"
+msgstr "Herstellen mislukt; er is al een operatie bezig"
+
+#: app/OperationLauncher.vala:101 app/OperationLauncher.vala:118
+msgid "There's already an ongoing operation"
+msgstr "Er is al een operatie bezig"
+
+#: app/OperationLauncher.vala:212
+msgid "Failed to Open URL"
+msgstr "URL openen mislukt"
+
+#: app/OperationLauncher.vala:261 app/OperationWrapper.vala:189
+msgid "Backup completed"
+msgstr "Reservekopie is voltooid"
+
+#: app/OperationLauncher.vala:263
+msgid "But not all files were successfully backed up"
+msgstr "Maar niet alle bestanden zijn met succes toegevoegd"
+
+#: app/OperationLauncher.vala:266 app/OperationWrapper.vala:191
+msgid "Restore completed"
+msgstr "Herstellen voltooid"
+
+#: app/OperationLauncher.vala:268
+msgid "But not all files were successfully restored"
+msgstr "Maar niet alle bestanden zijn met succes hersteld"
+
+#: app/OperationLauncher.vala:284
+msgid "Backup in progress"
+msgstr "Reservekopie wordt gemaakt"
+
+#: app/OperationLauncher.vala:295
+msgid "Restore in progress"
+msgstr "Reservekopie wordt teruggezet"
+
+#. Note: keep this language in sync with notification sent from OperationLauncher
+#: app/OperationWrapper.vala:172
+msgid "Backup completed, but not all files were successfully backed up"
+msgstr ""
+"Reservekopie voltooid, maar niet alle bestanden zijn met succes toegevoegd"
+
+#: app/OperationWrapper.vala:174
+msgid "Restore completed, but not all files were successfully restored"
+msgstr "Herstellen voltooid, maar niet alle bestanden zijn met succes hersteld"
+
+#: app/OperationWrapper.vala:176 app/OperationWrapper.vala:247
+#: app/OperationWrapper.vala:294 app/OperationWrapper.vala:377
+msgid "_Details"
+msgstr "_Details"
+
+#: app/OperationWrapper.vala:179 app/OperationWrapper.vala:252
+msgid "_Close"
+msgstr "Sl_uiten"
+
+#: app/OperationWrapper.vala:214
+msgid "_Pause"
+msgstr "_Pauzeren"
+
+#: app/OperationWrapper.vala:216
+msgid "_Stop"
+msgstr "_Stoppen"
+
+#: app/OperationWrapper.vala:238
+msgid "Failed to back up"
+msgstr "Reservekopie maken mislukt"
+
+#: app/OperationWrapper.vala:243
+msgid "Failed to list files"
+msgstr "Opsommen van bestanden mislukt"
+
+#: app/OperationWrapper.vala:245
+msgid "Failed to restore"
+msgstr "Reservekopie herstellen mislukt"
+
+#: app/OperationWrapper.vala:265
+msgid "E_ncryption password"
+msgstr "Versleuteli_ngswachtwoord"
+
+#: app/OperationWrapper.vala:284 app/OperationWrapper.vala:339
+msgid "_Enter Password…"
+msgstr "Vo_er wachtwoord in…"
+
+#: app/OperationWrapper.vala:288
+msgid "Wrong encryption password, try again"
+msgstr "Ongeldig versleutelingswachtwoord, probeer het opnieuw"
+
+#: app/OperationWrapper.vala:289
+msgid "Wrong Encryption Password"
+msgstr "Versleutelingswachtwoord onjuist"
+
+#: app/OperationWrapper.vala:290
+msgid "Try again."
+msgstr "Probeer het opnieuw."
+
+#: app/OperationWrapper.vala:293
+msgid "Encryption setup needed"
+msgstr "Instellen van versleuteling is nodig"
+
+#: app/OperationWrapper.vala:295
+msgid "Require Password?"
+msgstr "Wachtwoord vereisen?"
+
+#: app/OperationWrapper.vala:296
 msgid ""
-"Restic is a another backup tool that can be used under the hood instead of "
-"Duplicity."
+"You will need your password to restore your files. You might want to write "
+"it down."
 msgstr ""
-"Restic is een ander back-upprogramma dat als motor gebruikt kan worden in "
-"plaats van Duplicity."
+"U zult het wachtwoord nodig hebben wanneer u uw gegevens wilt herstellen. "
+"Misschien kunt u het opschrijven."
 
-#: app/PreferencesWindow.vala:29
+#: app/OperationWrapper.vala:299
+msgid "Encryption password needed"
+msgstr "Versleutelingswachtwoord vereist"
+
+#: app/OperationWrapper.vala:300
+msgid "Encryption Password Needed"
+msgstr "Versleutelingswachtwoord vereist"
+
+#: app/OperationWrapper.vala:305
 msgid ""
-"It is hoped that Restic will enable new features more easily in the future."
+"In order to check that you will be able to retrieve your files in the case "
+"of an emergency, please enter your encryption password again to perform a "
+"brief restore test."
 msgstr ""
-"We hopen dat Restic ervoor zal zorgen dat we in de toekomst gemakkelijker "
-"nieuwe functies kunnen toevoegen."
+"Voer uw versleutelingswachtwoord opnieuw in om een korte hersteltest uit te "
+"voeren, om te controleren of u bij uw bestanden kunt komen in een noodgeval."
 
-#: app/PreferencesWindow.vala:31
-msgid "This is an experimental feature and may be removed at any time."
-msgstr ""
-"Dit is een experimentele functie die te allen tijde weer verwijderd kan "
-"worden."
+#: app/OperationWrapper.vala:319
+msgid "Enter Password"
+msgstr "Voer wachtwoord in"
 
-#: app/PreferencesWindow.vala:32
-msgid "Use caution, but any testing you can manage is appreciated."
-msgstr "Wees voorzichtig, maar elke test die u uitvoert stellen we op prijs."
+#: app/OperationWrapper.vala:355
+msgid "Authentication needed"
+msgstr "Aanmelding vereist"
 
-#. Translators: the %s formatting is a link start and end.
-#: app/PreferencesWindow.vala:35
-#, c-format
-msgid "Please %sreport%s successes or failures when enabled."
-msgstr ""
-"Als u dit inschakelt, gelieve dan te %smelden%s of het al dan niet werkt."
+#: app/OperationWrapper.vala:356
+msgid "_Connect…"
+msgstr "_Verbinden…"
+
+#: app/OperationWrapper.vala:382
+msgid "Co_ntinue"
+msgstr "Doorgaa_n"
+
+#: app/OverviewPage.vala:106
+msgid "Automatic backups disabled"
+msgstr "Automatische reservekopieën uitgeschakeld"
+
+#: app/OverviewPage.vala:128
+msgid "None"
+msgstr "Geen"
 
 #. Check for some really simple/common friendly names
-#: app/RecentBackupRow.vala:43
+#: app/RecentBackupRow.vala:53
 msgid "Today"
 msgstr "Vandaag"
 
-#: app/RecentBackupRow.vala:45
+#: app/RecentBackupRow.vala:55
 msgid "Yesterday"
 msgstr "Gisteren"
 
 #. Translators: sentence case
-#: app/RecentBackupRow.vala:54
+#: app/RecentBackupRow.vala:64
 #, c-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
@@ -586,57 +413,49 @@ msgstr[0] "%d dag geleden"
 msgstr[1] "%d dagen geleden"
 
 #. Translators: this is used like "Most Recent Backup: None"
-#: app/RecentBackupRow.vala:65
+#: app/RecentBackupRow.vala:82
 msgctxt "backups"
 msgid "None"
 msgstr "Geen"
 
-#: app/RestoreHeaderBar.vala:19 app/RestoreHeaderBar.vala:20
-msgid "Back"
-msgstr "Terug"
+#: app/SavePasswordRow.vala:14
+msgid "_Remember password"
+msgstr "Wachtwoo_rd onthouden"
 
-#: app/RestoreHeaderBar.vala:26 app/RestoreHeaderBar.vala:27
-#: data/ui/RestoreToolbarView.ui:19
-msgid "Search"
-msgstr "Zoeken"
+#: app/SavePasswordRow.vala:33
+msgid "Cannot remember password"
+msgstr "Kan wachtwoord niet onthouden"
 
-#. Translators: %x is the current date, %X is the current time.
-#. This will be in a list with other strings that just have %x (the
-#. current date).  So make sure if you change this, it still makes
-#. sense in that context.
-#: app/TimeCombo.vala:82
-#, c-format
-msgid "%x %X"
-msgstr "%x %X"
+#: app/SavePasswordRow.vala:34
+msgid "Your desktop session does not support saving passwords."
+msgstr "Uw bureaubladsessie ondersteunt het opslaan van wachtwoorden niet."
 
-#: app/WidgetUtils.vala:15
+#: app/SnapshotsPage.vala:136
+msgid "Try closing any open file manager windows and trying again."
+msgstr "Sluit geopende bestandsbeheer-vensters en probeer het opnieuw."
+
+#: app/SnapshotsPage.vala:140
+msgid "Failed to Open Backup"
+msgstr "Reservekopie openen mislukt"
+
+#: app/WidgetUtils.vala:14
 msgid "_OK"
-msgstr "_Oké"
+msgstr "_OK"
 
-#: app/main.vala:22 monitor/monitor.vala:19
+#: app/main.vala:15 monitor/monitor.vala:19
 msgid "Show version"
 msgstr "Versie tonen"
 
-#: app/main.vala:23
-msgid "Restore given files"
-msgstr "De aangegeven bestanden herstellen"
-
-#: app/main.vala:24
+#: app/main.vala:16
 msgid "Immediately start a backup"
-msgstr "Nu meteen een back-up maken"
+msgstr "Nu meteen een reservekopie maken"
 
-#: app/main.vala:90
-msgid "Please list files to restore"
-msgstr "Geef de bestanden op om terug te zetten"
-
-#: app/main.vala:96 app/main.vala:109
-msgid "An operation is already in progress"
-msgstr "Er is reeds een opdracht gestart om een back-up te maken"
-
-#: app/main.vala:380
+#: app/main.vala:307
 msgid "translator-credits"
 msgstr ""
 "Nathan Follens <nfollens@gnome.org>\n"
+"Dick Groskamp <dikgro@yahoo.co.uk>\n"
+"Reinout van Schouwen <reinout+gnome@vanschouwen.info>\n"
 "Meer info over GNOME-NL https://nl.gnome.org\n"
 "Launchpad-bijdragen:\n"
 "Daniël van Eeden https://launchpad.net/~dveeden\n"
@@ -662,31 +481,34 @@ msgstr ""
 #. context is itself a reference to both the underlying command line tool
 #. "duplicity" and the act of duplicating data for backup.  As a whole, the
 #. phrase "Déjà Dup" may not be very translatable.
-#: app/main.vala:486 data/app.metainfo.xml.in:15
+#: app/main.vala:367 data/app.metainfo.xml.in:11 data/ui/MainWindow.blp:11
+#: data/ui/OverviewPage.blp:11 data/ui/WelcomePage.blp:11
 msgid "Déjà Dup Backups"
-msgstr "Déjà Dup-back-ups"
+msgstr "Déjà Dup-reservekopieën"
 
-#: data/app.desktop.in:6 data/ui/MainWindow.ui:9
+#: data/app.desktop.in:5 data/ui/SnapshotsPage.blp:11
 msgid "Backups"
-msgstr "Back-ups"
+msgstr "Reservekopieën"
 
-#: data/app.desktop.in:7 data/app.metainfo.xml.in:16
+#: data/app.desktop.in:6 data/app.metainfo.xml.in:12
 msgid "Protect yourself from data loss"
 msgstr "Bescherm uzelf tegen gegevensverlies"
 
-#. Translators: Add whatever keywords you want in your language, separated by semicolons
 #. These keywords are used when searching for applications in dashes, etc.
-#: data/app.desktop.in:27
-msgid "déjà;deja;dup;"
-msgstr "déjà;deja;dup;backups;back-ups;reservekopieën;reservekopies;"
+#. Keep the English keywords and add your own keywords in your language, separated by semicolons.
+#: data/app.desktop.in:26
+msgid "déjà;deja;dup;archive;archiving;backup;backups;back up;"
+msgstr ""
+"déjà;deja;dup;archive;archiving;backup;backups;back "
+"up;archief;archiveren;reservekopie;back-up;back-ups;"
 
-#: data/app.desktop.in:35
+#: data/app.desktop.in:34
 msgid "Back Up"
-msgstr "Back-up maken"
+msgstr "Reservekopie maken"
 
 #: data/app.gschema.xml.in:25
 msgid "Folders to save"
-msgstr "Mappen om een back-up van te maken"
+msgstr "Mappen om een reservekopie van te maken"
 
 #: data/app.gschema.xml.in:26
 msgid ""
@@ -697,14 +519,14 @@ msgid ""
 "by the user’s username and can be anywhere in the path. Relative entries are "
 "relative to the user’s home directory."
 msgstr ""
-"Dit is de lijst met de bestanden waarvan een back-up gemaakt zal worden. De "
-"gereserveerde onderdelen $HOME, $DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, "
-"$PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, en $VIDEOS zullen herkend "
-"worden als de speciale mappen van de gebruiker en kunnen zich eventueel ook "
-"aan het begin van een langer pad ($HOME/subdir) bevinden. Het gereserveerde "
-"onderdeel $USER zal vervangen worden door de gebruikersnaam en kan zich op "
-"elke locatie van het pad bevinden. Relatieve onderdelen zijn relatief aan de "
-"Persoonlijke map."
+"Dit is de lijst met de bestanden waarvan een reservekopie gemaakt zal "
+"worden. De gereserveerde onderdelen $HOME, $DESKTOP, $DOCUMENTS, $DOWNLOAD, "
+"$MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, en $VIDEOS zullen "
+"herkend worden als de speciale mappen van de gebruiker en kunnen zich "
+"eventueel ook aan het begin van een langer pad ($HOME/subdir) bevinden. Het "
+"gereserveerde onderdeel $USER zal vervangen worden door de gebruikersnaam en "
+"kan zich op elke locatie van het pad bevinden. Relatieve onderdelen zijn "
+"relatief aan de Persoonlijke map."
 
 #: data/app.gschema.xml.in:30
 msgid "Folders to ignore"
@@ -719,14 +541,14 @@ msgid ""
 "Reserved value $USER is replaced by the user’s username and can be anywhere "
 "in the path. Relative entries are relative to the user’s home directory."
 msgstr ""
-"Dit is de lijst met de bestanden waarvan geen back-up gemaakt zal worden. De "
-"gereserveerde onderdelen $HOME, $DESKTOP, $DOCUMENTS, $DOWNLOAD, $MUSIC, "
-"$PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, en $VIDEOS zullen herkend "
-"worden als de speciale mappen van de gebruiker en kunnen zich eventueel ook "
-"aan het begin van een langer pad ($HOME/subdir) bevinden. Het gereserveerde "
-"onderdeel $USER zal vervangen worden door de gebruikersnaam en kan zich op "
-"elke locatie van het pad bevinden. Relatieve onderdelen zijn relatief aan de "
-"Persoonlijke map."
+"Dit is de lijst met de bestanden waarvan geen reservekopie gemaakt zal "
+"worden. De gereserveerde onderdelen $HOME, $DESKTOP, $DOCUMENTS, $DOWNLOAD, "
+"$MUSIC, $PICTURES, $PUBLIC_SHARE, $TEMPLATES, $TRASH, en $VIDEOS zullen "
+"herkend worden als de speciale mappen van de gebruiker en kunnen zich "
+"eventueel ook aan het begin van een langer pad ($HOME/subdir) bevinden. Het "
+"gereserveerde onderdeel $USER zal vervangen worden door de gebruikersnaam en "
+"kan zich op elke locatie van het pad bevinden. Relatieve onderdelen zijn "
+"relatief aan de Persoonlijke map."
 
 #: data/app.gschema.xml.in:35
 msgid "The last time Déjà Dup was run"
@@ -742,15 +564,15 @@ msgstr ""
 
 #: data/app.gschema.xml.in:40
 msgid "The last time Déjà Dup backed up"
-msgstr "De laatste keer dat Déjà Dup een back-up heeft gemaakt"
+msgstr "De laatste keer dat Déjà Dup een reservekopie heeft gemaakt"
 
 #: data/app.gschema.xml.in:41
 msgid ""
 "The last time Déjà Dup successfully completed a backup. This time should be "
 "in ISO 8601 format."
 msgstr ""
-"De laatste keer dat Déjà Dup een back-up heeft voltooid. Dit tijdstip moet "
-"in het ISO 8601-formaat zijn."
+"De laatste keer dat Déjà Dup een reservekopie heeft voltooid. Dit tijdstip "
+"moet in het ISO 8601-formaat zijn."
 
 #: data/app.gschema.xml.in:45
 msgid "The last time Déjà Dup restored"
@@ -766,28 +588,37 @@ msgstr ""
 
 #: data/app.gschema.xml.in:50
 msgid "Whether to periodically back up"
-msgstr "Of er periodiek een back-up gemaakt moet worden"
+msgstr "Of er periodiek een reservekopie gemaakt moet worden"
 
 #: data/app.gschema.xml.in:51
 msgid "Whether to automatically back up on a regular schedule."
-msgstr "Of back-ups automatisch op een vaste tijd gemaakt moeten worden."
+msgstr "Of reservekopieën automatisch op een vaste tijd gemaakt moeten worden."
 
 #: data/app.gschema.xml.in:55
 msgid "How often to periodically back up"
-msgstr "Hoe vaak er een back-up gemaakt moet worden"
+msgstr "Hoe vaak er een reservekopiegemaakt moet worden"
 
 #: data/app.gschema.xml.in:56
 msgid "The number of days between backups."
-msgstr "Het aantal dagen tussen het maken van back-ups."
+msgstr "Het aantal dagen tussen het maken van reservekopieën."
 
-#: data/app.gschema.xml.in:60
+#. Translators: This tracks the most recent time the user flipped the "automatic backups" switch
+#: data/app.gschema.xml.in:61
+msgid "When automatic backups were enabled"
+msgstr "Wanneer automatische reservekopieën zijn ingeschakeld"
+
+#: data/app.gschema.xml.in:62
+msgid "This time should be in ISO 8601 format."
+msgstr "Dit tijdstip moet in het ISO 8601-formaat zijn."
+
+#: data/app.gschema.xml.in:66
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about backing up"
 msgstr ""
 "De laatste keer dat Déjà Dup controleerde of er een melding gegeven moest "
-"worden over het maken van een back-up"
+"worden over het maken van een reservekopie"
 
-#: data/app.gschema.xml.in:61
+#: data/app.gschema.xml.in:67
 msgid ""
 "When a user logs in, the Déjà Dup monitor checks whether it should prompt "
 "about backing up. This is used to increase discoverability for users that "
@@ -795,19 +626,19 @@ msgid ""
 "this check or in ISO 8601 format."
 msgstr ""
 "Wanneer een gebruiker zich aanmeldt, controleert Déjà Dup-observatie of er "
-"een melding gegeven moet worden over het maken van een back-up. Dit wordt "
-"gedaan om gebruikers attent te maken op het maken van back-ups. Dit tijdstip "
-"moet in het ISO 8601-formaat zijn of moet ‘uitgeschakeld’ worden om de "
-"controle te annuleren."
+"een melding gegeven moet worden over het maken van een reservekopie. Dit "
+"wordt gedaan om gebruikers attent te maken op het maken van reservekopieën. "
+"Dit tijdstip moet in het ISO 8601-formaat zijn of moet ‘uitgeschakeld’ "
+"worden om de controle te annuleren."
 
-#: data/app.gschema.xml.in:65
+#: data/app.gschema.xml.in:71
 msgid ""
 "The last time Déjà Dup checked whether it should prompt about your password"
 msgstr ""
 "De laatste keer dat Déjà Dup controleerde of er een melding gegeven moest "
 "worden over uw wachtwoord"
 
-#: data/app.gschema.xml.in:66
+#: data/app.gschema.xml.in:72
 msgid ""
 "In order to prevent you from forgetting your passwords, Déjà Dup will "
 "occasionally notify you to confirm the password. This time should be either "
@@ -817,62 +648,74 @@ msgstr ""
 "verzoeken om uw wachtwoord te bevestigen. Dit tijdstip moet in het ISO 8601-"
 "formaat zijn of moet ‘uitgeschakeld’ worden om de controle te annuleren."
 
-#: data/app.gschema.xml.in:70
+#: data/app.gschema.xml.in:76
 msgid "How long to keep backup files"
-msgstr "Hoe lang wilt u de back-ups bijhouden"
+msgstr "Hoe lang wilt u de reservekopieën behouden"
 
-#: data/app.gschema.xml.in:71
+#: data/app.gschema.xml.in:77
 msgid ""
 "The number of days to keep backup files on the backup location. A value of 0 "
 "means forever. This is a minimum number of days; the files may be kept "
 "longer."
 msgstr ""
-"Het aantal dagen om de back-ups bij te houden op de back-uplocatie. De "
-"waarde 0 betekent voor altijd. Dit is een minimum aantal dagen; de back-ups "
-"mogen er langer op blijven staan."
+"Het aantal dagen om de reservekopieën bij te houden op de "
+"reservekopielocatie. De waarde 0 betekent voor altijd. Dit is een minimum "
+"aantal dagen; de reservekopieën mogen er langer op blijven staan."
 
-#: data/app.gschema.xml.in:75
+#: data/app.gschema.xml.in:81
 msgid "How long to wait between full backups"
-msgstr "Hoe lang te wachten tussen het maken van volledige back-ups"
+msgstr "Hoe lang te wachten tussen het maken van volledige reservekopieën"
 
-#: data/app.gschema.xml.in:76
+#: data/app.gschema.xml.in:82
 msgid ""
 "Déjà Dup needs to occasionally make fresh full backups. This is the number "
 "of days to wait between full backups."
 msgstr ""
-"Déjà Dup dient regelmatig nieuwe volledige back-ups te maken. Dit is het "
-"aantal dagen tussen het maken van volledige back-ups."
+"Déjà Dup dient regelmatig nieuwe volledige reservekopieën te maken. Dit is "
+"het aantal dagen tussen het maken van volledige reservekopieën."
 
-#: data/app.gschema.xml.in:80
+#: data/app.gschema.xml.in:86
 msgid "Whether to use metered networks"
 msgstr ""
 "Of er een netwerkverbinding met een gegevenslimiet gebruikt moet worden"
 
-#: data/app.gschema.xml.in:81
+#: data/app.gschema.xml.in:87
 msgid ""
 "If false, Déjà Dup will refuse to run scheduled backups over metered network "
 "connections (like 4G)."
 msgstr ""
-"Indien onwaar zal Déjà Dup geen ingeplande back-ups maken over "
+"Indien onwaar zal Déjà Dup geen ingeplande reservekopieën maken over "
 "netwerkverbindingen met een gegevenslimiet (zoals 4G)."
 
-#: data/app.gschema.xml.in:85
-msgid "Command to run before the backup tool"
-msgstr "Opdracht om vóór de back-uptoepassing uit te voeren"
+#: data/app.gschema.xml.in:91
+msgid "Whether to ignore Power Saver mode"
+msgstr "Of de energiebesparingsstand genegeerd wordt"
 
-#: data/app.gschema.xml.in:86
+#: data/app.gschema.xml.in:92
+msgid ""
+"If false, Déjà Dup will refuse to run scheduled backups during Power Saver "
+"mode."
+msgstr ""
+"Indien onwaar zal Déjà Dup geen ingeplande reservekopieën maken in "
+"energiebeparingsstand."
+
+#: data/app.gschema.xml.in:96
+msgid "Command to run before the backup tool"
+msgstr "Opdracht om vóór de reservekopie-toepassing uit te voeren"
+
+#: data/app.gschema.xml.in:97
 msgid ""
 "Useful if you need to manually mount a folder, for example. If this command "
 "fails, the backup won't start."
 msgstr ""
 "Nuttig als u bijvoorbeeld een map handmatig moet aankoppelen. Als deze "
-"opdracht mislukt zal de back-up niet uitgevoerd worden."
+"opdracht mislukt zal de reservekopie niet uitgevoerd worden."
 
-#: data/app.gschema.xml.in:90
+#: data/app.gschema.xml.in:101
 msgid "Command to run after the backup tool"
-msgstr "Opdracht om na de back-uptoepassing uit te voeren"
+msgstr "Opdracht om na de reservekopie-toepassing uit te voeren"
 
-#: data/app.gschema.xml.in:91
+#: data/app.gschema.xml.in:102
 msgid ""
 "Useful if you need to clean up after your setup command. Failures are "
 "ignored."
@@ -880,11 +723,11 @@ msgstr ""
 "Nuttig als u na uw configuratieopdracht moet opruimen. Mislukte pogingen "
 "worden genegeerd."
 
-#: data/app.gschema.xml.in:95
+#: data/app.gschema.xml.in:106
 msgid "Command to run around the backup tool"
-msgstr "Opdracht om rond de back-uptoepassing uit te voeren"
+msgstr "Opdracht om rond de reservekopie-toepassing uit te voeren"
 
-#: data/app.gschema.xml.in:96
+#: data/app.gschema.xml.in:107
 msgid ""
 "Useful if you need to limit resources or otherwise wrap the execution of the "
 "tool command. An example value might be 'trickle -u 500' which would result "
@@ -895,37 +738,37 @@ msgstr ""
 "kunnen zijn, hetgeen ervoor zou zorgen dat deja-dup ‘trickle -u 500 "
 "duplicity …’ uitvoert."
 
-#: data/app.gschema.xml.in:124
+#: data/app.gschema.xml.in:147
 msgid "Type of location to store backup"
-msgstr "Type locatie om back-up op te slaan"
+msgstr "Type locatie om reservekopie op te slaan"
 
-#: data/app.gschema.xml.in:125
+#: data/app.gschema.xml.in:148
 msgid ""
 "The type of backup location. If ‘auto’, a default will be chosen based on "
 "what is available."
 msgstr ""
-"Het type back-uplocatie. Bij ‘auto’ zal er een standaardlocatie gekozen "
+"Het type reservekopielocatie. Bij ‘auto’ zal er een standaardlocatie gekozen "
 "worden die beschikbaar is."
 
-#: data/app.gschema.xml.in:137 data/app.gschema.xml.in:160
-#: data/app.gschema.xml.in:173 data/app.gschema.xml.in:181
-#: data/app.gschema.xml.in:188
+#: data/app.gschema.xml.in:161 data/app.gschema.xml.in:184
+#: data/app.gschema.xml.in:197 data/app.gschema.xml.in:205
+#: data/app.gschema.xml.in:212 data/app.gschema.xml.in:224
 msgid "The folder where backups are stored"
-msgstr "De map waarin back-ups worden opgeslagen"
+msgstr "De map waarin reservekopieën worden opgeslagen"
 
-#: data/app.gschema.xml.in:138
+#: data/app.gschema.xml.in:162
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to your home directory."
 msgstr ""
-"De mapstructuur waar back-ups worden opgeslagen. Het pad kan absoluut zijn "
-"maar ook relatief aan uw Persoonlijke map."
+"De mapstructuur waar reservekopieën worden opgeslagen. Het pad kan absoluut "
+"zijn maar ook relatief aan uw Persoonlijke map."
 
-#: data/app.gschema.xml.in:145
+#: data/app.gschema.xml.in:169
 msgid "UUID"
 msgstr "UUID"
 
-#: data/app.gschema.xml.in:146
+#: data/app.gschema.xml.in:170
 msgid ""
 "The unique filesystem identifier for the drive, used to recognize the drive "
 "when it is plugged in."
@@ -933,293 +776,376 @@ msgstr ""
 "Dit is het unieke bestandssysteemkenmerk voor de schijf, dat gebruikt zal "
 "worden voor het herkennen van de schijf wanneer die aangesloten wordt."
 
-#: data/app.gschema.xml.in:150 data/ui/Browser.ui:229
+#: data/app.gschema.xml.in:174 data/ui/Browser.blp:77
 msgid "Name"
 msgstr "Naam"
 
-#: data/app.gschema.xml.in:151
+#: data/app.gschema.xml.in:175
 msgid "The name of the external drive."
 msgstr "De naam van de externe schijf."
 
-#: data/app.gschema.xml.in:155
+#: data/app.gschema.xml.in:179
 msgid "Icon"
 msgstr "Pictogram"
 
-#: data/app.gschema.xml.in:156
+#: data/app.gschema.xml.in:180
 msgid "The icon of the external drive, as a serialized GIcon."
 msgstr "Het pictogram van de externe schijf, als een geserialiseerd GIcon."
 
-#: data/app.gschema.xml.in:161
+#: data/app.gschema.xml.in:185
 msgid ""
 "The folder hierarchy where backups are stored. Paths are relative to the "
 "drive."
 msgstr ""
-"De mapstructuur waar back-ups worden opgeslagen. Het pad is relatief aan de "
-"schijf."
+"De mapstructuur waar reservekopieën worden opgeslagen. Het pad is relatief "
+"aan de schijf."
 
-#: data/app.gschema.xml.in:168
+#: data/app.gschema.xml.in:192
 msgid "The server address"
 msgstr "Het serveradres"
 
-#: data/app.gschema.xml.in:169
+#: data/app.gschema.xml.in:193
 msgid "The URI of the remote server location."
-msgstr "De URI van de serverlocatie op afstand."
+msgstr "De URI van de externeserverlocatie."
 
-#: data/app.gschema.xml.in:174
+#: data/app.gschema.xml.in:198 data/app.gschema.xml.in:225
 msgid ""
 "The folder hierarchy where backups are stored. Paths can be absolute or "
 "relative to the host."
 msgstr ""
-"De mapstructuur waar back-ups worden opgeslagen. Het pad kan absoluut zijn "
-"maar ook relatief aan de gastcomputer."
+"De mapstructuur waar reservekopieën worden opgeslagen. Het pad kan absoluut "
+"zijn maar ook relatief aan de gastcomputer."
 
-#: data/app.metainfo.xml.in:18
+#: data/app.gschema.xml.in:219
+msgid "The Rclone remote"
+msgstr "De externe Rclone"
+
+#: data/app.gschema.xml.in:220
+msgid ""
+"The name of a pre-configured Rclone remote. See Rclone documentation for how "
+"to configure one."
+msgstr ""
+"De naam van een voorgeconfigureerde externe Rclone. Zie de Rclone-"
+"documentatie over hoe u er één configureert."
+
+#: data/app.metainfo.xml.in:14
 msgid ""
 "Déjà Dup is a simple backup tool. It hides the complexity of backing up the "
-"Right Way (encrypted, off-site, and regular) and uses duplicity as the "
-"backend."
+"Right Way (encrypted, off-site, and regular) and uses Restic behind the "
+"scenes."
 msgstr ""
-"Déjà Dup is een eenvoudig hulpmiddel om back-ups te maken. De eenvoud van "
-"Déjà Dup verhult de complexiteit van het maken van correcte back-ups "
-"(versleuteld, off-site en regelmatig) en maakt gebruik van het "
-"achtergrondprogramma ‘duplicity’."
+"Déjà Dup is een eenvoudig hulpmiddel om reservekopieën te maken. De eenvoud "
+"van Déjà Dup verhult de complexiteit van het maken van correcte "
+"reservekopieën (versleuteld, off-site en regelmatig) en maakt gebruik van "
+"het achtergrondprogramma ‘Restic’."
 
-#: data/app.metainfo.xml.in:20
+#: data/app.metainfo.xml.in:16
 msgid ""
 "Support for local, remote, or cloud backup locations such as Google Drive"
 msgstr ""
-"Ondersteuning voor lokale, externe of cloudback-uplocaties zoals Google Drive"
+"Ondersteuning voor lokale, externe of cloudlocaties voor reservekopieën "
+"zoals Google Drive"
 
-#: data/app.metainfo.xml.in:21
+#: data/app.metainfo.xml.in:17
 msgid "Securely encrypts and compresses your data"
-msgstr "Déjà Dup versleutelt en pakt uw gegevens op een veilige manier in"
+msgstr "Versleutelt en comprimeert uw gegevens op een veilige manier"
 
-#: data/app.metainfo.xml.in:22
+#: data/app.metainfo.xml.in:18
 msgid "Incrementally backs up, letting you restore from any particular backup"
 msgstr ""
-"Incrementele back-ups geven u de mogelijkheid om te herstellen vanaf een "
-"bepaalde back-up"
+"Incrementele reservekopieën geven u de mogelijkheid om te herstellen vanaf "
+"een bepaalde reservekopie"
 
-#: data/app.metainfo.xml.in:23
+#: data/app.metainfo.xml.in:19
 msgid "Schedules regular backups"
-msgstr "Back-ups op regelmatige tijdstippen plannen"
+msgstr "Reservekopieën op regelmatige tijdstippen plannen"
 
-#: data/app.metainfo.xml.in:24
+#: data/app.metainfo.xml.in:20
 msgid "Integrates well into your GNOME desktop"
 msgstr "Integreert goed met de GNOME-werkomgeving"
 
-#: data/app.metainfo.xml.in:26
+#: data/app.metainfo.xml.in:22
 msgid ""
 "Déjà Dup focuses on ease of use and recovering from personal, accidental "
 "data loss. If you need a full system backup or an archival program, you may "
 "prefer other backup apps."
 msgstr ""
 "Déjà Dup richt zich op gebruiksgemak en herstel van persoonlijk, onbedoeld "
-"gegevensverlies. Als u een volledige back-up van het systeem of een "
-"archiefprogramma nodig hebt, geeft u misschien de voorkeur aan andere back-"
-"uptoepassingen."
+"gegevensverlies. Als u een volledige reservekopie van het systeem of een "
+"archiefprogramma nodig hebt, geeft u misschien de voorkeur aan andere "
+"reservekopietoepassingen."
 
-#: data/app.metainfo.xml.in:98
+#: data/app.metainfo.xml.in:96 data/app.metainfo.xml.in:112
 msgid "Back up your files automatically — set it and forget it"
 msgstr ""
-"Maak automatisch back-ups van uw bestanden — stel het één keer in en u hoeft "
-"er niet meer aan te denken"
+"Maak automatisch reservekopieën van uw bestanden — stel het één keer in en u "
+"hoeft er niet meer aan te denken"
 
-#: data/app.metainfo.xml.in:102
-msgid "Restoring is a breeze — browse your files and select which to restore"
+#: data/app.metainfo.xml.in:100 data/app.metainfo.xml.in:116
+msgid ""
+"Restoring is a breeze — choose a backup and then copy files out using your "
+"file manager"
 msgstr ""
-"Herstellen is simpel — blader door uw bestanden en selecteer dewelke u wilt "
-"herstellen"
+"Herstellen is heel eenvoudig — kies een reservekopie en kopieer alle "
+"bestanden eruit met behulp van uw bestandsbeheer"
 
-#: data/app.metainfo.xml.in:106
+#: data/app.metainfo.xml.in:104 data/app.metainfo.xml.in:120
 msgid "Back up to the cloud, a network server, or a local drive"
-msgstr "Maak back-ups naar de cloud, een netwerkserver of een lokale schijf"
+msgstr ""
+"Maak reservekopieën naar de cloud, een netwerkserver of een lokale schijf"
 
-#: data/app.metainfo.xml.in:110
+#: data/app.metainfo.xml.in:108 data/app.metainfo.xml.in:124
 msgid ""
 "Take control of your backup by choosing exactly which folders to include"
 msgstr ""
-"Neem de touwtjes van uw back-ups in handen door te kiezen welke mappen u "
-"precies in de back-up wilt zetten"
+"Neem de touwtjes van uw reservekopieën in handen door te kiezen welke mappen "
+"u precies aan de kopie wilt toevoegen"
 
 #. Translators: Monitor in this sense means something akin to 'watcher', not
 #. a computer screen.  This program acts like a daemon that kicks off
 #. backups at scheduled times.
-#: data/monitor.desktop.in:6 monitor/monitor.vala:132
+#: data/monitor.desktop.in:5 monitor/monitor.vala:132
 msgid "Backup Monitor"
-msgstr "Back-upobservatie"
+msgstr "Reservekopie-observatie"
 
-#: data/monitor.desktop.in:7
+#: data/monitor.desktop.in:6
 msgid "Schedules backups at regular intervals"
-msgstr "Plant back-ups op regelmatige tijdstippen"
+msgstr "Plant reservekopieën op regelmatige tijdstippen"
 
-#. Translators: this means scanning the storage location data files, not the source folders
-#: data/ui/Browser.ui:67
-msgid "Scanning backup files…"
-msgstr "Back-ups scannen…"
-
-#: data/ui/Browser.ui:84
+#: data/ui/Browser.blp:40
 msgid "Folder is Empty"
 msgstr "Map is leeg"
 
-#: data/ui/Browser.ui:95
+#: data/ui/Browser.blp:49
 msgid "No Results Found"
 msgstr "Geen resultaten gevonden"
 
-#: data/ui/Browser.ui:96
+#: data/ui/Browser.blp:50
 msgid "Try a different search"
 msgstr "Probeer een andere zoekopdracht"
 
-#: data/ui/Browser.ui:121
-msgid "_Retry"
-msgstr "Opnieuw p_roberen"
-
-#: data/ui/Browser.ui:156
-msgid "_Connect"
-msgstr "_Verbinden"
-
-#: data/ui/Browser.ui:181
-msgid "Encryption password needed"
-msgstr "Versleutelingswachtwoord vereist"
-
-#: data/ui/Browser.ui:192
-msgid "_Enter Password"
-msgstr "Vo_er wachtwoord in"
-
-#: data/ui/Browser.ui:292
+#: data/ui/Browser.blp:128
 msgid "Location"
 msgstr "Locatie"
 
-#: data/ui/ConfigFolderGroup.ui:16
-msgid "Add"
-msgstr "Toevoegen"
+#: data/ui/ConfigExcludeFolderGroup.blp:10
+msgid "Add I_gnored Folder…"
+msgstr "Ge_negeerde map toevoegen…"
 
-#: data/ui/ConfigFolderPage.ui:10
-msgid "Folders"
-msgstr "Mappen"
-
-#: data/ui/ConfigFolderPage.ui:13
-msgid "Folders to Back Up"
-msgstr "Mappen voor back-up"
-
-#: data/ui/ConfigFolderPage.ui:24
-msgid "These folders are always ignored:"
-msgstr "Deze mappen worden altijd genegeerd:"
-
-#: data/ui/ConfigFolderPage.ui:56
+#: data/ui/ConfigExcludeFolderGroup.blp:12
 msgid "Folders to Ignore"
 msgstr "Te negeren mappen"
 
-#: data/ui/ConfigFolderRow.ui:15
-msgid ""
-"This folder cannot be backed up because Backups does not have access to it."
-msgstr ""
-"Deze map kan niet aan de back-up toegevoegd worden omdat Back-ups er geen "
-"toegang tot heeft."
+#: data/ui/ConfigExcludeFolderGroup.blp:16
+msgid "These folders are always ignored:"
+msgstr "Deze mappen worden altijd genegeerd:"
 
-#: data/ui/ConfigFolderRow.ui:30
+#: data/ui/ConfigFolderPage.blp:11
+msgid "Folders"
+msgstr "Mappen"
+
+#: data/ui/ConfigFolderPage.blp:24
+msgid "Re_set All Folders…"
+msgstr "Alle mappen _terugzetten…"
+
+#: data/ui/ConfigFolderRow.blp:36
 msgid "Remove"
 msgstr "Verwijderen"
 
-#: data/ui/ConfigLocationGroup.ui:9
-msgid "Storage"
-msgstr "Opslag"
+#: data/ui/ConfigIncludeFolderGroup.blp:10
+msgid "Add Backed _Up Folder…"
+msgstr "Map toevoegen aan reservekopie…"
 
-#: data/ui/ConfigLocationGroup.ui:29 data/ui/ConfigLocationGroup.ui:52
+#: data/ui/ConfigIncludeFolderGroup.blp:13
+msgid "Folders to Back Up"
+msgstr "Mappen voor reservekopie"
+
+#: data/ui/ConfigLocationGroup.blp:17 data/ui/ConfigLocationGroup.blp:42
+#: data/ui/ConfigLocationGroup.blp:81 data/ui/ConfigLocationGroup.blp:88
+#: data/ui/ConfigLocationGroup.blp:96 data/ui/ConfigLocationGroup.blp:146
+#: data/ui/RestoreTargetDialog.blp:57
+msgid "_Folder"
+msgstr "_Map"
+
+#: data/ui/ConfigLocationGroup.blp:27 data/ui/ConfigLocationGroup.blp:52
 msgid "_Reset Account Access"
 msgstr "Accounttoegang _opnieuw instellen"
 
-#: data/ui/ConfigLocationGroup.ui:66
+#: data/ui/ConfigLocationGroup.blp:67
 msgid "Ser_ver Address"
 msgstr "Ser_veradres"
 
-#: data/ui/ConfigLocationRow.ui:47
+#: data/ui/ConfigLocationGroup.blp:126
+msgid "_Remote"
+msgstr "Exte_rn"
+
+#: data/ui/ConfigLocationGroup.blp:138
+msgid ""
+"Rclone is an advanced cloud storage tool. Read <a href=\"https://rclone.org/"
+"\">its documentation</a> for how to configure a remote."
+msgstr ""
+"Rclone is een geavanceerd hulpmiddel voor opslag in de cloud. Lees de <a "
+"href=\"https://rclone.org/\">documentatie ervan</a> voor informatie over hoe "
+"u een externe locatie configureert."
+
+#: data/ui/ConfigLocationGroup.blp:156
+msgid "_Reset Config Encryption Password"
+msgstr "Versleutelingswachtwoord voor configuratie he_rstellen"
+
+#: data/ui/ConfigLocationRow.blp:32
 msgid "_Location"
 msgstr "_Locatie"
 
-#: data/ui/MainWindow.ui:27
-msgid "Overview"
-msgstr "Overzicht"
+#: data/ui/FirstBackupDialog.blp:10
+msgctxt "back up is verb"
+msgid "_Back Up"
+msgstr "_Reservekopie maken"
 
-#: data/ui/OverviewPage.ui:34
-msgid "_Back Up Now"
-msgstr "_Nu een back-up maken"
+#: data/ui/FirstBackupDialog.blp:13
+msgid "New Backup"
+msgstr "Nieuwe reservekopie"
 
-#: data/ui/PassphraseDialog.ui:30
-msgid "Con_tinue"
-msgstr "_Doorgaan"
+#: data/ui/FirstBackupDialog.blp:20 data/ui/MainWindow.blp:68
+msgid "Storage"
+msgstr "Opslag"
 
-#: data/ui/PreferencesWindow.ui:15
-msgid "General"
-msgstr "Algemeen"
+#: data/ui/HelpButton.blp:26
+msgid "Help"
+msgstr "Hulp"
 
-#: data/ui/PreferencesWindow.ui:21
+#: data/ui/MainWindow.blp:33
 msgid "Schedule"
 msgstr "Planning"
 
-#: data/ui/PreferencesWindow.ui:27
+#: data/ui/MainWindow.blp:39
 msgid "Automatic Backup _Frequency"
-msgstr "_Frequentie voor automatische back-ups"
+msgstr "_Frequentie voor automatische reservekopieën"
 
-#: data/ui/PreferencesWindow.ui:33
+#: data/ui/MainWindow.blp:44
 msgid "_Keep Backups"
-msgstr "Back-ups bijhouden"
+msgstr "Reserve_kopieën behouden"
 
-#: data/ui/PreferencesWindow.ui:40
+#: data/ui/MainWindow.blp:52
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
 msgstr ""
-"De oudste back-ups zullen nog steeds verwijderd worden als de hoeveelheid "
-"beschikbaar schijfruimte te laag is, of tot drie maanden langer bijgehouden "
-"worden om te voorkomen dat verwante back-ups verwijderd worden."
+"De oudste reservekopieën zullen nog steeds verwijderd worden als de "
+"hoeveelheid beschikbaar schijfruimte te laag is, of tot drie maanden langer "
+"bijgehouden worden om te voorkomen dat verwante reservekopieën verwijderd "
+"worden."
 
-#: data/ui/PreferencesWindow.ui:61
-msgid "Labs"
-msgstr "Labs"
+#: data/ui/OverviewPage.blp:20
+msgid "_Schedule"
+msgstr "_Planning"
 
-#: data/ui/PreferencesWindow.ui:65
-msgid "Restic"
-msgstr "Restic"
+#: data/ui/OverviewPage.blp:39
+msgid "_Folders"
+msgstr "_Mappen"
 
-#: data/ui/PrimaryMenuButton.ui:15
+#: data/ui/OverviewPage.blp:56
+msgid "Storage _Location"
+msgstr "Op_slaglocatie"
+
+#: data/ui/OverviewPage.blp:85
+msgid "Bro_wse Backups"
+msgstr "Reservekopieën doorbladeren"
+
+#: data/ui/OverviewPage.blp:94
+msgid "_Back Up Now"
+msgstr "_Nu een reservekopie maken"
+
+#: data/ui/PassphraseDialog.blp:19
+msgid "_Password-protect your backup"
+msgstr "Beveilig uw reservekopie met een _wachtwoord"
+
+#: data/ui/PassphraseDialog.blp:34
+msgid "Confir_m password"
+msgstr "_Bevestig wachtwoord"
+
+#: data/ui/PassphraseDialog.blp:47
+msgid "Test every two _months"
+msgstr "Elke twee _maanden testen"
+
+#: data/ui/PassphraseDialog.blp:54
+msgid "Con_tinue"
+msgstr "_Doorgaan"
+
+#: data/ui/PrimaryMenuButton.blp:16
 msgid "Main Menu"
 msgstr "Hoofdmenu"
 
-#: data/ui/PrimaryMenuButton.ui:22
+#: data/ui/PrimaryMenuButton.blp:23
 msgid "_Select All"
 msgstr "Alles _selecteren"
 
-#: data/ui/PrimaryMenuButton.ui:29
-msgid "_Preferences"
-msgstr "_Voorkeuren"
-
-#: data/ui/PrimaryMenuButton.ui:33
+#: data/ui/PrimaryMenuButton.blp:31
 msgid "_Keyboard Shortcuts"
-msgstr "_Sneltoetsen"
+msgstr "S_neltoetsen"
 
-#: data/ui/PrimaryMenuButton.ui:37
+#: data/ui/PrimaryMenuButton.blp:36
 msgid "_Help"
-msgstr "_Help"
+msgstr "_Hulp"
 
-#: data/ui/PrimaryMenuButton.ui:41
-msgid "_About Backups"
-msgstr "_Info Déjà Dup"
+#: data/ui/PrimaryMenuButton.blp:41
+msgid "_About Déjà Dup Backups"
+msgstr "_Over Déjà Dup-reservekopieën"
 
-#: data/ui/RecentBackupRow.ui:9
+#: data/ui/RecentBackupRow.blp:12
 msgid "Most Recent Backup"
-msgstr "Meest recente back-up"
+msgstr "Meest recente reservekopie"
 
-#: data/ui/RestoreToolbarView.ui:31
-msgid "Actions"
-msgstr "Acties"
+#: data/ui/RestoreLocationDialog.blp:10
+msgctxt "verb"
+msgid "_Search"
+msgstr "_Zoeken"
 
-#: data/ui/ServerAddressHelp.ui:15
+#: data/ui/RestoreLocationDialog.blp:13
+msgid "Restore From Where?"
+msgstr "Herstellen van waar?"
+
+#: data/ui/RestoreTargetDialog.blp:11
+msgid "_Restore"
+msgstr "He_rstellen"
+
+#: data/ui/RestoreTargetDialog.blp:14
+msgid "Restore to Where?"
+msgstr "Waar naartoe herstellen?"
+
+#: data/ui/RestoreTargetDialog.blp:19
+msgid "Restore files to their _original locations"
+msgstr "Bestanden herstellen naar hun _oorspronkelijke locatie"
+
+#: data/ui/RestoreTargetDialog.blp:37
+msgid "Restore files to a _specific folder"
+msgstr "Bestanden herstellen naar een _specifieke map"
+
+#: data/ui/RestoreTargetWarningButton.blp:22
+msgid "Backups does not have permission to restore the following files:"
+msgstr ""
+"Reservekopieën beschikt niet over de vereiste toegangsrechten om de volgende "
+"bestanden terug te zetten:"
+
+#: data/ui/RestoreToolbarView.blp:23 data/ui/RestoreToolbarView.blp:25
+msgid "Up"
+msgstr "Omhoog"
+
+#: data/ui/RestoreToolbarView.blp:30 data/ui/RestoreToolbarView.blp:79
+msgid "_Restore…"
+msgstr "He_rstellen…"
+
+#: data/ui/RestoreToolbarView.blp:47 data/ui/RestoreToolbarView.blp:49
+#: data/ui/RestoreToolbarView.blp:71 data/ui/RestoreToolbarView.blp:94
+#: data/ui/RestoreToolbarView.blp:96
+msgid "Search"
+msgstr "Zoeken"
+
+#: data/ui/ServerAddressHelp.blp:15
 msgid "Server Addresses"
 msgstr "Serveradressen"
 
-#. Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
-#: data/ui/ServerAddressHelp.ui:27
+#. Translators: Translators: This is followed by a list of valid adresses (smb://gnome.org/deja-dup, ssh://192.168.0.1, ftp://[2001:db8::1])
+#: data/ui/ServerAddressHelp.blp:26
 msgid ""
 "Server addresses are made up of a protocol prefix, an address, and sometimes "
 "a path depending on the protocol. Examples:"
@@ -1227,126 +1153,122 @@ msgstr ""
 "Serveradressen bestaan uit een protocol-voorvoegsel, een adres, en soms een "
 "pad (afhankelijk van het protocol). Voorbeelden:"
 
-#: data/ui/ServerAddressHelp.ui:53
+#: data/ui/ServerAddressHelp.blp:50
 msgid "Available Protocols"
 msgstr "Beschikbare protocollen"
 
-#: data/ui/ServerAddressHelp.ui:66
+#: data/ui/ServerAddressHelp.blp:60
 msgid "AppleTalk"
 msgstr "AppleTalk"
 
-#: data/ui/ServerAddressHelp.ui:76
+#: data/ui/ServerAddressHelp.blp:70
 msgid "File Transfer Protocol"
 msgstr "FTP"
 
-#: data/ui/ServerAddressHelp.ui:86
+#: data/ui/ServerAddressHelp.blp:80
 msgid "Network File System"
 msgstr "NFS"
 
-#: data/ui/ServerAddressHelp.ui:96
+#: data/ui/ServerAddressHelp.blp:90
 msgid "Samba"
 msgstr "Samba"
 
-#: data/ui/ServerAddressHelp.ui:106
+#: data/ui/ServerAddressHelp.blp:100
 msgid "SSH File Transfer Protocol"
 msgstr "SSH FTP"
 
-#: data/ui/ServerAddressHelp.ui:116
+#: data/ui/ServerAddressHelp.blp:110
 msgid "WebDAV"
 msgstr "WebDAV"
 
-#: data/ui/ServerAddressHelp.ui:126
+#: data/ui/ServerAddressHelp.blp:120
 msgid "Prefix"
 msgstr "Voorvoegsel"
 
-#. Translators: do not translate ftp:// and ftps://
-#: data/ui/ServerAddressHelp.ui:149
+#. Translators: Translators: do not translate ftp:// and ftps://
+#: data/ui/ServerAddressHelp.blp:141
 msgid "ftp:// or ftps://"
 msgstr "ftp:// of ftps://"
 
-#: data/ui/ServerAddressHelp.ui:169
+#: data/ui/ServerAddressHelp.blp:161
 msgid "smb://"
 msgstr "smb://"
 
-#. Translators: do not translate sftp:// and ssh://
-#: data/ui/ServerAddressHelp.ui:179
+#. Translators: Translators: do not translate sftp:// and ssh://
+#: data/ui/ServerAddressHelp.blp:172
 msgid "sftp:// or ssh://"
 msgstr "sftp:// of ssh://"
 
-#. Translators: do not translate dav:// and davs://
-#: data/ui/ServerAddressHelp.ui:189
+#. Translators: Translators: do not translate dav:// and davs://
+#: data/ui/ServerAddressHelp.blp:183
 msgid "dav:// or davs://"
 msgstr "dav:// of davs://"
 
-#: data/ui/TimeCombo.ui:15
-msgid "_Date"
-msgstr "_Datum"
+#: data/ui/SnapshotsPage.blp:51
+msgid "No Backups Found"
+msgstr "Geen reservekopieën gevonden"
 
-#: data/ui/WelcomePage.ui:12
-msgid "Welcome to Backups"
-msgstr "Welkom bij back-ups"
+#: data/ui/SnapshotsPage.blp:52
+msgid "This storage location is empty"
+msgstr "Deze opslaglocatie is leeg"
 
-#: data/ui/WelcomePage.ui:36
-msgid "Create Your First _Backup"
-msgstr "Maak uw eerste _back-up"
+#: data/ui/WelcomePage.blp:40
+msgid "Create Your First _Backup…"
+msgstr "Maak uw eerste _reservekopie…"
 
-#: data/ui/WelcomePage.ui:57
-msgid "_Restore From a Previous Backup"
-msgstr "Eerdere back-up he_rstellen"
+#: data/ui/WelcomePage.blp:63
+msgid "_Restore From a Previous Backup…"
+msgstr "Eerdere reservekopie he_rstellen…"
 
-#: data/ui/help-overlay.ui:16
+#: data/ui/shortcuts-dialog.blp:12
 msgctxt "shortcut window"
 msgid "General"
 msgstr "Algemeen"
 
-#: data/ui/help-overlay.ui:20
+#: data/ui/shortcuts-dialog.blp:16
 msgctxt "shortcut window"
 msgid "Show help"
 msgstr "Hulp tonen"
 
-#: data/ui/help-overlay.ui:26
+#: data/ui/shortcuts-dialog.blp:21
 msgctxt "shortcut window"
 msgid "Open menu"
 msgstr "Menu openen"
 
-#: data/ui/help-overlay.ui:32
+#: data/ui/shortcuts-dialog.blp:26
 msgctxt "shortcut window"
 msgid "Quit"
 msgstr "Afsluiten"
 
-#: data/ui/help-overlay.ui:38
-msgctxt "shortcut window"
-msgid "Preferences"
-msgstr "Voorkeuren"
-
-#: data/ui/help-overlay.ui:44
+#: data/ui/shortcuts-dialog.blp:31
 msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "Sneltoetsen"
 
-#: data/ui/help-overlay.ui:51
+#: data/ui/shortcuts-dialog.blp:36
 msgctxt "shortcut window"
 msgid "Browsing Backed Up Files"
-msgstr "Bladeren door back-ups"
+msgstr "Bladeren door reservekopieën"
 
-#: data/ui/help-overlay.ui:55
+#: data/ui/shortcuts-dialog.blp:40
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "Zoeken"
 
-#: data/ui/help-overlay.ui:61
+#: data/ui/shortcuts-dialog.blp:45
 msgctxt "shortcut window"
-msgid "Go back"
-msgstr "Teruggaan"
+msgid "Go up"
+msgstr "Omhoog gaan"
 
-#: data/ui/help-overlay.ui:67
+#: data/ui/shortcuts-dialog.blp:50
 msgctxt "shortcut window"
 msgid "Select all"
 msgstr "Alles selecteren"
 
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:487
+#. translators: this is "folder-name on server-host"
+#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:555
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s op %2$s"
@@ -1354,22 +1276,22 @@ msgstr "%1$s op %2$s"
 #: libdeja/BackendDrive.vala:83
 #, c-format
 msgid "Backup will begin when %s is connected."
-msgstr "Het maken van de back-up zal beginnen zodra %s verbonden is."
+msgstr "Het maken van de reservekopie zal beginnen zodra %s verbonden is."
 
-#: libdeja/BackendDrive.vala:250 libdeja/BackendRemote.vala:153
+#: libdeja/BackendDrive.vala:251 libdeja/BackendRemote.vala:164
 msgid "Storage location not available"
-msgstr "Back-uplocatie is niet beschikbaar"
+msgstr "Reservekopielocatie is niet beschikbaar"
 
-#: libdeja/BackendDrive.vala:250
+#: libdeja/BackendDrive.vala:251
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
 msgstr "Wachten totdat ‘%s’ verbonden is…"
 
 #: libdeja/BackendGoogle.vala:62 libdeja/BackendMicrosoft.vala:58
-#: monitor/ReadyWatcher.vala:160
+#: libdeja/BackendRclone.vala:43 monitor/ReadyWatcher.vala:164
 msgid "Backup will begin when a network connection becomes available."
 msgstr ""
-"Het maken van de back-up zal beginnen zodra er een netwerkverbinding "
+"Het maken van de reservekopie zal beginnen zodra er een netwerkverbinding "
 "beschikbaar is."
 
 #. Translators: %s is a folder.
@@ -1378,6 +1300,14 @@ msgstr ""
 msgid "%s on Google Drive"
 msgstr "%s op Google Drive"
 
+#: libdeja/BackendLocal.vala:69
+msgid ""
+"This folder cannot be used as a storage location because Backups does not "
+"have access to it."
+msgstr ""
+"Kan deze map kan niet gebruiken als opslaglocatie omdat Reservekopieën er "
+"geen toegang toe heeft."
+
 #. Translators: %s is a folder.
 #: libdeja/BackendMicrosoft.vala:73
 #, c-format
@@ -1385,9 +1315,9 @@ msgid "%s on Microsoft OneDrive"
 msgstr "%s op Microsoft OneDrive"
 
 #. Duplicity requires a folder, and this is a reasonable restriction.
-#: libdeja/BackendMicrosoft.vala:111
+#: libdeja/BackendMicrosoft.vala:100
 msgid "You must provide a Microsoft OneDrive folder."
-msgstr "U dient een Microsoft OneDrive-map in te voeren."
+msgstr "Voer een Microsoft OneDrive-map in."
 
 #. Translators: %s is a brand name like Microsoft or Google
 #: libdeja/BackendOAuth.vala:93
@@ -1396,33 +1326,81 @@ msgid "Could not log into %s servers."
 msgstr "Aanmelden bij %s-servers is mislukt."
 
 #. Translators: %s is a brand name like Google or Microsoft
-#: libdeja/BackendOAuth.vala:169
+#: libdeja/BackendOAuth.vala:201
 #, c-format
 msgid "%s credentials for Déjà Dup"
-msgstr "%s-aanmeldgegevens voor Déjà Dup"
+msgstr "%s-aanmeldgegevens voor Backups"
 
 #. We need a random string between 43 and 128 chars. UUIDs are an easy way
 #. to get random strings, but they are only 37 chars long. So just add two.
 #. And show the oauth consent page finally
 #. Translators: %s is a brand name like Google or Microsoft
-#: libdeja/BackendOAuth.vala:228
+#: libdeja/BackendOAuth.vala:260
 #, c-format
-msgid "You first need to allow Backups to access your %s account."
-msgstr "U dient Back-ups eerst toegang te verlenen tot uw %s-account."
+msgid "Access to your %s account is required"
+msgstr "Toegang tot uw %s-account is vereist"
+
+#. Translators: %s is a brand name like Google or Microsoft
+#: libdeja/BackendOAuth.vala:262
+#, c-format
+msgid "Grant Access to %s"
+msgstr "Toegang verlenen aan %s"
+
+#. Translators: %s is a folder.
+#: libdeja/BackendRclone.vala:69
+#, c-format
+msgid "%s with Rclone"
+msgstr "%s met Rclone"
+
+#: libdeja/BackendRclone.vala:84
+msgid "An Rclone remote needs to be set."
+msgstr "Stel een externe Rclone in."
+
+#: libdeja/BackendRclone.vala:195
+msgid "Rclone config encryption password"
+msgstr "Versleutelingswachtwoord voor Rclone"
+
+#: libdeja/BackendRclone.vala:227
+msgid "Your Rclone config file is encrypted. Please provide its password."
+msgstr ""
+"Uw Rclone-configuratiebestand is versleuteld. Geeft u alstublieft het "
+"wachtwoord ervan."
+
+#: libdeja/BackendRclone.vala:228
+msgid "Rclone Config Encryption _Password"
+msgstr "Versleutelings_wachtwoord voor Rclone-configuratie"
+
+#: libdeja/BackendRclone.vala:229
+msgid "Wrong Rclone config encryption password. Try again."
+msgstr "Onjuist Rclone-configuratiewachtwoord. Probeer het opnieuw."
+
+#: libdeja/BackendRclone.vala:237
+#, c-format
+msgid "Rclone remote '%s' needs to be configured in Rclone first."
+msgstr "Externe Rclone ‘%s’ moet eerst in Rclone geconfigureerd worden."
 
 #: libdeja/BackendRemote.vala:94
 msgid "The network server is not available"
 msgstr "De netwerkserver is niet beschikbaar"
 
 #: libdeja/BackendRemote.vala:154
+msgid ""
+"You must first install FUSE support for GVfs, likely provided by the gvfs-"
+"fuse package. Then log out, log back in, and try again."
+msgstr ""
+"Installeer eerst FUSE-ondersteuning voor GVfs, waarschijnlijk aangeboden "
+"door het pakket gvfs-fuse. Meld u daarna af en weer aan en probeer het "
+"opnieuw."
+
+#: libdeja/BackendRemote.vala:165
 msgid "Waiting for a network connection…"
 msgstr "Wachten op een netwerkverbinding…"
 
-#: libdeja/BackendRemote.vala:166
+#: libdeja/BackendRemote.vala:177
 msgid "Could not mount storage location."
 msgstr "De opslaglocatie kon niet worden aangekoppeld."
 
-#: libdeja/BackendRemote.vala:170
+#: libdeja/BackendRemote.vala:181
 msgid ""
 "The server’s network location needs to be specified in the storage location "
 "preferences."
@@ -1430,84 +1408,168 @@ msgstr ""
 "De netwerklocatie van de server moet ingesteld worden in de "
 "opslaglocatievoorkeuren."
 
-#: libdeja/BackendRemote.vala:175
+#: libdeja/BackendRemote.vala:186
 #, c-format
 msgid ""
 "The server’s network location ‘%s’ does not look like a network location."
 msgstr ""
 "De netwerklocatie van de server ‘%s’ ziet er niet uit als een netwerklocatie."
 
+#: libdeja/BackendRemote.vala:197
+#, c-format
+msgid "‘%s’ does not appear to be a network location."
+msgstr "‘%s’ ziet er niet uit als een netwerklocatie."
+
+#. This means that we either couldn't talk to the gvfs daemon or the
+#. specific backend we need isn't installed - for whatever reason, the
+#. real scheme isn't being used and a path like the following is being
+#. used instead: file:///home/xxx/ftp:/example.com/
+#: libdeja/BackendRemote.vala:206
+#, c-format
+msgid ""
+"You must first install a gvfs backend that can connect to ‘%s’ network "
+"locations."
+msgstr ""
+"Installeer eerst een gvfs-backend die kan verbinden met de ‘%s’-"
+"netwerklocaties."
+
 #. Special sanity check for some edge cases like smb:// where if the user
 #. just puts in smb://server/ as the root, GIO thinks it's a valid root,
 #. but the share never ends up mounted.
-#: libdeja/BackendRemote.vala:183
+#: libdeja/BackendRemote.vala:214
 msgid "Samba network locations must include both a hostname and a share name."
 msgstr ""
 "Samba-netwerklocaties moeten zowel een computernaam als een naam van een "
 "gedeelde map bevatten."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:540
+#: libdeja/CommonUtils.vala:611
 #, c-format
 msgid "Home (%s)"
 msgstr "Persoonlijke map (%s)"
 
 #. Translators: this is the home folder
-#: libdeja/CommonUtils.vala:545
+#: libdeja/CommonUtils.vala:616
 msgid "Home"
 msgstr "Persoonlijke map"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:550
+#: libdeja/CommonUtils.vala:621
 msgid "Trash"
 msgstr "Prullenbak"
 
-#: libdeja/CommonUtils.vala:612
+#: libdeja/CommonUtils.vala:685
 msgid "Backup encryption password"
 msgstr "Versleutelingswachtwoord"
 
-#: libdeja/InstallEnvFlatpak.vala:110
+#: libdeja/InstallEnvFlatpak.vala:117
 msgid ""
-"Make sure Backups has permission to run in the background in Settings → "
-"Applications → Backups and try again."
+"Make sure Backups has permission to run in the background in your desktop "
+"session’s settings and try again."
 msgstr ""
-"Zorg ervoor dat Back-ups de toestemming heeft om op de achtergrond te "
-"draaien in Instellingen → Toepassingen → Back-ups en probeer het opnieuw."
+"Zorg ervoor dat Reservekopieën in de instellingen van uw bureaubladsessie de "
+"toestemming heeft om op de achtergrond te draaien en probeer het opnieuw."
 
-#: libdeja/Operation.vala:47
+#. no portal support :(
+#: libdeja/InstallEnvFlatpak.vala:182
+msgid ""
+"Your desktop session does not support automatically starting Flatpak apps."
+msgstr ""
+"Uw bureaubladsessie ondersteunt het automatisch startne van Flatpak-"
+"toepassingen niet."
+
+#: libdeja/MountManager.vala:39
+msgid ""
+"The fusermount command is required, but was not found. Please install FUSE."
+msgstr ""
+"De opdracht fusermount is vereist, maar werd niet gevonden. Installeert u "
+"alstublieft FUSE."
+
+#: libdeja/Operation.vala:61
 msgid "Backing up…"
-msgstr "Back-up wordt gemaakt…"
+msgstr "Reservekopie wordt gemaakt…"
 
-#: libdeja/Operation.vala:51
+#: libdeja/Operation.vala:63
+msgid "Restoring…"
+msgstr "Herstellen…"
+
+#: libdeja/Operation.vala:65
 msgid "Checking for backups…"
-msgstr "Zoeken naar back-ups…"
+msgstr "Zoeken naar reservekopieën…"
 
-#: libdeja/Operation.vala:53
+#: libdeja/Operation.vala:67
 msgid "Listing files…"
 msgstr "Bestandslijst maken…"
 
-#: libdeja/Operation.vala:55 libdeja/Operation.vala:85
-#: libdeja/duplicity/DuplicityJob.vala:377
-#: libdeja/duplicity/DuplicityJob.vala:388
-#: libdeja/duplicity/DuplicityJob.vala:424
+#: libdeja/Operation.vala:70 libdeja/OperationBackup.vala:46
+msgid "Verifying backup…"
+msgstr "Reservekopie controleren…"
+
+#: libdeja/Operation.vala:72 libdeja/duplicity/DuplicityJob.vala:306
+#: libdeja/duplicity/DuplicityJob.vala:317
+#: libdeja/duplicity/DuplicityJob.vala:345
+#: libdeja/duplicity/DuplicityJob.vala:359
 msgid "Preparing…"
 msgstr "Voorbereiden…"
 
-#: libdeja/Operation.vala:96
+#: libdeja/Operation.vala:141
 msgid "Custom tool setup failed."
 msgstr "Instelling van aangepast hulpmiddel mislukt."
+
+#: libdeja/Operation.vala:269
+msgid "Once granted, Backups will automatically continue"
+msgstr "Eenmaal toestemming verleend, zal Reservekopieën automatisch doorgaan"
+
+#: libdeja/Operation.vala:272
+msgid ""
+"Note that you will have to grant access every time because your desktop "
+"session does not support saving credentials"
+msgstr ""
+"Merk op dat u iedere keer toegang zult moeten verlenen omdat uw bureaublad-"
+"sessie het opslaan van toegangsgegevens niet ondersteunt"
+
+#: libdeja/Operation.vala:277
+msgid "_Grant Access…"
+msgstr "_Toegang verlenen…"
+
+#: libdeja/Operation.vala:613
+msgid "In order to continue, the following packages need to be installed:"
+msgstr ""
+"Om verder te kunnen gaan dienen de volgende pakketten geïnstalleerd te "
+"worden:"
+
+#: libdeja/Operation.vala:617
+msgid "Required packages need to be installed."
+msgstr "Vereiste pakketten dienen te worden geïnstalleerd."
+
+#: libdeja/Operation.vala:618
+msgid "Required Packages"
+msgstr "Vereiste pakketten"
+
+#: libdeja/Operation.vala:618
+msgctxt "verb"
+msgid "_Install"
+msgstr "_Installeren"
+
+#: libdeja/Operation.vala:640
+msgid "Installing packages…"
+msgstr "Pakketten installeren…"
 
 #: libdeja/OperationBackup.vala:29
 msgid ""
 "Could not back up the following files.  Please make sure you are able to "
 "open them."
 msgstr ""
-"Kon geen back-up maken van de volgende bestanden. Controleer of u wel "
+"Kon geen reservekopie maken van de volgende bestanden. Controleer of u wel "
 "leesrechten hebt."
 
-#: libdeja/OperationBackup.vala:55 libdeja/OperationVerify.vala:42
-msgid "Verifying backup…"
-msgstr "Back-up controleren…"
+#: libdeja/OperationBackup.vala:70
+msgid ""
+"The following folders cannot be backed up because Backups does not have "
+"access to them:"
+msgstr ""
+"De volgende mappen kunnen niet aan de reservekopie toegevoegd worden omdat "
+"Reservekopieën er geen toegang toe heeft:"
 
 #: libdeja/OperationRestore.vala:35
 msgid "Restoring files…"
@@ -1521,16 +1583,27 @@ msgstr ""
 "De volgende bestanden konden niet hersteld worden. Controleer of u wel "
 "schrijfrechten hebt."
 
-#: libdeja/OperationVerify.vala:81
+#. Translators: '%s' is a backup tool name like Restic or Borg
+#: libdeja/ToolSupport.vala:17
+#, c-format
 msgid ""
-"Your backup appears to be corrupted.  You should delete the backup and try "
-"again."
+"%s backups are not supported in this release. Try using another storage "
+"location."
 msgstr ""
-"Uw back-up lijkt beschadigd te zijn. Verwijder deze back-up en probeer het "
-"opnieuw."
+"%s-reservekopieën zijn in deze uitgave niet ondersteund. Kies een andere "
+"opslaglocatie."
 
-#: libdeja/duplicity/DuplicityJob.vala:71
-#: libdeja/duplicity/DuplicityJob.vala:146
+#. Error case (unrecognized files)
+#: libdeja/ToolSupport.vala:125
+#, c-format
+msgid ""
+"Unrecognized file in storage location: '%s'. Choose an empty folder instead."
+msgstr ""
+"Niet-herkend bestand in opslaglocatie: ‘%s’. Kies in plaats daarvan een lege "
+"map."
+
+#: libdeja/duplicity/DuplicityJob.vala:79
+#: libdeja/duplicity/DuplicityJob.vala:140
 msgid "Paused (no network)"
 msgstr "Gepauzeerd (geen netwerk)"
 
@@ -1538,39 +1611,39 @@ msgstr "Gepauzeerd (geen netwerk)"
 #. Don't bother checking whether this is first or later backup.
 #. If the user adds folders to their backup and the target is just too small, let them know.
 #. Tiny backup location.  Suggest they get a larger one.
-#: libdeja/duplicity/DuplicityJob.vala:555 libdeja/restic/ResticJob.vala:319
+#: libdeja/duplicity/DuplicityJob.vala:484 libdeja/restic/ResticJob.vala:337
 msgid "Backup location is too small."
-msgstr "De back-uplocatie is te klein."
+msgstr "De reservekopie-locatie is te klein."
 
-#: libdeja/duplicity/DuplicityJob.vala:556 libdeja/restic/ResticJob.vala:320
+#: libdeja/duplicity/DuplicityJob.vala:485 libdeja/restic/ResticJob.vala:338
 #, c-format
 msgid "Try using a location with at least %s."
 msgstr "Probeer een locatie te gebruiken met ten minste %s."
 
-#: libdeja/duplicity/DuplicityJob.vala:557
+#: libdeja/duplicity/DuplicityJob.vala:486
 msgid "(Space for two full backups is required.)"
-msgstr "(Er is ruimte vereist voor twee volledige back-ups.)"
+msgstr "(Er is ruimte vereist voor twee volledige reservekopieën.)"
 
 #. Can't delete any more backup chains ourselves. Tell the user, so they can clear out space.
-#: libdeja/duplicity/DuplicityJob.vala:578
+#: libdeja/duplicity/DuplicityJob.vala:507
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Please free up at least %s."
 msgstr ""
-"De back-uplocatie heeft onvoldoende vrije ruimte. Probeer ten minste %s vrij "
-"te maken."
+"De reservekopie-locatie heeft onvoldoende vrije ruimte. Probeer ten minste "
+"%s vrij te maken."
 
-#: libdeja/duplicity/DuplicityJob.vala:580
+#: libdeja/duplicity/DuplicityJob.vala:509
 #, c-format
 msgid ""
 "Backup location does not have enough free space. Try using a location with "
 "at least %s free."
 msgstr ""
-"De back-uplocatie heeft onvoldoende vrije ruimte. Probeer een locatie te "
-"gebruiken met ten minste %s vrije ruimte."
+"De reservekopie-locatie heeft onvoldoende vrije ruimte. Probeer een locatie "
+"te gebruiken met ten minste %s vrije ruimte."
 
-#: libdeja/duplicity/DuplicityJob.vala:600
-#: libdeja/duplicity/DuplicityJob.vala:614
+#: libdeja/duplicity/DuplicityJob.vala:529
+#: libdeja/duplicity/DuplicityJob.vala:543
 msgid "Cleaning up…"
 msgstr "Opruimen…"
 
@@ -1581,165 +1654,459 @@ msgstr "Opruimen…"
 #. frequently fix odd metadata errors with duplicity.  If we hit an error
 #. a second time, we'll show the unknown error message.
 #. Should emit some sort of error...
-#: libdeja/duplicity/DuplicityJob.vala:698
-#: libdeja/duplicity/DuplicityJob.vala:1086 libdeja/libtool/ToolJoblet.vala:115
+#: libdeja/duplicity/DuplicityJob.vala:641
+#: libdeja/duplicity/DuplicityJob.vala:1042 libdeja/libtool/ToolJoblet.vala:102
+#: libdeja/restic/ResticInstance.vala:177
 msgid "Failed with an unknown error."
 msgstr "Mislukt met een onbekende fout."
 
 #. notify upper layers, if they want to do anything
-#: libdeja/duplicity/DuplicityJob.vala:901
+#: libdeja/duplicity/DuplicityJob.vala:851
 msgid "Bad encryption password."
 msgstr "Versleutelingswachtwoord is onjuist."
+
+#. GPG does not expose the true reason in a machine-readable way for duplicity
+#. to pass on.  So we try to find out why it failed by looking for the
+#. "bad session key" error message that is given if the password was incorrect.
+#. Any other error should be presented to the user so they can maybe fix it
+#. (bad configuration files or something).
+#. We also check the English string in case there's a language misconfig
+#. and gpg isn't giving us the translated strings.
+#: libdeja/duplicity/DuplicityJob.vala:864
+msgid "No secret key"
+msgstr "Geheime sleutel ontbreekt"
+
+#: libdeja/duplicity/DuplicityJob.vala:866
+msgid "Bad session key"
+msgstr "Ongeldige sessie-sleutel"
 
 #. make text a little nicer than duplicity gives
 #. duplicity gives something like "home/blah/blah not found in archive,
 #. no files restored".
-#: libdeja/duplicity/DuplicityJob.vala:950
+#: libdeja/duplicity/DuplicityJob.vala:902
 #, c-format
 msgid "Could not restore ‘%s’: File not found in backup"
-msgstr "Kon ‘%s’ niet herstellen: Kon bestand niet vinden in back-up"
+msgstr "Kon ‘%s’ niet herstellen: Kon bestand niet vinden in reservekopie"
 
-#: libdeja/duplicity/DuplicityJob.vala:961
+#: libdeja/duplicity/DuplicityJob.vala:913
 #, c-format
 msgid ""
 "The existing backup is of a computer named %s, but the current computer’s "
 "name is %s.  If this is unexpected, you should back up to a different "
 "location."
 msgstr ""
-"De huidige back-up is van een computer genaamd %s, maar de naam van deze "
-"computer is %s. Als dit onverwacht is, maak dan een back-up naar een andere "
-"locatie."
+"De huidige reservekopie is van een computer genaamd %s, maar de naam van "
+"deze computer is %s. Als dit onverwacht is, maak dan een reservekopie naar "
+"een andere locatie."
 
-#: libdeja/duplicity/DuplicityJob.vala:964
-msgid "Computer name changed"
+#: libdeja/duplicity/DuplicityJob.vala:916
+msgid "Unexpected computer name encountered"
+msgstr "Onverwachte computernaam tegengekomen"
+
+#: libdeja/duplicity/DuplicityJob.vala:917
+msgid "Computer Name Changed"
 msgstr "Computernaam is veranderd"
 
-#: libdeja/duplicity/DuplicityJob.vala:999
+#: libdeja/duplicity/DuplicityJob.vala:955
 #, c-format
 msgid "Permission denied when trying to create ‘%s’."
 msgstr "Toegang geweigerd bij het aanmaken van ‘%s’."
 
 #. assume error is on backend side
-#: libdeja/duplicity/DuplicityJob.vala:1003
-#: libdeja/duplicity/DuplicityJob.vala:1007
+#: libdeja/duplicity/DuplicityJob.vala:959
+#: libdeja/duplicity/DuplicityJob.vala:963
 #, c-format
 msgid "Permission denied when trying to read ‘%s’."
 msgstr "Toegang geweigerd bij het lezen van ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1011
+#: libdeja/duplicity/DuplicityJob.vala:967
 #, c-format
 msgid "Permission denied when trying to delete ‘%s’."
 msgstr "Toegang geweigerd bij het verwijderen van ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1018
+#: libdeja/duplicity/DuplicityJob.vala:974
 #, c-format
 msgid "Backup location ‘%s’ does not exist."
-msgstr "Back-uplocatie ‘%s’ bestaat niet."
+msgstr "Reservekopie-plocatie ‘%s’ bestaat niet."
 
-#: libdeja/duplicity/DuplicityJob.vala:1024
-#: libdeja/duplicity/DuplicityJob.vala:1057
+#: libdeja/duplicity/DuplicityJob.vala:980
+#: libdeja/duplicity/DuplicityJob.vala:1013
 msgid "No space left."
 msgstr "Geen vrije ruimte."
 
-#: libdeja/duplicity/DuplicityJob.vala:1046
+#: libdeja/duplicity/DuplicityJob.vala:1002
 #, c-format
 msgid "Error reading file ‘%s’."
 msgstr "Fout bij het lezen van ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1048
+#: libdeja/duplicity/DuplicityJob.vala:1004
 #, c-format
 msgid "Error writing file ‘%s’."
 msgstr "Fout bij het schrijven van ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1059
+#: libdeja/duplicity/DuplicityJob.vala:1015
 #, c-format
 msgid "No space left in ‘%s’."
 msgstr "Geen vrije ruimte over in ‘%s’."
 
-#: libdeja/duplicity/DuplicityJob.vala:1117
+#: libdeja/duplicity/DuplicityJob.vala:1023
+msgid "No backup files found"
+msgstr "Geen reservekopie-bestanden gevonden"
+
+#: libdeja/duplicity/DuplicityJob.vala:1073
 msgid "Uploading…"
 msgstr "Uploaden…"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:41
-msgid "Could not understand duplicity version."
-msgstr "Kon duplicity-versie niet begrijpen."
+#: libdeja/duplicity/DuplicityJob.vala:1542
+msgid "could not restore test file"
+msgstr "kon testbestand niet herstellen"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:52
+#: libdeja/duplicity/DuplicityPlugin.vala:36
 #, c-format
 msgid "Could not understand duplicity version ‘%s’."
 msgstr "Kon duplicity-versie ‘%s’ niet begrijpen."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:55
+#: libdeja/duplicity/DuplicityPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%.2d of duplicity, but only found "
 "version %d.%d.%.2d"
 msgstr ""
-"Deja Dup heeft minimaal versie %d.%d.%.2d van duplicity nodig, maar kon "
-"alleen maar versie %d.%d.%.2d vinden"
+"Reservekopieën heeft minimaal versie %d.%d.%.2d van duplicity nodig, maar "
+"kon slechts versie %d.%d.%.2d vinden"
 
-#: libdeja/duplicity/DuplicityPlugin.vala:99
-#: libdeja/restic/ResticPlugin.vala:91
-msgid "This storage location is not yet supported."
-msgstr "Deze opslaglocatie wordt nog niet ondersteund."
+#: libdeja/duplicity/DuplicityPlugin.vala:71
+msgid "Could not understand duplicity version."
+msgstr "Kon duplicity-versie niet begrijpen."
 
-#: libdeja/duplicity/DuplicityPlugin.vala:104
+#: libdeja/duplicity/DuplicityPlugin.vala:100
 msgid ""
 "This storage location is no longer supported. You can still use duplicity "
 "directly to back up or restore your files."
 msgstr ""
 "Deze opslaglocatie wordt niet meer ondersteund. U kunt duplicity nog steeds "
-"rechtstreeks gebruiken om een back-up van uw bestanden te maken of terug te "
-"zetten."
+"rechtstreeks gebruiken om een reservekopie van uw bestanden te maken of "
+"terug te zetten."
 
-#: libdeja/restic/ResticPlugin.vala:42
-msgid "Could not understand restic version."
-msgstr "Kon restic-versie niet begrijpen."
+#: libdeja/libtool/ToolJoblet.vala:112
+#, c-format
+msgid "An error occurred while validating your backup: ‘%s’."
+msgstr "Er is een fout opgetreden bij het valideren van uw reservekopie: ‘%s’."
 
-#: libdeja/restic/ResticPlugin.vala:49
+#: libdeja/libtool/ToolJoblet.vala:114
+msgid "The backup might be corrupted."
+msgstr "De reservekopie is misschien corrupt."
+
+#: libdeja/libtool/ToolJoblet.vala:116
+msgid "Please investigate the problem or start a new, separate backup."
+msgstr ""
+"Zoekt u alstublieft uit wat er aan de hand is of start een nieuwe, aparte "
+"reservekopie."
+
+#: libdeja/restic/ResticJob.vala:185
+#, c-format
+msgid "Could not find storage location ‘%s’."
+msgstr "Kan de opslaglocatie ‘%s’ niet vinden."
+
+#: libdeja/restic/ResticJob.vala:531
+msgid "The storage location is out of space but busy."
+msgstr "Deze opslaglocatie is vol maar bezig."
+
+#: libdeja/restic/ResticJob.vala:532
+msgid "Try closing any open file manager windows and try again."
+msgstr ""
+"Sluit geopende bestandsbeheer-vensters te sluiten en probeer het opnieuw."
+
+#. Translators: "external" here means a backup that Deja Dup didn't make
+#: libdeja/restic/ResticJob.vala:611
+msgctxt "non-Deja-Dup backup"
+msgid "external"
+msgstr "extern"
+
+#: libdeja/restic/ResticPlugin.vala:36
 #, c-format
 msgid "Could not understand restic version ‘%s’."
 msgstr "Kon restic-versie ‘%s’ niet begrijpen."
 
-#: libdeja/restic/ResticPlugin.vala:52
+#: libdeja/restic/ResticPlugin.vala:39
 #, c-format
 msgid ""
 "Backups requires at least version %d.%d.%d of restic, but only found version "
 "%d.%d.%d"
 msgstr ""
-"Back-ups heeft minimaal versie %d.%d.%d van restic nodig, maar kon alleen "
-"maar versie %d.%d.%d vinden"
+"Reservekopieën heeft minimaal versie %d.%d.%d van restic nodig, maar kon "
+"slechts versie %d.%d.%d vinden"
 
-#: monitor/ReadyWatcher.vala:151
+#: libdeja/restic/ResticPlugin.vala:86
+msgid "Could not understand restic version."
+msgstr "Kon restic-versie niet begrijpen."
+
+#: libdeja/restic/ResticPlugin.vala:115
+msgid "This storage location is not yet supported."
+msgstr "Deze opslaglocatie wordt nog niet ondersteund."
+
+#: monitor/ReadyWatcher.vala:155
 msgid "Backup will begin when power saver mode is no longer active."
 msgstr ""
-"Het maken van de back-up zal beginnen zodra de energiebesparingsmodus niet "
-"meer actief is."
+"Het maken van de reservekopie zal beginnen zodra de energiebesparingsmodus "
+"niet meer actief is."
 
-#: monitor/ReadyWatcher.vala:165
+#: monitor/ReadyWatcher.vala:169
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr ""
-"Het maken van de back-up zal beginnen zodra er een netwerkverbinding zonder "
-"gegevenslimiet beschikbaar is."
+"Het maken van de reservekopie zal beginnen zodra er een netwerkverbinding "
+"zonder gegevenslimiet beschikbaar is."
+
+#~ msgctxt "verb"
+#~ msgid "_Test"
+#~ msgstr "_Testen"
+
+#~ msgid "_Resume Later"
+#~ msgstr "Later he_rvatten"
+
+#~ msgid "_Back"
+#~ msgstr "V_orige"
+
+#~ msgid "_Forward"
+#~ msgstr "_Volgende"
+
+#~ msgctxt "back up is verb"
+#~ msgid "Back Up"
+#~ msgstr "Back-up maken"
+
+#~ msgid "Creating the first backup.  This may take a while."
+#~ msgstr ""
+#~ "Dit is de eerste back-up die wordt gemaakt. Dit kan enige tijd duren."
+
+#~ msgid ""
+#~ "Creating a fresh backup to protect against backup corruption.  This will "
+#~ "take longer than normal."
+#~ msgstr ""
+#~ "Er wordt een nieuwe back-up gemaakt om back-upfouten uit te sluiten. Dit "
+#~ "zal langer duren dan normaal."
+
+#~ msgid "Backing up:"
+#~ msgstr "Back-up maken van:"
+
+#~ msgid "Backup Failed"
+#~ msgstr "Back-up maken is mislukt"
+
+#~ msgid "Backup Finished"
+#~ msgstr "Back-up is voltooid"
+
+#~ msgid "Your files were successfully backed up and tested."
+#~ msgstr ""
+#~ "Er werd een back-up van uw bestanden gemaakt en deze is succesvol getest."
+
+#~ msgid "Backing Up…"
+#~ msgstr "Back-up wordt gemaakt…"
+
+#~ msgid "Backups needs your input to continue"
+#~ msgstr "Back-ups heeft uw aandacht nodig om verder te gaan"
+
+#~ msgid "Scanning:"
+#~ msgstr "Zoeken:"
+
+#~ msgid "Scanning…"
+#~ msgstr "Zoeken…"
+
+#~ msgid "Summary"
+#~ msgstr "Samenvatting"
+
+#~ msgid "Restore Test"
+#~ msgstr "Hersteltest"
+
+#~ msgid "Backups needs your encryption password to continue"
+#~ msgstr "Back-ups heeft uw versleutelingswachtwoord nodig om verder te gaan"
+
+#~ msgid "Backups needs to install packages to continue"
+#~ msgstr "Back-ups moet pakketten installeren om verder te gaan"
+
+#~ msgid "Restore"
+#~ msgstr "Herstellen"
+
+#~ msgid "Backup location"
+#~ msgstr "Back-uplocatie"
+
+#~ msgid "Restore date"
+#~ msgstr "Hersteldatum"
+
+#~ msgid "Checking for Backups…"
+#~ msgstr "Zoeken naar back-ups…"
+
+#~ msgid "Restore From When?"
+#~ msgstr "Herstellen van welke datum?"
+
+#~ msgid "Restoring:"
+#~ msgstr "Herstellen van:"
+
+#~ msgid "No backups to restore"
+#~ msgstr "Geen back-ups om te herstellen"
+
+#~ msgid "Original location"
+#~ msgstr "Oorspronkelijke locatie"
+
+#~ msgid "Restore Failed"
+#~ msgstr "Herstellen mislukt"
+
+#~ msgid "Restore Finished"
+#~ msgstr "Herstellen voltooid"
+
+#~ msgid "Your file was successfully restored."
+#~ msgid_plural "Your files were successfully restored."
+#~ msgstr[0] "Uw bestand is hersteld."
+#~ msgstr[1] "Uw bestanden zijn hersteld."
+
+#~ msgid "Use _Restic instead of Duplicity"
+#~ msgstr "_Restic gebruiken in plaats van Duplicity"
+
+#~ msgid "_Username"
+#~ msgstr "Gebr_uikersnaam"
+
+#~ msgid "_Password"
+#~ msgstr "_Wachtwoord"
+
+#~ msgid "Location not available"
+#~ msgstr "Locatie niet beschikbaar"
+
+#~ msgid "Backups needs your password to continue"
+#~ msgstr "Back-ups heeft uw wachtwoord nodig om verder te gaan"
+
+#~ msgid "Connect _anonymously"
+#~ msgstr "_Anoniem verbinden"
+
+#~ msgid "Connect as u_ser"
+#~ msgstr "Verbinden al_s gebruiker"
+
+#~ msgid "_Domain"
+#~ msgstr "_Domein"
+
+#~ msgid "Backup finished"
+#~ msgstr "Back-up is voltooid"
+
+#~ msgid "Backup failed"
+#~ msgstr "Back-up maken is mislukt"
+
+#~ msgid "Restore failed"
+#~ msgstr "Herstellen mislukt"
+
+#~ msgid ""
+#~ "Restic is a another backup tool that can be used under the hood instead "
+#~ "of Duplicity."
+#~ msgstr ""
+#~ "Restic is een ander back-upprogramma dat als motor gebruikt kan worden in "
+#~ "plaats van Duplicity."
+
+#~ msgid ""
+#~ "It is hoped that Restic will enable new features more easily in the "
+#~ "future."
+#~ msgstr ""
+#~ "We hopen dat Restic ervoor zal zorgen dat we in de toekomst gemakkelijker "
+#~ "nieuwe functies kunnen toevoegen."
+
+#~ msgid "This is an experimental feature and may be removed at any time."
+#~ msgstr ""
+#~ "Dit is een experimentele functie die te allen tijde weer verwijderd kan "
+#~ "worden."
+
+#~ msgid "Use caution, but any testing you can manage is appreciated."
+#~ msgstr ""
+#~ "Wees voorzichtig, maar elke test die u uitvoert stellen we op prijs."
+
+#, c-format
+#~ msgid "Please %sreport%s successes or failures when enabled."
+#~ msgstr ""
+#~ "Als u dit inschakelt, gelieve dan te %smelden%s of het al dan niet werkt."
+
+#~ msgid "Back"
+#~ msgstr "Terug"
+
+#, c-format
+#~ msgid "%x %X"
+#~ msgstr "%x %X"
+
+#~ msgid "Restore given files"
+#~ msgstr "De aangegeven bestanden herstellen"
+
+#~ msgid "Please list files to restore"
+#~ msgstr "Geef de bestanden op om terug te zetten"
+
+#~ msgid "An operation is already in progress"
+#~ msgstr "Er is reeds een opdracht gestart om een back-up te maken"
+
+#~ msgid "déjà;deja;dup;"
+#~ msgstr "déjà;deja;dup;backups;back-ups;reservekopieën;reservekopies;"
+
+#~ msgid ""
+#~ "Restoring is a breeze — browse your files and select which to restore"
+#~ msgstr ""
+#~ "Herstellen is simpel — blader door uw bestanden en selecteer dewelke u "
+#~ "wilt herstellen"
+
+#~ msgid "Scanning backup files…"
+#~ msgstr "Back-ups scannen…"
+
+#~ msgid "_Retry"
+#~ msgstr "Opnieuw p_roberen"
+
+#~ msgid "Add"
+#~ msgstr "Toevoegen"
+
+#~ msgid "Overview"
+#~ msgstr "Overzicht"
+
+#~ msgid "General"
+#~ msgstr "Algemeen"
+
+#~ msgid "Labs"
+#~ msgstr "Labs"
+
+#~ msgid "Restic"
+#~ msgstr "Restic"
+
+#~ msgid "_Preferences"
+#~ msgstr "_Voorkeuren"
+
+#~ msgid "_About Backups"
+#~ msgstr "_Info Déjà Dup"
+
+#~ msgid "Actions"
+#~ msgstr "Acties"
+
+#~ msgid "_Date"
+#~ msgstr "_Datum"
+
+#~ msgid "Welcome to Backups"
+#~ msgstr "Welkom bij back-ups"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Preferences"
+#~ msgstr "Voorkeuren"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Go back"
+#~ msgstr "Teruggaan"
+
+#, c-format
+#~ msgid "You first need to allow Backups to access your %s account."
+#~ msgstr "U dient Back-ups eerst toegang te verlenen tot uw %s-account."
+
+#~ msgid ""
+#~ "Your backup appears to be corrupted.  You should delete the backup and "
+#~ "try again."
+#~ msgstr ""
+#~ "Uw back-up lijkt beschadigd te zijn. Verwijder deze back-up en probeer "
+#~ "het opnieuw."
 
 #~ msgid "Restore to _specific folder:"
 #~ msgstr "Herstellen naar _specifieke map:"
-
-#~ msgid "Choose Folders"
-#~ msgstr "Selecteer mappen"
-
-#~ msgid "_Choose Folder…"
-#~ msgstr "_Selecteer map…"
 
 #~ msgid "_Backup location"
 #~ msgstr "_Back-uplocatie"
 
 #~ msgid "_Allow restoring without a password"
 #~ msgstr "Herstellen toest_aan zonder wachtwoord"
-
-#~ msgid "_Storage Location"
-#~ msgstr "Op_slaglocatie"
 
 #~ msgid "@icon@"
 #~ msgstr "@icon@"
@@ -1801,9 +2168,6 @@ msgstr ""
 #~ msgid "Select"
 #~ msgstr "Selecteren"
 
-#~ msgid "Automatic backup"
-#~ msgstr "Automatische reservekopie"
-
 #~ msgid "_Show password"
 #~ msgstr "Wachtwoord _tonen"
 
@@ -1854,9 +2218,6 @@ msgstr ""
 #~ "Er kon niet van alle bestanden een reservekopie gemaakt worden. Zie "
 #~ "dialoog voor meer details."
 
-#~ msgid "File"
-#~ msgstr "Bestand"
-
 #~ msgid "Categories"
 #~ msgstr "Categorieën"
 
@@ -1872,9 +2233,6 @@ msgstr ""
 
 #~ msgid "Day"
 #~ msgstr "Dag"
-
-#~ msgid "Could not restore ‘%s’: Not a valid file location"
-#~ msgstr "Kon ‘%s’ niet herstellen: geen geldige bestandslocatie"
 
 #~ msgid "Backup location is too small.  Try using one with more space."
 #~ msgstr ""
@@ -2003,9 +2361,6 @@ msgstr ""
 #~ msgid "Directory does not exist"
 #~ msgstr "Map bestaat niet"
 
-#~ msgid "_Restore…"
-#~ msgstr "He_rstellen..."
-
 #~ msgid "_Back Up Now…"
 #~ msgstr "_Nu reservekopie maken…"
 
@@ -2028,9 +2383,6 @@ msgstr ""
 #~ msgstr ""
 #~ "U kunt de knop %s gebruiken om te bladeren naar bestaande reservekopieën."
 
-#~ msgid "Back Up Now…"
-#~ msgstr "Nu reservekopie maken…"
-
 #~ msgid ""
 #~ "You should <a href=''>enable</a> automatic backups or use the %s button "
 #~ "to start one now."
@@ -2047,14 +2399,8 @@ msgstr ""
 #~ msgstr[1] ""
 #~ "Er zal automatisch om de %d dagen een reservekopie gemaakt worden."
 
-#~ msgid "_Remove"
-#~ msgstr "_Verwijderen"
-
 #~ msgid "S3 Access Key I_D"
 #~ msgstr "S3-toegangssleutel-I_D"
-
-#~ msgid "Ubuntu One has shut down.  Please choose another storage location."
-#~ msgstr "Ubuntu One bestaat niet meer. Kies een andere opslaglocatie."
 
 #~ msgid "Week"
 #~ msgstr "Week"
@@ -2112,9 +2458,6 @@ msgstr ""
 
 #~ msgid "Invalid ID."
 #~ msgstr "Ongeldig ID."
-
-#~ msgid "Invalid secret key."
-#~ msgstr "Ongeldige geheime sleutel."
 
 #~ msgid ""
 #~ "Your Amazon Web Services account is not signed up for the S3 service."
@@ -2218,10 +2561,6 @@ msgstr ""
 #~ msgstr ""
 #~ "U heeft extra rechten nodig om bestanden te kunnen herstellen naar "
 #~ "systeemlocaties"
-
-#~ msgctxt "shortcut window"
-#~ msgid "Help"
-#~ msgstr "Help"
 
 #~ msgctxt "shortcut window"
 #~ msgid "Shortcuts"
