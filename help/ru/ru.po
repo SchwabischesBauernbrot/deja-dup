@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2023-03-11 19:12+0000\n"
-"PO-Revision-Date: 2023-03-13 16:21+1000\n"
+"POT-Creation-Date: 2025-10-08 13:49+0000\n"
+"PO-Revision-Date: 2025-10-09 20:24+1000\n"
 "Last-Translator: Ser82-png <asvmail.as@gmail.com>\n"
 "Language-Team: Russian gnome-cyr@gnome.org\n"
 "Language: ru\n"
@@ -31,95 +31,18 @@ msgstr ""
 "Sergey Sedov <https://launchpad.net/~serg-sedov>, \n"
 "diablo <https://launchpad.net/~diablo>\n"
 "Michael Terry <mike@mterry.name>, 2019\n"
-"Ser82-png <asvmail.as@gmail.com>, 2022-2023"
-
-#. (itstool) path: info/desc
-#: C/restore-revert.page:13
-msgid "Restore a previous version of a file"
-msgstr "Восстановление предыдущей версии файла"
-
-#. (itstool) path: license/p
-#: C/restore-revert.page:18 C/support.page:18 C/contribute.page:18
-#: C/restore-worst-case.page:18 C/prefs.page:18 C/restore-full.page:18
-#: C/index.page:20
-msgid "Creative Commons Attribution-Share Alike 4.0 Unported License"
-msgstr "Creative Commons Attribution-Share Alike 4.0 Unported License"
-
-#. (itstool) path: page/title
-#: C/restore-revert.page:20
-msgid "Restoring Specific Files"
-msgstr "Восстановление определённых файлов"
-
-#. (itstool) path: item/p
-#: C/restore-revert.page:22
-msgid "Switch to the <gui>Restore</gui> tab."
-msgstr "Переключитесь на вкладку <gui>Восстановить</gui>."
-
-#. (itstool) path: item/p
-#: C/restore-revert.page:23
-msgid "Wait for the storage location to be scanned."
-msgstr "Дождитесь окончания сканирования места хранения резервных копий."
-
-#. (itstool) path: item/p
-#: C/restore-revert.page:24
-msgid "Browse to the folder containing the file you want to restore."
-msgstr "Перейдите к папке, содержащей файл, который вы хотите восстановить."
-
-#. (itstool) path: item/p
-#: C/restore-revert.page:25
-msgid "Select the file or files you want to restore by clicking on them."
-msgstr ""
-"Выберите файл или файлы, которые вы хотите восстановить, щёлкнув на них."
-
-#. (itstool) path: item/p
-#: C/restore-revert.page:26
-msgid "Click <gui style=\"button\">Restore</gui> on the bottom left."
-msgstr "Щёлкните <gui style=\"button\">Восстановить</gui> в левом нижнем углу."
-
-#. (itstool) path: item/p
-#: C/restore-revert.page:27
-msgid ""
-"A restore dialog will appear. Choose whether you want to override the "
-"original backed up files or restore to a new location."
-msgstr ""
-"Появится диалоговое окно восстановления. Выберите, хотите ли вы переписать "
-"исходные файлы, на основе которых была создана резервная копия или "
-"восстановить их в новом месте."
-
-#. (itstool) path: item/p
-#: C/restore-revert.page:28
-msgid ""
-"Click <gui style=\"button\">Restore</gui> and wait for the restore to finish."
-msgstr ""
-"Щёлкните <gui style=\"button\">Восстановить</gui> и дождитесь завершения "
-"восстановления."
-
-#. (itstool) path: note/p
-#: C/restore-revert.page:30
-msgid ""
-"You can also choose the backup date from which you are restoring in the "
-"bottom right of the <gui>Restore</gui> tab."
-msgstr ""
-"Вы также можете выбрать дату резервной копии, с которой будет выполняться "
-"восстановление, в правом нижнем углу вкладки <gui>Восстановление</gui>."
-
-#. (itstool) path: note/p
-#: C/restore-revert.page:31
-msgid "You can also revert files on the command line:"
-msgstr ""
-"Вы также можете восстановить файл до предыдущей версии через командную "
-"строку:"
-
-#. (itstool) path: note/screen
-#: C/restore-revert.page:32
-#, no-wrap
-msgid "<_:span-1/>FILE1 FILE2"
-msgstr "<_:span-1/>ФАЙЛ1 ФАЙЛ2"
+"Ser82-png <asvmail.as@gmail.com>, 2022-2025"
 
 #. (itstool) path: info/desc
 #: C/support.page:13
 msgid "Get more help"
 msgstr "Узнать больше"
+
+#. (itstool) path: license/p
+#: C/support.page:18 C/restore-worst-case.page:18 C/contribute.page:18
+#: C/index.page:20 C/prefs.page:18 C/restore-full.page:18
+msgid "Creative Commons Attribution-Share Alike 4.0 Unported License"
+msgstr "Creative Commons Attribution-Share Alike 4.0 Unported License"
 
 #. (itstool) path: page/title
 #. (itstool) path: section/title
@@ -149,6 +72,307 @@ msgstr ""
 "Учтите, что люди, отвечающие на ваши вопросы — добровольцы, и хотя <app>Déjà "
 "Dup</app> старается работать хорошо, она <link xref=\"license\">идёт без "
 "каких-либо гарантий</link>. Так что, пожалуйста, будьте вежливы и терпеливы."
+
+#. (itstool) path: info/desc
+#: C/restore-worst-case.page:13
+msgid "What to do if you can’t restore your files"
+msgstr "Что предпринять, если вы не можете восстановить свои файлы"
+
+#. (itstool) path: page/title
+#: C/restore-worst-case.page:21
+msgid "When Everything Goes Wrong"
+msgstr "Когда всё идёт не так"
+
+#. (itstool) path: page/p
+#: C/restore-worst-case.page:23
+msgid ""
+"<app>Déjà Dup</app> may fail. Maybe it crashes or gives you an error when "
+"you try to restore. When you really need your data back, the last thing you "
+"want do deal with is a bug. Consider filing a <link href=\"https://gitlab."
+"gnome.org/World/deja-dup/-/issues/new\">help request</link> but in the "
+"meantime, here are some approaches to workaround a misbehaving <app>Déjà "
+"Dup</app> and get your data back."
+msgstr ""
+"<app>Déjà Dup</app> может завершиться неудачно. Может случиться, что она "
+"падает или выдаёт ошибку, когда вы пытаетесь сделать восстановление. Когда "
+"вам действительно нужно вернуть свои данные, ошибка это последнее чего вы "
+"хотите. Подумайте над составлением <link href=\"https://gitlab.gnome.org/"
+"World/deja-dup/-/issues/new\">запроса о помощи</link>, но пока он "
+"обрабатывается, вот несколько подходов, чтобы обойти неправильное поведение "
+"<app>Déjà Dup</app> и вернуть ваши данные."
+
+#. (itstool) path: note/p
+#: C/restore-worst-case.page:25
+msgid ""
+"This is going to get technical. If none of this makes sense to you, don’t be "
+"afraid to <link xref=\"support\">ask for help</link>."
+msgstr ""
+"Это технические сведения. Если всё описанное не имеет для вас смысла, не "
+"стесняйтесь <link xref=\"support\">просить о помощи</link>."
+
+#. (itstool) path: note/p
+#: C/restore-worst-case.page:27
+msgid ""
+"These instructions assume you are have a command line available. Open a "
+"<app>Terminal</app> window first."
+msgstr ""
+"В этих инструкциях предполагается, что у вас есть доступ к командной строке. "
+"Сначала откройте окно приложения <app>Терминал</app>."
+
+#. (itstool) path: section/title
+#: C/restore-worst-case.page:30
+msgid "Restic or Duplicity?"
+msgstr "Restic или Duplicity?"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:32
+msgid ""
+"Over time, <app>Déjà Dup</app> has used different backup tools under the "
+"covers. Originally, it used <app>Duplicity</app>. Nowadays, it uses "
+"<app>Restic</app>."
+msgstr ""
+"На протяжении своего развития в приложении <app>Déjà Dup</app> "
+"использовались различные инструменты резервного копирования. В начале "
+"использовалось <app>Duplicity</app>, в настоящее время может использоваться "
+"<app>Restic</app>."
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:33
+msgid ""
+"Your backup might be in either format, depending on when you created it."
+msgstr ""
+"Ваша резервная копия может храниться в любом формате, в зависимости от того, "
+"когда вы её создали."
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:34
+msgid "Look in the folder where your backup is kept:"
+msgstr "Загляните в папку, где хранится ваша резервная копия:"
+
+#. (itstool) path: item/p
+#: C/restore-worst-case.page:36
+msgid ""
+"If the filenames all start with <_:cmd-1/>, then it's a <app>Duplicity</app> "
+"backup. Read the <app>Duplicity</app> sections below."
+msgstr ""
+"Если все названия файлов начинаются с <_:cmd-1/>, это резервная копия "
+"<app>Duplicity</app>. Ознакомьтесь с разделами по <app>Duplicity</app> ниже."
+
+#. (itstool) path: item/p
+#: C/restore-worst-case.page:37
+msgid ""
+"If you see a <_:cmd-1/> file and a few folders like <_:cmd-2/>, then it's a "
+"<app>Restic</app> backup. Read the <app>Restic</app> sections below."
+msgstr ""
+"Если вы видите файл <_:cmd-1/> и несколько папок, похожих на <_:cmd-2/>, это "
+"резервная копия <app>Restic</app>. Ознакомьтесь с разделами <app>Restic</"
+"app> ниже."
+
+#. (itstool) path: section/title
+#: C/restore-worst-case.page:42
+msgid "Restoring with Restic"
+msgstr "Восстановление с Restic"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:44
+msgid ""
+"On the assumption that <app>Déjà Dup</app> is just not working for you right "
+"now, let’s use the command line tool <app>Restic</app> that is used by "
+"<app>Déjà Dup</app> behind the scenes to back up and restore your files."
+msgstr ""
+"Предположим, что <app>Déjà Dup</app> просто сейчас не работает. Давайте "
+"воспользуемся утилитой командной строки <app>Restic</app>, которая "
+"используется в <app>Déjà Dup</app> для резервного копирования и "
+"восстановления файлов."
+
+#. (itstool) path: note/p
+#: C/restore-worst-case.page:46
+msgid ""
+"If you want more information about <app>Restic</app> than presented here, "
+"run <_:cmd-1/>."
+msgstr ""
+"Если вы хотите получить больше информации о <app>Restic</app>, чем "
+"представлено здесь, выполните команду <_:cmd-1/>."
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:48 C/restore-worst-case.page:63
+msgid ""
+"The first thing we’ll try is a simple restore of all your data. Assuming "
+"your files are on an external drive mounted as <_:file-1/> and you chose to "
+"encrypt the backup, try this:"
+msgstr ""
+"Для начала мы попробуем сделать простое восстановление всех ваших данных. "
+"Предполагая, что все ваши данные находятся на внешнем диске смонтированном "
+"как <_:file-1/> и вы использовали шифрование резервных копий, попробуйте "
+"сделать это:"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:51 C/restore-worst-case.page:66
+msgid "If you didn’t encrypt the backup, add <_:cmd-1/> to the command."
+msgstr ""
+"Если вы не использовали шифрование резервных копий, то добавьте к команде: "
+"<_:cmd-1/>."
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:53
+msgid ""
+"If you need to do more advanced debugging, read their <link href=\"https://"
+"restic.readthedocs.io/en/stable/077_troubleshooting.html\">troubleshooting "
+"guide</link>."
+msgstr ""
+"Если вам нужно выполнить более сложную диагностику, ознакомьтесь с их <link "
+"href=\"https://restic.readthedocs.io/en/stable/077_troubleshooting."
+"html\">руководством по устранению неполадок</link>."
+
+#. (itstool) path: section/title
+#: C/restore-worst-case.page:57
+msgid "Restoring with Duplicity"
+msgstr "Восстановление с Duplicity"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:59
+msgid ""
+"On the assumption that <app>Déjà Dup</app> is just not working for you right "
+"now, let’s use the command line tool <app>duplicity</app> that is used by "
+"<app>Déjà Dup</app> behind the scenes to back up and restore your files."
+msgstr ""
+"Предположим, что <app>Déjà Dup</app> просто не работает у вас в данный "
+"момент. Тогда вам нужно использовать утилиту командной строки "
+"<app>duplicity</app>, которая используется в <app>Déjà Dup</app> для "
+"резервного копирования и восстановления файлов."
+
+#. (itstool) path: note/p
+#: C/restore-worst-case.page:61
+msgid ""
+"If you want more information about <app>Duplicity</app> than presented here, "
+"read <link href=\"http://duplicity.gitlab.io/docs.html\">its online "
+"documentation</link>."
+msgstr ""
+"Если вы хотите получить больше информации о <app>Duplicity</app>, чем "
+"представлено здесь, ознакомитесь с <link href=\"http://duplicity.gitlab.io/"
+"docs.html\">он-лайн документацией</link>."
+
+#. (itstool) path: section/title
+#: C/restore-worst-case.page:69
+msgid "Other Storage Locations"
+msgstr "Другие места хранения"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:70
+msgid ""
+"If you backed up to a remote or cloud server, the syntax you use with "
+"<app>Duplicity</app> will be different than the external drive example above."
+msgstr ""
+"Если вы создавали резервную копию на удалённом или облачном сервере, "
+"синтаксис, который нужно использовать в <app>Duplicity</app>, будет "
+"отличаться от приведенного выше примера с внешним диском."
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:71
+msgid ""
+"Read the <app>Duplicity</app> documentation for instructions on how to "
+"connect to your server, or try downloading all the <app>Duplicity</app> "
+"files yourself to a local folder and following the simpler example above."
+msgstr ""
+"Ознакомьтесь с документацией <app>Duplicity</app> как получить доступ к "
+"вашему серверу или попробуйте самостоятельно загрузить все файлы "
+"<app>Duplicity</app> в локальную папку и следовать более простому примеру, "
+"приведенному выше."
+
+#. (itstool) path: section/title
+#: C/restore-worst-case.page:75
+msgid "Restoring Duplicity Files by Hand"
+msgstr "Восстановление файлов с Duplicity вручную"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:77
+msgid ""
+"If even <app>duplicity</app> isn’t working for you, there may be little "
+"hope. The backup file format is complicated and not easily manipulated. But "
+"if you’re desperate, it’s worth a try."
+msgstr ""
+"Даже если <app>duplicity</app> у вас не работает, всё ещё есть немного "
+"надежды. Формат файлов резервных копий сложен и с ним не так легко работать. "
+"Но если вы в отчаянии, стоит попробовать."
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:79
+msgid ""
+"If you used a remote or cloud server to store your backup, first download "
+"all the <app>duplicity</app> files and place them in a folder on your "
+"computer. Then enter that folder in your terminal."
+msgstr ""
+"Если вы использовали удалённый или облачный сервер для хранения ваших "
+"резервных копий, сначала скачайте все файлы <app>duplicity</app> и поместите "
+"их в папку на вашем компьютере. Затем войдите в эту папку из своего "
+"терминала."
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:81
+msgid ""
+"<app>Duplicity</app> stores your data in small chunks called volumes. Some "
+"volumes belong to the periodic ‘full’ or fresh backups and others to the "
+"‘inc’ or incremental backups. Starting with a full backup set of volumes at "
+"volume 1, you’ll need to restore files volume by volume."
+msgstr ""
+"<app>Duplicity</app> хранит данные маленькими порциями, которые называются "
+"томами. Некоторые тома принадлежат периодическим ‘full’ или свежим резервным "
+"копиям, а другие принадлежат ‘inc’ или инкреметным резервным копиям. Начиная "
+"с полного набора резервных копий с номера 1, вам нужно восстановить файлы "
+"том за томом."
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:83
+msgid ""
+"If you encrypted your backup, first you must decrypt the volume with <_:"
+"cmd-1/>. Say you have <_:file-2/>:"
+msgstr ""
+"Если вы зашифровали свою резервную копию, сначала вы должны расшифровать её "
+"с помощью <_:cmd-1/>. Предположим, у вас есть <_:file-2/>:"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:86
+msgid "Or to do all at once (make sure you have plenty of space!):"
+msgstr ""
+"Или, чтобы обработать сразу все (убедитесь, что у вас достаточно свободного "
+"места!):"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:89
+msgid ""
+"Now you have either a <_:file-1/> or a <_:file-2/> volume (depending on "
+"whether you had to decrypt it or not). Use <_:cmd-3/> on whichever one you "
+"have to extract the individual patch files:"
+msgstr ""
+"Теперь у вас есть либо <_:file-1/>, либо <_:file-2/> том (в зависимости от "
+"того, пришлось вам его расшифровывать или нет). Используйте <_:cmd-3/> на "
+"любом из них, чтобы извлечь отдельные файлы исправлений:"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:92
+msgid "Or again, to do all at once:"
+msgstr "Или, снова, чтобы обработать все сразу:"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:95
+msgid ""
+"Now the patch files will be in <_:file-1/> and <_:file-2/> folders. Each "
+"file that spanned multiple volumes will be in <_:file-3/>. Let’s say you "
+"backed up <_:file-4/>:"
+msgstr ""
+"Теперь файлы исправлений будут находиться в папках <_:file-1/> и <_:file-2/"
+">. Каждый файл, занимающий несколько томов, будет находиться в папке <_:"
+"file-3/>. Допустим, вы создали резервную копию <_:file-4/>:"
+
+#. (itstool) path: section/p
+#: C/restore-worst-case.page:99
+msgid ""
+"To recover data from incremental backups, use <_:cmd-1/> to stitch the files "
+"together. See <_:cmd-2/> for usage."
+msgstr ""
+"Чтобы восстановить данные из инкрементных резервных копий, используйте <_:"
+"cmd-1/> (чтобы собрать файлы воедино). Смотрите <_:cmd-2/> для подробных "
+"инструкций."
 
 #. (itstool) path: info/desc
 #: C/contribute.page:13
@@ -259,428 +483,136 @@ msgstr ""
 "В приложении всегда будут ошибки, которые нужно исправить. Если вы хотите "
 "узнать, что нужно сделать, пообщайтесь с нами на форумах, как описано выше."
 
-#. (itstool) path: info/desc
-#: C/restore-worst-case.page:13
-msgid "What to do if you can’t restore your files"
-msgstr "Что предпринять, если вы не можете восстановить свои файлы"
+#. (itstool) path: info/title
+#: C/index.page:14
+msgctxt "link:trail"
+msgid "Déjà Dup Backups Help"
+msgstr "Справка по «Резервные копии Déjà Dup»"
+
+#. (itstool) path: info/title
+#: C/index.page:15
+msgctxt "link"
+msgid "Déjà Dup Backups Help"
+msgstr "Справка по «Резервные копии Déjà Dup»"
+
+#. (itstool) path: info/title
+#: C/index.page:16
+msgctxt "text"
+msgid "Déjà Dup Backups Help"
+msgstr "Справка по «Резервные копии Déjà Dup»"
 
 #. (itstool) path: page/title
-#: C/restore-worst-case.page:21
-msgid "When Everything Goes Wrong"
-msgstr "Когда всё идёт не так"
-
-#. (itstool) path: page/p
-#: C/restore-worst-case.page:23
-msgid ""
-"<app>Déjà Dup</app> may fail. Maybe it crashes or gives you an error when "
-"you try to restore. When you really need your data back, the last thing you "
-"want do deal with is a bug. Consider filing a <link href=\"https://gitlab."
-"gnome.org/World/deja-dup/-/issues/new\">help request</link> but in the "
-"meantime, here are some approaches to workaround a misbehaving <app>Déjà "
-"Dup</app> and get your data back."
-msgstr ""
-"<app>Déjà Dup</app> может завершиться неудачно. Может случиться, что она "
-"падает или выдаёт ошибку, когда вы пытаетесь сделать восстановление. Когда "
-"вам действительно нужно вернуть свои данные, ошибка это последнее чего вы "
-"хотите. Подумайте над составлением <link href=\"https://gitlab.gnome.org/"
-"World/deja-dup/-/issues/new\">запроса о помощи</link>, но пока он "
-"обрабатывается, вот несколько подходов, чтобы обойти неправильное поведение "
-"<app>Déjà Dup</app> и вернуть ваши данные."
-
-#. (itstool) path: note/p
-#: C/restore-worst-case.page:25
-msgid ""
-"This is going to get technical. If none of this makes sense to you, don’t be "
-"afraid to <link xref=\"support\">ask for help</link>."
-msgstr ""
-"Это технические сведения. Если всё описанное не имеет для вас смысла, не "
-"стесняйтесь <link xref=\"support\">просить о помощи</link>."
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:28
-msgid ""
-"Open a <app>Terminal</app> window by pressing <keyseq><key>Ctrl</"
-"key><key>Alt</key><key>T</key></keyseq>."
-msgstr ""
-"Откройте окно <app>Терминала</app>, нажав <keyseq><key>Ctrl</key><key>Alt</"
-"key><key>T</key></keyseq>."
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:29
-msgid ""
-"Create the directory in which you will place your restored files. This guide "
-"will use <_:file-1/>:"
-msgstr ""
-"Выберите папку, куда будут помещены файлы восстановления. Это руководство "
-"использует <_:file-1/>:"
+#: C/index.page:23
+msgid "Déjà Dup Backups Help"
+msgstr "Справка по «Резервные копии Déjà Dup»"
 
 #. (itstool) path: section/title
-#: C/restore-worst-case.page:34
-msgid "Restoring with Duplicity"
-msgstr "Восстановление с Duplicity"
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:36
-msgid ""
-"On the assumption that <app>Déjà Dup</app> is just not working for you right "
-"now, you’re going to use the command line tool <app>duplicity</app> that is "
-"used by <app>Déjà Dup</app> behind the scenes to back up and restore your "
-"files."
-msgstr ""
-"Предположим, что <app>Déjà Dup</app> просто сейчас не работает. Тогда вам "
-"нужно использовать утилиту командной строки <app>duplicity</app>, которая "
-"используется в <app>Déjà Dup</app> для резервного копирования и "
-"восстановления файлов."
-
-#. (itstool) path: note/p
-#: C/restore-worst-case.page:38
-msgid ""
-"If you want more information about <app>duplicity</app> than presented here, "
-"run <cmd>man duplicity</cmd>."
-msgstr ""
-"Если вы хотите больше информации о <app>duplicity</app>, чем представлено "
-"здесь, выполните команду <cmd>man duplicity</cmd>."
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:40
-msgid ""
-"The first thing we’ll try is a simple restore of all your data. Assuming "
-"your files are on an external drive mounted as <_:file-1/> and you chose to "
-"encrypt the backup, try this:"
-msgstr ""
-"Для начала мы попробуем сделать простое восстановление всех ваших данных. "
-"Предполагая, что все ваши данные находятся на внешнем диске смонтированном "
-"как <_:file-1/> и вы использовали шифрование резервных копий, попробуйте "
-"сделать это:"
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:43
-msgid "If you didn’t encrypt the backup, add <_:cmd-1/> to the command."
-msgstr ""
-"Если вы не использовали шифрование резервных копий, то добавьте к команде: "
-"<_:cmd-1/>."
+#: C/index.page:26
+msgid "Backing Up"
+msgstr "Создание резервной копии"
 
 #. (itstool) path: section/title
-#: C/restore-worst-case.page:46
-msgid "Other Backup Locations"
-msgstr "Другое расположение резервной копии"
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:47
-msgid ""
-"If you backed up to a remote or cloud server, the syntax you use with "
-"<app>duplicity</app> will be different than the external drive example "
-"above. See below for how to connect to your chosen backup location."
-msgstr ""
-"Если вы создавали резервную копию на удалённом или облачном сервере, "
-"синтаксис, который нужно использовать в <app>duplicity</app>, будет "
-"отличаться от примера с внешним диском выше. Смотрите ниже, как соединиться "
-"с выбранным местоположением резервной копии."
-
-#. (itstool) path: note/p
-#: C/restore-worst-case.page:48
-msgid ""
-"Remember to add <_:cmd-1/> to any example commands if your backup is not "
-"encrypted."
-msgstr ""
-"Не забывайте добавлять <_:cmd-1/> к любому из примеров команд, если "
-"резервная копия не зашифрована."
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:49
-msgid ""
-"If <app>duplicity</app> appears to be having trouble connecting to your "
-"server, try downloading all the <app>duplicity</app> files yourself to a "
-"local folder and following the simpler example above."
-msgstr ""
-"Если у <app>duplicity</app> проблемы при соединении с сервером, попробуйте "
-"скачать все файлы <app>duplicity</app> самостоятельно в локальную папку и "
-"сделать, как в простом примере выше."
-
-#. (itstool) path: item/title
-#: C/restore-worst-case.page:52
-msgid "FTP"
-msgstr "FTP"
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:53 C/restore-worst-case.page:62
-#: C/restore-worst-case.page:70
-msgid ""
-"Look up your server address, port, username, and password and replace "
-"instances of <var>SERVER</var>, <var>PORT</var>, <var>USERNAME</var>, and "
-"<var>PASSWORD</var> in the example below with those respective values."
-msgstr ""
-"Найдите необходимый адрес сервера, порт, имя пользователя, и пароль и "
-"замените строки <var>SERVER</var>, <var>ПОРТ</var>, <var>ИМЯ_ПОЛЬЗОВАТЕЛЯ</"
-"var> и <var>ПАРОЛЬ</var> в примере ниже на соответствующие значения."
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:54 C/restore-worst-case.page:63
-#: C/restore-worst-case.page:71 C/restore-worst-case.page:80
-msgid ""
-"You may have specified a folder in which to put the backup files. In the "
-"example below, replace any instance of <var>FOLDER</var> with that path."
-msgstr ""
-"Возможно, вы задавали папку, в которую необходимо помещать резервные копии "
-"файлов. В примере ниже замените строку <var>ПУТЬ</var> на этот путь."
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:55
-msgid ""
-"If you chose to not log in with a username, use <_:var-1/> as your "
-"<var>USERNAME</var> below."
-msgstr ""
-"Если вы решили не входить в систему под именем пользователя, используйте <_:"
-"var-1/> в качестве вашего <var>ИМЕНИ_ПОЛЬЗОВАТЕЛЯ</var> в следующих командах."
-
-#. (itstool) path: screen/var
-#: C/restore-worst-case.page:57 C/restore-worst-case.page:58
-#: C/restore-worst-case.page:65 C/restore-worst-case.page:66
-#: C/restore-worst-case.page:74 C/restore-worst-case.page:75
-#: C/restore-worst-case.page:83 C/restore-worst-case.page:84
-#, no-wrap
-msgid "USERNAME"
-msgstr "ИМЯ_ПОЛЬЗОВАТЕЛЯ"
-
-#. (itstool) path: screen/var
-#: C/restore-worst-case.page:57 C/restore-worst-case.page:58
-#: C/restore-worst-case.page:65 C/restore-worst-case.page:66
-#: C/restore-worst-case.page:74 C/restore-worst-case.page:75
-#: C/restore-worst-case.page:83 C/restore-worst-case.page:84
-#, no-wrap
-msgid "SERVER"
-msgstr "СЕРВЕР"
-
-#. (itstool) path: screen/var
-#: C/restore-worst-case.page:57 C/restore-worst-case.page:58
-#: C/restore-worst-case.page:65 C/restore-worst-case.page:66
-#: C/restore-worst-case.page:74 C/restore-worst-case.page:75
-#, no-wrap
-msgid "PORT"
-msgstr "ПОРТ"
-
-#. (itstool) path: screen/var
-#: C/restore-worst-case.page:57 C/restore-worst-case.page:58
-#: C/restore-worst-case.page:65 C/restore-worst-case.page:66
-#: C/restore-worst-case.page:74 C/restore-worst-case.page:75
-#: C/restore-worst-case.page:83 C/restore-worst-case.page:84
-#, no-wrap
-msgid "FOLDER"
-msgstr "ПАПКА"
-
-#. (itstool) path: item/title
-#: C/restore-worst-case.page:61
-msgid "SSH"
-msgstr "SSH"
-
-#. (itstool) path: item/title
-#: C/restore-worst-case.page:69
-msgid "WebDAV"
-msgstr "WebDAV"
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:72
-msgid ""
-"If you chose to use a secure connection (HTTPS) when backing up, use <_:"
-"var-1/> instead of <_:var-2/> in the example below."
-msgstr ""
-"Если Вы используете защищённое соединение (HTTPS) для резервного "
-"копирования, используйте <_:var-1/> вместо <_:var-2/> в нижеприведённых "
-"примерах."
-
-#. (itstool) path: item/title
-#: C/restore-worst-case.page:78
-msgid "Windows Share"
-msgstr "Общие ресурсы Windows"
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:79
-msgid ""
-"Look up your server address, username, and password and replace instances of "
-"<var>SERVER</var>, <var>USERNAME</var>, and <var>PASSWORD</var> in the "
-"example below with those respective values."
-msgstr ""
-"Найдите ваш адрес сервера, имя пользователя и пароль и замените строки "
-"<var>SERVER</var>, <var>ИМЯ_ПОЛЬЗОВАТЕЛЯ</var> и <var>ПАРОЛЬ</var> в примере "
-"ниже на соответствующие значения."
-
-#. (itstool) path: item/p
-#: C/restore-worst-case.page:81
-msgid ""
-"If you specified a domain for your Windows server, add it to the beginning "
-"of <var>USERNAME</var> with a semicolon between them. For example, "
-"<var>domain;username</var>."
-msgstr ""
-"Если вы указывали домен для вашего сервера Windows, добавьте его перед "
-"<var>ИМЯ_ПОЛЬЗОВАТЕЛЯ</var>, разделяя их точкой с запятой. Например, "
-"<var>домен;имя_пользователя</var>."
+#: C/index.page:30
+msgid "File Recovery"
+msgstr "Восстановление файлов"
 
 #. (itstool) path: section/title
-#: C/restore-worst-case.page:92
-msgid "Restoring by Hand"
-msgstr "Восстановление вручную"
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:94
-msgid ""
-"If even <app>duplicity</app> isn’t working for you, there may be little "
-"hope. The backup file format is complicated and not easily manipulated. But "
-"if you’re desperate, it’s worth a try."
-msgstr ""
-"Даже если <app>duplicity</app> у вас не работает, всё ещё есть немного "
-"надежды. Формат файлов резервных копий сложен и с ним не так легко работать. "
-"Но если вы в отчаянии, стоит попробовать."
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:96
-msgid ""
-"If you used a remote or cloud server to store your backup, first download "
-"all the <app>duplicity</app> files and place them in a folder on your "
-"computer. Then enter that folder in your terminal."
-msgstr ""
-"Если вы использовали удалённый или облачный сервер для хранения ваших "
-"резервных копий, сначала скачайте все файлы <app>duplicity</app> и поместите "
-"их в папку на вашем компьютере. Затем войдите в эту папку из своего "
-"терминала."
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:98
-msgid ""
-"<app>Duplicity</app> stores your data in small chunks called volumes. Some "
-"volumes belong to the periodic ‘full’ or fresh backups and others to the "
-"‘inc’ or incremental backups. Starting with a full backup set of volumes at "
-"volume 1, you’ll need to restore files volume by volume."
-msgstr ""
-"<app>Duplicity</app> хранит данные маленькими порциями, которые называются "
-"томами. Некоторые тома принадлежат периодическим ‘full’ или свежим резервным "
-"копиям, а другие принадлежат ‘inc’ или инкреметным резервным копиям. Начиная "
-"с полного набора резервных копий с номера 1, вам нужно восстановить файлы "
-"том за томом."
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:100
-msgid ""
-"If you encrypted your backup, first you must decrypt the volume with <_:"
-"cmd-1/>. Say you have <_:file-2/>:"
-msgstr ""
-"Если вы зашифровали свою резервную копию, сначала вы должны расшифровать её "
-"с помощью <_:cmd-1/>. Предположим, у вас есть <_:file-2/>:"
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:103
-msgid "Or to do all at once (make sure you have plenty of space!):"
-msgstr ""
-"Или, чтобы обработать сразу все (убедитесь, что у вас достаточно свободного "
-"места!):"
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:106
-msgid ""
-"Now you have either a <_:file-1/> or a <_:file-2/> volume (depending on "
-"whether you had to decrypt it or not). Use <_:cmd-3/> on whichever one you "
-"have to extract the individual patch files:"
-msgstr ""
-"Теперь у вас есть либо <_:file-1/>, либо <_:file-2/> том (в зависимости от "
-"того, пришлось вам его расшифровывать или нет). Используйте <_:cmd-3/> на "
-"любом из них, чтобы извлечь отдельные файлы исправлений:"
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:109
-msgid "Or again, to do all at once:"
-msgstr "Или, снова, чтобы обработать все сразу:"
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:112
-msgid ""
-"Now the patch files will be in <_:file-1/> and <_:file-2/> folders. Each "
-"file that spanned multiple volumes will be in <_:file-3/>. Let’s say you "
-"backed up <_:file-4/>:"
-msgstr ""
-"Теперь файлы исправлений будут находиться в папках <_:file-1/> и <_:file-2/"
-">. Каждый файл, занимающий несколько томов, будет находиться в папке <_:"
-"file-3/>. Допустим, вы создали резервную копию <_:file-4/>:"
-
-#. (itstool) path: section/p
-#: C/restore-worst-case.page:116
-msgid ""
-"To recover data from incremental backups, use <_:cmd-1/> to stitch the files "
-"together. See <_:cmd-2/> for usage."
-msgstr ""
-"Чтобы восстановить данные из инкрементных резервных копий, используйте <_:"
-"cmd-1/> (чтобы собрать файлы воедино). Смотрите <_:cmd-2/> для подробных "
-"инструкций."
+#: C/index.page:34
+msgid "About <app>Backups</app>"
+msgstr "О приложении <app>Резервное копирование</app>"
 
 #. (itstool) path: info/desc
 #: C/prefs.page:13
-msgid "Adjust your backup preferences"
-msgstr "Настройка параметров создания резервных копий"
+msgid "Adjust your backup settings"
+msgstr "Настройка параметров резервного копирования"
 
 #. (itstool) path: page/title
 #: C/prefs.page:20
-msgid "Preferences"
-msgstr "Параметры"
+msgid "Creating Backups"
+msgstr "Создание резервных копий"
 
-#. (itstool) path: page/p
-#: C/prefs.page:22
+#. (itstool) path: section/title
+#: C/prefs.page:23
+msgid "First Backup"
+msgstr "Первая резервная копия"
+
+#. (itstool) path: section/p
+#: C/prefs.page:24
 msgid ""
-"To review your backup preferences, press the menu button in the top-right "
-"corner of the window and select <guiseq><gui style=\"menuitem\">Preferences</"
-"gui></guiseq>."
+"The first time you open <app>Déjà Dup</app>, you will need to set up your "
+"first backup."
 msgstr ""
-"Чтобы просмотреть настройки создания ваших резервных копий, нажмите кнопку "
-"меню в правом верхнем углу окна и выберите <guiseq><gui "
-"style=\"menuitem\">Параметры</gui></guiseq>."
+"При первом открытии приложения <app>Déjà Dup</app> вам потребуется создать "
+"первую резервную копию."
 
-#. (itstool) path: item/title
+#. (itstool) path: item/p
 #: C/prefs.page:26
-msgid "<gui>Storage location</gui>"
-msgstr "<gui>Расположение резервных копий</gui>"
+msgid ""
+"Click on the <gui style=\"button\">Create Your First Backup…</gui> button."
+msgstr ""
+"Нажмите кнопку <gui style=\"button\">Создать первую резервную копию…</gui>."
 
 #. (itstool) path: item/p
 #: C/prefs.page:27
 msgid ""
-"The storage location is where <app>Déjà Dup</app> will put its copies of "
-"your files so that they can be restored later."
+"A dialog will appear asking for some important initial settings. See below "
+"for more information on them."
 msgstr ""
-"Место хранения — это место, куда <app>Déjà Dup</app> будет помещать копии "
-"ваших файлов, чтобы их можно было позже восстановить."
+"Будет открыто диалоговое окно с запросом на некоторые важные начальные "
+"настройки. Более подробную информацию о них смотрите ниже."
 
 #. (itstool) path: item/p
 #: C/prefs.page:28
-msgid ""
-"Note that backups can be quite large, so make sure you have enough free disk "
-"space."
-msgstr ""
-"Обратите внимание, что резервные копии могут быть довольно большими, поэтому "
-"убедитесь, что у вас достаточно свободного места на диске."
+msgid "Click <gui style=\"button\">Back Up</gui>."
+msgstr "Нажмите <gui style=\"button\">Создать резервную копию</gui>."
 
 #. (itstool) path: item/p
 #: C/prefs.page:29
 msgid ""
-"If you'd like to use an external drive as a storage location, plug it in and "
-"it will show up in the list."
+"You will likely be prompted to set an encryption password for the backup."
 msgstr ""
-"Если вы хотите использовать внешний диск в качестве хранилища, подключите "
-"его, и он появится в списке."
+"Вероятно, вам будет предложено установить пароль шифрования для резервной "
+"копии."
 
-#. (itstool) path: note/p
+#. (itstool) path: item/p
 #: C/prefs.page:30
-msgid ""
-"While you can choose a local folder for your backups, this is not "
-"recommended. If your hardware fails, you will lose both your original data "
-"and your backups all at once."
+msgid "Wait for your first backup to finish. It may take some time!"
 msgstr ""
-"Хотя вы можете выбрать локальную папку для своих резервных копий, делать это "
-"не рекомендуется. Если ваше оборудование выйдет из строя, вы одновременно "
-"потеряете как исходные данные, так и резервные копии."
+"Дождитесь завершения создания первой резервной копии. Это может занять "
+"некоторое время!"
+
+#. (itstool) path: section/title
+#: C/prefs.page:35
+msgid "Schedule"
+msgstr "Расписание"
+
+#. (itstool) path: section/p
+#: C/prefs.page:36
+msgid ""
+"By default, you must click <gui style=\"button\">Back Up Now</gui> to make "
+"further backups. But it’s strongly recommended that you enable automatic "
+"backups."
+msgstr ""
+"По умолчанию для создания резервных копий, следует нажать кнопку <gui "
+"style=\"button\">Сделать резервную копию сейчас</gui>. Однако настоятельно "
+"рекомендуем вам включить автоматическое резервное копирование."
+
+#. (itstool) path: section/p
+#: C/prefs.page:37
+msgid ""
+"To edit the automatic backup schedule, click the <gui "
+"style=\"button\">Schedule</gui> option from the main window."
+msgstr ""
+"Чтобы отредактировать расписание автоматического резервного копирования, "
+"выберите пункт <gui style=\"button\">Расписание</gui> в главном окне."
 
 #. (itstool) path: item/title
-#: C/prefs.page:33
+#: C/prefs.page:40
 msgid "<gui>Back Up Automatically</gui>"
 msgstr "<gui>Автоматическое резервирование</gui>"
 
 #. (itstool) path: item/p
-#: C/prefs.page:34
+#: C/prefs.page:41
 msgid ""
 "Turn this option on to have <app>Déjà Dup</app> automatically back up for "
 "you. This is recommended so that you don’t forget to do it yourself. Backups "
@@ -693,12 +625,12 @@ msgstr ""
 "новее, поэтому важно регулярно создавать резервные копии."
 
 #. (itstool) path: item/title
-#: C/prefs.page:37
+#: C/prefs.page:44
 msgid "<gui>Automatic Backup Frequency</gui>"
 msgstr "<gui>Частота автоматического резервного копирования</gui>"
 
 #. (itstool) path: item/p
-#: C/prefs.page:38
+#: C/prefs.page:45
 msgid ""
 "Choose how frequently you want your automatic backups to be scheduled. Exact "
 "timing of the day is not customizable, but backups will be occur in the "
@@ -712,12 +644,12 @@ msgstr ""
 "энергосбережения или во время игры."
 
 #. (itstool) path: item/title
-#: C/prefs.page:41
+#: C/prefs.page:48
 msgid "<gui>Keep Backups</gui>"
 msgstr "<gui>Сохранение резервных копий</gui>"
 
 #. (itstool) path: item/p
-#: C/prefs.page:42
+#: C/prefs.page:49
 msgid ""
 "Choose the minimum amount of time to keep backup files. If you find that the "
 "backup files are taking up too much space, you may want to decrease this "
@@ -731,7 +663,7 @@ msgstr ""
 "они не будут удалены."
 
 #. (itstool) path: note/p
-#: C/prefs.page:43
+#: C/prefs.page:50
 msgid ""
 "Backups are kept forever by default, but still may be deleted earlier if the "
 "storage location begins to run out of space."
@@ -739,43 +671,63 @@ msgstr ""
 "По умолчанию резервные копии хранятся вечно, но их можно удалить раньше, "
 "если место для хранения начинает заканчиваться."
 
+#. (itstool) path: section/title
+#: C/prefs.page:56
+msgid "Folders"
+msgstr "Папки"
+
+#. (itstool) path: section/p
+#: C/prefs.page:57
+msgid ""
+"By default, your entire home folder (minus the Trash and Downloads folders) "
+"are included in backups."
+msgstr ""
+"По умолчанию вся ваша домашняя папка включена в резервные копии (за "
+"исключением «Корзина» и «Загрузки»)."
+
+#. (itstool) path: section/p
+#: C/prefs.page:58
+msgid ""
+"To edit the list of included folders, click the <gui "
+"style=\"button\">Folders</gui> option from the main window."
+msgstr ""
+"Чтобы отредактировать список включённых папок, выберите пункт <gui "
+"style=\"button\">Папки</gui> в главной окне."
+
 #. (itstool) path: item/title
-#: C/prefs.page:46
+#: C/prefs.page:61
 msgid "<gui>Folders to Back Up</gui>"
 msgstr "<gui>Папки для резервного копирования</gui>"
 
 #. (itstool) path: item/p
-#: C/prefs.page:47
+#: C/prefs.page:62
 msgid ""
 "Choose a list of folders to save in your backup. Press the <gui "
-"style=\"button\">Add</gui> or <gui style=\"button\">Remove</gui> buttons to "
-"modify the list. If you are only interested in backing up your own data, the "
-"default of <gui>Home</gui> is sufficient."
+"style=\"button\">Add Backed Up Folder…</gui> or <gui "
+"style=\"button\">Remove</gui> buttons to modify the list."
 msgstr ""
-"Выберите список папок для сохранения в резервной копии. Нажмите кнопку <gui "
-"style=\"button\">Добавить</gui> или <gui style=\"button\">Удалить</gui>, "
-"чтобы изменить список. Если вы заинтересованы только в резервном копировании "
-"собственных данных, достаточно значения по умолчанию <gui>Домашняя папка</"
-"gui>."
+"Выберите папки в список для резервного копирования. Используйте кнопки <gui "
+"style=\"button\">Добавить резервируемую папку…</gui> или <gui "
+"style=\"button\">Удалить</gui> для изменения списка."
 
 #. (itstool) path: item/title
-#: C/prefs.page:50
+#: C/prefs.page:65
 msgid "<gui>Folders to Ignore</gui>"
 msgstr "<gui>Папки, которые следует игнорировать</gui>"
 
 #. (itstool) path: item/p
-#: C/prefs.page:51
+#: C/prefs.page:66
 msgid ""
 "Choose a list of folders to not save in your backup. Press the <gui "
-"style=\"button\">Add</gui> or <gui style=\"button\">Remove</gui> buttons to "
-"modify the list."
+"style=\"button\">Add Ignored Folder…</gui> or <gui style=\"button\">Remove</"
+"gui> buttons to modify the list."
 msgstr ""
-"Выберите каталоги в список для резервного копирования. Используйте кнопки "
-"<gui style=\"button\">Добавить</gui> или <gui style=\"button\">Удалить</gui> "
-"для изменения списка."
+"Выберите папки, которые не следует сохранять в резервной копии. Используйте "
+"кнопки <gui style=\"button\">Добавить игнорируемую папку…</gui> или <gui "
+"style=\"button\">Удалить</gui> для изменения списка."
 
 #. (itstool) path: item/p
-#: C/prefs.page:52
+#: C/prefs.page:67
 msgid ""
 "Some of your data may be large and not very important to you. In that case, "
 "you can save yourself some time and space by not backing them up."
@@ -785,82 +737,139 @@ msgstr ""
 "включая эти данные в резервную копию."
 
 #. (itstool) path: note/p
-#: C/prefs.page:54
+#: C/prefs.page:69
 msgid "Some locations are always ignored by default:"
 msgstr "Некоторые файлы и папки по умолчанию всегда игнорируются:"
 
 #. (itstool) path: p/span
-#: C/prefs.page:60
+#: C/prefs.page:75
 msgid "(which by default also ignores <_:file-1/>)"
 msgstr "(по умолчанию, также игнорируется <_:file-1/>)"
 
 #. (itstool) path: item/p
-#: C/prefs.page:69
+#: C/prefs.page:87
 msgid "Any folder with a <_:file-1/> or <_:file-2/> file in it."
 msgstr "Любая папка с файлом <_:file-1/> или <_:file-2/> в ней."
 
+#. (itstool) path: section/title
+#: C/prefs.page:95
+msgid "Storage Location"
+msgstr "Расположение резервных копий"
+
+#. (itstool) path: section/p
+#: C/prefs.page:96
+msgid ""
+"The storage location is where <app>Déjà Dup</app> will put its copies of "
+"your files so that they can be restored later."
+msgstr ""
+"Место хранения — это место, куда <app>Déjà Dup</app> будет помещать копии "
+"ваших файлов, чтобы их можно было позже восстановить."
+
+#. (itstool) path: section/p
+#: C/prefs.page:97
+msgid ""
+"To change where backups are kept, click the <gui style=\"button\">Storage "
+"Location</gui> option from the main window."
+msgstr ""
+"Чтобы изменить место хранения резервных копий, выберите пункт <gui "
+"style=\"button\">Место хранения</gui> в главном окне."
+
+#. (itstool) path: section/p
+#: C/prefs.page:98
+msgid ""
+"Note that backups can be quite large, so make sure you have enough free disk "
+"space."
+msgstr ""
+"Обратите внимание, что резервные копии могут быть довольно большими, поэтому "
+"убедитесь, что у вас достаточно свободного места на диске."
+
+#. (itstool) path: section/p
+#: C/prefs.page:99
+msgid ""
+"If you'd like to use an external drive as a storage location, plug it in and "
+"it will show up in the list."
+msgstr ""
+"Если вы хотите использовать внешний диск в качестве хранилища, подключите "
+"его, и он появится в списке."
+
+#. (itstool) path: note/p
+#: C/prefs.page:100
+msgid ""
+"While you can choose a local folder for your backups, this is not "
+"recommended. If your hardware fails, you will lose both your original data "
+"and your backups all at once."
+msgstr ""
+"Хотя вы можете выбрать локальную папку для своих резервных копий, делать это "
+"не рекомендуется. Если ваше оборудование выйдет из строя, вы одновременно "
+"потеряете как исходные данные, так и резервные копии."
+
 #. (itstool) path: info/desc
 #: C/restore-full.page:13
-msgid "Recover from total system failure"
-msgstr "Восстановления после сбоя в системе"
+msgid "Recover lost files"
+msgstr "Восстановления потерянных файлов"
 
 #. (itstool) path: page/title
 #: C/restore-full.page:20
-msgid "Full System Restore"
-msgstr "Полное восстановление системы"
+msgid "Restoring"
+msgstr "Восстановление"
 
 #. (itstool) path: section/title
 #: C/restore-full.page:22
-msgid "Setup"
-msgstr "Установка"
+msgid "Scanning for Backups"
+msgstr "Сканирование резервных копий"
 
-#. (itstool) path: item/p
+#. (itstool) path: section/p
+#: C/restore-full.page:23
+msgid ""
+"Each time a new backup happens, it adds a new \"snapshot\" of your files. "
+"Each snapshot has its own record of files at the time of backup."
+msgstr ""
+"Каждый раз, когда создается новая резервная копия, создаётся новый «снимок» "
+"ваших файлов. Каждый снимок имеет собственную запись о файлах на момент "
+"резервного копирования."
+
+#. (itstool) path: section/p
 #: C/restore-full.page:24
 msgid ""
-"Get your system to a fresh state. For example, a fresh install or a new "
-"account on an old computer. Don’t worry about getting comfortable and "
-"customizing settings yet. Wait until after you restore your previous "
-"settings to change anything, as any customizations you make now may get "
-"overridden once you restore."
+"In order to browse and restore from an existing backup, we must first scan "
+"the available backups and pick one to examine."
 msgstr ""
-"Приведите вашу систему в первоначальное состояние. Например, используйте "
-"свежеустановленную систему или добавьте новую учётную запись в старую "
-"систему. Не беспокойтесь о том, как настроить систему \"под себя\". "
-"Подождите, пока не восстановятся предыдущие настройки, прежде чем что-либо "
-"менять, так как все изменения, сделанные вами, могут быть удалены при "
-"восстановлении."
-
-#. (itstool) path: item/p
-#: C/restore-full.page:25
-msgid ""
-"Next, you need to install <app>Déjà Dup</app>. Your distribution vendor may "
-"package it for you. Otherwise, install it from flathub or the snap store."
-msgstr ""
-"Далее вам необходимо установить <app>Déjà Dup</app>. Вероятно, "
-"соответствующий пакет есть в репозитории пакетов вашего дистрибутива. В "
-"противном случае, установите его из flathub или snap store."
+"Чтобы просмотреть и восстановить данные из существующей резервной копии, мы "
+"должны сначала просканировать доступные резервные копии и выбрать одну из "
+"них для изучения."
 
 #. (itstool) path: section/title
-#: C/restore-full.page:29
-msgid "Restore"
-msgstr "Восстановление"
+#: C/restore-full.page:27
+msgid "Fresh Install"
+msgstr "Свежая установка"
+
+#. (itstool) path: section/p
+#: C/restore-full.page:28
+msgid ""
+"If you haven’t used <app>Déjà Dup</app> on your computer before (for "
+"example, if you are working on a freshly installed system), you have to do "
+"some initial setup."
+msgstr ""
+"Если вы ранее не использовали <app>Déjà Dup</app> на своем компьютере "
+"(например, если вы работаете с недавно установленной системой), вам следует "
+"выполнить первоначальную настройку."
 
 #. (itstool) path: item/p
-#: C/restore-full.page:31
+#: C/restore-full.page:30 C/restore-full.page:42
 msgid "Open <gui>Backups</gui>."
 msgstr "Откройте <gui>Резервные копии</gui>."
 
 #. (itstool) path: item/p
-#: C/restore-full.page:32
+#: C/restore-full.page:31
 msgid ""
-"Click on the <gui style=\"button\">Restore From a Previous Backup</gui> "
-"button on the <gui>Overview</gui> page."
+"Click on the <gui style=\"button\">Restore From a Previous Backup…</gui> "
+"button."
 msgstr ""
-"Нажмите кнопку <gui style=\"button\">Восстановление из предыдущей резервной "
-"копии</gui> на странице <gui>Обзор</gui>."
+"Нажмите кнопку <gui style=\"button\">Восстановить из предыдущей резервной "
+"копии…</gui>."
 
 #. (itstool) path: item/p
-#: C/restore-full.page:33
+#: C/restore-full.page:32
 msgid ""
 "A restore dialog will appear asking where your backup files are stored (your "
 "<gui>Backup location</gui>)."
@@ -869,128 +878,376 @@ msgstr ""
 "резервных копий (ваше <gui>Расположение резервных копий</gui>)"
 
 #. (itstool) path: item/p
-#: C/restore-full.page:34
-msgid ""
-"Click <gui style=\"button\">Search</gui> and wait for <app>Déjà Dup</app> to "
-"scan the backup location."
+#: C/restore-full.page:33
+msgid "Click <gui style=\"button\">Search</gui>"
+msgstr "Нажмите <gui style=\"button\">Поиск</gui>"
+
+#. (itstool) path: item/p
+#: C/restore-full.page:34 C/restore-full.page:44
+msgid "Wait for <app>Déjà Dup</app> to scan the backup location."
 msgstr ""
-"Нажмите <gui style=\"button\">Поиск</gui> и дождитесь, пока <app>Déjà Dup</"
-"app> просканирует местоположение резервных копий."
+"Дождитесь, пока <app>Déjà Dup</app> просканирует местоположение резервных "
+"копий."
 
-#. (itstool) path: item/p
-#: C/restore-full.page:35
-msgid ""
-"Choose the date you want to restore from. Usually you can just leave this "
-"alone, as the default is the most recent backup."
-msgstr ""
-"Укажите дату, с которой необходимо восстановить файлы. Вы можете ничего не "
-"менять, по умолчанию для восстановления будет использоваться самая последняя "
-"резервная копия."
-
-#. (itstool) path: item/p
-#: C/restore-full.page:36 C/restore-full.page:38
-msgid "Click <gui style=\"button\">Forward</gui>."
-msgstr "Нажмите <gui style=\"button\">Далее</gui>."
-
-#. (itstool) path: item/p
-#: C/restore-full.page:37
-msgid ""
-"Choose where to restore. Since this is a full system backup, leave it as the "
-"default (which restores over your current install)."
-msgstr ""
-"Укажите, куда восстанавливать. Поскольку это полная резервная копия системы, "
-"оставьте значение по умолчанию (восстановление произойдет поверх текущей "
-"установки)."
-
-#. (itstool) path: item/p
+#. (itstool) path: section/title
 #: C/restore-full.page:39
-msgid "Review your selections and click <gui style=\"button\">Restore</gui>."
-msgstr ""
-"Проверьте ваш выбор и нажмите <gui style=\"button\">Восстановить</gui>."
+msgid "Existing Install"
+msgstr "Существующая установка"
 
-#. (itstool) path: item/p
+#. (itstool) path: section/p
 #: C/restore-full.page:40
-msgid "Wait. It may take a long time to finish restoring."
-msgstr "Подождите. Восстановление может занять продолжительное время."
+msgid ""
+"If you are trying to restore a file from a previous backup on your computer, "
+"that’s easy too."
+msgstr ""
+"Если вы пытаетесь восстановить файл из предыдущей резервной копии на вашем "
+"компьютере, это также легко."
 
 #. (itstool) path: item/p
-#: C/restore-full.page:41
-msgid ""
-"Finally, reinstall any programs that you enjoyed in your previous install."
-msgstr ""
-"И, наконец, установите все необходимые вам приложения из предыдущей "
-"установки."
-
-#. (itstool) path: note/p
 #: C/restore-full.page:43
-msgid ""
-"If for whatever reason you have a problem after trying to restore with the "
-"<gui style=\"checkbox\">Restore files to original locations</gui> option, "
-"try restoring instead to a temporary directory and moving your files to "
-"where they belong."
-msgstr ""
-"Если по каким-либо причинам у вас возникли проблемы при попытке "
-"восстановления при помощи опции <gui style=\"checkbox\">Восстановить файлы в "
-"исходное местоположение</gui>, попробуйте восстановить файлы во временный "
-"каталог, а затем переместите туда, куда нужно."
-
-#. (itstool) path: note/p
-#: C/restore-full.page:44
-msgid ""
-"If that still doesn’t work, there are <link xref=\"restore-worst-case\">more "
-"drastic things</link> you can try."
-msgstr ""
-"Если даже это не работает, вы можете попробовать <link xref=\"restore-worst-"
-"case\">более мощные средства</link>."
-
-#. (itstool) path: info/title
-#: C/index.page:14
-msgctxt "link:trail"
-msgid "<app>Backups</app> Help"
-msgstr "Справка по <app>Резервному копированию</app>"
-
-#. (itstool) path: info/title
-#: C/index.page:15
-msgctxt "link"
-msgid "<app>Backups</app> Help"
-msgstr "Справка по <app>Резервному копированию</app>"
-
-#. (itstool) path: info/title
-#: C/index.page:16
-msgctxt "text"
-msgid "<app>Backups</app> Help"
-msgstr "Справка по <app>Резервному копированию</app>"
-
-#. (itstool) path: page/title
-#: C/index.page:23
-msgid "<_:media-1/> <app>Backups</app> Help"
-msgstr "<_:media-1/> Справка по <app>Резервному копированию</app>"
+msgid "Click on the <gui style=\"button\">Browse Backups</gui> button"
+msgstr "Нажмите <gui style=\"button\">Обзор резервных копий</gui>"
 
 #. (itstool) path: section/title
-#: C/index.page:29
-msgid "Backing Up"
-msgstr "Создание резервной копии"
-
-#. (itstool) path: section/title
-#: C/index.page:33
-msgid "Restoring Files"
+#: C/restore-full.page:51
+msgid "Restore Files"
 msgstr "Восстановление файлов"
 
+#. (itstool) path: section/p
+#: C/restore-full.page:52
+msgid ""
+"Scroll the available backup dates and click the one you want to examine. "
+"Then one of two things will happen, depending on when you first made a "
+"backup."
+msgstr ""
+"Пролистайте список доступных дат резервного копирования и выберите ту, "
+"данные которой вы хотите просмотреть. Затем произойдет одна из двух вещей, в "
+"зависимости от того, когда вы впервые сделали резервную копию."
+
 #. (itstool) path: section/title
-#: C/index.page:37
-msgid "About <app>Backups</app>"
-msgstr "О приложении <app>Резервное копирование</app>"
+#: C/restore-full.page:55
+msgid "Restic"
+msgstr "Restic"
+
+#. (itstool) path: section/p
+#: C/restore-full.page:56
+msgid ""
+"If your backups were first created with a modern version of <app>Déjà Dup</"
+"app> (49.0 or later), it made Restic backups."
+msgstr ""
+"Если ваши резервные копии были изначально созданы с использованием новой "
+"версии <app>Déjà Dup</app> (49.0 или более поздней), то были созданы "
+"резервные копии Restic."
+
+#. (itstool) path: section/p
+#: C/restore-full.page:57
+msgid ""
+"In that case, a file manager window will appear. You can open files directly "
+"or drag and drop them to the rest of your file system to restore them."
+msgstr ""
+"В этом случае появится окно файлового менеджера. Вы можете открывать файлы "
+"напрямую или перетаскивать их в остальную часть вашей файловой системы, "
+"чтобы восстановить их."
+
+#. (itstool) path: section/title
+#: C/restore-full.page:61
+msgid "Duplicity"
+msgstr "Duplicity"
+
+#. (itstool) path: section/p
+#: C/restore-full.page:62
+msgid ""
+"If your backups were first created with an older version of <app>Déjà Dup</"
+"app> (48.2 or earlier), it made Duplicity backups."
+msgstr ""
+"Если ваши резервные копии были изначально созданы с использованием более "
+"старой версии <app>Déjà Dup</app> (48.2 или более ранней), то были созданы "
+"резервные копии Duplicity."
+
+#. (itstool) path: section/p
+#: C/restore-full.page:63
+msgid ""
+"In that case, you'll see a built-in file browser. Select the files you want "
+"to restore, click <gui>Restore</gui>, and choose the destination."
+msgstr ""
+"В этом случае вы увидите встроенный файловый менеджер. Выберите файлы, "
+"которые хотите восстановить, нажмите <gui>Восстановить</gui> и выберите "
+"пункт назначения."
+
+#. (itstool) path: note/p
+#: C/restore-full.page:67
+msgid ""
+"If you hit problems restoring, there are <link xref=\"restore-worst-"
+"case\">more drastic things</link> you can try."
+msgstr ""
+"Если у вас возникнут проблемы с восстановлением, можете попробовать <link "
+"xref=\"restore-worst-case\">более мощные средства</link>."
+
+#~ msgid "Restore a previous version of a file"
+#~ msgstr "Восстановление предыдущей версии файла"
+
+#~ msgid "Restoring Specific Files"
+#~ msgstr "Восстановление определённых файлов"
+
+#~ msgid "Switch to the <gui>Restore</gui> tab."
+#~ msgstr "Переключитесь на вкладку <gui>Восстановить</gui>."
+
+#~ msgid "Wait for the storage location to be scanned."
+#~ msgstr "Дождитесь окончания сканирования места хранения резервных копий."
+
+#~ msgid "Browse to the folder containing the file you want to restore."
+#~ msgstr "Перейдите к папке, содержащей файл, который вы хотите восстановить."
+
+#~ msgid "Select the file or files you want to restore by clicking on them."
+#~ msgstr ""
+#~ "Выберите файл или файлы, которые вы хотите восстановить, щёлкнув на них."
+
+#~ msgid "Click <gui style=\"button\">Restore</gui> on the bottom left."
+#~ msgstr ""
+#~ "Щёлкните <gui style=\"button\">Восстановить</gui> в левом нижнем углу."
+
+#~ msgid ""
+#~ "A restore dialog will appear. Choose whether you want to override the "
+#~ "original backed up files or restore to a new location."
+#~ msgstr ""
+#~ "Появится диалоговое окно восстановления. Выберите, хотите ли вы "
+#~ "переписать исходные файлы, на основе которых была создана резервная копия "
+#~ "или восстановить их в новом месте."
+
+#~ msgid ""
+#~ "Click <gui style=\"button\">Restore</gui> and wait for the restore to "
+#~ "finish."
+#~ msgstr ""
+#~ "Щёлкните <gui style=\"button\">Восстановить</gui> и дождитесь завершения "
+#~ "восстановления."
+
+#~ msgid ""
+#~ "You can also choose the backup date from which you are restoring in the "
+#~ "bottom right of the <gui>Restore</gui> tab."
+#~ msgstr ""
+#~ "Вы также можете выбрать дату резервной копии, с которой будет выполняться "
+#~ "восстановление, в правом нижнем углу вкладки <gui>Восстановление</gui>."
+
+#~ msgid "You can also revert files on the command line:"
+#~ msgstr ""
+#~ "Вы также можете восстановить файл до предыдущей версии через командную "
+#~ "строку:"
+
+#, no-wrap
+#~ msgid "<_:span-1/>FILE1 FILE2"
+#~ msgstr "<_:span-1/>ФАЙЛ1 ФАЙЛ2"
+
+#~ msgid ""
+#~ "Open a <app>Terminal</app> window by pressing <keyseq><key>Ctrl</"
+#~ "key><key>Alt</key><key>T</key></keyseq>."
+#~ msgstr ""
+#~ "Откройте окно <app>Терминала</app>, нажав <keyseq><key>Ctrl</"
+#~ "key><key>Alt</key><key>T</key></keyseq>."
+
+#~ msgid ""
+#~ "Create the directory in which you will place your restored files. This "
+#~ "guide will use <_:file-1/>:"
+#~ msgstr ""
+#~ "Выберите папку, куда будут помещены файлы восстановления. Это руководство "
+#~ "использует <_:file-1/>:"
+
+#~ msgid ""
+#~ "Remember to add <_:cmd-1/> to any example commands if your backup is not "
+#~ "encrypted."
+#~ msgstr ""
+#~ "Не забывайте добавлять <_:cmd-1/> к любому из примеров команд, если "
+#~ "резервная копия не зашифрована."
+
+#~ msgid "FTP"
+#~ msgstr "FTP"
+
+#~ msgid ""
+#~ "Look up your server address, port, username, and password and replace "
+#~ "instances of <var>SERVER</var>, <var>PORT</var>, <var>USERNAME</var>, and "
+#~ "<var>PASSWORD</var> in the example below with those respective values."
+#~ msgstr ""
+#~ "Найдите необходимый адрес сервера, порт, имя пользователя, и пароль и "
+#~ "замените строки <var>SERVER</var>, <var>ПОРТ</var>, "
+#~ "<var>ИМЯ_ПОЛЬЗОВАТЕЛЯ</var> и <var>ПАРОЛЬ</var> в примере ниже на "
+#~ "соответствующие значения."
+
+#~ msgid ""
+#~ "You may have specified a folder in which to put the backup files. In the "
+#~ "example below, replace any instance of <var>FOLDER</var> with that path."
+#~ msgstr ""
+#~ "Возможно, вы задавали папку, в которую необходимо помещать резервные "
+#~ "копии файлов. В примере ниже замените строку <var>ПУТЬ</var> на этот путь."
+
+#~ msgid ""
+#~ "If you chose to not log in with a username, use <_:var-1/> as your "
+#~ "<var>USERNAME</var> below."
+#~ msgstr ""
+#~ "Если вы решили не входить в систему под именем пользователя, используйте "
+#~ "<_:var-1/> в качестве вашего <var>ИМЕНИ_ПОЛЬЗОВАТЕЛЯ</var> в следующих "
+#~ "командах."
+
+#, no-wrap
+#~ msgid "USERNAME"
+#~ msgstr "ИМЯ_ПОЛЬЗОВАТЕЛЯ"
+
+#, no-wrap
+#~ msgid "SERVER"
+#~ msgstr "СЕРВЕР"
+
+#, no-wrap
+#~ msgid "PORT"
+#~ msgstr "ПОРТ"
+
+#, no-wrap
+#~ msgid "FOLDER"
+#~ msgstr "ПАПКА"
+
+#~ msgid "SSH"
+#~ msgstr "SSH"
+
+#~ msgid "WebDAV"
+#~ msgstr "WebDAV"
+
+#~ msgid ""
+#~ "If you chose to use a secure connection (HTTPS) when backing up, use <_:"
+#~ "var-1/> instead of <_:var-2/> in the example below."
+#~ msgstr ""
+#~ "Если Вы используете защищённое соединение (HTTPS) для резервного "
+#~ "копирования, используйте <_:var-1/> вместо <_:var-2/> в нижеприведённых "
+#~ "примерах."
+
+#~ msgid "Windows Share"
+#~ msgstr "Общие ресурсы Windows"
+
+#~ msgid ""
+#~ "Look up your server address, username, and password and replace instances "
+#~ "of <var>SERVER</var>, <var>USERNAME</var>, and <var>PASSWORD</var> in the "
+#~ "example below with those respective values."
+#~ msgstr ""
+#~ "Найдите ваш адрес сервера, имя пользователя и пароль и замените строки "
+#~ "<var>SERVER</var>, <var>ИМЯ_ПОЛЬЗОВАТЕЛЯ</var> и <var>ПАРОЛЬ</var> в "
+#~ "примере ниже на соответствующие значения."
+
+#~ msgid ""
+#~ "If you specified a domain for your Windows server, add it to the "
+#~ "beginning of <var>USERNAME</var> with a semicolon between them. For "
+#~ "example, <var>domain;username</var>."
+#~ msgstr ""
+#~ "Если вы указывали домен для вашего сервера Windows, добавьте его перед "
+#~ "<var>ИМЯ_ПОЛЬЗОВАТЕЛЯ</var>, разделяя их точкой с запятой. Например, "
+#~ "<var>домен;имя_пользователя</var>."
+
+#~ msgid "Adjust your backup preferences"
+#~ msgstr "Настройка параметров создания резервных копий"
+
+#~ msgid "Preferences"
+#~ msgstr "Параметры"
+
+#~ msgid ""
+#~ "To review your backup preferences, press the menu button in the top-right "
+#~ "corner of the window and select <guiseq><gui "
+#~ "style=\"menuitem\">Preferences</gui></guiseq>."
+#~ msgstr ""
+#~ "Чтобы просмотреть настройки создания ваших резервных копий, нажмите "
+#~ "кнопку меню в правом верхнем углу окна и выберите <guiseq><gui "
+#~ "style=\"menuitem\">Параметры</gui></guiseq>."
+
+#~ msgid ""
+#~ "Choose a list of folders to save in your backup. Press the <gui "
+#~ "style=\"button\">Add</gui> or <gui style=\"button\">Remove</gui> buttons "
+#~ "to modify the list. If you are only interested in backing up your own "
+#~ "data, the default of <gui>Home</gui> is sufficient."
+#~ msgstr ""
+#~ "Выберите список папок для сохранения в резервной копии. Нажмите кнопку "
+#~ "<gui style=\"button\">Добавить</gui> или <gui style=\"button\">Удалить</"
+#~ "gui>, чтобы изменить список. Если вы заинтересованы только в резервном "
+#~ "копировании собственных данных, достаточно значения по умолчанию "
+#~ "<gui>Домашняя папка</gui>."
+
+#~ msgid "Full System Restore"
+#~ msgstr "Полное восстановление системы"
+
+#~ msgid "Setup"
+#~ msgstr "Установка"
+
+#~ msgid ""
+#~ "Get your system to a fresh state. For example, a fresh install or a new "
+#~ "account on an old computer. Don’t worry about getting comfortable and "
+#~ "customizing settings yet. Wait until after you restore your previous "
+#~ "settings to change anything, as any customizations you make now may get "
+#~ "overridden once you restore."
+#~ msgstr ""
+#~ "Приведите вашу систему в первоначальное состояние. Например, используйте "
+#~ "свежеустановленную систему или добавьте новую учётную запись в старую "
+#~ "систему. Не беспокойтесь о том, как настроить систему \"под себя\". "
+#~ "Подождите, пока не восстановятся предыдущие настройки, прежде чем что-"
+#~ "либо менять, так как все изменения, сделанные вами, могут быть удалены "
+#~ "при восстановлении."
+
+#~ msgid ""
+#~ "Next, you need to install <app>Déjà Dup</app>. Your distribution vendor "
+#~ "may package it for you. Otherwise, install it from flathub or the snap "
+#~ "store."
+#~ msgstr ""
+#~ "Далее вам необходимо установить <app>Déjà Dup</app>. Вероятно, "
+#~ "соответствующий пакет есть в репозитории пакетов вашего дистрибутива. В "
+#~ "противном случае, установите его из flathub или snap store."
+
+#~ msgid ""
+#~ "Choose the date you want to restore from. Usually you can just leave this "
+#~ "alone, as the default is the most recent backup."
+#~ msgstr ""
+#~ "Укажите дату, с которой необходимо восстановить файлы. Вы можете ничего "
+#~ "не менять, по умолчанию для восстановления будет использоваться самая "
+#~ "последняя резервная копия."
+
+#~ msgid ""
+#~ "Choose where to restore. Since this is a full system backup, leave it as "
+#~ "the default (which restores over your current install)."
+#~ msgstr ""
+#~ "Укажите, куда восстанавливать. Поскольку это полная резервная копия "
+#~ "системы, оставьте значение по умолчанию (восстановление произойдет поверх "
+#~ "текущей установки)."
+
+#~ msgid ""
+#~ "Review your selections and click <gui style=\"button\">Restore</gui>."
+#~ msgstr ""
+#~ "Проверьте ваш выбор и нажмите <gui style=\"button\">Восстановить</gui>."
+
+#~ msgid "Wait. It may take a long time to finish restoring."
+#~ msgstr "Подождите. Восстановление может занять продолжительное время."
+
+#~ msgid ""
+#~ "Finally, reinstall any programs that you enjoyed in your previous install."
+#~ msgstr ""
+#~ "И, наконец, установите все необходимые вам приложения из предыдущей "
+#~ "установки."
+
+#~ msgid ""
+#~ "If for whatever reason you have a problem after trying to restore with "
+#~ "the <gui style=\"checkbox\">Restore files to original locations</gui> "
+#~ "option, try restoring instead to a temporary directory and moving your "
+#~ "files to where they belong."
+#~ msgstr ""
+#~ "Если по каким-либо причинам у вас возникли проблемы при попытке "
+#~ "восстановления при помощи опции <gui style=\"checkbox\">Восстановить "
+#~ "файлы в исходное местоположение</gui>, попробуйте восстановить файлы во "
+#~ "временный каталог, а затем переместите туда, куда нужно."
+
+#~ msgctxt "link:trail"
+#~ msgid "<app>Backups</app> Help"
+#~ msgstr "Справка по <app>Резервному копированию</app>"
 
 #~ msgctxt "link"
-#~ msgid "Backups Help"
-#~ msgstr "Справка по резервному копированию"
+#~ msgid "<app>Backups</app> Help"
+#~ msgstr "Справка по <app>Резервному копированию</app>"
 
 #~ msgctxt "text"
-#~ msgid "Backups Help"
-#~ msgstr "Справка по резервному копированию"
+#~ msgid "<app>Backups</app> Help"
+#~ msgstr "Справка по <app>Резервному копированию</app>"
 
-#~ msgid "Backups Help"
-#~ msgstr "Справка по резервному копированию"
+#~ msgid "<_:media-1/> <app>Backups</app> Help"
+#~ msgstr "<_:media-1/> Справка по <app>Резервному копированию</app>"
 
 #~ msgid ""
 #~ "We don’t bite. Send an email to the <link href=\"mailto:deja-dup-"
@@ -1071,9 +1328,6 @@ msgstr "О приложении <app>Резервное копирование</
 #~ msgid "Amazon S3"
 #~ msgstr "Amazon S3"
 
-#~ msgid "Local Folder"
-#~ msgstr "Локальный каталог"
-
 #~ msgid "Restoring a Lost File"
 #~ msgstr "Восстановление потерянного файла"
 
@@ -1095,12 +1349,6 @@ msgstr "О приложении <app>Резервное копирование</
 #~ "Подождите. Резервное копирование может занять много времени, особенно "
 #~ "если вы осуществляете его на удаленный сервер. Просто позвольте программе "
 #~ "работать в фоновом режиме, в то время как вы можете продолжить свои дела."
-
-#~ msgid "Your First Backup"
-#~ msgstr "Ваша первая резервная копия"
-
-#~ msgid "Automatic Backups"
-#~ msgstr "Автоматическое резервное копирование"
 
 #~ msgid "Rackspace Cloud Files"
 #~ msgstr "Облачные файлы Rackspace"
@@ -1188,9 +1436,6 @@ msgstr "О приложении <app>Резервное копирование</
 #~ msgstr ""
 #~ "Нажмите на кнопку <gui style=\"button\">Восстановить…</gui> на вкладке "
 #~ "<gui>Обзор</gui>."
-
-#~ msgid "Adjust your backup settings"
-#~ msgstr "Настройка параметров резервного копирования"
 
 #~ msgid "Cloud Services"
 #~ msgstr "Облачные службы"
