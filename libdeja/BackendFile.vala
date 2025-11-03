@@ -8,6 +8,8 @@ using GLib;
 
 public abstract class DejaDup.BackendFile : Backend
 {
+  public static string test_space_free = null; // just used for testing
+
   public bool unmount_when_done {get; set; default = true;}
 
   bool will_unmount = false;
@@ -200,15 +202,13 @@ public abstract class DejaDup.BackendFile : Backend
       return;
     }
 
-    if (in_testing_mode() &&
-        Environment.get_variable("DEJA_DUP_TEST_SPACE_FREE") != null)
+    if (in_testing_mode() && test_space_free != null)
     {
-      var free_str = Environment.get_variable("DEJA_DUP_TEST_SPACE_FREE");
-      var free_list = free_str.split(";");
+      var free_list = test_space_free.split(";");
       free = uint64.parse(free_list[0]);
       if (free_list[1] != null) {
         var space_free = string.joinv(";", free_list[1:free_list.length]);
-        Environment.set_variable("DEJA_DUP_TEST_SPACE_FREE", space_free, true);
+        test_space_free = space_free;
       }
     }
     else if (info.has_attribute(FileAttribute.FILESYSTEM_FREE)) {

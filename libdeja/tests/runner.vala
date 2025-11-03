@@ -35,18 +35,8 @@ void backup_setup()
 
   var dir = Environment.get_variable("DEJA_DUP_TEST_HOME");
 
-  Environment.set_variable("DEJA_DUP_TEST_MOCKSCRIPT", Path.build_filename(dir, "mockscript"), true);
-  Environment.set_variable("XDG_CACHE_HOME", Path.build_filename(dir, "cache"), true);
-  Environment.set_variable("XDG_CONFIG_HOME", Path.build_filename(dir, "config"), true);
-  Environment.set_variable("XDG_DATA_HOME", Path.build_filename(dir, "data"), true);
-  Environment.set_variable("PATH",
-                           get_srcdir() + "/mock:" +
-                             Environment.get_variable("DEJA_DUP_TEST_PATH"),
-                           true);
-
   var tempdir = Path.build_filename(dir, "tmp");
   DejaDup.ensure_directory_exists(tempdir);
-  Environment.set_variable("DEJA_DUP_TEMPDIR", tempdir, true);
 
   // Add a couple cache folders to confirm that we always exclude them.
   DejaDup.ensure_directory_exists(Path.build_filename(dir, "cache"));
@@ -62,9 +52,7 @@ void backup_setup()
 
 void backup_teardown()
 {
-  Environment.set_variable("PATH",
-                           Environment.get_variable("DEJA_DUP_TEST_PATH"),
-                           true);
+  DejaDup.BackendFile.test_space_free = null;
 
   var mockscript_path = Environment.get_variable("DEJA_DUP_TEST_MOCKSCRIPT");
   var file = File.new_for_path(mockscript_path);
@@ -79,23 +67,9 @@ void backup_teardown()
     warning("Mockscript had fatal error");
   }
 
-  var test_home = Environment.get_variable("DEJA_DUP_TEST_HOME");
-  file = File.new_for_path(Path.build_filename(test_home, "backup"));
-  if (file.query_exists(null)) {
-    try {
-      file.delete(null);
-    }
-    catch (Error e) {
-      assert_not_reached();
-    }
-  }
-
-  Posix.system("rm -r --interactive=never %s".printf(Environment.get_variable("DEJA_DUP_TEST_HOME")));
-
-  Environment.unset_variable("DEJA_DUP_TEST_MOCKSCRIPT");
-  Environment.unset_variable("XDG_CACHE_HOME");
-  Environment.unset_variable("XDG_CONFIG_HOME");
-  Environment.unset_variable("XDG_DATA_HOME");
+  var test_home = File.new_for_path(Environment.get_variable("DEJA_DUP_TEST_HOME"));
+  var del = new DejaDup.RecursiveDelete(test_home, null, null, true);
+  del.start();
 }
 
 public enum Mode {
@@ -264,7 +238,6 @@ class BackupRunner : Object
 {
   public delegate void OpCallback (DejaDup.Operation op);
   public DejaDup.Operation op = null;
-  public string path = null;
   public string script = null;
   public string final_script = null;
   public bool success = true;
@@ -284,9 +257,6 @@ class BackupRunner : Object
   {
     if (script != null)
       run_script(script);
-
-    if (path != null)
-      Environment.set_variable("PATH", path, true);
 
     DejaDup.initialize();
 
@@ -472,7 +442,7 @@ void process_operation_block(KeyFile keyfile, string group, BackupRunner br) thr
   if (keyfile.has_key(group, "Detail"))
     br.detail = replace_keywords(keyfile.get_string(group, "Detail"));
   if (keyfile.has_key(group, "DiskFree"))
-    Environment.set_variable("DEJA_DUP_TEST_SPACE_FREE", keyfile.get_string(group, "DiskFree"), true);
+    DejaDup.BackendFile.test_space_free = keyfile.get_string(group, "DiskFree");
   if (keyfile.has_key(group, "Error"))
     br.error_str = keyfile.get_string(group, "Error");
   if (keyfile.has_key(group, "ErrorRegex"))
@@ -483,8 +453,6 @@ void process_operation_block(KeyFile keyfile, string group, BackupRunner br) thr
     br.final_script = get_string_field(keyfile, group, "FinalScript");
   if (keyfile.has_key(group, "Passphrases"))
     br.passphrases = keyfile.get_integer(group, "Passphrases");
-  if (keyfile.has_key(group, "Path"))
-    br.path = replace_keywords(keyfile.get_string(group, "Path"));
   if (keyfile.has_key(group, "Script"))
     br.script = get_string_field(keyfile, group, "Script");
   if (keyfile.has_key(group, "Settings")) {
@@ -1111,13 +1079,23 @@ int main(string[] args)
   Environment.set_variable("TMPDIR", root, true);
   DirUtils.create_with_parents(root, 0700);
 
+  string dir;
   try {
-    var dir = DirUtils.make_tmp("deja-dup-test-XXXXXX");
+    dir = DirUtils.make_tmp("deja-dup-test-XXXXXX");
     Environment.set_variable("DEJA_DUP_TEST_HOME", dir, true);
   } catch (Error e) {
     printerr("Could not make temporary dir\n");
     return 1;
   }
+
+  Environment.set_variable("DEJA_DUP_TEMPDIR", Path.build_filename(dir, "tmp"), true);
+  Environment.set_variable("DEJA_DUP_TEST_MOCKSCRIPT", Path.build_filename(dir, "mockscript"), true);
+  Environment.set_variable("XDG_CACHE_HOME", Path.build_filename(dir, "cache"), true);
+  Environment.set_variable("XDG_CONFIG_HOME", Path.build_filename(dir, "config"), true);
+  Environment.set_variable("XDG_DATA_HOME", Path.build_filename(dir, "data"), true);
+  Environment.set_variable("PATH",
+                           get_srcdir() + "/mock:" + Environment.get_variable("PATH"),
+                           true);
 
   Environment.set_variable("DEJA_DUP_DEBUG", "1", true);
   Environment.set_variable("DEJA_DUP_LANGUAGE", "en", true);
@@ -1127,10 +1105,6 @@ int main(string[] args)
   if (args.length > 1)
     script = args[1];
   Environment.set_variable("DEJA_DUP_TEST_SCRIPT", script, true);
-
-  // Save PATH, as tests might reset it on us
-  Environment.set_variable("DEJA_DUP_TEST_PATH",
-                           Environment.get_variable("PATH"), true);
 
   var parts = script.split("/");
   var testname = parts[parts.length - 1].split(".")[0];
