@@ -816,6 +816,7 @@ internal class ResticJob : DejaDup.ToolJobChain
       append_to_chain(new ResticListJoblet());
       break;
     case Mode.VERIFY_BASIC:
+      append_to_chain(new ResticUnlockJoblet());
       append_to_chain(new ResticCheckJoblet(false));
       break;
     case Mode.VERIFY_CLEAN:
