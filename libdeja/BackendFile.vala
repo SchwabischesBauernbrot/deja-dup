@@ -92,7 +92,7 @@ public abstract class DejaDup.BackendFile : Backend
         if (infos.length() == 0)
           break; // no more files
         foreach (var info in infos) {
-          if (!info.get_is_hidden())
+          if (!info.has_attribute(FileAttribute.STANDARD_IS_HIDDEN) || !info.get_is_hidden())
             filenames.append(info.get_name());
         }
       }
